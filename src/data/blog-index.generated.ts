@@ -14,6 +14,38 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "gutter-slope-problems",
+    "title": "Gutter Slope Problems: Signs, Correct Pitch and Fixes",
+    "excerpt": "Water standing in your gutters or spilling over a clean run? Learn how to spot gutter slope problems, what pitch is right and when a full re-hang is the fix.",
+    "category": "Gutters",
+    "date": "2026-11-30",
+    "town": "Franklin"
+  },
+  {
+    "slug": "cathedral-ceiling-insulation",
+    "title": "Cathedral Ceiling Insulation: R-Values, Venting and Assemblies for Western NC",
+    "excerpt": "How to insulate a cathedral ceiling in Western North Carolina: code R-values, vented vs. unvented assemblies, air gaps, and why a re-roof is the best time.",
+    "category": "Construction",
+    "date": "2026-11-30",
+    "town": "Franklin"
+  },
+  {
+    "slug": "timber-frame-porch",
+    "title": "Timber Frame Porch: Design, Cost and Mountain Building Tips",
+    "excerpt": "Planning a timber frame porch in Western NC? See how the frame goes together, what it costs, and what snow, wind and slopes demand before you build.",
+    "category": "Outdoor Living",
+    "date": "2026-11-30",
+    "town": "Franklin"
+  },
+  {
+    "slug": "copper-roof-maintenance",
+    "title": "Copper Roof Maintenance: Inspect, Clean Gently, Protect the Patina",
+    "excerpt": "How to maintain a copper roof in Western NC: what to inspect, why the patina should stay, how to clean it gently, and when a leak means calling a roofer.",
+    "category": "Maintenance",
+    "date": "2026-11-30",
+    "town": "Highlands"
+  },
+  {
     "slug": "cedar-shake-roofing",
     "title": "Cedar Shake Roofing in the Mountains: Lifespan and Care",
     "excerpt": "What a cedar shake roof costs, how long it lasts and how to maintain it in Western North Carolina's wet, windy mountain climate, plus when to repair or replace.",
