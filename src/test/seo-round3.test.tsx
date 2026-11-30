@@ -4,7 +4,7 @@ import { applyRule, loadRedirectRules } from "@redirect-rules";
 import { blogPosts, isLinkableBlogPost } from "@/data/blogs";
 import { allTowns } from "@/data/towns";
 import { getCityPageCopy } from "@/data/city-page-copy";
-import { SERVICE_RELATED, serviceRelatedLinks } from "@/components/ServiceInternalLinks";
+import { BLOG_LABELS, SERVICE_RELATED, serviceRelatedLinks } from "@/components/ServiceInternalLinks";
 
 // John's "Highlander SEO Round 3" handoff (30 Nov 2026, December core update prep).
 
@@ -120,6 +120,12 @@ describe("section 2: repeated sections trimmed on the service pages", () => {
       expect(links.length, slug).toBeGreaterThanOrEqual(4);
       expect(links.length, slug).toBeLessThanOrEqual(5);
       for (const l of links) expect(applyRule(rules, l.href), `${slug} ${l.href}`).toBeNull();
+    }
+    // the hand-kept blog labels match live, linkable posts
+    for (const [s, title] of Object.entries(BLOG_LABELS)) {
+      const post = blogPosts.find((p) => p.slug === s);
+      expect(post && isLinkableBlogPost(post), s).toBe(true);
+      expect(post!.title, s).toBe(title);
     }
   });
 });

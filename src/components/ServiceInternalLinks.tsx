@@ -1,5 +1,4 @@
 import RelatedLinks, { type RelatedLinkItem } from "@/components/RelatedLinks";
-import { blogPosts, isLinkableBlogPost } from "@/data/blogs";
 
 interface ServiceInternalLinksProps {
   title: string;
@@ -49,14 +48,40 @@ export const SERVICE_RELATED: Record<string, string[]> = {
   siding: ["/exterior-improvements", "/construction/renovations", "/roofing/gutters", "/recent-projects"],
 };
 
-const blogBySlug = new Map(blogPosts.filter(isLinkableBlogPost).map((p) => [p.slug, p]));
+/** Blog link labels (the posts' own titles). Kept here, not read from blogs.ts, so service pages don't download the whole blog library; seo-round3.test.tsx checks they match. */
+export const BLOG_LABELS: Record<string, string> = {
+  "5-inch-vs-6-inch-gutters": "5-Inch vs. 6-Inch Gutters: Size Each Roof Run",
+  "best-roofing-materials-highlands-nc": "Best Roofing Materials for North Carolina Mountain Homes (2026)",
+  "brava-synthetic-vs-cedar-shake-vs-slate-wnc": "Brava Synthetic vs Cedar Shake vs Natural Slate for Mountain Homes",
+  "brown-ceiling-stains": "Brown Ceiling Stains: What They Mean and What to Do First",
+  "cedar-shake-roofing": "Cedar Shake Roofing in the Mountains: Lifespan and Care",
+  "copper-gutters-cost": "Copper Gutters Cost: Per-Foot Budgets and Estimate Extras",
+  "copper-roof-lifespan": "Copper Roof Lifespan: How Long It Lasts on a Mountain Home",
+  "gutter-guards-worth-it-western-nc": "Gutter Guards in Western NC: Are They Worth It for Mountain Homes?",
+  "gutter-installation-franklin-nc": "Gutter Installation in Franklin, NC: Why Water Management Matters",
+  "gutter-size-western-nc-mountain-homes": "Why 5-Inch Gutters Overflow in Western North Carolina and How to Size Them Properly",
+  "metal-shingles-vs-standing-seam": "Metal Shingles vs. Standing Seam: Which Roof Fits Your Home?",
+  "metal-vs-shingle-roof-western-nc": "Metal vs. Shingle Roofing: What's Best for WNC Mountain Homes?",
+  "roof-insurance-claim-process": "Roof Insurance Claim Process: 8 Steps From Damage to Payout",
+  "roof-lifespan-mountain-home-wnc": "How Long Do Roofs Last in NC? Real Lifespans for Mountain Homes (2026)",
+  "roof-replacement-timeline": "Roof Replacement Timeline: What to Expect in Western NC",
+  "roof-underlayment-types": "Roof Underlayment Types: Felt, Synthetic and Peel-and-Stick",
+  "shingle-nail-pops_1": "Shingle Nail Pops: Causes, Risks and the Right Repair",
+  "skylight-leak-repair": "Skylight Leak Repair for Western NC Mountain Homes",
+  "skylight-placement": "Even Daylight, Less Risk: Skylight Placement for Mountain Homes",
+  "skylight-replacement-cost_1": "Skylight Replacement Costs in Western NC: 2026 Guide",
+  "skylights-on-metal-roofs": "Skylights on Metal Roofs: How They Are Installed and Flashed",
+  "storm-chaser-roofing": "Storm Chaser Roofing in North Carolina: How to Spot and Avoid It",
+  "storm-damage-roof-inspection_1": "Storm Damage Roof Inspection: A Homeowner Photo Checklist",
+  "synthetic-slate-roofing": "Synthetic Slate Roofing: Cost, Wind Rating and Mountain Installation",
+};
 
 export const serviceRelatedLinks = (slug: string): RelatedLinkItem[] =>
   (SERVICE_RELATED[slug] ?? [])
     .map((href): RelatedLinkItem | null => {
       if (href.startsWith("/blog/")) {
-        const p = blogBySlug.get(href.slice("/blog/".length));
-        return p ? { label: p.title, href } : null;
+        const label = BLOG_LABELS[href.slice("/blog/".length)];
+        return label ? { label, href } : null;
       }
       const page = PAGE_LABELS[href];
       return page ? { label: page.label, href } : null;
