@@ -13,6 +13,42 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "gutter-slope-problems",
+    "slug": "gutter-slope-problems",
+    "title": "Gutter Slope Problems: Signs, Correct Pitch and Fixes",
+    "excerpt": "Water standing in your gutters or spilling over a clean run? Learn how to spot gutter slope problems, what pitch is right and when a full re-hang is the fix.",
+    "category": "Gutters",
+    "date": "2026-11-30",
+    "readTime": "10 min"
+  },
+  {
+    "id": "cathedral-ceiling-insulation",
+    "slug": "cathedral-ceiling-insulation",
+    "title": "Cathedral Ceiling Insulation: R-Values, Venting and Assemblies for Western NC",
+    "excerpt": "How to insulate a cathedral ceiling in Western North Carolina: code R-values, vented vs. unvented assemblies, air gaps, and why a re-roof is the best time.",
+    "category": "Construction",
+    "date": "2026-11-30",
+    "readTime": "11 min"
+  },
+  {
+    "id": "timber-frame-porch",
+    "slug": "timber-frame-porch",
+    "title": "Timber Frame Porch: Design, Cost and Mountain Building Tips",
+    "excerpt": "Planning a timber frame porch in Western NC? See how the frame goes together, what it costs, and what snow, wind and slopes demand before you build.",
+    "category": "Outdoor Living",
+    "date": "2026-11-30",
+    "readTime": "9 min"
+  },
+  {
+    "id": "copper-roof-maintenance",
+    "slug": "copper-roof-maintenance",
+    "title": "Copper Roof Maintenance: Inspect, Clean Gently, Protect the Patina",
+    "excerpt": "How to maintain a copper roof in Western NC: what to inspect, why the patina should stay, how to clean it gently, and when a leak means calling a roofer.",
+    "category": "Maintenance",
+    "date": "2026-11-30",
+    "readTime": "10 min"
+  },
+  {
     "id": "cedar-shake-roofing",
     "slug": "cedar-shake-roofing",
     "title": "Cedar Shake Roofing in the Mountains: Lifespan and Care",
@@ -83,41 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Materials",
     "date": "2026-10-19",
     "readTime": "8 min"
-  },
-  {
-    "id": "helical-piers-vs-concrete-piers",
-    "slug": "helical-piers-vs-concrete-piers",
-    "title": "Helical Piers vs. Concrete Piers: How to Choose for a Mountain Home",
-    "excerpt": "Compare helical and concrete piers by soil, slope, access, cure time and verification before planning a deck, addition or renovation on a Western NC lot.",
-    "category": "Construction",
-    "date": "2026-10-18",
-    "readTime": "9 min"
-  },
-  {
-    "id": "energy-efficient-roofing",
-    "slug": "energy-efficient-roofing",
-    "title": "Energy Efficient Roofing: 5 Choices Before Mountain Roof Replacement",
-    "excerpt": "Compare metal, tile, cool shingles and coatings by reflectance, insulation and lifecycle cost before your next mountain roof replacement in Western NC.",
-    "category": "Roofing",
-    "date": "2026-10-16",
-    "readTime": "9 min"
-  },
-  {
-    "id": "ridge-vent-vs-box-vent",
-    "slug": "ridge-vent-vs-box-vent",
-    "title": "Ridge Vent vs. Box Vent: The 1:300 Balance for Mountain Homes",
-    "excerpt": "Compare ridge vents and box vents by net free area, roof shape and tested wind-driven rain resistance. Learn which exhaust system fits your mountain roof.",
-    "category": "Maintenance",
-    "date": "2026-10-15",
-    "readTime": "8 min"
-  },
-  {
-    "id": "metal-roof-noise",
-    "slug": "metal-roof-noise",
-    "title": "Metal Roof Noise: What the Assembly Changes and How to Fix It",
-    "excerpt": "Learn how decking, insulation and panel installation affect metal roof rain noise. Compare inspection points and compatible fixes for mountain homes.",
-    "category": "Materials",
-    "date": "2026-10-12",
-    "readTime": "6 min"
   }
 ];
