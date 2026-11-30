@@ -259,8 +259,8 @@ const RoofingCostWNC = () => {
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
             <AnswerBlock
-              question="How much does it cost to replace a roof in Western North Carolina?"
-              answer="New roof cost in Western North Carolina is set by pitch, site access, decking condition, elevation, and detail count as much as by material. A dimensional asphalt roof is the least expensive complete system, exposed-fastener metal sits above it, and standing seam, synthetic slate, and cedar sit at the top. Highlander does a roof inspection on site and writes a line-item number."
+              question="How much does a new roof cost in Western North Carolina?"
+              answer="A new metal roof in Western North Carolina costs $650–$2,100 per square installed, and standing seam is $1,300–$2,100 per square. Dimensional shingles (we install CertainTeed Landmark Pro most) are the least expensive complete roof, and we give you that number in writing after we measure. Pitch, access, tear-off layers and elevation move the price inside those ranges; a 2,000 sq ft mountain home with a steep pitch commonly measures 24–30 squares."
             />
           </div>
         </section>
@@ -347,6 +347,45 @@ const RoofingCostWNC = () => {
               Read the full metal roofing cost guide for Western NC
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
+          </div>
+        </section>
+
+        {/* HIGHLANDS & PLATEAU — merged from the Highlands cost post (round 3, 30 Nov 2026) */}
+        <section className="section-padding bg-secondary scroll-mt-24" id="highlands">
+          <div className="container-tight max-w-4xl">
+            <span className="text-caption font-body font-bold uppercase tracking-[0.3em] text-primary block mb-3">
+              Highlands &amp; plateau
+            </span>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
+              What a new roof costs in Highlands and on the plateau
+            </h2>
+            <p className="text-muted-foreground font-body leading-relaxed mb-6">
+              <Link to="/service-areas/highlands-nc" className="text-primary font-bold hover:underline">Highlands</Link>{" "}
+              sits at 4,118 ft and{" "}
+              <Link to="/service-areas/cashiers-nc" className="text-primary font-bold hover:underline">Cashiers</Link>{" "}
+              at about 3,500 ft. The same roof costs more up here than in a valley town, and the reasons are
+              specific:
+            </p>
+            <ul className="space-y-3 mb-6">
+              {[
+                ["Access.", "Many plateau homes sit on steep lots with long carries and little room to stage material, which adds labor hours and sometimes extra rigging."],
+                ["Specification.", "Ice-and-water shield in every valley and along the eaves is not optional at this elevation. It is what keeps ice dams from reaching the deck."],
+                ["Complexity.", "Estate and club-community roofs carry more dormers, valleys, skylights and steep pitches, and each one adds labor and material waste."],
+                ["Material choice.", "Standing seam metal and Brava synthetic shake are the common choices up here, because dimensional shingles age faster with the wind, UV and 80+ inches of rain a year."],
+              ].map(([t, b]) => (
+                <li key={t} className="flex gap-3 text-muted-foreground font-body leading-relaxed">
+                  <CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-1" aria-hidden="true" />
+                  <span>
+                    <span className="font-bold text-foreground">{t}</span> {b}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-muted-foreground font-body leading-relaxed">
+              Standing seam on a steep, complex plateau roof usually lands toward the upper end of the $1,300–$2,100
+              per square range above. We price every plateau roof from its real conditions after an on-site
+              measure, and the estimate lists access, underlayment and detail work line by line.
+            </p>
           </div>
         </section>
 

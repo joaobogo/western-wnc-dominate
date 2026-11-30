@@ -21,6 +21,14 @@ describe("blog consolidation (canonicalTo)", () => {
     "roof-replacement-franklin-nc",
     "roofing-company-cashiers-nc-choosing-contractor",
     "roofing-contractor-sylva-nc-roofing-gutters-repairs",
+    // John's SEO round 3 handoff (30 Nov 2026), section 1: seven overlapping posts merged with 301s.
+    "metal-roofing-cost-wnc",
+    "how-much-does-roof-cost-highlands-nc",
+    "roof-lifespan-western-nc-by-material",
+    "roof-inspection-after-storm",
+    "gutter-drainage-roof-problems-franklin-nc",
+    "roof-repair-vs-replacement-highlands-nc",
+    "roofing-project-planning-highlands-nc",
   ];
 
   it("only the owner-confirmed clusters are folded", () => {

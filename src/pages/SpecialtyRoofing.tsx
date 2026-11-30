@@ -1,6 +1,4 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import RelatedGuides from "@/components/seo/RelatedGuides";
-import { SERVICE_RELATED_GUIDES } from "@/data/guide-links";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -27,18 +25,14 @@ import bravaGlenvilleChimney from "@/assets/gallery/brava-glenville-chimney-vall
 import metalHipValley from "@/assets/gallery/metal-008.webp";
 import metalLogHome from "@/assets/gallery/metal-006.webp";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
-import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ServiceSubtopics from "@/components/service/ServiceSubtopics";
 import { specialtySubtopics } from "@/data/service-subtopics";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -323,9 +317,7 @@ const SpecialtyRoofing = () => {
                     </div>
                   </section>
         }
-        costContext={
-                  <CostContextBlock serviceLabel="specialty roofing" variant="roofing" />
-        }
+        costContext={null}
         process={
                   <section className="section-padding bg-background">
                     <div className="container-tight">
@@ -369,18 +361,12 @@ const SpecialtyRoofing = () => {
                       </div>
                     </section>
 
-                    <WhoShowsUp />
+                    <WhoShowsUpLine />
 
-                    <TieredOffer context="specialty-roofing" primaryLabel="Get My Roof Assessed" />
+                    <NextStepLine context="specialty-roofing" />
 
 
-                    <SchedulingReality serviceLabel="specialty roofing" />
 
-                  <section className="section-padding bg-muted/20">
-                    <div className="container-tight">
-                      <AttributedReviews services={["metal-roofing"]} heading="What homeowners say about our specialty roofing work" />
-                    </div>
-                  </section>
 
                   <ConversionTrustBlock variant="band" category="roofing" />
           </>
@@ -419,7 +405,6 @@ const SpecialtyRoofing = () => {
             slugs={["cedar-shake-estate-highlands"]}
             heading="A Recent Specialty Roof: Cedar Shake in Highlands."
           />
-          <CommonConcerns />
           {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
           <InspectionForm />
                   <section className="section-dark tartan-dark relative overflow-hidden">
@@ -468,7 +453,6 @@ const SpecialtyRoofing = () => {
           </>
         }
       />
-      <RelatedGuides links={SERVICE_RELATED_GUIDES["/roofing/specialty"]} />
       <Footer />
       <StickyMobileCTA />
     </>

@@ -104,9 +104,15 @@ describe("Task 2: help Google index the pages it skipped", () => {
     }
   });
 
-  it("the roofing pages render their related guides", () => {
-    for (const [file, path] of [["MetalRoofing", "/roofing/metal"], ["StormDamage", "/roofing/storm-damage"], ["RoofRepair", "/roofing/roof-repair"], ["SpecialtyRoofing", "/roofing/specialty"], ["RoofReplacement", "/roofing/roof-replacement"]]) {
-      expect(readFileSync(`src/pages/${file}.tsx`, "utf8"), file).toContain(`<RelatedGuides links={SERVICE_RELATED_GUIDES["${path}"]} />`);
+  it("the roofing pages render their related guides", async () => {
+    // SEO round 3 (30 Nov 2026): the guides line was folded into the page's
+    // single related-links block, which must still carry every guide.
+    const { SERVICE_RELATED_GUIDES } = await import("@/data/guide-links");
+    const { serviceRelatedLinks } = await import("@/components/ServiceInternalLinks");
+    for (const [file, path, slug] of [["MetalRoofing", "/roofing/metal", "metal-roofing"], ["StormDamage", "/roofing/storm-damage", "storm-damage"], ["RoofRepair", "/roofing/roof-repair", "roof-repair"], ["SpecialtyRoofing", "/roofing/specialty", "specialty-roofing"], ["RoofReplacement", "/roofing/roof-replacement", "roof-replacement"]]) {
+      expect(readFileSync(`src/pages/${file}.tsx`, "utf8"), file).toContain(`<ServiceInternalLinks title=`);
+      const hrefs = serviceRelatedLinks(slug).map((l) => l.href);
+      for (const g of SERVICE_RELATED_GUIDES[path]) expect(hrefs, `${file} ${g.href}`).toContain(g.href);
     }
   });
 

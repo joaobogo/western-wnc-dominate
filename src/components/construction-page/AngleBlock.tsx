@@ -2,11 +2,11 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 
 /** One page-specific angle (plan page notes): a heading, 1–3 short paragraphs, optional links. */
-const AngleBlock = ({ eyebrow, heading, paragraphs, links }: { eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] }) => (
-  <section className="section-padding bg-background" aria-labelledby="angle-heading">
+const AngleBlock = ({ eyebrow, heading, paragraphs, links, id = "angle-heading" }: { eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[]; id?: string }) => (
+  <section className="section-padding bg-background" aria-labelledby={id}>
     <div className="container-tight max-w-3xl">
       {eyebrow && <p className="eyebrow mb-2 block">{eyebrow}</p>}
-      <h2 id="angle-heading" className="section-heading">{heading}</h2>
+      <h2 id={id} className="section-heading">{heading}</h2>
       <div className="mt-5 space-y-4 font-body text-body leading-relaxed text-foreground/85">
         {paragraphs.map((p) => <p key={p}>{p}</p>)}
       </div>

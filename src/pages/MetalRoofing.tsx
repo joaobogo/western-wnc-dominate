@@ -1,6 +1,4 @@
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
-import RelatedGuides from "@/components/seo/RelatedGuides";
-import { SERVICE_RELATED_GUIDES } from "@/data/guide-links";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Phone, CheckCircle, Shield, Wind, Snowflake, Home, ChevronRight } from "lucide-react";
@@ -19,20 +17,16 @@ import CTABlock from "@/components/CTABlock";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { getServiceTownEntriesForService, isServiceTownIndexable, serviceTownHref } from "@/data/service-town-content";
 import { getTownBySlug } from "@/data/towns";
-import RelatedLinks from "@/components/RelatedLinks";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
-import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import FinancingTeaser from "@/components/conversion/FinancingTeaser";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ServiceSubtopics from "@/components/service/ServiceSubtopics";
 import { metalSubtopics } from "@/data/service-subtopics";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const faqs = [
   { q: "How long does a metal roof last in Western NC?", a: "A properly installed metal roof can last 40 years or more when it is a correctly specified standing seam system. When that lifespan gets cut short in the field, the cause is almost always workmanship at flashings and terminations — not panel failures." },
@@ -192,7 +186,6 @@ const MetalRoofing = () => {
         }
         costContext={
           <>
-            <CostContextBlock serviceLabel="metal roofing" variant="roofing" />
             <div className="container-tight pt-0 pb-4">
               <p className="font-body text-body text-muted-foreground">
                 Want real numbers?{" "}
@@ -209,7 +202,6 @@ const MetalRoofing = () => {
         }
         process={
           <>
-            <SchedulingReality serviceLabel="metal roofing" />
             <ProjectSpotlight
               slugs={["standing-seam-metal-dark-bronze-highlands"]}
               heading="A Recent Standing Seam Roof in Highlands."
@@ -220,11 +212,11 @@ const MetalRoofing = () => {
         }
         proof={
           <>
-            <TieredOffer context="metal-roofing" primaryLabel="Get My Metal Roof Priced" />
+            <NextStepLine context="metal-roofing" />
             <div className="container-tight pt-16 md:pt-20">
               <AttributedReviews services={["metal-roofing"]} heading="What homeowners say about our metal roofing work" />
             </div>
-            <WhoShowsUp />
+            <WhoShowsUpLine />
             <BuilderPromoBlock
               variant="band"
               preset="metal_upgrade"
@@ -280,28 +272,12 @@ const MetalRoofing = () => {
                 </div>
               </section>
             )}
-            <RelatedLinks
-              eyebrow="Keep Exploring"
-              heading="Related pages you may find useful"
-              columns={2}
-              links={[
-                { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-                { label: "Residential Roofing Services", href: "/roofing/residential", description: "Shingle, metal, and cedar options" },
-                { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Planning and material selection" },
-                { label: "Metal Roofing Cost in Western NC (2026)", href: "/roofing/metal/cost", description: "Installed price ranges per square" },
-                { label: "Metal vs Shingle Roof in Western NC", href: "/blog/metal-vs-shingle-roof-western-nc", description: "How the two materials compare" },
-                { label: "Best Roofing Materials in Highlands, NC", href: "/blog/best-roofing-materials-highlands-nc", description: "Local-climate-first material guide" },
-                { label: "Request an Inspection", href: "/request-inspection", description: "Talk metal specifics with an advisor" }
-              ]}
-            />
             <ServiceInternalLinks title="Metal Roofing" slug="metal-roofing" />
           </>
         }
         cta={<>
-        <CommonConcerns />
         <CTABlock /></>}
       />
-      <RelatedGuides links={SERVICE_RELATED_GUIDES["/roofing/metal"]} />
       <Footer />
       <StickyMobileCTA />
     </>

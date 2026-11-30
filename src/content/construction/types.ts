@@ -81,6 +81,8 @@ export interface ConstructionPageContent {
   examples?: { heading: string; body?: string; images: ContentImage[] };
   /** One short page-specific angle (plan, page notes): 1–3 short paragraphs and optional links. */
   angle?: { eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
+  /** Optional second angle block (SEO round 3: "Outdoor living in Franklin"). */
+  secondAngle?: { eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
   serviceCards?: { heading: string; intro?: string; cards: ServiceCard[] };
   included?: { eyebrow?: string; heading: string; cards: IconCard[] };
   featuredProjects?: { heading: string; slugs: string[] };

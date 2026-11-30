@@ -72,7 +72,7 @@ const suppliedLinks = {
     "https://highlandernc.com/",
     "https://highlandernc.com/blog/5-inch-vs-6-inch-gutters",
     "https://highlandernc.com/blog/designing-for-drainage-foundation-safety",
-    "https://highlandernc.com/blog/gutter-drainage-roof-problems-franklin-nc",
+    "https://highlandernc.com/blog/gutter-installation-franklin-nc", // merged 30 Nov 2026 (round 3)
     "https://highlandernc.com/blog/gutter-hanger-types",
     "https://highlandernc.com/blog/gutter-size-western-nc-mountain-homes",
     "https://highlandernc.com/blog/pre-fall-gutter-maintenance-checklist-mountain-homeowners",
