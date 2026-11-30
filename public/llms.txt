@@ -123,10 +123,14 @@ Founded: 2017
 ### Service areas
 
 - https://highlandernc.com/service-areas
+- https://highlandernc.com/service-areas/asheville-nc/metal-roofing
 - https://highlandernc.com/service-areas/brevard-nc
+- https://highlandernc.com/service-areas/brevard-nc/roof-replacement
 - https://highlandernc.com/service-areas/bryson-city-nc
+- https://highlandernc.com/service-areas/bryson-city-nc/metal-roofing
 - https://highlandernc.com/service-areas/cashiers-nc
 - https://highlandernc.com/service-areas/cherokee-nc
+- https://highlandernc.com/service-areas/cherokee-nc/metal-roofing
 - https://highlandernc.com/service-areas/county/haywood-county
 - https://highlandernc.com/service-areas/county/jackson-county
 - https://highlandernc.com/service-areas/county/macon-county
@@ -135,12 +139,19 @@ Founded: 2017
 - https://highlandernc.com/service-areas/franklin-nc
 - https://highlandernc.com/service-areas/franklin-nc/construction
 - https://highlandernc.com/service-areas/hayesville-nc
+- https://highlandernc.com/service-areas/hayesville-nc/construction
+- https://highlandernc.com/service-areas/hendersonville-nc/metal-roofing
+- https://highlandernc.com/service-areas/hendersonville-nc/roof-repair
 - https://highlandernc.com/service-areas/highlands-nc
 - https://highlandernc.com/service-areas/highlands-nc/construction
 - https://highlandernc.com/service-areas/highlands-nc/outdoor-living
 - https://highlandernc.com/service-areas/lake-glenville-nc
 - https://highlandernc.com/service-areas/lake-toxaway-nc
+- https://highlandernc.com/service-areas/lake-toxaway-nc/construction
+- https://highlandernc.com/service-areas/lake-toxaway-nc/roof-repair
 - https://highlandernc.com/service-areas/murphy-nc
+- https://highlandernc.com/service-areas/murphy-nc/construction
+- https://highlandernc.com/service-areas/murphy-nc/roof-repair
 - https://highlandernc.com/service-areas/otto-nc
 - https://highlandernc.com/service-areas/sapphire-nc
 - https://highlandernc.com/service-areas/scaly-mountain-nc
