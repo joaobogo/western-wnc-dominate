@@ -1,6 +1,7 @@
 import { PHONE_PLAIN } from "@/data/business";
 import { towns, townLocalRelevance, type TownData } from "./towns";
 import { serviceTownHref } from "./service-town-content";
+import { counties } from "./counties";
 import type { BlogPost } from "./blogs";
 
 /**
@@ -43,12 +44,15 @@ const hoods = (t: TownData) => {
   return n[0] ?? `the ${t.county} communities around ${t.name}`;
 };
 
+const hasHub = (t: TownData) => counties.some((c) => c.slug === countySlug(t));
+
 const links = (t: TownData) => [
   { label: `Roofing in ${t.name}`, path: `${serviceTownHref(t.slug, "roofing")}` },
   { label: `Roof Repair in ${t.name}`, path: `${serviceTownHref(t.slug, "roof-repair")}` },
   { label: `Roof Replacement in ${t.name}`, path: `${serviceTownHref(t.slug, "roof-replacement")}` },
   { label: `Storm Damage in ${t.name}`, path: `${serviceTownHref(t.slug, "storm-damage")}` },
-  { label: `${t.county} Service Hub`, path: `/service-areas/county/${countySlug(t)}` },
+  // Only counties that still have a hub (others merged on 30 Nov 2026).
+  ...(hasHub(t) ? [{ label: `${t.county} Service Hub`, path: `/service-areas/county/${countySlug(t)}` }] : []),
   { label: `${t.name} Service Area`, path: `/service-areas/${t.slug}` },
   { label: "Get My Written Estimate", path: "/request-inspection" },
 ];
@@ -144,7 +148,7 @@ Balanced intake and exhaust ventilation. Step-flashed sidewalls and chimneys ins
 
 ## Local context
 
-${townLocalRelevance[t.slug] ?? t.marketAuthorityAngle} Explore the [${t.county} hub](/service-areas/county/${countySlug(t)}) for permitting and coverage detail, or the [${t.name} overview](/service-areas/${t.slug}) for local project history.
+${townLocalRelevance[t.slug] ?? t.marketAuthorityAngle} ${hasHub(t) ? `Explore the [${t.county} hub](/service-areas/county/${countySlug(t)}) for permitting and coverage detail, or the` : "See the"} [${t.name} overview](/service-areas/${t.slug}) for local project history.
 
 To get a written scope for your property, [request an estimate](/request-inspection) or call ${PHONE_PLAIN}.`;
 

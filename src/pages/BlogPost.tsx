@@ -111,7 +111,9 @@ const linkify = (text: string) =>
     (_m, label: string, rawHref: string) => {
       // Posts written before the 30 Nov 2026 consolidation may link a merged
       // city page; send the reader (and the crawler) straight to its new home.
-      const href = rawHref.startsWith("/") ? internalHref(rawHref) : rawHref;
+      // Our own absolute URLs are internal links too (same tab, merged-page aware).
+      const local = rawHref.replace(/^https:\/\/(www\.)?highlandernc\.com(?=\/)/, "");
+      const href = local.startsWith("/") ? internalHref(local) : rawHref;
       return href.startsWith("http")
         ? `<a href="${href}" target="_blank" rel="noopener noreferrer" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`
         : `<a href="${href}" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`;
