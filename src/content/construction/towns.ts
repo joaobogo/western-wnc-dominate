@@ -235,4 +235,6 @@ export const sylvaConstruction: TownConstructionContent = {
   ],
 };
 
-export const TOWN_CONSTRUCTION = [franklinConstruction, highlandsConstruction, cashiersConstruction, sylvaConstruction];
+// Cashiers construction was merged into /service-areas/cashiers-nc on 30 Nov 2026
+// (src/data/seo-consolidation.ts); its copy stays above for reference.
+export const TOWN_CONSTRUCTION = [franklinConstruction, highlandsConstruction, sylvaConstruction];

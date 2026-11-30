@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { towns } from "@/data/towns";
-import { counties } from "@/data/counties";
+import { allTowns as towns, towns as currentTowns } from "@/data/towns";
+import { allCounties as counties } from "@/data/counties";
+import { AREAS_ALSO_COVERED, mergedTarget } from "@/data/seo-consolidation";
 import { isServiceTownIndexable, getServiceTownEntry } from "@/data/service-town-content";
 import { AUTHORED_TOWN_FAQS } from "@/data/town-faqs-authored";
 import { nearestShowroom } from "@/data/showrooms";
@@ -28,7 +29,25 @@ describe("404 fix guide pages", () => {
     }
   });
 
-  it("the five new towns exist, are indexable, sit in their county and have neighbours", () => {
+  // SEO handoff, 30 Nov 2026: the five small towns were merged into Waynesville
+  // and Sylva. Their records stay (leads from these towns still match a county),
+  // but they no longer have a page: the URL 301s and the parent names them.
+  it("the five small towns keep their records, but their pages are merged into the parent city", () => {
+    const parent: Record<string, string> = {
+      "maggie-valley-nc": "/service-areas/waynesville-nc",
+      "clyde-nc": "/service-areas/waynesville-nc",
+      "canton-nc": "/service-areas/waynesville-nc",
+      "whittier-nc": "/service-areas/waynesville-nc",
+      "tuckasegee-nc": "/service-areas/sylva-nc",
+    };
+    for (const [slug, to] of Object.entries(parent)) {
+      expect(mergedTarget(`/service-areas/${slug}`), slug).toBe(to);
+      expect(currentTowns.some((t) => t.slug === slug), slug).toBe(false);
+      expect(AREAS_ALSO_COVERED[to], slug).toContain(towns.find((t) => t.slug === slug)!.name);
+    }
+  });
+
+  it("the five small towns sit in their county and have neighbours (records kept for lead matching)", () => {
     const expected: Record<string, string> = {
       "maggie-valley-nc": "Haywood County",
       "clyde-nc": "Haywood County",
@@ -40,7 +59,6 @@ describe("404 fix guide pages", () => {
       const t = towns.find((x) => x.slug === slug);
       expect(t, slug).toBeTruthy();
       expect(t!.county).toBe(county);
-      expect(t!.indexable).not.toBe(false);
       expect(counties.find((c) => c.name === county)!.towns).toContain(t!.name);
       expect(TOWN_ADJACENCY[slug]?.length, slug).toBe(4);
       expect(nearestShowroom(slug).id, slug).toBe("sylva");
@@ -48,14 +66,15 @@ describe("404 fix guide pages", () => {
     }
   });
 
-  it("town + service pages are hand-written and indexable", () => {
+  it("town + service pages are hand-written and indexable (those kept on 30 Nov 2026)", () => {
+    // SEO handoff: these were merged into their city page (or the handyman page).
+    expect(mergedTarget("/service-areas/waynesville-nc/gutters")).toBe("/service-areas/waynesville-nc");
+    expect(mergedTarget("/service-areas/waynesville-nc/handyman")).toBe("/construction/handyman");
+    expect(mergedTarget("/service-areas/franklin-nc/gutters")).toBe("/service-areas/franklin-nc");
+    expect(mergedTarget("/service-areas/highlands-nc/gutters")).toBe("/service-areas/highlands-nc");
+    expect(mergedTarget("/service-areas/cashiers-nc/gutters")).toBe("/service-areas/cashiers-nc");
+    expect(mergedTarget("/service-areas/waynesville-nc/roof-repair")).toBe("/service-areas/waynesville-nc");
     for (const [town, service] of [
-      ["waynesville-nc", "gutters"],
-      ["waynesville-nc", "handyman"],
-      ["franklin-nc", "gutters"],
-      ["highlands-nc", "gutters"],
-      ["cashiers-nc", "gutters"],
-      ["waynesville-nc", "roof-repair"],
       ["waynesville-nc", "roofing"],
     ]) {
       expect(isServiceTownIndexable(town, service), `${town}/${service}`).toBe(true);

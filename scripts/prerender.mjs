@@ -477,6 +477,9 @@ async function main() {
     userAgent:
       "Mozilla/5.0 (compatible; HighlanderPrerender/1.0; +https://highlandernc.com)",
   });
+  // Lets components skip work that only a real visitor's browser does on mount
+  // (src/lib/prerender.ts), so the snapshot matches the first client render.
+  await context.addInitScript(() => { window.__HL_PRERENDER__ = true; });
   await context.route("**/*", (r) => {
     const host = new URL(r.request().url()).hostname;
     if (BLOCKED_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) {
@@ -493,6 +496,7 @@ async function main() {
   // so the whole build still fits inside Netlify's limit.
   if (Date.now() - t0 > SOFT_BUDGET_MS / 2) {
     const extra = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    await extra.addInitScript(() => { window.__HL_PRERENDER__ = true; });
     await extra.route("**/*", (r) => {
       const host = new URL(r.request().url()).hostname;
       if (BLOCKED_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) return r.abort();

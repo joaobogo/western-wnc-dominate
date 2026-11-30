@@ -1,4 +1,5 @@
 import { FRANKLIN } from "./business";
+import { DIVISION_PAGE_FOR_SERVICE, MERGED_TOWN_SLUGS, isMergedPath } from "./seo-consolidation";
 import { tier1FlatEntries, tier2FlatEntries, type FlatSlugEntry } from "./service-town-slugs";
 import {
   generatedServiceTownEntries,
@@ -1172,6 +1173,17 @@ const MERGED_SERVICE_TOWN_PAIRS = new Set(["franklin-nc|roofing"]);
   }
 }
 
+// SEO consolidation, 30 Nov 2026 (src/data/seo-consolidation.ts): merged city
+// x service pages and every page of a merged small town leave the list here,
+// so they get no route, no prerendered file, no sitemap entry and no links.
+// The hand-written copy above stays in the file for reference.
+for (let i = serviceTownContent.length - 1; i >= 0; i -= 1) {
+  const e = serviceTownContent[i];
+  if (MERGED_TOWN_SLUGS.has(e.townSlug) || isMergedPath(`/service-areas/${e.townSlug}/${e.serviceSlug}`)) {
+    serviceTownContent.splice(i, 1);
+  }
+}
+
 export type Tier2FlatEntry = FlatSlugEntry;
 
 
@@ -1214,24 +1226,7 @@ export const indexableServiceTownPairs = () =>
  * service × town page is noindex (there is no point pointing internal links at
  * a page we do not want ranked).
  */
-export const DIVISION_PAGE_FOR_SERVICE: Record<string, string> = {
-  roofing: "/roofing",
-  "roof-repair": "/roofing/roof-repair",
-  "roof-replacement": "/roofing/roof-replacement",
-  "metal-roofing": "/roofing/metal",
-  "storm-damage": "/roofing/storm-damage",
-  gutters: "/roofing/gutters",
-  skylights: "/roofing/skylights",
-  "synthetic-brava": "/roofing/brava-synthetic",
-  "home-repairs": "/roofing/roof-repair",
-  "roofing-construction": "/roofing",
-  construction: "/construction",
-  additions: "/construction/additions",
-  "outdoor-living": "/construction/outdoor-living",
-  renovations: "/construction/renovations",
-  siding: "/construction/siding",
-  handyman: "/construction/handyman",
-};
+export { DIVISION_PAGE_FOR_SERVICE };
 
 /**
  * Internal link target for a service in a town: the nested page when it is

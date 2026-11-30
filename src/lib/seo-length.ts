@@ -113,7 +113,9 @@ export const normalizeDescription = (
   const sentences = description.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) ?? [description];
   let out = "";
   for (const sentence of sentences) {
-    const next = (out + sentence).trimEnd();
+    // Join with one space: the old `(out + sentence).trimEnd()` ate the space
+    // between sentences and published "cedar.See our…" (found 30 Nov 2026).
+    const next = out ? `${out} ${sentence.trim()}` : sentence.trim();
     if (next.length > target) break;
     out = next;
   }

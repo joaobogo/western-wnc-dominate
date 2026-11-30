@@ -2,6 +2,7 @@ import { HERO_SIZES, mediaSrcSet } from "@/lib/media-srcset";
 import { PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL } from "@/data/business";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import { useParams, Link, Navigate } from "react-router-dom";
+import { mergedTarget } from "@/data/seo-consolidation";
 import { motion } from "framer-motion";
 import { ArrowRight, Phone, CheckCircle, MapPin } from "lucide-react";
 import SEOHead, {
@@ -104,6 +105,9 @@ const ServiceTownPage = ({
   const town = getTownBySlug(townSlug);
   const entry = getServiceTownEntry(townSlug, serviceSlug);
 
+  // Merged on 30 Nov 2026: the edge 301s this URL; in-app navigation follows suit.
+  const merged = mergedTarget(`/service-areas/${townSlug}/${serviceSlug}`);
+  if (merged) return <Navigate to={merged} replace />;
   if (!town || !entry) {
     return <Navigate to={town ? `/service-areas/${town.slug}` : "/service-areas"} replace />;
   }

@@ -287,9 +287,26 @@ export function loadSiteInventory(root = process.cwd()) {
   return { sitemap, manifest, routes, noindex, isLive };
 }
 
+/**
+ * SEO consolidation (30 Nov 2026): the merged URLs and small towns from
+ * src/data/seo-consolidation.ts, read the same regex way as the files below.
+ */
+export function loadMergeData(root = process.cwd()) {
+  const path = resolve(root, "src/data/seo-consolidation.ts");
+  if (!existsSync(path)) return { map: new Map(), towns: new Set() };
+  const src = readFileSync(path, "utf8");
+  const mapBlock = src.slice(src.indexOf("export const MERGE_MAP"), src.indexOf("};", src.indexOf("export const MERGE_MAP")));
+  const map = new Map([...mapBlock.matchAll(/"(\/[^"]+)":\s*"(\/[^"]*)"/g)].map((m) => [m[1], m[2]]));
+  const townsLine = src.match(/MERGED_TOWN_SLUGS[^=]*=\s*new Set\(\[([^\]]*)\]/);
+  const towns = new Set(townsLine ? [...townsLine[1].matchAll(/"([a-z0-9-]+)"/g)].map((m) => m[1]) : []);
+  return { map, towns };
+}
+
+/** Town slugs that still have a page (merged small towns are left out, like `towns` in towns.ts). */
 export function loadTownSlugs(root = process.cwd()) {
   const src = readFileSync(resolve(root, "src/data/towns.ts"), "utf8");
-  return [...new Set([...src.matchAll(/slug:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]))];
+  const merged = loadMergeData(root).towns;
+  return [...new Set([...src.matchAll(/slug:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]))].filter((s) => !merged.has(s));
 }
 
 /**
@@ -307,9 +324,12 @@ export function loadIndexablePairs(root = process.cwd()) {
   const pairs = new Set();
   const re = /townSlug:\s*"([a-z0-9-]+)",(\s*indexable:\s*(true|false),[^\n]*)?[\s\S]*?serviceSlug:\s*"([a-z0-9-]+)"/g;
   let m;
+  const merged = loadMergeData(root);
   while ((m = re.exec(region))) {
     if (m[4] === "roofing-construction-hub") continue;
     if (m[3] === "false") continue;
+    // Merged on 30 Nov 2026: dropped from serviceTownContent at runtime too.
+    if (merged.towns.has(m[1]) || merged.map.has(`/service-areas/${m[1]}/${m[4]}`)) continue;
     pairs.add(`${m[1]}|${m[4]}`);
   }
   return pairs;

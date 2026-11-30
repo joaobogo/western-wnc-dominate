@@ -223,7 +223,6 @@ const App = () => (
           {/* Construction plan Phase 5: the four town construction pages use the construction template. */}
           <Route path="/service-areas/franklin-nc/construction" element={<TownConstruction slug="franklin-nc" />} />
           <Route path="/service-areas/highlands-nc/construction" element={<TownConstruction slug="highlands-nc" />} />
-          <Route path="/service-areas/cashiers-nc/construction" element={<TownConstruction slug="cashiers-nc" />} />
           <Route path="/service-areas/sylva-nc/construction" element={<TownConstruction slug="sylva-nc" />} />
           <Route path="/service-areas/:townSlug/:serviceSlug" element={<ServiceTownPage />} />
 

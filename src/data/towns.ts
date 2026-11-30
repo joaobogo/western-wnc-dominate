@@ -1,4 +1,5 @@
-import { FRANKLIN, FRANKLIN_STREET } from "@/data/business";
+import { FRANKLIN, FRANKLIN_STREET, LICENSE_NUMBER } from "@/data/business";
+import { MERGED_TOWN_SLUGS } from "@/data/seo-consolidation";
 
 export interface TownData {
   slug: string;
@@ -114,7 +115,12 @@ export const getLocalRelevance = (slug: string): string | undefined =>
 // reference the actual project location.
 // ──────────────────────────────────────────────────────────────────────────────
 
-export const towns: TownData[] = [
+/**
+ * Every town we have ever had a page for, merged ones included. Lead handling
+ * (town/county lookup, form presets) reads this so a caller from Whittier is
+ * still matched. Anything that renders or links pages uses `towns` below.
+ */
+export const allTowns: TownData[] = [
   {
     slug: "highlands-nc",
     name: "Highlands",
@@ -125,9 +131,9 @@ export const towns: TownData[] = [
     description: "At over 4,118 feet elevation, Highlands estates face some of the Southeast's most aggressive weather patterns. We specialize in high-velocity wind protection and premium synthetic roofing designed to protect your home from the plateau's unique exposure.",
     features: ["Elevation-rated systems", "Design", "Storm damage recovery", "Premium Brava installers"],
     // 60 chars after the brand is shortened; adds "Roofing" for "highlands roofing" searches.
-    metaTitle: "Roofers in Highlands, NC: Roofing & Metal Roofs | Highlander Building Services",
-    h1: "Roofers in Highlands, NC: Roofing Built for 4,000 ft",
-    metaDescription: "Highlander serves Highlands, NC with roofing, repair, replacement, gutters, skylights, construction, and design for mountain homes across Western NC.",
+    metaTitle: "Highlands, NC Roofers — Standing Seam, Brava Shake & Cedar | Highlander",
+    h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar",
+    metaDescription: "Roofs for the Highlands plateau at 4,118 ft: standing seam metal, Brava synthetic shake and cedar. Estate projects, and photo updates for owners who are away.",
     housingProfile: "High-end estate homes, historic summer cottages, and gated club communities on the Highlands Plateau.",
     climateExposure: "Extreme high-altitude weather: 80+ inches of rain, heavy ice loading, and high UV levels that test standard roofing systems.",
     localVibe: "A world-class resort destination where design integrity, attention to detail, and high-performance materials are the baseline expectation for every project.",
@@ -147,9 +153,9 @@ export const towns: TownData[] = [
     description: "Cashiers sits in a temperate rainforest zone, demanding superior moisture management. Every roof assembly we build is engineered to handle 80+ inches of wind-driven rain, with attic ventilation matched to the fog and humidity, while maintaining the high-end rustic aesthetic of the plateau.",
     features: ["Design", "Engineered deck expansions", "Moisture-resistant materials", "Gutter optimization"],
     // 58 chars so the service differentiator survives the 60-char title guard.
-    metaTitle: "Roofers in Cashiers, NC: Built for Plateau Rain | Highlander Building Services",
-    h1: "Roofers in Cashiers, NC: Roofs Built for 80 Inches of Rain",
-    metaDescription: "Waterproofing-focused roofing and construction for Cashiers, NC estates. Moisture-resistant materials and engineered decks. Licensed & insured.",
+    metaTitle: "Cashiers, NC Roofers — Roofs for Rain, Fog & Wooded Lots | Highlander",
+    h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home",
+    metaDescription: `Cashiers, Lake Glenville and Sapphire roofing: moisture-proof underlayment, debris-ready gutters and Brava shake or slate. Licensed NC builder, ${LICENSE_NUMBER}.`,
     housingProfile: "Rustic luxury residences and expansive seasonal mountain estates across the Cashiers Plateau.",
     climateExposure: "Temperate rainforest conditions: Persistent moisture, 80+ inches of rain, and low-visibility fog that require advanced drainage.",
     localVibe: "Low-density mountain living on the plateau shared by Highlands and Cashiers, centered around natural waterfalls and lake communities like Lake Glenville.",
@@ -169,9 +175,9 @@ export const towns: TownData[] = [
     description: `Our hometown market. Based at ${FRANKLIN_STREET} in Franklin, Highlander serves family homes, valley farms, and ridge-top residences across Macon County.`,
     features: ["Franklin walk-in showroom", "Residential roofing", "Construction", "Family-owned since 2017"],
     // 54 chars after the brand is shortened; targets "roofing services franklin".
-    metaTitle: "Roofers in Franklin, NC: Roofing Services | Highlander Building Services",
-    h1: "Roofers in Franklin, NC: Repair, Replacement and Metal Roofing",
-    metaDescription: "Looking for roofers in Franklin, NC? Highlander handles roof repair, replacement, metal roofing and construction across Macon County. Free estimate.",
+    metaTitle: `Roofers in Franklin, NC — Local Crews from ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} | Highlander`,
+    h1: `Roofers in Franklin, NC — Based on ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} Since 2017`,
+    metaDescription: `Franklin roofers based at ${FRANKLIN_STREET} since 2017. Roof repair, replacement and metal roofing in Cartoogechaye, Iotla, Holly Springs and across Macon County.`,
     housingProfile: "Traditional single-family homes, ridgetop residences, and historic valley farmhouses across Macon County.",
     climateExposure: "Challenging seasonal swings and high winds channeled through the Little Tennessee River Valley.",
     localVibe: "A stable, year-round community where local accountability, quality of work and family-business reliability are the primary priorities.",
@@ -232,8 +238,9 @@ export const towns: TownData[] = [
     elevation: "2,753 ft",
     description: "Serving Waynesville's historic districts and established Haywood County neighborhoods with expert roofing modernization and whole-home additions.",
     features: ["Historic district care", "Whole-home renovations", "Haywood County authority", "Structural modernization"],
-    metaTitle: "Waynesville, NC Roofing & Roof Repair | Highlander Building Services",
-    metaDescription: "Roofing, roof repair, replacement, metal roofing, gutters and construction for Waynesville, NC homes. Franklin-based crews serving Haywood County.",
+    metaTitle: "Waynesville NC Roofing Contractor — Historic Homes & Re-roofs | Highlander",
+    h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska",
+    metaDescription: "Re-roofs and repairs for Waynesville homes, from Main Street historic houses to Lake Junaluska. CertainTeed ShingleMaster PREMIER crews from our Sylva showroom.",
     housingProfile: "Historic district estates, mid-century residential neighborhoods, and newer hillside builds in Haywood County.",
     climateExposure: "Regular freeze-thaw cycles and winter snow accumulation that test attic ventilation and older roof deck integrity.",
     localVibe: "One of WNC's most established residential markets, featuring deep historic roots and a growing modern residential base.",
@@ -622,4 +629,13 @@ export const towns: TownData[] = [
   },
 ];
 
-export const getTownBySlug = (slug: string) => towns.find(t => t.slug === slug);
+/**
+ * Towns with their own page. The five small towns merged on 30 Nov 2026
+ * (src/data/seo-consolidation.ts) are left out, so no list, card or link can
+ * point at a redirected URL; they are named in their parent page's
+ * "Areas we cover" line instead.
+ */
+export const towns: TownData[] = allTowns.filter((t) => !MERGED_TOWN_SLUGS.has(t.slug));
+
+/** Lookup across every town, merged ones included (pages redirect merged slugs themselves). */
+export const getTownBySlug = (slug: string) => allTowns.find(t => t.slug === slug);

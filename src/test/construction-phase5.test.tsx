@@ -18,9 +18,11 @@ const routes = readFileSync("src/App.tsx", "utf8");
 const TOWN_NAME: Record<string, string> = { "franklin-nc": "Franklin", "highlands-nc": "Highlands", "cashiers-nc": "Cashiers", "sylva-nc": "Sylva" };
 
 describe("town construction pages", () => {
-  it("cover Franklin, Highlands, Cashiers and the new Sylva page, each with its own route", () => {
-    expect(TOWN_CONSTRUCTION.map((t) => t.townSlug)).toEqual(["franklin-nc", "highlands-nc", "cashiers-nc", "sylva-nc"]);
+  it("cover Franklin, Highlands and the Sylva page, each with its own route (Cashiers merged 30 Nov 2026)", () => {
+    expect(TOWN_CONSTRUCTION.map((t) => t.townSlug)).toEqual(["franklin-nc", "highlands-nc", "sylva-nc"]);
     for (const t of TOWN_CONSTRUCTION) expect(routes).toContain(`path="${t.path}" element={<TownConstruction slug="${t.townSlug}" />}`);
+    // SEO handoff: /service-areas/cashiers-nc/construction is a 301 to the Cashiers page now.
+    expect(routes).not.toContain('path="/service-areas/cashiers-nc/construction"');
   });
 
   it("Sylva construction is indexable and listed for the town links", () => {
@@ -68,8 +70,8 @@ describe("town construction pages", () => {
     });
   }
 
-  it("Highlands and Cashiers copy speaks to seasonal owners", () => {
-    for (const slug of ["highlands-nc", "cashiers-nc"]) {
+  it("Highlands copy speaks to seasonal owners", () => {
+    for (const slug of ["highlands-nc"]) {
       const t = TOWN_CONSTRUCTION.find((x) => x.townSlug === slug)!;
       expect(JSON.stringify(t)).toMatch(/away/);
     }

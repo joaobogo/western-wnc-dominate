@@ -18,6 +18,7 @@ import { ReassuranceBlock } from "@/components/trust";
 import { MountainContours } from "@/components/motion/BackgroundTexture";
 import { linkableBlogPosts } from "@/data/blogs";
 import { fieldAttrs } from "@/lib/field-ergonomics";
+import { SNAPSHOT_DAY } from "@/data/google-reviews-snapshot";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const HIGHLAND_EASE = [0.22, 1, 0.36, 1] as any;
@@ -49,14 +50,20 @@ const byNewest = (a: { date: string }, b: { date: string }) =>
 const formatPostDate = (date: string) =>
   new Date(`${date}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
-/** "New" badge window: published within the last 7 days. */
+/* "Today" on this page is the day the site was built, not the visitor's
+   clock. The badges and the seasonal box are in the pre-rendered HTML, and a
+   different answer in the browser made React discard that HTML and re-render
+   the page (hydration errors #418/#423). Every build moves the day on. */
+const BUILD_NOW = SNAPSHOT_DAY ? new Date(`${SNAPSHOT_DAY}T12:00:00`) : new Date();
+
+/** "New" badge window: published within 7 days of the build. */
 const isRecent = (date: string) =>
-  Date.now() - new Date(`${date}T12:00:00`).getTime() < 1000 * 60 * 60 * 24 * 7;
+  BUILD_NOW.getTime() - new Date(`${date}T12:00:00`).getTime() < 1000 * 60 * 60 * 24 * 7;
 
 
 /* Seasonal awareness */
 const getSeasonalContext = () => {
-  const month = new Date().getMonth();
+  const month = BUILD_NOW.getMonth();
   if (month >= 2 && month <= 4) return { season: "Spring", icon: Leaf, tip: "Spring storms and hail season approaching — schedule your inspection now.", categories: ["Storm", "Maintenance", "Inspections"] };
   if (month >= 5 && month <= 7) return { season: "Summer", icon: Sun, tip: "Peak construction season. Schedule your project early for the best availability.", categories: ["Construction", "Materials", "Cost"] };
   if (month >= 8 && month <= 10) return { season: "Fall", icon: Wind, tip: "Prepare your roof for winter. Last chance for pre-freeze repairs.", categories: ["Maintenance", "Replacement", "Tips"] };

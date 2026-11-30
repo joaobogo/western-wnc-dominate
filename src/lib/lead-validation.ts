@@ -1,6 +1,6 @@
 import { PHONE_DISPLAY } from "@/data/business";
 import { z } from "zod";
-import { towns } from "@/data/towns";
+import { allTowns as towns } from "@/data/towns";
 
 /**
  * Shared validation for every lead intake form.

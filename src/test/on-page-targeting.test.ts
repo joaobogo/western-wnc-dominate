@@ -36,8 +36,31 @@ describe("homepage head (P3.6)", () => {
   });
 });
 
+// SEO handoff (30 Nov 2026), section 4: John wrote new titles and H1s for
+// Franklin, Highlands, Waynesville and Cashiers. Each renders in full (no cut
+// words) inside the 60-char guard; the brand suffix gives way to the keywords.
+const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
+  "franklin-nc": { title: "Roofers in Franklin, NC: Local Crews from Depot Street", h1: "Roofers in Franklin, NC — Based on Depot Street Since 2017" },
+  "highlands-nc": { title: "Highlands, NC Roofers: Standing Seam, Brava Shake & Cedar", h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar" },
+  "waynesville-nc": { title: "Waynesville NC Roofing Contractor: Historic Homes & Re-roofs", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
+  "cashiers-nc": { title: "Cashiers, NC Roofers: Roofs for Rain, Fog & Wooded Lots", h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home" },
+};
+
+describe("handoff city pages (30 Nov 2026)", () => {
+  it.each(Object.keys(HANDOFF_HEADS))("%s renders the handoff title in full and its H1", (slug) => {
+    const t = town(slug);
+    const rendered = normalizeTitle(t.metaTitle);
+    expect(rendered).toBe(HANDOFF_HEADS[slug].title);
+    expect(rendered.length).toBeLessThanOrEqual(60);
+    expect(t.h1).toBe(HANDOFF_HEADS[slug].h1);
+    // The description is published whole, never trimmed mid-thought.
+    expect(t.metaDescription.length).toBeLessThanOrEqual(160);
+    expect(normalizeDescription(t.metaDescription)).toBe(t.metaDescription);
+  });
+});
+
 describe("core town pages (P3.6)", () => {
-  it.each(CORE)("%s has a 'Roofers in <Town>, NC' title and a hand-written H1", (slug) => {
+  it.each(CORE.filter((s) => !HANDOFF_HEADS[s]))("%s has a 'Roofers in <Town>, NC' title and a hand-written H1", (slug) => {
     const t = town(slug);
     expect(t.metaTitle.startsWith(`Roofers in ${t.name}, NC`)).toBe(true);
     const rendered = normalizeTitle(t.metaTitle);
@@ -53,7 +76,7 @@ describe("core town pages (P3.6)", () => {
   });
 
   it("no other town borrowed a core H1", () => {
-    const others = towns.filter((t) => !CORE.includes(t.slug) && t.h1);
+    const others = towns.filter((t) => !CORE.includes(t.slug) && !HANDOFF_HEADS[t.slug] && t.h1);
     expect(others).toEqual([]);
   });
 });
@@ -63,13 +86,14 @@ describe("core town pages (P3.6)", () => {
 describe("page-2 local searches (Oct 2026)", () => {
   it.each([
     ["lake-glenville-nc", ["Glenville", "Roofing Company"]],
-    ["highlands-nc", ["Highlands", "Roofers", "Roofing"]],
-    ["franklin-nc", ["Franklin", "Roofing Services"]],
+    // Handoff titles (30 Nov 2026) keep the searched words; the brand suffix gives way.
+    ["highlands-nc", ["Highlands", "Roofers"]],
+    ["franklin-nc", ["Franklin", "Roofers"]],
     ["waynesville-nc", ["Waynesville", "Roofing"]],
   ])("%s title targets its search terms", (slug, terms) => {
     const rendered = normalizeTitle(town(slug).metaTitle);
     expect(rendered.length).toBeLessThanOrEqual(60);
-    expect(rendered.endsWith("| Highlander")).toBe(true);
+    if (!HANDOFF_HEADS[slug]) expect(rendered.endsWith("| Highlander")).toBe(true);
     for (const term of terms) expect(rendered).toContain(term);
   });
 });

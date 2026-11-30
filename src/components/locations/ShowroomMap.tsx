@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { MapPin, ExternalLink } from "lucide-react";
 import { napLine, directionsUrl, type BusinessLocation } from "@/data/business";
 import { hasConsent, onConsentChange } from "@/lib/consent";
+import { isPrerender } from "@/lib/prerender";
 
 /**
  * Consent-aware, lazily mounted Google Maps embed for a showroom.
@@ -30,6 +31,10 @@ const ShowroomMap = ({
   useEffect(() => onConsentChange(() => setAllowed(hasConsent("functional"))), []);
 
   useEffect(() => {
+    // The build snapshot keeps the placeholder: a visitor's browser renders it
+    // first too, so the saved HTML hydrates cleanly and the map still loads
+    // once it nears the screen.
+    if (isPrerender()) return;
     const node = wrapRef.current;
     if (!node || typeof IntersectionObserver === "undefined") {
       setNear(true);

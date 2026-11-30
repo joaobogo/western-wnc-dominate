@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { counties } from "@/data/counties";
 import { MapPin, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { TOWN_ADJACENCY } from "@/data/town-neighbors";
@@ -17,6 +18,7 @@ interface NearbyTownsProps {
  * improve SEO crawl depth for all town pages.
  */
 const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) => {
+  const countyHub = counties.find((c) => c.name === currentTown.county);
   // Curated adjacency — real geographic neighbors, not just same-county.
   // Keeps nearby links natural (e.g. Highlands → Cashiers even though different counties).
   // Shared with every other nearby-town block (src/data/town-neighbors.ts).
@@ -56,9 +58,12 @@ const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) =
               </p>
             </div>
             <div className="flex flex-col gap-3">
-              <Link to={`/service-areas/county/${currentTown.county.toLowerCase().replace(' ', '-')}`} className="text-primary font-heading font-bold text-sm tracking-wide flex items-center gap-2 group border-b border-primary/20 pb-1 hover:text-primary/80 transition-all">
-                {currentTown.county} Overview <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-              </Link>
+              {/* Only counties that still have a hub (others were merged on 30 Nov 2026). */}
+              {countyHub && (
+                <Link to={`/service-areas/county/${countyHub.slug}`} className="text-primary font-heading font-bold text-sm tracking-wide flex items-center gap-2 group border-b border-primary/20 pb-1 hover:text-primary/80 transition-all">
+                  {currentTown.county} Overview <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+                </Link>
+              )}
               <Link to="/service-areas" className="text-muted-foreground font-heading font-bold text-caption tracking-[0.1em] flex items-center gap-2 group hover:text-primary transition-all uppercase">
                 All Areas <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </Link>

@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/data/blogs";
+import { internalHref } from "@/data/seo-consolidation";
 
 export interface BlogCtaTarget {
   /** Service page this post should hand off to. */
@@ -144,7 +145,8 @@ export function getBlogCta(post: Pick<BlogPost, "category" | "town" | "relatedSe
   const where = post.town ? ` in ${post.town}, NC` : " in Western NC";
   // A post that names its own service page wins over the category default.
   const related = post.relatedServices?.[0];
-  const servicePath = related?.path ?? rule.servicePath;
+  // Merged city pages (30 Nov 2026) resolve to where they live now.
+  const servicePath = related ? internalHref(related.path) : rule.servicePath;
   const serviceLabel = related?.label ?? rule.serviceLabel;
 
   return {

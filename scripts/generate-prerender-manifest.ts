@@ -23,6 +23,7 @@ import { serviceTownContent, isServiceTownIndexable } from "../src/data/service-
 import { counties } from "../src/data/counties";
 import { towns } from "../src/data/towns";
 import { blogPosts } from "../src/data/blogs";
+import { isMergedPath } from "../src/data/seo-consolidation";
 
 const OUT = resolve("public/prerender-manifest.json");
 
@@ -84,6 +85,8 @@ const seen = new Set<string>();
 const routes: string[] = [];
 for (const r of [...sitemapRoutes, ...coverageRoutes, ...countyRoutes, ...townRoutes, ...blogRoutes, ...NOINDEX_ROUTES]) {
   const p = normalize(r);
+  // Merged on 30 Nov 2026: a 301 at the edge, so no file is written for it.
+  if (isMergedPath(p)) continue;
   if (seen.has(p)) continue;
   seen.add(p);
   routes.push(p);

@@ -14,7 +14,7 @@ const invokeFn = (name: string, body: Record<string, unknown>) => {
     })
     .catch((err) => console.warn(`${name} invoke failed:`, err));
 };
-import { towns } from "@/data/towns";
+import { allTowns as towns } from "@/data/towns";
 import {
   trackFormSuccess,
   trackFormError,

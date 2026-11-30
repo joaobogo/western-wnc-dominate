@@ -128,7 +128,12 @@ export default defineConfig(({ mode }) => ({
           // are used on every page, so they need their own home or every page
           // would import the blog library to reach them.
           if (/\/src\/(data\/projects|data\/blog-index\.generated|lib\/internal-links)\.ts$/.test(p)) return "site-data";
-          if (/\/src\/data\/(towns|counties|business|town-neighbors)\.ts$/.test(p)) return "towns-data";
+          // The 30 Nov 2026 merge list and the possessive helper import nothing and
+          // are read by towns.ts, counties.ts and the service-town data alike.
+          // Left without a chunk they were pulled into service-town-data, which
+          // made towns-data and service-town-data import each other: the app
+          // crashed on load ("Cannot access 'y' before initialization").
+          if (/\/src\/(data\/(towns|counties|business|town-neighbors|seo-consolidation)|lib\/possessive)\.ts$/.test(p)) return "towns-data";
           return undefined;
         },
       },

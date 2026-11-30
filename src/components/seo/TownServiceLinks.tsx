@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { serviceTownHref } from "@/data/service-town-content";
 import { ArrowRight, MapPin } from "lucide-react";
 import { towns } from "@/data/towns";
 import { INDEXABLE_TOWN_SERVICES } from "@/data/indexable-town-services";
@@ -45,7 +46,7 @@ const TownServiceLinks = ({ service, label, heading, intro, className = "", town
           {items.map((t) => (
             <li key={t.slug}>
               <Link
-                to={townPages ? `/service-areas/${t.slug}` : `/service-areas/${t.slug}/${service}`}
+                to={townPages ? `/service-areas/${t.slug}` : serviceTownHref(t.slug, service)}
                 className="group flex h-full items-start justify-between gap-3 border border-border bg-card px-5 py-4 rounded-sm hover:border-primary/40 transition-colors"
               >
                 <span>

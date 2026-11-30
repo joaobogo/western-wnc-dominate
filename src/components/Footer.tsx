@@ -12,6 +12,11 @@ import LeaveReviewLink from "@/components/trust/LeaveReviewLink";
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
 import { towns } from "@/data/towns";
 import { openConsentPreferences } from "@/lib/consent";
+import { SNAPSHOT_DAY } from "@/data/google-reviews-snapshot";
+
+/* Build year rather than the visitor's clock, so the pre-rendered footer
+   matches the first client render across New Year. */
+const COPYRIGHT_YEAR = SNAPSHOT_DAY ? SNAPSHOT_DAY.slice(0, 4) : String(new Date().getFullYear());
 
 // P4.2 — the ten roofing division pages, each anchor naming its service;
 // "Western NC" appears once in the column. Intake tools stay out of the footer.
@@ -425,7 +430,7 @@ const Footer = ({ onEstimateClick }: FooterProps = {}) => {
         />
         <div className="container-tight py-6 flex flex-col md:flex-row items-center justify-between gap-3">
           <div className="flex flex-col md:flex-row items-center gap-x-4 gap-y-1 text-body-xs text-muted-foreground font-body tracking-wide">
-            <span>© {new Date().getFullYear()} {BUSINESS.brandName}.</span>
+            <span>© {COPYRIGHT_YEAR} {BUSINESS.brandName}.</span>
             <span className="hidden md:inline text-border">·</span>
             <span>{BUSINESS.licenseNumber}</span>
             <span className="hidden md:inline text-border">·</span>

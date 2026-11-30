@@ -12,19 +12,24 @@ import { COUNTY_COUNT } from "@/data/business";
 interface CTAProofLineProps {
   /** Optional area to name instead of the county count, e.g. "Macon County". */
   area?: string;
+  /**
+   * Town of the showroom the crews work out of (SEO handoff 30 Nov 2026, bug 4:
+   * "Franklin-based crews" showed on Sylva-served towns too). Defaults to Franklin.
+   */
+  base?: string;
   tone?: "light" | "dark";
   align?: "start" | "center";
   className?: string;
 }
 
-const CTAProofLine = ({ area, tone = "light", align = "center", className = "" }: CTAProofLineProps) => {
+const CTAProofLine = ({ area, base = "Franklin", tone = "light", align = "center", className = "" }: CTAProofLineProps) => {
   const { ratingValue, reviewCount } = GOOGLE_REVIEW_AGGREGATE;
   const text = tone === "dark" ? "text-dark-section-foreground" : "text-muted-foreground";
 
   const items = [
     { icon: Star, label: `${ratingValue}★ Google · ${reviewCount} reviews`, strong: true },
     { icon: ShieldCheck, label: "Licensed & insured · family-owned since 2017" },
-    { icon: MapPin, label: area ? `Franklin-based crews serving ${area}` : `Franklin-based crews across ${COUNTY_COUNT} WNC counties` },
+    { icon: MapPin, label: area ? `${base}-based crews serving ${area}` : `${base}-based crews across ${COUNTY_COUNT} WNC counties` },
   ];
 
   return (
