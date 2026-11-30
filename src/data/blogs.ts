@@ -929,7 +929,7 @@ If you are planning a timber frame porch, deck or covered outdoor space in Frank
 
 ## Do cathedral ceilings need insulation?
 
-Yes. A cathedral (or vaulted) ceiling is a ceiling ceiling that follows the roofline, so the roof itself is your thermal boundary. Whatever is in the rafter bays is all that separates a living room from a mountain winter. Because the rafters are only as deep as the lumber, you also have less room for insulation than in a typical attic, which is the central design problem.
+Yes. A cathedral (or vaulted) ceiling is a ceiling that follows the roofline, so the roof itself is your thermal boundary. Whatever is in the rafter bays is all that separates a living room from a mountain winter. Because the rafters are only as deep as the lumber, you also have less room for insulation than in a typical attic, which is the central design problem.
 
 Two things go wrong when that space is handled badly. Heat escapes through the roof and melts snow unevenly, which feeds ice dams at the eaves. And warm, humid indoor air reaches the cold underside of the roof deck and condenses, which wets the sheathing over years. Both are preventable with the right assembly.
 
