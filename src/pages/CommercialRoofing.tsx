@@ -22,13 +22,12 @@ import InspectionForm from "@/components/InspectionForm";
 
 import heroImg from "@/assets/gallery/metal-006.webp";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -422,12 +421,11 @@ const CommercialRoofing = () => {
                       </div>
                     </section>
 
-                    <WhoShowsUp />
+                    <WhoShowsUpLine />
 
-                    <TieredOffer context="commercial-roofing" primaryLabel="Get My Building Assessed" />
+                    <NextStepLine context="commercial-roofing" />
 
                     <CostContextBlock serviceLabel="commercial roofing" variant="commercial" />
-                    <CommonConcerns />
 
                   <section className="section-padding bg-muted/20">
                     <div className="container-tight">

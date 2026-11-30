@@ -425,7 +425,7 @@ Temporary protection is not the same as a permanent fix. Tarping, board-ups and 
 
 An insurer's adjuster looks at your roof for the insurer. A licensed roofing contractor looks at it for you. A written inspection with photos and measurements gives you something concrete to compare against the adjuster's report, and it separates storm damage from age-related wear, which is the line insurers care about most.
 
-On mountain roofs, a proper inspection covers more than shingles. We check ridge caps and flashing, valleys, penetrations such as chimneys and skylights, underlayment where it is visible, gutters, and signs of water intrusion in the attic. Our pages on [roof inspection after a storm](/blog/roof-inspection-after-storm) and [storm damage roof inspection](/blog/storm-damage-roof-inspection_1) explain what we look for and why.
+On mountain roofs, a proper inspection covers more than shingles. We check ridge caps and flashing, valleys, penetrations such as chimneys and skylights, underlayment where it is visible, gutters, and signs of water intrusion in the attic. Our pages on [roof inspection after a storm](/blog/storm-damage-roof-inspection_1) and [storm damage roof inspection](/blog/storm-damage-roof-inspection_1) explain what we look for and why.
 
 Choose a local, licensed contractor with a physical presence you can reach after the storm trucks leave. Be wary of anyone who knocks on your door after a storm, pressures you to sign immediately, or offers to waive your deductible. Waiving a deductible is an insurance problem for you, not a favor.
 

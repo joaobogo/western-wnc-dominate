@@ -411,7 +411,7 @@ How copper compares:
 - Steel and aluminum metal roofing sit well below copper on price while still offering long service.
 - Copper sits at the top of the range because it is the material least likely to need replacing in your lifetime.
 
-If you are comparing metals, our [metal roofing cost guide for Western NC](/blog/metal-roofing-cost-wnc) covers steel and aluminum. Copper is not competing with shingles like for like. It competes on how many times you would otherwise pay to reroof.
+If you are comparing metals, our [metal roofing cost guide for Western NC](/roofing/metal/cost) covers steel and aluminum. Copper is not competing with shingles like for like. It competes on how many times you would otherwise pay to reroof.
 
 ## Cost by Copper Roofing System
 

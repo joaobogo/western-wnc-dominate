@@ -76,6 +76,19 @@ export const franklinConstruction: TownConstructionContent = {
       "Permits come from the Macon County Building Inspections department in Franklin. We coordinate the permits and inspections for the work we're hired to do.",
     ],
   },
+  secondAngle: {
+    eyebrow: "Outdoor living",
+    heading: "Outdoor living in Franklin",
+    paragraphs: [
+      "We build screened porches, decks, covered patios, outdoor kitchens and fireplaces for Franklin homes. Because we're roofers too, every covered space is roofed and flashed into the house by our own crew.",
+      "The closest Franklin example is related work: the living room addition above replaced an old deck area and added a floor-to-ceiling stone fireplace. Our finished outdoor rooms so far are in Cashiers and Sylva.",
+    ],
+    links: [
+      { label: "Outdoor living", href: "/construction/outdoor-living" },
+      { label: "Screened porches", href: "/construction/screened-porches" },
+      { label: "Decks", href: "/construction/decks" },
+    ],
+  },
   faqs: [
     {
       question: "Do I need a permit for an addition in Franklin?",

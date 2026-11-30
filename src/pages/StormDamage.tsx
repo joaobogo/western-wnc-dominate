@@ -1,6 +1,4 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import RelatedGuides from "@/components/seo/RelatedGuides";
-import { SERVICE_RELATED_GUIDES } from "@/data/guide-links";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -27,20 +25,19 @@ import heroImgAvif from "@/assets/gallery/asphalt-005.webp?w=640;960;1280;1600&f
 import heroImgWebp from "@/assets/gallery/asphalt-005.webp?w=640;960;1280;1600&format=webp&as=srcset";
 import HeroImage from "@/components/media/HeroImage";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import CostOfWaiting from "@/components/conversion/CostOfWaiting";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
 import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import UrgentActionSteps from "@/components/emergency/UrgentActionSteps";
 import InsuranceDocHelp from "@/components/emergency/InsuranceDocHelp";
 import RepairPhotoProof from "@/components/emergency/RepairPhotoProof";
 import FastLeadForm from "@/components/FastLeadForm";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -274,10 +271,20 @@ const StormDamage = () => {
         </section>
         <InsuranceDocHelp />
         <AnswerBlock
-          question="What is storm damage roof repair in Western NC?"
-          answer="Storm damage work starts with documenting the damage caused by wind, hail, or falling trees, protecting the home from further water intrusion, and then restoring the roof system. In the mountains, damage is often concentrated on exposed slopes and at flashing points rather than spread evenly. Highlander inspects, documents, and repairs storm-related roof damage across Western North Carolina."
+          question="What does storm damage to a mountain roof look like?"
+          answer="After a storm in the mountains, the damage that matters most is often what you can't see from the ground: lifted shingles that have lost their seal, cracked flashing, and dented metal or gutters. We document it with photos and a written scope you can give your insurer. We don't file claims or act as adjusters. We handle storm damage repair in Franklin and across Macon County, and throughout Western NC."
           points={["Damage documentation for your insurance claim", "Temporary protection to stop further water intrusion", "Full repair or replacement once scope is set"]}
         />
+        <aside aria-label="Recent mountain storms" className="container-tight max-w-4xl pb-12">
+          <h2 className="font-heading font-bold text-xl text-foreground mb-2">Recent mountain storms</h2>
+          <p className="font-body text-muted-foreground leading-relaxed">
+            On July 28, 2026, a Severe Thunderstorm Warning covered Highlands and southeastern Macon County.{" "}
+            <Link to="/blog/highlands-nc-storm-damage-july-28-2026" className="font-semibold text-primary underline underline-offset-4">
+              What Highlands homeowners should check after the July 28 storm
+            </Link>{" "}
+            walks through the ground-level signs of wind and hail damage and when to book an inspection.
+          </p>
+        </aside>
             </>
           }
           whatWeDo={
@@ -565,8 +572,8 @@ const StormDamage = () => {
             </motion.div>
           </div>
         </section>
-        <WhoShowsUp />
-        <TieredOffer context="storm-damage" primaryLabel="Get My Storm Damage Assessed" />
+        <WhoShowsUpLine />
+        <NextStepLine context="storm-damage" />
       <section className="section-padding bg-muted/20">
         <div className="container-tight">
           <AttributedReviews services={["storm-damage"]} heading="What homeowners say about our storm damage work" />
@@ -616,7 +623,6 @@ const StormDamage = () => {
           }
           cta={
             <>
-        <CommonConcerns />
         {/* ─── CLOSING CTA ─── */}
         <section className="section-dark tartan-dark relative overflow-hidden">
           <motion.div className="absolute top-0 left-0 w-full h-px" style={{ background: "linear-gradient(90deg, hsl(var(--highland-gold) / 0), hsl(var(--highland-gold) / 0.5), hsl(var(--highland-gold) / 0))" }} initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
@@ -669,7 +675,6 @@ const StormDamage = () => {
         />
       </main>
 
-      <RelatedGuides links={SERVICE_RELATED_GUIDES["/roofing/storm-damage"]} />
       <Footer />
       <StickyMobileCTA />
     </>

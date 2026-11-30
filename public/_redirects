@@ -348,6 +348,23 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /service-areas/whittier-nc/roofing/  /service-areas/waynesville-nc  301!
 /service-areas/whittier-nc/storm-damage  /service-areas/waynesville-nc  301!
 /service-areas/whittier-nc/storm-damage/  /service-areas/waynesville-nc  301!
+# SEO round 3, 30 Nov 2026 (December core update prep, John's handoff):
+# 7 overlapping posts merged into the stronger page. Older rules that
+# pointed at these posts were retargeted so every hop stays single.
+/blog/metal-roofing-cost-wnc  /roofing/metal/cost  301!
+/blog/metal-roofing-cost-wnc/  /roofing/metal/cost  301!
+/blog/how-much-does-roof-cost-highlands-nc  /roofing-cost-western-nc  301!
+/blog/how-much-does-roof-cost-highlands-nc/  /roofing-cost-western-nc  301!
+/blog/roof-lifespan-western-nc-by-material  /blog/roof-lifespan-mountain-home-wnc  301!
+/blog/roof-lifespan-western-nc-by-material/  /blog/roof-lifespan-mountain-home-wnc  301!
+/blog/roof-inspection-after-storm  /blog/storm-damage-roof-inspection_1  301!
+/blog/roof-inspection-after-storm/  /blog/storm-damage-roof-inspection_1  301!
+/blog/gutter-drainage-roof-problems-franklin-nc  /blog/gutter-installation-franklin-nc  301!
+/blog/gutter-drainage-roof-problems-franklin-nc/  /blog/gutter-installation-franklin-nc  301!
+/blog/roof-repair-vs-replacement-highlands-nc  /service-areas/highlands-nc  301!
+/blog/roof-repair-vs-replacement-highlands-nc/  /service-areas/highlands-nc  301!
+/blog/roofing-project-planning-highlands-nc  /blog/roof-replacement-timeline  301!
+/blog/roofing-project-planning-highlands-nc/  /blog/roof-replacement-timeline  301!
 
 # Trailing slashes: NOT handled here on purpose. The CDN normalises the
 # trailing slash BEFORE matching rules (a `/*/ /:splat 301!` rule would match
@@ -385,7 +402,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/chimney-flashing-repair-western-nc                   /blog/chimney-flashing-repair                   301!
 /blog/standing-seam-vs-exposed-fastener-metal-roof-wnc     /blog/standing-seam-vs-exposed-fastener         301!
 /blog/half-round-vs-k-style-gutters-western-nc             /blog/half-round-vs-k-style-gutters             301!
-/blog/roof-inspection-after-storm-western-nc               /blog/roof-inspection-after-storm               301!
+/blog/roof-inspection-after-storm-western-nc               /blog/storm-damage-roof-inspection_1               301!
 /blog/roof-valley-leak-western-nc                          /blog/roof-valley-leak                          301!
 /blog/skylight-leak-repair-western-nc                      /blog/skylight-leak-repair                      301!
 /blog/hail-damage-roof-western-nc                          /blog/hail-damage-roof                          301!
@@ -1191,18 +1208,18 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/roofing-scaly-mountain-nc-elevation-guide              /blog/choosing-materials-for-high-elevation                  301!
 /blog/roofing-cherokee-nc-elevation-guide                    /blog/choosing-materials-for-high-elevation                  301!
 /blog/roofing-dillsboro-nc-elevation-guide                   /blog/choosing-materials-for-high-elevation                  301!
-/blog/roof-repair-vs-replacement-bryson-city-nc              /blog/roof-repair-vs-replacement-highlands-nc                301!
-/blog/roof-repair-vs-replacement-waynesville-nc              /blog/roof-repair-vs-replacement-highlands-nc                301!
-/blog/roofing-project-planning-cashiers-nc                   /blog/roofing-project-planning-highlands-nc                  301!
-/blog/roofing-project-planning-franklin-nc                   /blog/roofing-project-planning-highlands-nc                  301!
-/blog/roofing-project-planning-sylva-nc                      /blog/roofing-project-planning-highlands-nc                  301!
-/blog/roofing-project-planning-bryson-city-nc                /blog/roofing-project-planning-highlands-nc                  301!
-/blog/roofing-project-planning-waynesville-nc                /blog/roofing-project-planning-highlands-nc                  301!
-/blog/roofing-project-planning-cullowhee-nc                  /blog/roofing-project-planning-highlands-nc                  301!
+/blog/roof-repair-vs-replacement-bryson-city-nc              /service-areas/highlands-nc                301!
+/blog/roof-repair-vs-replacement-waynesville-nc              /service-areas/highlands-nc                301!
+/blog/roofing-project-planning-cashiers-nc                   /blog/roof-replacement-timeline                  301!
+/blog/roofing-project-planning-franklin-nc                   /blog/roof-replacement-timeline                  301!
+/blog/roofing-project-planning-sylva-nc                      /blog/roof-replacement-timeline                  301!
+/blog/roofing-project-planning-bryson-city-nc                /blog/roof-replacement-timeline                  301!
+/blog/roofing-project-planning-waynesville-nc                /blog/roof-replacement-timeline                  301!
+/blog/roofing-project-planning-cullowhee-nc                  /blog/roof-replacement-timeline                  301!
 
 # ============================================================
 # Blog intent consolidation — SEO/CRO audit 2026-10-06
-/blog/roof-repair-vs-roof-replacement-highlands-nc                   /blog/roof-repair-vs-replacement-highlands-nc                  301!
+/blog/roof-repair-vs-roof-replacement-highlands-nc                   /service-areas/highlands-nc                  301!
 /blog/roof-repair-vs-replacement-franklin-nc                         /service-areas/franklin-nc                         301!
 /blog/roof-repair-vs-replacement-cashiers-nc                         /service-areas/cashiers-nc                         301!
 /blog/roof-repair-vs-replacement-sylva-nc                            /service-areas/sylva-nc                            301!
@@ -1232,7 +1249,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/roof-repair-vs-replacement-wnc                               /blog/roof-lifespan-mountain-home-wnc                        301!
 /blog/mountain-weather-roofs-highlands-nc                          /service-areas/highlands-nc                          301!
 /blog/why-design-planning-matters                                  /construction/design                                         301!
-/blog/roof-inspection-frequency-franklin-nc                        /service-areas/franklin-nc/roofing                           301!
+/blog/roof-inspection-frequency-franklin-nc                        /service-areas/franklin-nc                           301!
 /blog/mountain-porch-deck-design-wnc                               /construction/outdoor-living                                 301!
 /blog/exterior-repairs-before-winter-sylva-nc                      /service-areas/sylva-nc                          301!
 /blog/decks-porches-outdoor-spaces-mountain-weather                /construction/outdoor-living                                 301!
@@ -1253,7 +1270,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/common-roof-leak-locations-highlands-nc                      /service-areas/highlands-nc                      301!
 /blog/protecting-your-view-window-layout-strategies                /construction/design                                         301!
 /blog/second-home-roofing-cashiers-nc                              /service-areas/cashiers-nc                           301!
-/blog/roofing-company-franklin-nc-what-to-look-for                 /service-areas/franklin-nc/roofing                           301!
+/blog/roofing-company-franklin-nc-what-to-look-for                 /service-areas/franklin-nc                           301!
 /blog/roof-inspection-frequency-cullowhee-nc                       /service-areas/cullowhee-nc             301!
 /blog/second-home-maintenance-highlands-nc                         /service-areas/highlands-nc                          301!
 /blog/project-spotlight-standing-seam-highlands-estate             /service-areas/highlands-nc                          301!

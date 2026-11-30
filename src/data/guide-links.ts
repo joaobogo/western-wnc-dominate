@@ -18,7 +18,6 @@ export const BLOG_RELATED_GUIDES: Record<string, GuideLink[]> = {
   "roof-leak-repair-western-nc": [{ href: "/blog/brown-ceiling-stains", anchor: "what brown ceiling stains mean" }],
   "copper-roof-cost": [{ href: "/blog/copper-roof-lifespan", anchor: "how long a copper roof lasts" }],
   "ice-and-water-shield": [{ href: "/blog/roof-underlayment-types", anchor: "roof underlayment types compared" }],
-  "roof-lifespan-mountain-home-wnc": [{ href: "/blog/roof-lifespan-western-nc-by-material", anchor: "roof lifespan in Western NC by material" }],
 };
 
 /** Service page → guides it links to (the "Related guides" line). */
@@ -29,7 +28,7 @@ export const SERVICE_RELATED_GUIDES: Record<string, GuideLink[]> = {
   "/roofing/specialty": [{ href: "/blog/copper-roof-lifespan", anchor: "how long a copper roof lasts" }],
   "/roofing/roof-replacement": [
     { href: "/blog/roof-underlayment-types", anchor: "roof underlayment types compared" },
-    { href: "/blog/roof-lifespan-western-nc-by-material", anchor: "roof lifespan in Western NC by material" },
+    { href: "/blog/roof-lifespan-mountain-home-wnc", anchor: "roof lifespan in Western NC by material" },
   ],
 };
 

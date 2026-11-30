@@ -1,6 +1,4 @@
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
-import CostContextBlock from "@/components/conversion/CostContextBlock";
-import CommonConcerns, { constructionConcerns } from "@/components/conversion/CommonConcerns";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -17,7 +15,6 @@ import Header from "@/components/Header";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import { ConstructionClosingCTA } from "@/components/construction/ConstructionShared";
 
@@ -32,7 +29,8 @@ import proj3 from "@/assets/gallery/cedar-001.webp";
 import proj4 from "@/assets/gallery/metal-005.webp";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════ DATA ═══════════════════════════════════════════ */
 
@@ -351,7 +349,7 @@ const ExteriorImprovements = () => {
         }
         proof={
           <>
-            <TieredOffer context="exterior-improvements" primaryLabel="Get My Exterior Scoped" />
+            <NextStepLine context="exterior-improvements" />
             {/* ─── MID CTA ─── */}
         <section className="bg-primary text-primary-foreground tartan-dark">
           <div className="container-tight px-5 md:px-8 py-10 md:py-12">
@@ -427,7 +425,7 @@ const ExteriorImprovements = () => {
             </motion.div>
           </div>
         </section>
-            <WhoShowsUp />
+            <WhoShowsUpLine />
             <ConversionTrustBlock variant="band" category="construction" />
           </>
         }
@@ -462,8 +460,6 @@ const ExteriorImprovements = () => {
         cta={
           <>
             {/* ─── CLOSING CTA ─── */}
-        <CostContextBlock serviceLabel="exterior improvement" variant="exterior" />
-        <CommonConcerns concerns={constructionConcerns} />
         <ConstructionClosingCTA
           headline={"Your Home's Best Days\nDon't Have to Be Behind It."}
           subheadline="Whether it's siding that's seen better days, windows that don't perform anymore, or an exterior that needs protection — let's talk about what's possible."

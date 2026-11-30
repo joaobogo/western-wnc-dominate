@@ -12,7 +12,7 @@ const suppliedLinks = {
     "https://highlandernc.com/blog/moss-on-roof-removal",
     "https://highlandernc.com/blog/mountain-roof-ventilation-science",
     "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc",
-    "https://highlandernc.com/blog/roof-lifespan-western-nc-by-material",
+    "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc", // merged 30 Nov 2026 (round 3)
     "https://highlandernc.com/projects/cedar-shake-estate-highlands",
     "https://highlandernc.com/roofing",
     "https://highlandernc.com/roofing-cost-western-nc",

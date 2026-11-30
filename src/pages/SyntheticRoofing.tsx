@@ -10,21 +10,17 @@ import ProofKit from "@/components/conversion/ProofKit";
 import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
-import AttributedReviews from "@/components/trust/AttributedReviews";
 import BuilderPromoBlock from "@/components/builder/BuilderPromoBlock";
 import CTABlock from "@/components/CTABlock";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { getServiceTownEntriesForService, isServiceTownIndexable, serviceTownHref } from "@/data/service-town-content";
 import { getTownBySlug } from "@/data/towns";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
-import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
+import NextStepLine from "@/components/conversion/NextStepLine";
 
 const faqs = [
   { q: "How does Brava compare to real cedar shake?", a: "Brava holds color and profile dramatically longer than cedar in mountain climates. Real cedar cups, splits, and grows moss in the moisture and UV conditions across Highlands and Cashiers." },
@@ -166,10 +162,9 @@ const SyntheticRoofing = () => {
             </div>
           </section>
         }
-        costContext={<CostContextBlock serviceLabel="synthetic roofing" variant="roofing" />}
+        costContext={null}
         process={
           <>
-            <SchedulingReality serviceLabel="synthetic roofing" />
             <ProjectSpotlight
               slugs={["brava-synthetic-shake-glenville"]}
               heading="A Recent Brava Re-Roof Near Cashiers: Lake Glenville."
@@ -181,10 +176,7 @@ const SyntheticRoofing = () => {
         }
         proof={
           <>
-            <TieredOffer context="synthetic-roofing" primaryLabel="Get My Synthetic Roof Scoped" />
-            <div className="container-tight pt-16 md:pt-20">
-              <AttributedReviews services={["roof-replacement"]} heading="What homeowners say about our synthetic roofing work" />
-            </div>
+            <NextStepLine context="synthetic-roofing" />
             <BuilderPromoBlock
               variant="band"
               preset="synthetic_upgrade"
@@ -244,7 +236,6 @@ const SyntheticRoofing = () => {
           </>
         }
         cta={<>
-        <CommonConcerns />
         <CTABlock />
         </>}
       />

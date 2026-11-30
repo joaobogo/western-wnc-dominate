@@ -19,12 +19,11 @@ import sidingDetail from "@/assets/work/addition-cullowhee-roofline.webp";
 import InspectionForm from "@/components/InspectionForm";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns, { constructionConcerns } from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const Siding = () => {
   const faqs = [
@@ -170,7 +169,7 @@ const Siding = () => {
           </div>
         </section>
 
-        <WhoShowsUp />
+        <WhoShowsUpLine />
 
         {/* ── CLOSING CTA ── */}
         <section className="section-padding bg-primary">
@@ -208,8 +207,7 @@ const Siding = () => {
         <ServiceInternalLinks title="Siding & Exterior" slug="siding" intent="consultation" />
       </main>
       <CostContextBlock serviceLabel="siding" variant="exterior" />
-      <CommonConcerns concerns={constructionConcerns} />
-      <TieredOffer context="siding" primaryLabel="Get My Siding Scoped" />
+      <NextStepLine context="siding" />
       <ConversionTrustBlock variant="band" category="construction" />
       <Footer />
       <StickyMobileCTA />

@@ -29,18 +29,13 @@ import cedarDetail from "@/assets/gallery/cedar-001.webp";
 import bravaGlenville from "@/assets/gallery/brava-glenville-aerial.webp";
 import dormerCabin from "@/assets/gallery/shingle-dormer-cabin-aerial.webp";
 import metalStanding from "@/assets/gallery/metal-010.webp";
-import RelatedLinks from "@/components/RelatedLinks";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
-import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -600,9 +595,7 @@ const ResidentialRoofing = () => {
                     </section>
           </>
         }
-        costContext={
-                  <CostContextBlock serviceLabel="residential roofing" variant="roofing" />
-        }
+        costContext={null}
         process={
                   <section className="section-padding bg-background">
                     <div className="container-tight">
@@ -769,18 +762,12 @@ const ResidentialRoofing = () => {
                       </div>
                     </section>
 
-                    <WhoShowsUp />
+                    <WhoShowsUpLine />
 
-                    <TieredOffer context="residential-roofing" primaryLabel="Get My Roof Assessed" />
+                    <NextStepLine context="residential-roofing" />
 
 
-                    <SchedulingReality serviceLabel="residential roofing" />
 
-                  <section className="section-padding bg-muted/20">
-                    <div className="container-tight">
-                      <AttributedReviews services={["roof-replacement", "roof-repair"]} heading="What homeowners say about our residential roofing work" />
-                    </div>
-                  </section>
 
                   <ConversionTrustBlock variant="band" category="roofing" />
           </>
@@ -887,20 +874,6 @@ const ResidentialRoofing = () => {
                       </div>
                     </section>
 
-                  <RelatedLinks
-                      eyebrow="Keep Exploring"
-                      heading="Related pages you may find useful"
-                      columns={2}
-                      links={[
-                        { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-                        { label: "Roof Repair in Western NC", href: "/roofing/roof-repair", description: "Repair scope and timelines" },
-                        { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Materials, planning, and process" },
-                        { label: "Metal Roofing for Mountain Homes", href: "/roofing/metal", description: "Standing seam and metal panels" },
-                        { label: "Best Roofing Materials in Highlands, NC", href: "/blog/best-roofing-materials-highlands-nc", description: "How to choose for WNC weather" },
-                        { label: "Highlands, NC Service Area", href: "/service-areas/highlands-nc", description: "Local roofing coverage" },
-                        { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" }
-                      ]}
-                    />
 
                     <ProjectSpotlight
                       slugs={["certainteed-landmark-weathered-wood-waynesville", "standing-seam-metal-dark-bronze-highlands"]}
@@ -912,7 +885,6 @@ const ResidentialRoofing = () => {
         }
         cta={
           <>
-          <CommonConcerns />
                   <section className="section-dark tartan-dark relative overflow-hidden">
                     <motion.div
                       className="absolute top-0 left-0 w-full h-px"

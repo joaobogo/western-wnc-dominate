@@ -209,13 +209,16 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
   it("the temporary redirect sitemap lists the 118 handoff URLs, is not in robots.txt and no rule catches it", () => {
     const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
     const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toHaveLength(118);
-    expect(new Set(locs)).toEqual(new Set(handoffMap.keys()));
+    // Round 3 (30 Nov 2026) replaced the file with a 169-URL version: the 118
+    // city URLs plus 51 redirected blog posts (see seo-round3.test.ts).
+    expect(locs).toHaveLength(169);
+    const city = locs.filter((l) => !l.startsWith("/blog/"));
+    expect(new Set(city)).toEqual(new Set(handoffMap.keys()));
     expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");
     expect(rules.some((r) => r[0] === "/sitemap-redirects.xml" || r[0] === "/sitemap-*")).toBe(false);
   });
 
-  it("no banned word slipped in from the handoff copy (architect, architectural)", () => {
+  it("no banned word slipped in from the handoff copy (the archi- words)", () => {
     for (const slug of ["lake-toxaway-nc", "murphy-nc"]) {
       const town = allTowns.find((t) => t.slug === slug)!;
       const text = JSON.stringify(getCityPageCopy(town)) + town.metaDescription;

@@ -103,7 +103,6 @@ const stormDrivers: Driver[] = [
     detail:
       "Tarping, water intrusion control, and temporary protection are separate line items handled before permanent storm damage restoration begins.",
   },
-  siteAccess,
   {
     icon: Layers,
     title: "Hidden structural damage",
@@ -175,7 +174,6 @@ const exteriorDrivers: Driver[] = [
     detail:
       "Sheathing rot, missing housewrap, and failed flashing are common on older mountain homes and are found only after removal. We price the repair rate up front.",
   },
-  siteAccess,
   {
     icon: Home,
     title: "Height and staging",
@@ -203,7 +201,6 @@ const gutterDrivers: Driver[] = [
     detail:
       "Multi-story elevations and rotted fascia boards add staging and carpentry before anything gets hung.",
   },
-  siteAccess,
   {
     icon: Droplets,
     title: "Drainage at the discharge point",
@@ -237,7 +234,6 @@ const skylightDrivers: Driver[] = [
     detail:
       "Deep attics need a finished light shaft, which adds framing, insulation, drywall, and paint to what looks like a roofing job.",
   },
-  siteAccess,
 ];
 
 const commercialDrivers: Driver[] = [
@@ -265,7 +261,6 @@ const commercialDrivers: Driver[] = [
     detail:
       "Night or weekend phasing, occupied-space protection, and staged sections cost more than an empty-building schedule, and we say which one we are quoting.",
   },
-  siteAccess,
 ];
 
 const variants = {
@@ -274,9 +269,9 @@ const variants = {
   storm: { drivers: stormDrivers, includes: stormIncludes },
   construction: { drivers: constructionDrivers, includes: constructionIncludes },
   exterior: { drivers: exteriorDrivers, includes: constructionIncludes },
-  gutters: { drivers: gutterDrivers, includes: roofingIncludes },
-  skylights: { drivers: skylightDrivers, includes: roofingIncludes },
-  commercial: { drivers: commercialDrivers, includes: roofingIncludes },
+  gutters: { drivers: gutterDrivers, includes: [] as string[] },
+  skylights: { drivers: skylightDrivers, includes: [] as string[] },
+  commercial: { drivers: commercialDrivers, includes: [] as string[] },
 } as const;
 
 export type CostContextVariant = keyof typeof variants;
@@ -290,6 +285,18 @@ const walkCopy: Record<CostContextVariant, string> = {
   gutters: "Tell us the address. We measure the runs, look at fascia condition and where water needs to go, and send a written scope with sizes and materials named.",
   skylights: "Tell us what you are picturing and where. We check the roof system, attic depth, and framing, then price the unit and the labor separately so nothing is hidden.",
   commercial: "Tell us the building and the roof system. We assess it on site, document conditions and penetrations, and send a line-item scope with phasing options for an occupied building.",
+};
+
+/** SEO round 3 (30 Nov 2026): one service-specific intro per variant, not one paragraph repeated on every page. */
+const introCopy: Record<CostContextVariant, string> = {
+  roofing: "Two roofs on the same street can price very differently in the mountains. These are the things that move a replacement number most.",
+  repair: "Repair pricing follows how far the water traveled and where the failure sits, not the size of the roof.",
+  storm: "On a storm claim, the number is set against documented damage and your policy terms, not just our labor rate.",
+  construction: "Construction budgets move most on structure, finish level and what the lot is really like.",
+  exterior: "Exterior pricing follows wall area, detail count and what turns up behind the old surface.",
+  gutters: "Gutter pricing follows the runs, the gutter profile and where the water has to go once it leaves the downspout.",
+  skylights: "A skylight price is the unit plus the opening, the flashing and any interior light-shaft work.",
+  commercial: "Commercial roof pricing turns on the roof system, the deck and how much of the work happens around an occupied building.",
 };
 
 interface CostContextBlockProps {
@@ -311,11 +318,7 @@ const CostContextBlock = ({
       <div className="max-w-2xl mb-10">
         <span className="eyebrow mb-3 block">Cost Transparency</span>
         <h2 className="section-heading mb-3">{variant === "repair" ? "What actually drives the cost of a roofing project here" : `What actually drives ${serviceLabel} cost here`}</h2>
-        <p className="text-muted-foreground font-body">
-          We do not publish a headline price, because a number pulled off a chart is not an estimate — and
-          in {variant === "repair" ? "Western North Carolina's mountains" : "Western North Carolina"}, two properties on the same street can price very differently. What we
-          can do is show you every variable that moves the number, then put a written scope in your hands.
-        </p>
+        <p className="text-muted-foreground font-body">{introCopy[variant]}</p>
       </div>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
@@ -335,7 +338,8 @@ const CostContextBlock = ({
         ))}
       </div>
 
-      <div className="grid lg:grid-cols-[1.2fr,1fr] gap-6 items-start">
+      <div className={`grid ${estimateIncludes.length ? "lg:grid-cols-[1.2fr,1fr]" : "max-w-xl"} gap-6 items-start`}>
+        {estimateIncludes.length > 0 && (
         <div className="bg-card border border-border rounded-sm p-6">
           <h3 className="font-heading font-bold text-foreground mb-4">{variant === "repair" ? "What your free estimate includes, in writing" : "What your written estimate includes"}</h3>
           <ul className="space-y-2.5">
@@ -347,6 +351,7 @@ const CostContextBlock = ({
             ))}
           </ul>
         </div>
+        )}
 
         <div className="bg-secondary/40 border border-border rounded-sm p-6">
           <h3 className="font-heading font-bold text-foreground mb-2">Want a real number?</h3>

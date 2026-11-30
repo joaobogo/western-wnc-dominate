@@ -17,13 +17,13 @@ export const outdoorLivingContent: ConstructionPageContent = {
   path: "/construction/outdoor-living",
   title: "Outdoor Living Contractor in Western NC | Highlander",
   description:
-    "Screened porches, decks and covered patios for mountain homes in Franklin, Cashiers, Sylva and Western NC, roofed and flashed by our own roofers.",
+    "Screened porches, decks, covered patios, outdoor kitchens and fireplaces for Western NC mountain homes, roofed and flashed by our own roofers.",
   serviceName: "porch, deck or patio",
   serviceKey: "outdoor-living",
   areaServed: ["Cashiers", "Sylva"],
   breadcrumbs: [{ name: "Home", url: "/" }, constructionCrumb, { name: "Outdoor Living", url: "/construction/outdoor-living" }],
   hero: {
-    h1: "Porches, Decks & Covered Patios",
+    h1: "Outdoor Living Contractor in Western NC — Porches, Decks, Outdoor Kitchens & Fireplaces",
     subhead: "Outdoor rooms for mountain homes, built for rain, freeze-thaw and slopes, with the roof work done by roofers.",
     image: {
       src: heroImg,
@@ -35,13 +35,13 @@ export const outdoorLivingContent: ConstructionPageContent = {
     },
   },
   quickAnswer: {
-    question: "Who builds porches, decks and covered patios in Western NC?",
+    question: "Who builds outdoor living spaces in Western NC?",
     answer:
-      "Highlander Building Services, a licensed NC general contractor and roofing company in Franklin, builds screened porches, decks and covered patios across Western NC, including a screened porch and covered patio in Cashiers and a deck rebuild in Sylva. Porch and patio roofs are flashed into the house by our own roofers.",
+      "Highlander builds outdoor living spaces for mountain homes across Western NC: screened porches, decks, covered patios, outdoor kitchens and stone fireplaces. Because we're roofers too, every covered space is roofed and flashed by our own crew, so the porch roof doesn't become the next leak. Recent work includes a screened porch with a stone fireplace and a covered patio with a metal roof, both in Cashiers, and a deck rebuild in Sylva.",
   },
   gallery: {
-    heading: "Porches, patios and decks we have built",
-    body: "Real jobs in Cashiers and Sylva. Tap a photo to see it full size.",
+    heading: "Outdoor living we have built",
+    body: "The Cashiers screened porch with its stone fireplace, the Cashiers covered patio under a metal roof, and the Sylva deck rebuild. Tap a photo to see it full size.",
     ids: ["patio-porch", "patio-wide", "patio-cover", "patio-deck-view", "deck-doors", "deck-run"],
   },
   serviceCards: {

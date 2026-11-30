@@ -1,6 +1,4 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import RelatedGuides from "@/components/seo/RelatedGuides";
-import { SERVICE_RELATED_GUIDES } from "@/data/guide-links";
 import RoofAdditionLine from "@/components/construction-page/RoofAdditionLine";
 import { PHONE_DISPLAY, PHONE_TEL, REVIEW_STARS } from "@/data/business";
 import { Link } from "react-router-dom";
@@ -41,16 +39,11 @@ import dormerCabin from "@/assets/gallery/shingle-dormer-cabin-aerial.webp";
 import bravaGlenville from "@/assets/gallery/brava-glenville-chimney-valley.webp";
 import metalCabin from "@/assets/gallery/metal-006.webp";
 import replacementMobileHero from "@/assets/heroes/replacement-mobile.webp";
-import RelatedLinks from "@/components/RelatedLinks";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import FinancingTeaser from "@/components/conversion/FinancingTeaser";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ConsultationCTA from "@/components/replacement/ConsultationCTA";
 import MaterialComparison from "@/components/replacement/MaterialComparison";
@@ -58,6 +51,8 @@ import WrittenScopeIncludes from "@/components/replacement/WrittenScopeIncludes"
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -454,7 +449,6 @@ const RoofReplacement = () => {
           subline="Written, grouped-cost proposal after an on-site assessment — with payment options reviewed at the same visit."
           label="Get My Written Estimate"
         />
-        <SchedulingReality serviceLabel="roof replacement" />
             </>
           }
           process={
@@ -540,8 +534,8 @@ const RoofReplacement = () => {
           subline="We'll walk your roof, document conditions with photos, and hand you a written replacement plan."
           label="Get My Replacement Scoped"
         />
-        <WhoShowsUp />
-        <TieredOffer context="roof-replacement" primaryLabel="Get My Replacement Scope" />
+        <WhoShowsUpLine />
+        <NextStepLine context="roof-replacement" />
       <ConversionTrustBlock variant="band" category="roofing" />
             </>
           }
@@ -586,25 +580,11 @@ const RoofReplacement = () => {
         heading="Roof replacement in your town"
         intro="Each page covers local roof conditions, material choices for that elevation, and the showroom that serves the town."
       />
-      <RelatedLinks
-          eyebrow="Keep Exploring"
-          heading="Related pages you may find useful"
-          columns={2}
-          links={[
-            { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-            { label: "Residential Roofing Services", href: "/roofing/residential", description: "Materials and process overview" },
-            { label: "Metal Roofing for Mountain Homes", href: "/roofing/metal", description: "Standing seam and metal options" },
-            { label: "Metal vs Shingle Roof in Western NC", href: "/blog/metal-vs-shingle-roof-western-nc", description: "Compare materials before you decide" },
-            { label: "Best Roofing Materials in Highlands, NC", href: "/blog/best-roofing-materials-highlands-nc", description: "Local climate and material guide" },
-            { label: "Request an Inspection", href: "/request-inspection", description: "Start your replacement estimate" }
-          ]}
-        />
         <ServiceInternalLinks title="Roof Replacement" slug="roof-replacement" />
             </>
           }
           cta={
             <>
-        <CommonConcerns />
         <section className="section-dark tartan-dark relative overflow-hidden">
           <motion.div className="absolute top-0 left-0 w-full h-px" style={{ background: "linear-gradient(90deg, hsl(var(--highland-gold) / 0), hsl(var(--highland-gold) / 0.5), hsl(var(--highland-gold) / 0))" }} initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
           <div className="section-padding">
@@ -654,7 +634,6 @@ const RoofReplacement = () => {
         />
       </main>
 
-      <RelatedGuides links={SERVICE_RELATED_GUIDES["/roofing/roof-replacement"]} />
       <RoofAdditionLine />
       <Footer />
       <StickyMobileCTA />

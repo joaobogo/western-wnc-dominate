@@ -17,20 +17,17 @@ import InspectionForm from "@/components/InspectionForm";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import CTABlock from "@/components/CTABlock";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import RelatedLinks from "@/components/RelatedLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ServiceSubtopics from "@/components/service/ServiceSubtopics";
 import { gutterSubtopics } from "@/data/service-subtopics";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import CostOfWaiting from "@/components/conversion/CostOfWaiting";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const faqs = [
   { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
@@ -142,8 +139,8 @@ const Gutters = () => {
         </>}
         quickAnswer={<>
         <AnswerBlock
-          question="What do gutters do on a mountain home, and who needs them?"
-          answer="Gutters and downspouts move roof runoff away from the fascia, siding, and foundation. In Western North Carolina, where rainfall is heavy and lots are often sloped, sizing and discharge placement matter as much as the gutter itself. Highlander installs and replaces gutter systems as part of roof and exterior work throughout the region."
+          question="What gutters does a Western NC mountain home need?"
+          answer="We install seamless 5-inch and 6-inch aluminum gutters and copper gutters across Western NC. Most mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
           points={["Sizing matched to roof area and local rainfall", "Downspout routing that protects foundations on sloped lots", "Coordinated with roof edge, drip edge, and fascia detail"]}
         />
         </>}
@@ -213,15 +210,14 @@ const Gutters = () => {
         <CostContextBlock serviceLabel="gutter" variant="gutters" />
         </>}
         process={<>
-        <SchedulingReality serviceLabel="gutter" />
         <InspectionForm />
         </>}
         proof={<>
-        <TieredOffer context="gutters" primaryLabel="Get My Gutters Assessed" />
+        <NextStepLine context="gutters" />
         <div className="container-tight pt-16 md:pt-20">
           <AttributedReviews services={["gutters"]} heading="What homeowners say about our gutter work" />
         </div>
-        <WhoShowsUp />
+        <WhoShowsUpLine />
         </>}
         faq={<>
         <section className="section-padding bg-background">
@@ -261,23 +257,9 @@ const Gutters = () => {
         townPages={["sylva-nc", "lake-glenville-nc", "bryson-city-nc", "otto-nc"]}
         className="pt-0"
       />
-      <RelatedLinks
-          eyebrow="Keep Exploring"
-          heading="Related pages you may find useful"
-          columns={2}
-          links={[
-            { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-            { label: "Roof Repair in Western NC", href: "/roofing/roof-repair", description: "Leaks, storm damage, and repair options" },
-            { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Materials, planning, and process" },
-            { label: "Recent Highlander Projects", href: "/recent-projects", description: "See gutter and roofing work across WNC" },
-            { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" },
-            { label: "Get My Questions Answered", href: "/contact", description: "Talk to a project advisor" }
-          ]}
-        />
         <ServiceInternalLinks title="Seamless Gutters" slug="gutters" />
         </>}
         cta={<>
-        <CommonConcerns />
         <CTABlock />
         <ConversionTrustBlock variant="band" category="roofing" />
         </>}

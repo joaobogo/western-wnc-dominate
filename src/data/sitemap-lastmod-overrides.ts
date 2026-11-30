@@ -15,5 +15,4 @@ export const TASK2_PAGES = new Set([
   "/blog/brown-ceiling-stains",
   "/blog/copper-roof-lifespan",
   "/blog/roof-underlayment-types",
-  "/blog/roof-lifespan-western-nc-by-material",
 ]);

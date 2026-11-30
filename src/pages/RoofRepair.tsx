@@ -1,6 +1,4 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import RelatedGuides from "@/components/seo/RelatedGuides";
-import { SERVICE_RELATED_GUIDES } from "@/data/guide-links";
 import { PHONE_DISPLAY, PHONE_TEL, REVIEW_COUNT_LABEL, REVIEW_STARS } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -27,16 +25,11 @@ import asphalt003 from "@/assets/gallery/asphalt-003.webp";
 import asphalt003Avif from "@/assets/gallery/asphalt-003.webp?w=640;960;1280;1600&format=avif&as=srcset";
 import asphalt003Webp from "@/assets/gallery/asphalt-003.webp?w=640;960;1280;1600&format=webp&as=srcset";
 import HeroImage from "@/components/media/HeroImage";
-import RelatedLinks from "@/components/RelatedLinks";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns, { defaultConcerns } from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import CostOfWaiting from "@/components/conversion/CostOfWaiting";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import UrgentActionSteps from "@/components/emergency/UrgentActionSteps";
 import InsuranceDocHelp from "@/components/emergency/InsuranceDocHelp";
@@ -44,6 +37,8 @@ import RepairPhotoProof from "@/components/emergency/RepairPhotoProof";
 import FastLeadForm from "@/components/FastLeadForm";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 /* ═══════════════════════════════════════════
    DATA
@@ -111,13 +106,6 @@ const faqs = [
 /* ═══════════════════════════════════════════
    PAGE
    ═══════════════════════════════════════════ */
-const repairConcerns = defaultConcerns.map((c) => ({
-  ...c,
-  answer: c.answer
-    .replace("Our crews are Franklin-based and led by", "Our crews are Franklin-based, bring local roofing expertise, and are led by")
-    .replace("keep debris moving to the dumpster through the day", "keep the job site clear by moving debris to the dumpster through the day"),
-}));
-
 const RoofRepair = () => {
   return (
     <>
@@ -474,7 +462,6 @@ const RoofRepair = () => {
             <>
         <CostOfWaiting variant="repair" />
         <CostContextBlock serviceLabel="roof repair" variant="repair" />
-        <SchedulingReality serviceLabel="roof repair" variant="repair" />
             </>
           }
           process={
@@ -508,8 +495,8 @@ const RoofRepair = () => {
           }
           proof={
             <>
-        <WhoShowsUp variant="repair" />
-        <TieredOffer variant="repair" context="roof-repair" primaryLabel="Get My Repair Assessed" />
+        <WhoShowsUpLine />
+        <NextStepLine context="roof-repair" />
         <section className="section-padding bg-muted/20">
           <div className="container-tight">
             <AttributedReviews services={["roof-repair", "storm-damage"]} heading="What homeowners say about our craftsmanship" />
@@ -553,25 +540,11 @@ const RoofRepair = () => {
           heading="Roof repair in your town"
           intro="Leak patterns change with elevation and rainfall. These pages cover what we see on roofs in each town and the nearest Highlander showroom."
         />
-        <RelatedLinks
-          eyebrow="Keep Exploring"
-          heading="Related roofing solutions and helpful pages"
-          columns={2}
-          links={[
-            { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-            { label: "Residential Roofing Services", href: "/roofing/residential", description: "When repair becomes replacement" },
-            { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Compare repair vs full replacement" },
-            { label: "Roofing FAQ", href: "/faq", description: "Common questions about repair timelines" },
-            { label: "Request an Inspection", href: "/request-inspection", description: "Get a repair scope in writing" },
-            { label: "Get My Questions Answered", href: "/contact", description: "Reach a project advisor" }
-          ]}
-        />
         <ServiceInternalLinks title="Roof Repair" slug="roof-repair" />
             </>
           }
           cta={
             <>
-        <CommonConcerns concerns={repairConcerns} />
         <section className="section-dark tartan-dark relative overflow-hidden">
           <motion.div className="absolute top-0 left-0 w-full h-px" style={{ background: "linear-gradient(90deg, hsl(var(--highland-gold) / 0), hsl(var(--highland-gold) / 0.5), hsl(var(--highland-gold) / 0))" }} initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
           <div className="section-padding">
@@ -623,7 +596,6 @@ const RoofRepair = () => {
         />
       </main>
 
-      <RelatedGuides links={SERVICE_RELATED_GUIDES["/roofing/roof-repair"]} />
       <Footer />
       <StickyMobileCTA />
     </>

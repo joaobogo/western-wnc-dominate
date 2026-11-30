@@ -21,18 +21,14 @@ import bravaSkylights from "@/assets/gallery/brava-glenville-aerial.webp";
 import bravaSkylightsSet from "@/assets/gallery/brava-glenville-aerial.webp?w=640;960;1280&format=webp&as=srcset";
 import skylightsMobileHero from "@/assets/work/roof-chimney-flashing-skylights.webp";
 import CTABlock from "@/components/CTABlock";
-import RelatedLinks from "@/components/RelatedLinks";
 import VeluxWidget from "@/components/VeluxWidget";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CommonConcerns from "@/components/conversion/CommonConcerns";
-import TieredOffer from "@/components/conversion/TieredOffer";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
-import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import AttributedReviews from "@/components/trust/AttributedReviews";
-import WhoShowsUp from "@/components/trust/WhoShowsUp";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
+import NextStepLine from "@/components/conversion/NextStepLine";
+import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const faqs = [
   { q: "Are you a certified VELUX installer?", a: "Yes. Highlander is a VELUX Certified Installer — trained and accredited by VELUX to install their skylights and Sun Tunnels to manufacturer specification. That accreditation is what unlocks VELUX's installation warranty on top of the product warranty." },
@@ -192,17 +188,12 @@ const Skylights = () => {
           </section>
         }
         costContext={<CostContextBlock serviceLabel="skylight" variant="skylights" />}
-        process={<SchedulingReality serviceLabel="skylight" />}
+        process={null}
         proof={
           <>
             <VeluxProof />
-            <TieredOffer context="skylights" primaryLabel="Get My Skylight Assessed" />
-            <WhoShowsUp />
-            <section className="section-padding bg-muted/20">
-              <div className="container-tight">
-                <AttributedReviews services={["roof-repair"]} heading="What homeowners say about our skylight work" />
-              </div>
-            </section>
+            <NextStepLine context="skylights" />
+            <WhoShowsUpLine />
             <ConversionTrustBlock variant="band" category="roofing" />
           </>
         }
@@ -263,24 +254,10 @@ const Skylights = () => {
               </div>
             </section>
 
-            <RelatedLinks
-              eyebrow="Keep Exploring"
-              heading="Related pages you may find useful"
-              columns={2}
-              links={[
-                { label: "Roofing Services Hub", href: "/roofing", description: "Full roofing division overview" },
-                { label: "Metal Roofing for Mountain Homes", href: "/roofing/metal", description: "Standing seam and metal panel options" },
-                { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Plan a re-roof around your skylights" },
-                { label: "Highlands, NC Service Area", href: "/service-areas/highlands-nc", description: "Roofing and skylight service in Highlands" },
-                { label: "Recent Highlander Projects", href: "/recent-projects", description: "Skylight and roofing project gallery" },
-                { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" }
-              ]}
-            />
             <ServiceInternalLinks title="Skylights" slug="skylights" />
           </>
         }
         cta={<>
-        <CommonConcerns />
         {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
         <InspectionForm />
         <CTABlock />

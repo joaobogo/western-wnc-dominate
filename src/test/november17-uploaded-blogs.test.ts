@@ -72,7 +72,7 @@ const suppliedLinks: Record<string, string[]> = {
     "/blog/metal-roof-colors",
     "/blog/metal-vs-shingle-roof-western-nc",
     "/blog/roof-lifespan-mountain-home-wnc",
-    "/blog/roof-lifespan-western-nc-by-material",
+    "/blog/roof-lifespan-mountain-home-wnc", // merged 30 Nov 2026 (round 3)
     "/blog/storm-damage-roof-inspection_1",
     "/roofing",
     "/roofing/metal",

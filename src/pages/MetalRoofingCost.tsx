@@ -172,6 +172,60 @@ const MetalRoofingCost = () => (
         </div>
       </section>
 
+      {/* STANDING SEAM VS EXPOSED FASTENER — merged from /blog/metal-roofing-cost-wnc (round 3, 30 Nov 2026) */}
+      <section className="section-padding bg-background" id="standing-seam-vs-exposed-fastener">
+        <div className="container-tight max-w-5xl">
+          <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
+            Standing seam vs. exposed fastener: which one fits your house
+          </h2>
+          <p className="text-muted-foreground font-body max-w-3xl mb-8 leading-relaxed">
+            These are the two metal systems most homeowners compare, and they are very different roofs. The
+            short version: exposed fastener is the cheapest way to get metal, with screws to maintain;
+            standing seam costs more and has nothing exposed to wear out.
+          </p>
+          <div className="overflow-x-auto mb-8">
+            <table className="w-full text-left font-body text-sm md:text-base border border-border">
+              <thead className="bg-secondary">
+                <tr>
+                  <th scope="col" className="p-3 font-bold text-foreground"></th>
+                  <th scope="col" className="p-3 font-bold text-foreground">Standing seam</th>
+                  <th scope="col" className="p-3 font-bold text-foreground">Exposed fastener</th>
+                </tr>
+              </thead>
+              <tbody className="text-muted-foreground">
+                {[
+                  ["Installed price", metalSystems[0].rangePerSquare, metalSystems[1].rangePerSquare],
+                  ["How it's fastened", "Hidden clips under raised seams; no screws through the panel face", "Gasketed screws driven through the panel face into the deck or purlins"],
+                  ["How panels move", "Panels float on the clips, so heat and freeze-thaw don't work the fasteners loose", "Expansion works the screws; they can back out over the years"],
+                  ["Maintenance", "Check sealant at penetrations and trim", "Rubber gaskets are a wear item and need inspection and replacement as the roof ages"],
+                  ["Service life", metalSystems[0].lifespan, metalSystems[1].lifespan],
+                  ["Best fit", "Primary homes, steep pitches, long runs, ridge-top wind and snow", "Barns, workshops, outbuildings, cabins and simple gable roofs"],
+                ].map(([label, ss, ef]) => (
+                  <tr key={label} className="border-t border-border align-top">
+                    <th scope="row" className="p-3 font-bold text-foreground">{label}</th>
+                    <td className="p-3">{ss}</td>
+                    <td className="p-3">{ef}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <h3 className="text-xl md:text-2xl font-heading font-bold text-foreground mb-3">
+            What a wind-rated mountain metal roof includes
+          </h3>
+          <p className="text-muted-foreground font-body max-w-3xl mb-4 leading-relaxed">
+            North Carolina code sets wind-load design by your site's exposure. On a metal roof, meeting it
+            comes down to four line items, and a quote far below the others is often missing one of them:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 text-muted-foreground font-body max-w-3xl leading-relaxed">
+            <li>Panel gauge heavy enough to resist the required uplift (24-gauge steel is standard for premium standing seam here)</li>
+            <li>Clip spacing tightened at the eaves, ridges and corners, where uplift concentrates</li>
+            <li>A fastener schedule matched to the tested assembly</li>
+            <li>Edge metal and trim installed to the manufacturer's wind-tested details</li>
+          </ul>
+        </div>
+      </section>
+
       {/* MOUNTAIN FACTORS */}
       <section className="section-padding bg-heritage-charcoal">
         <div className="container-tight max-w-5xl">

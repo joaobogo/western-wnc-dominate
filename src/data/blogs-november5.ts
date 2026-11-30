@@ -19,15 +19,16 @@ import class4ShinglesCostHero from "@/assets/blog/class-4-shingles-cost-hero.jpg
 export const november5Posts: BlogPost[] = [
   {
     slug: "class-4-shingles-cost",
-    title: "Class 4 Shingles Cost: What You'll Pay in 2026",
+    title: "Hail-Resistant (Class 4) Shingles Cost in 2026",
     excerpt: "Class 4 impact-resistant shingles are commonly quoted at about $450 to $750 per square installed. Here is the premium over standard shingles, what moves the price on a mountain roof, and how insurance works in North Carolina.",
     category: "Materials",
     date: "2026-11-05",
+    updated: "2026-11-30",
     town: "Franklin",
     readTime: "10 min",
     image: class4ShinglesCostHero,
     imageAlt: "Generated illustration of dimensional asphalt shingles on a mountain home roof with small hailstones resting on them, with Blue Ridge ridgelines in evening light",
-    metaTitle: "Class 4 Shingles Cost in 2026: Price & Premium | Highlander",
+    metaTitle: "Hail-Resistant (Class 4) Shingles Cost in 2026 | Highlander",
     metaDescription: "Class 4 impact-resistant shingles cost roughly $450 to $750 per square installed. See the premium over standard shingles, WNC price drivers and insurance rules.",
     faqs: [
       { question: "Are Class 4 shingles worth the money?", answer: "They can be when you have real exposure to hail or wind, or when your insurer gives you a discount for them. One regional study puts the premium at roughly 10% to 20% of a replacement project. The cheapest time to choose them is during a replacement you are already planning." },
@@ -41,7 +42,7 @@ export const november5Posts: BlogPost[] = [
       { label: "Residential Roofing", path: "/roofing/residential" },
       { label: "Roofing Cost in Western NC", path: "/roofing-cost-western-nc" },
     ],
-    content: `Class 4 impact-resistant shingles generally cost about $450 to $750 per roofing square installed, which works out to roughly $9,000 to $19,500 for a typical single-family roof, depending on whose figures you use. Over standard dimensional shingles, the upgrade adds a few thousand dollars on an average house. The published numbers below come from national and regional guides, so treat them as a range to plan with. Your own price depends on roof size, pitch, tear-off and how many valleys, dormers and chimneys your roof has. A roof in the Western NC mountains often has more of all of these. Only a written estimate that follows a roof inspection gives you a real number.
+    content: `Hail-resistant (Class 4) shingles cost about $450 to $750 per square installed, roughly $100 to $200 per square more than standard dimensional shingles. On a typical 25-square roof that's about $11,250 to $18,750. The published numbers below come from national and regional guides, so treat them as a range to plan with, and see our [Western NC roof cost guide](/roofing-cost-western-nc) for metal and other roof types. Your own price depends on roof size, pitch, tear-off and how many valleys, dormers and chimneys your roof has. A roof in the Western NC mountains often has more of all of these. Only a written estimate that follows a roof inspection gives you a real number.
 
 ## Key Takeaways
 
@@ -1936,7 +1937,7 @@ For planning, think of it as a range:
 
 The first row is the one you are paying for. The other two are what happens when the roof is treated as a material purchase instead of a system.
 
-For context, most homeowners compare copper with other materials. Our guide to [roof lifespan in Western NC by material](/blog/roof-lifespan-western-nc-by-material) lays out those comparisons for mountain homes, and the broader piece on [how long a WNC mountain roof lasts](/blog/roof-lifespan-mountain-home-wnc) explains why the mountain setting changes the picture.
+For context, most homeowners compare copper with other materials. Our guide to [roof lifespan in Western NC by material](/blog/roof-lifespan-mountain-home-wnc) lays out those comparisons for mountain homes, and the broader piece on [how long a WNC mountain roof lasts](/blog/roof-lifespan-mountain-home-wnc) explains why the mountain setting changes the picture.
 
 ## What makes a copper roof last longer
 
@@ -2052,7 +2053,7 @@ If the roof already has a leak, a lifted panel or a damaged flashing, our [roof 
 
 ## Recommended
 
-- [Roof Lifespan in Western NC by Material](/blog/roof-lifespan-western-nc-by-material)
+- [Roof Lifespan in Western NC by Material](/blog/roof-lifespan-mountain-home-wnc)
 - [Copper Roof Cost for Mountain Homes](/blog/copper-roof-cost)
 - [Metal vs Shingle Roof for WNC Homes](/blog/metal-vs-shingle-roof-western-nc)
 - [Metal Roof Colors for Mountain Homes](/blog/metal-roof-colors)`,

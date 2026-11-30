@@ -339,7 +339,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "What to inspect, photograph, and document during the first 48 to 72 hours after a Western North Carolina storm, including attic checks and insurance-ready recor",
     "category": "Inspections",
     "date": "2026-09-14",
-    "town": "Franklin"
+    "town": "Franklin",
+    "canonicalTo": "/blog/storm-damage-roof-inspection_1"
   },
   {
     "slug": "gutter-size-western-nc-mountain-homes",
@@ -455,7 +456,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "A regional pricing guide to metal roof cost in Western North Carolina — how standing seam and exposed fastener systems compare, and what elevation, wind load, a",
     "category": "Cost",
     "date": "2026-07-24",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/roofing/metal/cost"
   },
   {
     "slug": "gutter-drainage-roof-problems-franklin-nc",
@@ -463,7 +465,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "The gutter, drainage, and roof issues Franklin, NC homeowners should address quickly to prevent structural and water damage.",
     "category": "Maintenance",
     "date": "2026-07-23",
-    "town": "Franklin"
+    "town": "Franklin",
+    "canonicalTo": "/blog/gutter-installation-franklin-nc"
   },
   {
     "slug": "how-to-choose-roofing-contractor-franklin-nc",
@@ -642,8 +645,8 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "roof-lifespan-mountain-home-wnc",
-    "title": "How Long Do Roofs Last in NC? WNC Mountain Roof Lifespans",
-    "excerpt": "Real-world roof lifespans for Western NC mountain homes across shingles, metal, and specialty systems — with the caveats that matter.",
+    "title": "How Long Do Roofs Last in NC? Real Lifespans for Mountain Homes (2026)",
+    "excerpt": "How long roofs really last in the North Carolina mountains, by material and by elevation: dimensional shingles, metal, synthetic, cedar and slate.",
     "category": "Materials",
     "date": "2026-07-07",
     "town": ""
@@ -768,7 +771,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "A breakdown of real roofing costs for Highlands homeowners — from materials to labor to elevation factors that affect your bottom line.",
     "category": "Cost",
     "date": "2026-02-15",
-    "town": "Highlands"
+    "town": "Highlands",
+    "canonicalTo": "/roofing-cost-western-nc"
   },
   {
     "slug": "metal-vs-shingle-roof-western-nc",
@@ -788,8 +792,8 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "best-roofing-materials-highlands-nc",
-    "title": "Best Roofing Materials for Highlands, NC Homes",
-    "excerpt": "At 4,100+ feet, not every roofing material can handle Highlands weather. Here's what works — and what doesn't.",
+    "title": "Best Roofing Materials for North Carolina Mountain Homes (2026)",
+    "excerpt": "The best roof for a North Carolina mountain home depends on elevation and budget: dimensional shingles in the valleys, standing seam metal or Brava synthetic on",
     "category": "Materials",
     "date": "2026-01-28",
     "town": "Highlands"
