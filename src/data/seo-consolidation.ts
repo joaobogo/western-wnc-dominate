@@ -236,3 +236,43 @@ export const AREAS_ALSO_COVERED: Readonly<Record<string, readonly string[]>> = {
 /** "A, B and C" */
 export const proseList = (items: readonly string[]): string =>
   items.length <= 1 ? (items[0] ?? "") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+
+/**
+ * Round 2 (30 Nov 2026, evening): the 17 city x service pages kept in round 1.
+ * They are indexable, listed in sitemap.xml and linked from their city page
+ * (11 of them had no internal link and were noindex before round 2).
+ */
+export const KEPT_PAGE_LINKS: Readonly<Record<string, readonly { href: string; label: string }[]>> = {
+  "hendersonville-nc": [
+    { href: "/service-areas/hendersonville-nc/roof-repair", label: "Roof repair in Hendersonville" },
+    { href: "/service-areas/hendersonville-nc/metal-roofing", label: "Metal roofing in Hendersonville" },
+  ],
+  "asheville-nc": [{ href: "/service-areas/asheville-nc/metal-roofing", label: "Metal roofing in Asheville" }],
+  "murphy-nc": [
+    { href: "/service-areas/murphy-nc/construction", label: "Home additions & construction in Murphy" },
+    { href: "/service-areas/murphy-nc/roof-repair", label: "Roof repair in Murphy" },
+  ],
+  "brevard-nc": [{ href: "/service-areas/brevard-nc/roof-replacement", label: "Roof replacement in Brevard" }],
+  "lake-toxaway-nc": [
+    { href: "/service-areas/lake-toxaway-nc/roof-repair", label: "Roof repair at Lake Toxaway" },
+    { href: "/service-areas/lake-toxaway-nc/construction", label: "Additions & outdoor living at Lake Toxaway" },
+  ],
+  "bryson-city-nc": [{ href: "/service-areas/bryson-city-nc/metal-roofing", label: "Metal roofing in Bryson City" }],
+  "hayesville-nc": [{ href: "/service-areas/hayesville-nc/construction", label: "Lakefront decks & additions in Hayesville" }],
+  "cherokee-nc": [{ href: "/service-areas/cherokee-nc/metal-roofing", label: "Metal roofing in Cherokee" }],
+  "sylva-nc": [
+    { href: "/service-areas/sylva-nc/construction", label: "Porches, additions & renovations in Sylva" },
+    { href: "/service-areas/sylva-nc/metal-roofing", label: "Metal roofing in Sylva" },
+  ],
+  "franklin-nc": [{ href: "/service-areas/franklin-nc/construction", label: "Additions & construction in Franklin" }],
+  "highlands-nc": [
+    { href: "/service-areas/highlands-nc/construction", label: "Renovations, porches & additions in Highlands" },
+    { href: "/service-areas/highlands-nc/outdoor-living", label: "Outdoor living in Highlands" },
+  ],
+  "waynesville-nc": [{ href: "/service-areas/waynesville-nc/roofing", label: "Roofing in Waynesville" }],
+};
+
+/** Every kept city x service page (the 17), as paths. */
+export const KEPT_SERVICE_TOWN_PAGES: ReadonlySet<string> = new Set(
+  Object.values(KEPT_PAGE_LINKS).flatMap((links) => links.map((l) => l.href)),
+);

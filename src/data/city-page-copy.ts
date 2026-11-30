@@ -44,6 +44,19 @@ const franklinReview = (): CityPageCopy["review"] => {
   return r ? { quote: r.text, author: `${r.name}, ${r.town}`, source: "Google review" } : undefined;
 };
 
+/** A named Google review from the review data, verbatim. */
+const reviewBy = (name: string, town: string): CityPageCopy["review"] => {
+  const r = REVIEWS.find((x) => x.name === name && x.town === town);
+  return r ? { quote: r.text, author: `${r.name}, ${r.town}`, source: "Google review" } : undefined;
+};
+
+const franklinAdditionNearby: CityProofItem = {
+  nearby: "Nearby — Franklin, NC",
+  title: "Living room addition",
+  text: "An engineered LVL gable, a stone fireplace and a wall of mountain-view windows, roofed to match the house.",
+  href: "/projects/living-room-addition-franklin",
+};
+
 const highlandsStandingSeam: CityProofItem = {
   title: "Standing seam metal, Dark Bronze",
   text: "A 3,200 sq ft multi-gable estate roof at a 12/12 pitch, with custom-fabricated panels, finished in 8 days.",
@@ -193,6 +206,138 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "Do you work at Lake Glenville and in Sapphire?",
         answer: "Yes, along with the rest of Jackson County.",
+      },
+    ],
+  }),
+
+  // ── Round 2 (30 Nov 2026, evening) ─────────────────────────────────────
+  "sylva-nc": (town) => ({
+    intro: `Highlander's second showroom is in Sylva, at ${SYLVA.streetAddress}, so Sylva jobs are local for us. A lot of our work here is older homes near Historic Downtown, rental houses that need a fast, solid repair between tenants, and newer homes on the hillsides along Cope Creek, Fisher Creek and out toward Webster.`,
+    sectionHeading: "What Sylva roofs deal with",
+    sectionParagraphs: [
+      `Sylva sits in the Tuckasegee River valley at ${town.elevation}. Valley fog and river humidity mean roofs stay damp longer, so the problems we see most are moss on north-facing slopes, rotted decking at the eaves, and flashing that has quietly let water in around chimneys and walls for years.`,
+      "On older downtown homes we keep the outside looking like it always has and fix what you can't see: underlayment, flashing and ventilation. For rental owners, we scope the job in writing up front and schedule it so the house isn't sitting empty longer than it has to. Permits go through Jackson County Permitting & Code Enforcement, here in Sylva.",
+    ],
+    proofHeading: "Recent work in Sylva",
+    proof: [
+      {
+        title: "Deck rebuild, Sylva",
+        text: "Full deck board replacement, new joists and a rebuilt railing.",
+        href: "/projects/deck-railing-rebuild-sylva",
+      },
+    ],
+    faqs: [
+      {
+        question: "Where is your Sylva showroom?",
+        answer: `${napLine(SYLVA)}, open ${SYLVA.hours[0].label}. Come by and see materials in person.`,
+      },
+      {
+        question: "Do you work on rental properties?",
+        answer: "Yes. We do repairs and replacements on rentals, give you the scope and price in writing, and schedule around your tenants.",
+      },
+      {
+        question: "Can you re-roof an older downtown home without changing its look?",
+        answer: "Yes. We match the profile and color and upgrade the underlayment, flashing and ventilation underneath.",
+      },
+      {
+        question: "Who handles permits in Sylva?",
+        answer: "Jackson County Permitting & Code Enforcement, in Sylva. We pull the permit and book the inspections.",
+      },
+    ],
+  }),
+
+  "murphy-nc": (town) => ({
+    intro: `Murphy is the lowest and westernmost town we work in, at ${town.elevation}. The homes here are mostly practical: ranch houses, family homes near the town center, retirement places, and vacation rentals out by Hiwassee Lake, Bear Paw and Hanging Dog. Owners want a roof that lasts and doesn't need much attention.`,
+    sectionHeading: "What Murphy roofs deal with",
+    sectionParagraphs: [
+      "Murphy gets more heat and summer storms than the high towns, and less snow. Long, humid summers wear out older shingles faster, and thunderstorms rolling down the Hiwassee valley lift loose tabs and test old flashing. On lake properties, tall trees mean branches on the roof and gutters full of leaves.",
+      "For vacation rentals, the roof job has to fit between bookings, so we plan the schedule with you before we start. Inside town limits, the Town of Murphy is involved. Otherwise permits go through Cherokee County building inspections in Murphy.",
+    ],
+    proofHeading: "Recent work near Murphy",
+    proof: [franklinAdditionNearby],
+    faqs: [
+      {
+        question: "Do you work around rental bookings?",
+        answer: "Yes. We plan the start date and crew schedule around your calendar so the house is back in service as fast as possible.",
+      },
+      {
+        question: "Metal or shingles for a Murphy home?",
+        answer:
+          "Both work well here. Dimensional shingles (CertainTeed Landmark Pro) cost less up front. Standing seam lasts longer and handles summer storms and falling branches better.",
+      },
+      {
+        question: "Do you serve Hiwassee Dam, Bear Paw and Hanging Dog?",
+        answer: "Yes, along with the rest of Cherokee County.",
+      },
+    ],
+  }),
+
+  "hayesville-nc": () => ({
+    intro:
+      "Most of what we do in Hayesville is on or near Lake Chatuge: vacation homes, retirement places and rural properties out toward Shooting Creek and Tusquittee. That's why decks and outdoor kitchens are as big a part of our Hayesville work as roofs. People here live outside as much as inside.",
+    sectionHeading: "What Hayesville roofs and decks deal with",
+    sectionParagraphs: [
+      "Wind comes across the open water of the Chatuge basin with nothing to slow it down, so lakefront roofs need tight edge metal and a high-wind nailing pattern at the eaves and rakes. Lake humidity is hard on wood: deck boards cup, joists rot from the top down, and railings loosen.",
+      "When we rebuild a lakefront deck, we usually recommend composite boards and hidden fasteners. We check the ledger and footings before anything new goes on. Permits go through Clay County building inspections in Hayesville.",
+    ],
+    proofHeading: "Recent work near Hayesville",
+    proof: [franklinAdditionNearby],
+    faqs: [
+      {
+        question: "Can you build an outdoor kitchen on our lake deck?",
+        answer: "Yes. We design the deck to carry it, run the gas and electric with licensed trades, and roof it if you want it covered.",
+      },
+      {
+        question: "Composite or wood for a Lake Chatuge deck?",
+        answer: "Composite, in most cases. In lake humidity, wood needs yearly upkeep and rots at the joists. Composite doesn't.",
+      },
+      {
+        question: "Do you work in Shooting Creek and Tusquittee?",
+        answer: "Yes, and across Clay County.",
+      },
+      {
+        question: "Who handles permits in Hayesville?",
+        answer: "Clay County building inspections, in Hayesville. We pull the permit and book the inspections.",
+      },
+    ],
+  }),
+
+  "lake-toxaway-nc": (town) => ({
+    intro:
+      "Lake Toxaway homes are lake lodges: heavy timber, stone chimneys, and roofs that are standing seam or synthetic shake more often than not. Many owners work with their own designer, and we're used to building to their drawings. We coordinate the roof, porch or addition so it all ties in.",
+    sectionHeading: "What Lake Toxaway roofs deal with",
+    sectionParagraphs: [
+      `At ${town.elevation}, around Lake Toxaway Estates, West Club Boulevard and Toxaway Falls, roofs take heavy rain, winter ice and a lot of tree debris. On older metal roofs, the most common problem we fix isn't the metal. It's the screws. Exposed fasteners back out and their rubber washers break down, and each one becomes a small leak.`,
+      "Our fix is to replace the fasteners across the whole roof, re-seal the penetrations, and add leaf guards so the gutters keep working under the trees. When a roof is due for replacement, we usually recommend standing seam or Brava synthetic shake. Permits go through Transylvania County.",
+    ],
+    proofHeading: "Recent work at and near Lake Toxaway",
+    proof: [
+      {
+        nearby: "Nearby — Lake Glenville, NC",
+        title: "Brava synthetic shake re-roof",
+        text: "More than 80 squares of aging wood shake replaced with Brava synthetic cedar shake, with ten new VELUX skylights.",
+        href: "/projects/brava-synthetic-shake-glenville",
+      },
+    ],
+    // Tom Scott's Google review: the metal-roof screw job at his Lake Toxaway cabin. Verbatim.
+    review: reviewBy("Tom Scott", "Lake Toxaway"),
+    faqs: [
+      {
+        question: "My metal roof leaks at the screws. Do I need a new roof?",
+        answer:
+          "Usually not. Replacing the fasteners and re-sealing the penetrations fixes most of those leaks for a fraction of the cost. We'll tell you honestly if the panels themselves are done.",
+      },
+      {
+        question: "Can you work with our designer?",
+        answer: "Yes. We build to the design team's drawings and coordinate the roof tie-ins on porches and additions.",
+      },
+      {
+        question: "Standing seam or Brava for a lake lodge?",
+        answer: "Standing seam for a clean line and the longest life. Brava synthetic shake if you want the classic shake look without the upkeep.",
+      },
+      {
+        question: "Who handles permits at Lake Toxaway?",
+        answer: "Transylvania County. We pull the permit and book the inspections.",
       },
     ],
   }),

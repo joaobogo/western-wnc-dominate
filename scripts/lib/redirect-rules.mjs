@@ -317,6 +317,10 @@ export function loadTownSlugs(root = process.cwd()) {
  * cannot import directly.
  */
 export function loadIndexablePairs(root = process.cwd()) {
+  return new Set([...loadHandwrittenPairs(root), ...loadKeptPairs(root)]);
+}
+
+function loadHandwrittenPairs(root = process.cwd()) {
   const src = readFileSync(resolve(root, "src/data/service-town-content.ts"), "utf8");
   const start = src.indexOf("export const serviceTownContent");
   const end = src.indexOf("COVERAGE FILL");
@@ -333,6 +337,15 @@ export function loadIndexablePairs(root = process.cwd()) {
     pairs.add(`${m[1]}|${m[4]}`);
   }
   return pairs;
+}
+
+/** Round 2 (30 Nov 2026): the 17 kept city x service pages are indexable whatever their origin. */
+export function loadKeptPairs(root = process.cwd()) {
+  const path = resolve(root, "src/data/seo-consolidation.ts");
+  if (!existsSync(path)) return new Set();
+  const src = readFileSync(path, "utf8");
+  const block = src.slice(src.indexOf("export const KEPT_PAGE_LINKS"));
+  return new Set([...block.matchAll(/href: "\/service-areas\/([a-z0-9-]+)\/([a-z0-9-]+)"/g)].map((m) => `${m[1]}|${m[2]}`));
 }
 
 // ------------------------------------------------------ intent mapping

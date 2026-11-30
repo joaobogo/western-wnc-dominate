@@ -5,7 +5,7 @@ import CTAProofLine from "@/components/trust/CTAProofLine";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import Section from "@/components/layout/Section";
 import { useParams, Link, Navigate } from "react-router-dom";
-import { AREAS_ALSO_COVERED, mergedTarget, proseList } from "@/data/seo-consolidation";
+import { AREAS_ALSO_COVERED, KEPT_PAGE_LINKS, mergedTarget, proseList } from "@/data/seo-consolidation";
 import { motion } from "framer-motion";
 import { 
   ArrowRight, Phone, MapPin, Mountain,
@@ -374,6 +374,21 @@ const TownPage = () => {
 
         {/* 4. SERVICES FOR THIS TOWN */}
         <TownServicesGrid town={town} lines={copy?.serviceLines} />
+
+        {/* Round 2 (30 Nov 2026): every kept city x service page is linked from its city page. */}
+        {KEPT_PAGE_LINKS[town.slug] && (
+          <Section density="compact" width="wide">
+            <p className="font-body text-body text-foreground" data-kept-page-links>
+              <span className="font-semibold">More on {town.name}:</span>{" "}
+              {KEPT_PAGE_LINKS[town.slug].map((l, i) => (
+                <span key={l.href}>
+                  {i > 0 && " · "}
+                  <Link to={l.href} className="text-primary underline underline-offset-4 hover:no-underline">{l.label}</Link>
+                </span>
+              ))}
+            </p>
+          </Section>
+        )}
 
         <TownLocalServiceBlocks town={town} />
 
