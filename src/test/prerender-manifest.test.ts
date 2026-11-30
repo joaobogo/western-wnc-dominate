@@ -1,4 +1,5 @@
 import { describe, it, expect } from "vitest";
+import { KEPT_SERVICE_TOWN_PAGES } from "@/data/seo-consolidation";
 import { readFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { serviceTownContent, indexableServiceTownPairs, isServiceTownIndexable } from "@/data/service-town-content";
@@ -36,17 +37,18 @@ describe.skipIf(!generated)("sitemap vs prerender manifest", () => {
     const coverage = serviceTownContent
       .filter((e) => !isServiceTownIndexable(e.townSlug, e.serviceSlug))
       .map((e) => `/service-areas/${e.townSlug}/${e.serviceSlug}`);
-    expect(coverage.length).toBeGreaterThan(0);
+    // Since round 2 of the SEO consolidation (30 Nov 2026) every service×town
+    // page left is one of the 17 kept, indexable pages, so this list may be empty.
     expect(coverage.filter((p) => sitemap.has(p))).toEqual([]);
     expect(coverage.filter((p) => !manifest.has(p))).toEqual([]);
   });
 
-  it("only the core towns keep indexable service×town pages", () => {
-    // Waynesville added as a fifth core town (John, Nov 18 2026: "one of the
-    // biggest markets in the region"). Every other town stays noindex.
-    const core = new Set(["franklin-nc", "highlands-nc", "cashiers-nc", "sylva-nc", "waynesville-nc"]);
-    const offenders = indexableServiceTownPairs().filter((p) => !core.has(p.townSlug));
-    expect(offenders).toEqual([]);
+  it("the indexable service×town pages are exactly the 17 kept in the SEO consolidation", () => {
+    // Round 2 handoff (30 Nov 2026): the kept pages in other towns had no links
+    // and were noindex; they are now indexable, linked and in the sitemap.
+    const indexable = indexableServiceTownPairs().map((p) => `/service-areas/${p.townSlug}/${p.serviceSlug}`).sort();
+    expect(indexable).toEqual([...KEPT_SERVICE_TOWN_PAGES].sort());
+    for (const p of indexable) expect(sitemap.has(p), p).toBe(true);
   });
 
   it("every county hub is prerendered; only the indexable ones are in the sitemap", () => {

@@ -159,7 +159,7 @@ describe("template bugs (handoff section 3)", () => {
 });
 
 describe("the four rewritten city pages (handoff section 4)", () => {
-  const SLUGS = ["franklin-nc", "highlands-nc", "waynesville-nc", "cashiers-nc"];
+  const SLUGS = ["franklin-nc", "highlands-nc", "waynesville-nc", "cashiers-nc", "sylva-nc", "murphy-nc", "hayesville-nc", "lake-toxaway-nc"];
 
   it.each(SLUGS)("%s publishes no [bracketed] placeholder and only documented proof", (slug) => {
     const town = allTowns.find((t) => t.slug === slug)!;
@@ -179,7 +179,7 @@ describe("the four rewritten city pages (handoff section 4)", () => {
       if (!project!.location.startsWith(town.name)) expect(p.nearby, p.title).toBe(`Nearby — ${project!.location}`);
     }
     // One elevation per page: the section states the towns.ts value.
-    if (slug !== "cashiers-nc") expect(copy.intro + copy.sectionParagraphs.join(" ")).toContain(town.elevation);
+    if (slug !== "cashiers-nc" && slug !== "hayesville-nc") expect(copy.intro + copy.sectionParagraphs.join(" ")).toContain(town.elevation);
   });
 
   it("Franklin keeps Beth Schumacher's review, verbatim from the review data", () => {
@@ -191,5 +191,35 @@ describe("the four rewritten city pages (handoff section 4)", () => {
   it("Waynesville's small-jobs answer links the handyman page", () => {
     const copy = getCityPageCopy(allTowns.find((t) => t.slug === "waynesville-nc")!)!;
     expect(copy.faqs.find((f) => f.question.startsWith("Do you do small jobs"))!.link!.href).toBe("/construction/handyman");
+  });
+});
+
+describe("round 2 handoff (30 Nov 2026, evening)", () => {
+  it("all 17 kept pages are in sitemap.xml and linked from their city page", async () => {
+    const { KEPT_PAGE_LINKS, KEPT_SERVICE_TOWN_PAGES } = await import("@/data/seo-consolidation");
+    expect(KEPT_SERVICE_TOWN_PAGES.size).toBe(17);
+    for (const p of KEPT) {
+      expect(KEPT_SERVICE_TOWN_PAGES.has(p), p).toBe(true);
+      expect(sitemap.includes(`<loc>https://highlandernc.com${p}</loc>`), p).toBe(true);
+      const town = p.split("/")[2];
+      expect(KEPT_PAGE_LINKS[town]?.some((l) => l.href === p), p).toBe(true);
+    }
+  });
+
+  it("the temporary redirect sitemap lists the 118 handoff URLs, is not in robots.txt and no rule catches it", () => {
+    const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
+    const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(locs).toHaveLength(118);
+    expect(new Set(locs)).toEqual(new Set(handoffMap.keys()));
+    expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");
+    expect(rules.some((r) => r[0] === "/sitemap-redirects.xml" || r[0] === "/sitemap-*")).toBe(false);
+  });
+
+  it("no banned word slipped in from the handoff copy (architect, architectural)", () => {
+    for (const slug of ["lake-toxaway-nc", "murphy-nc"]) {
+      const town = allTowns.find((t) => t.slug === slug)!;
+      const text = JSON.stringify(getCityPageCopy(town)) + town.metaDescription;
+      expect(text, slug).not.toMatch(/architect/i);
+    }
   });
 });

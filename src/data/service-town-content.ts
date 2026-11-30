@@ -1,5 +1,5 @@
 import { FRANKLIN } from "./business";
-import { DIVISION_PAGE_FOR_SERVICE, MERGED_TOWN_SLUGS, isMergedPath } from "./seo-consolidation";
+import { DIVISION_PAGE_FOR_SERVICE, KEPT_SERVICE_TOWN_PAGES, MERGED_TOWN_SLUGS, isMergedPath } from "./seo-consolidation";
 import { tier1FlatEntries, tier2FlatEntries, type FlatSlugEntry } from "./service-town-slugs";
 import {
   generatedServiceTownEntries,
@@ -1203,7 +1203,10 @@ export function getServiceTownEntriesForService(serviceSlug: string) {
 
 /** The one rule for "does this service × town page compete in search?". */
 const entryIsIndexable = (e: ServiceTownEntry | undefined) =>
-  !!e && e.handwritten === true && e.indexable !== false;
+  !!e &&
+  // Round 2 (30 Nov 2026): the 17 pages kept in the consolidation are indexable,
+  // in the sitemap and linked from their city page, whatever their origin.
+  ((e.handwritten === true && e.indexable !== false) || KEPT_SERVICE_TOWN_PAGES.has(`/service-areas/${e.townSlug}/${e.serviceSlug}`));
 
 /**
  * A service × town page is indexable only when it carries hand-written local

@@ -10,8 +10,10 @@
 // SEO handoff, 30 Nov 2026: the other city x service pages were merged into
 // their city page (src/data/seo-consolidation.ts); these are the ones kept.
 export const INDEXABLE_TOWN_SERVICES: Record<string, string[]> = {
-  "metal-roofing": ["sylva-nc"],
+  "metal-roofing": ["asheville-nc", "bryson-city-nc", "cherokee-nc", "hendersonville-nc", "sylva-nc"],
   roofing: ["waynesville-nc"],
-  construction: ["franklin-nc", "highlands-nc", "sylva-nc"],
+  "roof-repair": ["hendersonville-nc", "lake-toxaway-nc", "murphy-nc"],
+  "roof-replacement": ["brevard-nc"],
+  construction: ["franklin-nc", "hayesville-nc", "highlands-nc", "lake-toxaway-nc", "murphy-nc", "sylva-nc"],
   "outdoor-living": ["highlands-nc"],
 };

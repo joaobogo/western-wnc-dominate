@@ -1,4 +1,4 @@
-import { FRANKLIN, FRANKLIN_STREET, LICENSE_NUMBER } from "@/data/business";
+import { FRANKLIN, FRANKLIN_STREET, LICENSE_NUMBER, SYLVA } from "@/data/business";
 import { MERGED_TOWN_SLUGS } from "@/data/seo-consolidation";
 
 export interface TownData {
@@ -197,9 +197,9 @@ export const allTowns: TownData[] = [
     description: "From historic downtown renovations to commercial maintenance programs, our Sylva operations serve as a critical hub for Jackson County's diverse roofing and construction needs.",
     features: ["Historic home expertise", "Commercial maintenance", "Jackson County hub", "Rental property service"],
     // 56 chars so the service differentiator survives the 60-char title guard.
-    metaTitle: "Roofers in Sylva, NC: Jackson County Roofing | Highlander Building Services",
-    h1: "Roofers in Sylva, NC: Repair, Replacement and Metal Roofing",
-    metaDescription: "Roofing, roof repair, replacement, metal roofing, gutters and construction for Sylva, NC homes and Jackson County properties. Free estimate.",
+    metaTitle: `Roofers in Sylva, NC — Showroom on ${SYLVA.streetAddress.replace(/^\d+\s+/, "")} | Highlander`,
+    h1: "Roofers in Sylva, NC — Our Jackson County Showroom Is Right Here",
+    metaDescription: `Sylva roofers with a showroom at ${SYLVA.streetAddress}. Roof repair, replacement and metal roofing for downtown homes, rentals and hillside houses.`,
     housingProfile: "Historic downtown homes, university rentals, and hillside residential properties across the Sylva valley.",
     climateExposure: "Heavy valley moisture, trapped fog, and persistent humidity that accelerate biological growth on aging roof systems.",
     localVibe: "A mix of vibrant historic downtown character and modern growth driven by commerce and university regionalism.",
@@ -371,8 +371,9 @@ export const allTowns: TownData[] = [
     elevation: "1,604 ft",
     description: "Serving the far west with reliable roofing and construction. We focus on durability and local accountability for Murphy's growing residential market.",
     features: ["Local crew presence", "Fast turnaround", "Residential specialists", "Vacation home care"],
-    metaTitle: "Murphy, NC Roofing | Highlander Building Services",
-    metaDescription: "Roofing and construction for Murphy and Cherokee County, served from the Franklin and Sylva showrooms. Durable materials, and honest service. Licensed & Insured.",
+    metaTitle: "Murphy, NC Roofing — Homes, Rentals & Hiwassee Lake Houses | Highlander",
+    h1: "Murphy, NC Roofing — From Town Center to Hiwassee Lake",
+    metaDescription: "Roof repair, replacement and metal roofing in Murphy and Cherokee County, from town center to Hiwassee Dam and Bear Paw. Written estimates; permits handled.",
     housingProfile: "Traditional family homes, retirement retreats, and high-traffic vacation rentals.",
     climateExposure: "Heavy seasonal humidity and wind-driven rain that require high-quality underlayment and precise flashing details.",
     localVibe: "A friendly, community-oriented hub where local reliability and straight-forward pricing are the top priorities.",
@@ -391,8 +392,9 @@ export const allTowns: TownData[] = [
     elevation: "1,893 ft",
     description: "Serving Clay County and the Lake Chatuge area with premium roofing and lakefront residential construction. We build for longevity and lake-life durability.",
     features: ["Lake Chatuge experts", "Clay County focus", "Lakefront construction", "Durable roof systems"],
-    metaTitle: "Hayesville, NC Roofing | Highlander Building Services",
-    metaDescription: "Professional roofing and construction for Hayesville and Clay County. Specialized in lakefront homes and mountain residences. Licensed & Insured.",
+    metaTitle: "Hayesville, NC Roofing & Lakefront Decks — Lake Chatuge | Highlander",
+    h1: "Hayesville, NC Roofing and Lakefront Building on Lake Chatuge",
+    metaDescription: "Roofing, decks and outdoor kitchens for Hayesville and Lake Chatuge homes, built for lake humidity and wind across the water. Clay County permits handled.",
     housingProfile: "Lakefront vacation homes, rural residential properties, and retirement retreats.",
     climateExposure: "Lake-effect humidity and seasonal wind patterns across the Chatuge basin.",
     localVibe: "A relaxed, water-centric mountain community where homes are built for both recreation and long-term value.",
@@ -471,8 +473,9 @@ export const allTowns: TownData[] = [
     elevation: "3,010 ft",
     description: "Lake Toxaway is the largest private lake in North Carolina and one of Transylvania County's most established estate communities. Homes here are built for view, water, and long-term ownership.",
     features: ["Estate lake homes", "Premium metal & synthetic", "In-house design", "Outdoor living"],
-    metaTitle: "Lake Toxaway, NC Roofing | Highlander Building Services",
-    metaDescription: "Highlander serves Lake Toxaway, NC with roofing, replacement, metal roofing, gutters, in-house design, additions, and outdoor living for lakefront estates.",
+    metaTitle: "Lake Toxaway Roofing — Standing Seam & Shake for Lake Homes | Highlander",
+    h1: "Lake Toxaway, NC Roofing for Lake Homes — Metal, Brava Shake & Additions",
+    metaDescription: "Roof replacement, metal roof maintenance and additions for Lake Toxaway estates. Standing seam and Brava synthetic shake, built to work with your designer.",
     housingProfile: "Established lakefront estates, timber-frame lodges, and long-tenured second homes around North Carolina's largest private lake.",
     climateExposure: "High rainfall totals, lake-generated humidity, and localized wind events that make oversized drainage and premium flashing standard, not optional.",
     localVibe: "A discreet estate community where craftsmanship, jobsite discipline, and landscape protection matter as much as the roof itself.",

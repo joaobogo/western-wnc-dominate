@@ -44,6 +44,11 @@ const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
   "highlands-nc": { title: "Highlands, NC Roofers: Standing Seam, Brava Shake & Cedar", h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar" },
   "waynesville-nc": { title: "Waynesville NC Roofing Contractor: Historic Homes & Re-roofs", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
   "cashiers-nc": { title: "Cashiers, NC Roofers: Roofs for Rain, Fog & Wooded Lots", h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home" },
+  // Round 2 (30 Nov 2026, evening).
+  "sylva-nc": { title: "Roofers in Sylva, NC: Showroom on Cross Stitch Mountain Rd", h1: "Roofers in Sylva, NC — Our Jackson County Showroom Is Right Here" },
+  "murphy-nc": { title: "Murphy, NC Roofing: Homes, Rentals & Hiwassee Lake Houses", h1: "Murphy, NC Roofing — From Town Center to Hiwassee Lake" },
+  "hayesville-nc": { title: "Hayesville, NC Roofing & Lakefront Decks: Lake Chatuge", h1: "Hayesville, NC Roofing and Lakefront Building on Lake Chatuge" },
+  "lake-toxaway-nc": { title: "Lake Toxaway Roofing: Standing Seam & Shake for Lake Homes", h1: "Lake Toxaway, NC Roofing for Lake Homes — Metal, Brava Shake & Additions" },
 };
 
 describe("handoff city pages (30 Nov 2026)", () => {
