@@ -1,4 +1,5 @@
 import { HERO_SIZES, mediaSrcSet, mediaWebp } from "@/lib/media-srcset";
+import { internalHref } from "@/data/seo-consolidation";
 import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -21,7 +22,7 @@ import LocalLinkWeb from "@/components/LocalLinkWeb";
 import { getBlogLocalLinkWeb } from "@/lib/local-link-graph";
 import { getBlogCta } from "@/lib/blog-cta";
 import { BLOG_SERVICE_LINKS } from "@/data/blog-service-links";
-import { BLOG_RELATED_GUIDES } from "@/data/guide-links";
+import { BLOG_CITY_LINKS, BLOG_RELATED_GUIDES } from "@/data/guide-links";
 import BlogMidArticleCTA from "@/components/blog/BlogMidArticleCTA";
 import BlogClosingCTA from "@/components/blog/BlogClosingCTA";
 import BlogSidebarCTA from "@/components/blog/BlogSidebarCTA";
@@ -107,10 +108,14 @@ const extractTakeaways = (content: string): string[] => {
 const linkify = (text: string) =>
   text.replace(
     /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g,
-    (_m, label: string, href: string) =>
-      href.startsWith("http")
+    (_m, label: string, rawHref: string) => {
+      // Posts written before the 30 Nov 2026 consolidation may link a merged
+      // city page; send the reader (and the crawler) straight to its new home.
+      const href = rawHref.startsWith("/") ? internalHref(rawHref) : rawHref;
+      return href.startsWith("http")
         ? `<a href="${href}" target="_blank" rel="noopener noreferrer" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`
-        : `<a href="${href}" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`,
+        : `<a href="${href}" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`;
+    },
   );
 
 const inlineMarkdown = (text: string) =>
@@ -462,6 +467,14 @@ const BlogPostPage = () => {
                       <Link to={BLOG_SERVICE_LINKS[post.slug].href}>{BLOG_SERVICE_LINKS[post.slug].anchor}</Link>.
                     </p>
                   )}
+                  {BLOG_CITY_LINKS[post.slug] && (
+                    <p data-city-links>
+                      Local crews:{" "}
+                      {BLOG_CITY_LINKS[post.slug].map((g, i) => (
+                        <span key={g.href}>{i > 0 && " · "}<Link to={g.href}>{g.anchor}</Link></span>
+                      ))}
+                    </p>
+                  )}
                   {BLOG_RELATED_GUIDES[post.slug] && (
                     <p data-related-guides>
                       Related guide:{" "}
@@ -617,7 +630,7 @@ const BlogPostPage = () => {
                 {post.town && (
                   <div className="mt-10 pt-8 border-t border-border">
                     <h2 className="text-caption md:text-body-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Market Context</h2>
-                    <Link to={`/service-areas/${post.town.toLowerCase().trim().replace(/\s+/g, '-')}-nc`} className="group flex items-center justify-between p-6 bg-secondary/40 border border-border rounded-sm hover:border-primary/20 transition-all">
+                    <Link to={internalHref(`/service-areas/${post.town.toLowerCase().trim().replace(/\s+/g, '-')}-nc`)} className="group flex items-center justify-between p-6 bg-secondary/40 border border-border rounded-sm hover:border-primary/20 transition-all">
                       <div>
                         <p className="text-sm font-heading font-bold text-foreground mb-1">Roofing & Construction in {post.town}</p>
                         <p className="text-xs text-muted-foreground font-body">Explore localized standards and proven projects in your area.</p>

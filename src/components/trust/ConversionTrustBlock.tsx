@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 import { Shield, Star, Clock, BadgeCheck, ArrowRight, Users, MapPin, Hammer } from "lucide-react";
 import { REVIEWS, reviewDateLabel, type Review, type ServiceTag } from "@/data/reviews";
 import { projectDetails } from "@/data/projects";
-import { towns } from "@/data/towns";
-import { counties } from "@/data/counties";
+import { allTowns } from "@/data/towns";
+import { allCounties } from "@/data/counties";
 import { BUSINESS, CREDENTIALS as BUSINESS_CREDENTIALS, REVIEW_LINE_AS_OF } from "@/data/business";
 
 /**
@@ -78,16 +78,20 @@ const ConversionTrustBlock = ({
 }: ConversionTrustBlockProps) => {
   const review = pickReview(category, town);
   const project = pickProject(category, town);
+  const localProject = town ? projectDetails.find((p) => p.location.toLowerCase().startsWith(town.toLowerCase())) : undefined;
 
   if (variant === "band") {
     const items = [
       { icon: Shield, label: BUSINESS.licenseNumber, detail: "North Carolina General Contractor license" },
       { icon: Users, label: `Family-owned in Franklin since ${BUSINESS.foundingYear}`, detail: "Showrooms in Franklin & Sylva" },
       { icon: Star, label: REVIEW_LINE_AS_OF, detail: "Google Business Profile reviews" },
-      { icon: MapPin, label: `${towns.length} WNC towns served`, detail: `Across ${counties.length} mountain counties` },
-      project
-        ? { icon: Hammer, label: `Recent: ${project.type}`, detail: `${project.location} · ${project.scope}` }
-        : { icon: Hammer, label: "Recent mountain projects", detail: "Documented start to finish" },
+      { icon: MapPin, label: `${allTowns.length} WNC towns served`, detail: `Across ${allCounties.length} mountain counties` },
+      // SEO handoff (30 Nov 2026), bug 7: the band showed the same project
+      // ("Recent: Metal Roofing, Highlands") on every page. It now names a job
+      // from this town only, and the line is left out where there is none.
+      ...(localProject
+        ? [{ icon: Hammer, label: `Recent: ${localProject.type}`, detail: `${localProject.location} · ${localProject.scope}` }]
+        : []),
     ];
 
     return (
@@ -96,7 +100,7 @@ const ConversionTrustBlock = ({
         className={`border-y border-border bg-secondary/40 ${className}`}
       >
         <div className="container-tight px-6 md:px-10 py-8 md:py-10">
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8">
+          <ul className={`grid grid-cols-1 sm:grid-cols-2 ${items.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"} gap-6 lg:gap-8`}>
             {items.map((item) => (
               <li key={item.label} className="flex items-start gap-3">
                 <item.icon className="w-4 h-4 mt-0.5 text-[hsl(var(--gold-ink))] flex-shrink-0" />

@@ -1,4 +1,5 @@
 import { REVIEW_RATING } from "@/data/business";
+import { MERGED_COUNTY_SLUGS } from "@/data/seo-consolidation";
 export interface CountyFact {
   label: string;
   value: string;
@@ -28,7 +29,8 @@ export interface CountyData {
   faqs?: { q: string; a: string }[];
 }
 
-export const counties: CountyData[] = [
+/** Every county hub we have had, merged ones included (lead and town lookups). */
+export const allCounties: CountyData[] = [
   {
     slug: "macon-county",
     name: "Macon County",
@@ -266,5 +268,11 @@ export const counties: CountyData[] = [
   }
 ];
 
-export const getCountyBySlug = (slug: string) => counties.find(c => c.slug === slug);
+/**
+ * County hubs that still have a page: Macon, Jackson and Haywood. The others
+ * were merged into them on 30 Nov 2026 (src/data/seo-consolidation.ts).
+ */
+export const counties: CountyData[] = allCounties.filter((c) => !MERGED_COUNTY_SLUGS.has(c.slug));
+
+export const getCountyBySlug = (slug: string) => allCounties.find(c => c.slug === slug);
 

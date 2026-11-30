@@ -7,17 +7,11 @@
  * cannot drift: when a page is opened or closed there, the test names the
  * change to make here.
  */
+// SEO handoff, 30 Nov 2026: the other city x service pages were merged into
+// their city page (src/data/seo-consolidation.ts); these are the ones kept.
 export const INDEXABLE_TOWN_SERVICES: Record<string, string[]> = {
-  "roof-replacement": ["cashiers-nc", "franklin-nc", "highlands-nc", "sylva-nc", "waynesville-nc"],
-  "roof-repair": ["cashiers-nc", "franklin-nc", "highlands-nc", "sylva-nc", "waynesville-nc"],
-  "metal-roofing": ["cashiers-nc", "franklin-nc", "highlands-nc", "sylva-nc", "waynesville-nc"],
-  "synthetic-brava": ["cashiers-nc", "highlands-nc"],
-  roofing: ["cashiers-nc", "highlands-nc", "waynesville-nc"],
-  gutters: ["cashiers-nc", "franklin-nc", "highlands-nc", "waynesville-nc"],
-  handyman: ["waynesville-nc"],
-  construction: ["cashiers-nc", "franklin-nc", "highlands-nc", "sylva-nc"],
-  "home-repairs": ["cashiers-nc", "franklin-nc", "highlands-nc"],
-  additions: ["highlands-nc"],
+  "metal-roofing": ["sylva-nc"],
+  roofing: ["waynesville-nc"],
+  construction: ["franklin-nc", "highlands-nc", "sylva-nc"],
   "outdoor-living": ["highlands-nc"],
-  "roofing-construction": ["sylva-nc"],
 };

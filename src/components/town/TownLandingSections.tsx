@@ -68,76 +68,24 @@ export const TownEmergencyBand = ({ town }: { town: TownData }) => (
  * ────────────────────────────────────────────────────────── */
 
 /**
- * Each card keeps its shared base sentence, plus one town-specific sentence
- * built only from data that already exists on the town record
- * (county, elevation, local exposure note). Cards with no available detail
- * fall back to the base sentence alone.
+ * Service cards. SEO handoff (30 Nov 2026), bug 6: every town showed the same
+ * sentence per card with only the town name swapped. A card now shows the
+ * service name and link, plus a one-line description only where a town page
+ * supplies a true, town-specific line (see src/data/city-page-copy.ts).
  */
 const services = [
-  {
-    icon: Home, label: "Roof Replacement",
-    desc: (t: TownData) => {
-      const base = `Full tear-off and re-installs engineered for ${t.name}'s wind, snow, and UV exposure.`;
-      // The town's exposure sentence is already quoted in the hero; the card
-      // adds elevation and county only (15 Sep 2026 SEO audit: no repeats).
-      return t.elevation && t.county
-        ? `${base} ${t.name} sits at ${t.elevation} in ${t.county}, so underlayment, fastening, and tear-off timing are planned for that exposure.`
-        : base;
-    },
-    href: "/roofing/roof-replacement",
-  },
-  {
-    icon: Wrench, label: "Roof Repair",
-    desc: (t: TownData) => {
-      const base = `Targeted leak, flashing, and boot repairs for homes in the ${t.name} area.`;
-      return t.county
-        ? `${base} Highlander serves ${t.county} from its Franklin and Sylva showrooms.`
-        : base;
-    },
-    href: "/roofing/roof-repair",
-  },
-  {
-    icon: Zap, label: "Metal Roofing",
-    desc: (t: TownData) => {
-      const base = `Standing-seam systems built for ${(parseInt(t.elevation.replace(/[^0-9]/g, ""), 10) || 0) >= 3000 ? "high-elevation " : ""}${t.name} homes and long ownership horizons.`;
-      // Elevation is stated once, in the local-conditions section (T10).
-      return `${base} Panel gauge, clip spacing, and fastener choices are set against the exposure we measure on site.`;
-    },
-    href: "/roofing/metal",
-  },
-  {
-    icon: CloudLightning, label: "Storm Damage",
-    desc: (t: TownData) => {
-      const base = "Contractor documentation, temporary protection options, and storm-related roof repair.";
-      return t.county
-        ? `${base} We document ${t.name} storm losses across ${t.county} the way carriers expect them recorded.`
-        : base;
-    },
-    href: "/roofing/storm-damage",
-  },
-  {
-    icon: Hammer, label: "Additions & Renovations",
-    desc: (t: TownData) => {
-      const base = `Licensed general contractor work — master suites, kitchens, and full ${t.name} home renovations.`;
-      return `${base} Additions are framed, flashed and sealed to the same standard as the roof they tie into.`;
-    },
-    href: "/construction/additions",
-  },
-  {
-    icon: Ruler, label: "Outdoor Living",
-    desc: (t: TownData) => {
-      const base = "Decks, covered porches, and pergolas designed for mountain views and weather.";
-      return t.county
-        ? `${base} ${t.name} builds carry ${t.county} permits and the footing and drainage detail a sloped lot needs.`
-        : base;
-    },
+  { icon: Home, label: "Roof Replacement", href: "/roofing/roof-replacement" },
+  { icon: Wrench, label: "Roof Repair", href: "/roofing/roof-repair" },
+  { icon: Zap, label: "Metal Roofing", href: "/roofing/metal" },
+  { icon: CloudLightning, label: "Storm Damage", href: "/roofing/storm-damage" },
+  { icon: Hammer, label: "Additions & Renovations", href: "/construction/additions" },
+  { icon: Ruler, label: "Outdoor Living", href: "/construction/outdoor-living" },
+] as const;
 
-    href: "/construction/outdoor-living",
-  },
-];
+export type TownServiceCardLabel = (typeof services)[number]["label"];
 
 
-export const TownServicesGrid = ({ town }: { town: TownData }) => (
+export const TownServicesGrid = ({ town, lines }: { town: TownData; lines?: Partial<Record<TownServiceCardLabel, string>> }) => (
   <section className="section-padding bg-background relative overflow-hidden">
     <TartanBackground opacity={0.02} />
     <div className="container-tight relative z-10">
@@ -170,7 +118,7 @@ export const TownServicesGrid = ({ town }: { town: TownData }) => (
                 <s.icon className="w-6 h-6 text-primary" />
               </div>
               <h3 className="font-heading font-bold text-xl text-foreground mb-3 leading-tight">{s.label}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed font-body mb-8">{s.desc(town)}</p>
+              {lines?.[s.label] ? <p className="text-sm text-muted-foreground leading-relaxed font-body mb-8">{lines[s.label]}</p> : <div className="mb-5" />}
               <span className="mt-auto text-primary font-heading font-bold text-body-xs uppercase tracking-widest inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                 Explore <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </span>
@@ -353,7 +301,7 @@ export const TownFAQ = ({
   faqs,
 }: {
   town: TownData;
-  faqs?: { question: string; answer: string }[];
+  faqs?: { question: string; answer: string; link?: { href: string; label: string } }[];
 }) => {
   const items =
     faqs && faqs.length > 0
@@ -426,6 +374,13 @@ export const TownFAQ = ({
               </AccordionTrigger>
               <AccordionContent className="text-muted-foreground font-body leading-relaxed text-body-sm pb-6">
                 <p>{f.answer}</p>
+                {"link" in f && f.link && (
+                  <p className="mt-2">
+                    <Link to={f.link.href} className="font-semibold text-primary underline underline-offset-4 hover:no-underline">
+                      {f.link.label}
+                    </Link>
+                  </p>
+                )}
                 <TownFAQAnswerLinks town={town} question={f.question} answer={f.answer} />
               </AccordionContent>
             </AccordionItem>

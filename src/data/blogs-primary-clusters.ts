@@ -136,7 +136,7 @@ ${t.name} sits at ${t.elevation} in ${t.county}, and scheduling here is a real c
 - Active leaks and isolated damage: [roof repair in ${t.name}](${serviceTownHref(t.slug, "roof-repair")}).
 - End-of-life assemblies: [roof replacement in ${t.name}](${serviceTownHref(t.slug, "roof-replacement")}).
 - Wind, hail, or tree impact: [storm damage response in ${t.name}](${serviceTownHref(t.slug, "storm-damage")}).
-- Additions, porches, and exterior renovation: [construction in ${t.name}](/service-areas/${t.slug}/construction).
+- Additions, porches, and exterior renovation: [construction in ${t.name}](${serviceTownHref(t.slug, "construction")}).
 
 ## Details that decide the outcome
 

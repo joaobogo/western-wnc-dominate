@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { serviceTownHref } from "@/data/service-town-content";
 import { Link } from "react-router-dom";
 import { ArrowRight, Home, HardHat, Compass } from "lucide-react";
 import type { TownData } from "@/data/towns";
@@ -34,7 +35,7 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
                 In {town.name}, a roof has to handle {asClause(town.climateExposure)}. That demands a higher caliber of roofing expertise: we design and install roofing systems that aren't just functional, but built to withstand the unique pressures of {town.name}'s elevation.
               </p>
               <Link 
-                to={`/service-areas/${town.slug}/roof-replacement`}
+                to={serviceTownHref(town.slug, "roof-replacement")}
                 className="inline-flex items-center gap-2 text-primary font-heading font-bold hover:gap-3 transition-all mt-auto text-sm uppercase tracking-widest"
               >
                 Explore {town.name} Roofing <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -56,7 +57,7 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
                 {town.constructionContext} From master suite additions to custom outdoor living spaces, our {town.name} construction division uses the same disciplined, team-led approach we apply to our roofing projects.
               </p>
               <Link 
-                to={`/service-areas/${town.slug}/additions`}
+                to={serviceTownHref(town.slug, "additions")}
                 className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold hover:gap-3 transition-all mt-auto text-sm uppercase tracking-widest"
               >
                 Explore {town.name} Construction <ArrowRight className="w-4 h-4" aria-hidden="true" />

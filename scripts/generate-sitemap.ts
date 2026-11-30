@@ -14,6 +14,7 @@ import { blogPosts } from "../src/data/blogs";
 import { towns } from "../src/data/towns";
 import { counties } from "../src/data/counties";
 import { indexableServiceTownPairs } from "../src/data/service-town-content";
+import { isMergedPath } from "../src/data/seo-consolidation";
 import { projectDetails } from "../src/data/projects";
 import pageLastmod from "../src/data/generated/page-lastmod.json";
 import { TASK2_LINKED_ON, TASK2_PAGES } from "../src/data/sitemap-lastmod-overrides";
@@ -185,6 +186,8 @@ const entries: SitemapEntry[] = [
   ...projectRoutes,
   ...blogRoutes,
 ].filter((e) => {
+  // A URL merged on 30 Nov 2026 is a 301 now; never list it (src/data/seo-consolidation.ts).
+  if (isMergedPath(e.path)) return false;
   if (seen.has(e.path)) return false;
   seen.add(e.path);
   return true;

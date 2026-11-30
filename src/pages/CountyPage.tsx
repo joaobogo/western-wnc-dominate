@@ -1,6 +1,7 @@
 import { PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL } from "@/data/business";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router-dom";
+import { AREAS_ALSO_COVERED, mergedTarget, proseList } from "@/data/seo-consolidation";
 import { motion } from "framer-motion";
 import { 
   ArrowRight, Phone, MapPin, Mountain, 
@@ -30,6 +31,9 @@ import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 const CountyPage = () => {
   const { slug } = useParams<{ slug: string }>();
   const county = getCountyBySlug(slug || "");
+  // Merged on 30 Nov 2026: the edge 301s this URL; in-app navigation follows suit.
+  const merged = mergedTarget(`/service-areas/county/${slug ?? ""}`);
+  if (merged) return <Navigate to={merged} replace />;
 
   if (!county) {
     return (
@@ -236,6 +240,12 @@ const CountyPage = () => {
                       </Link>
                     ))}
                   </div>
+                  {AREAS_ALSO_COVERED[`/service-areas/county/${county.slug}`] && (
+                    <p className="mt-6 font-body text-body-sm text-foreground" data-areas-we-cover>
+                      <span className="font-semibold">Areas we cover:</span>{" "}
+                      {proseList([...countyTowns.map((t) => t.name), ...AREAS_ALSO_COVERED[`/service-areas/county/${county.slug}`]])}.
+                    </p>
+                  )}
                 </div>
               </div>
             </div>

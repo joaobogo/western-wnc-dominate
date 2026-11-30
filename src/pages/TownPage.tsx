@@ -4,7 +4,8 @@ import { nearestShowroom } from "@/data/showrooms";
 import CTAProofLine from "@/components/trust/CTAProofLine";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import Section from "@/components/layout/Section";
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router-dom";
+import { AREAS_ALSO_COVERED, mergedTarget, proseList } from "@/data/seo-consolidation";
 import { motion } from "framer-motion";
 import { 
   ArrowRight, Phone, MapPin, Mountain,
@@ -32,6 +33,7 @@ import {
 import { getTownBySlug, getLocalRelevance, towns } from "@/data/towns";
 import { getTownProofContent } from "@/data/town-proof";
 import { getTownFAQs } from "@/data/town-faqs-generated";
+import { getCityPageCopy } from "@/data/city-page-copy";
 import { AUTHORED_TOWN_FAQS } from "@/data/town-faqs-authored";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
@@ -41,11 +43,15 @@ import { getTownLinkWeb } from "@/lib/local-link-graph";
 import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
 import { counties } from "@/data/counties";
+import CityProofList from "@/components/town/CityProofList";
 
 
 const TownPage = () => {
   const { slug } = useParams<{ slug: string }>();
   const town = getTownBySlug(slug || "");
+  // Merged on 30 Nov 2026: the edge 301s this URL; in-app navigation follows suit.
+  const merged = mergedTarget(`/service-areas/${slug ?? ""}`);
+  if (merged) return <Navigate to={merged} replace />;
 
   if (!town) {
     return (
@@ -64,7 +70,10 @@ const TownPage = () => {
   // Authored FAQs first, then generated ones — capped at six so the town page
   // stays inside its 1,500–2,200-word budget (P3.4). The FAQPage schema below
   // uses the same list, so visible questions and markup always match.
-  const townFaqs = getTownFAQs(town.slug, townProof?.faqs ?? AUTHORED_TOWN_FAQS[town.slug]).slice(0, 6);
+  // The four main city pages carry hand-written copy (SEO handoff, 30 Nov 2026):
+  // their intro, local section, proof and FAQ replace the template's.
+  const copy = getCityPageCopy(town);
+  const townFaqs = copy?.faqs ?? getTownFAQs(town.slug, townProof?.faqs ?? AUTHORED_TOWN_FAQS[town.slug]).slice(0, 6);
   const localRelevance = getLocalRelevance(town.slug);
   // The showroom this town is actually served from — Sylva for the Jackson,
   // Swain, and Haywood County markets; Franklin for everything else.
@@ -76,7 +85,7 @@ const TownPage = () => {
   // County hub link (Asheville / Buncombe stays out of this pass).
   const countyPage = counties.find((c) => c.towns.includes(town.name) && c.slug !== "buncombe-county");
 
-  const leadParagraph = isPrimaryTownPage
+  const leadParagraph = copy ? copy.intro : isPrimaryTownPage
     ? `Highlander Building Services is a ${town.name}, NC roofing contractor with its headquarters and showroom in town. This page covers the neighborhoods and roofing needs we serve from here, from residential to commercial roofing.`
     : town.slug === "highlands-nc"
       ? `Highlander Building Services is a roofing contractor and licensed builder serving ${town.name}, NC. If you are searching for roofers near ${town.name}, the ${showroom.location.locality} showroom is the nearest Highlander point of contact for this service area.`
@@ -221,7 +230,7 @@ const TownPage = () => {
               </motion.p>
               
 
-              <CTAProofLine tone="dark" align="start" area={`${town.name} and ${town.county}`} className="mt-4" />
+              <CTAProofLine tone="dark" align="start" area={`${town.name} and ${town.county}`} base={showroom.location.locality} className="mt-4" />
 
               {/* T12: the price question is the one every town page gets asked. */}
               <p className="mt-4 text-body-sm font-body text-white/85">
@@ -306,6 +315,17 @@ const TownPage = () => {
 
 
         {/* 2. LOCAL CONDITIONS — what is specific to this town */}
+        {copy ? (
+          <Section density="default" className="bg-secondary/40 border-y border-border/60" width="wide">
+            <span className="eyebrow mb-4 block">{town.name}, {town.county}</span>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6 leading-tight">{copy.sectionHeading}</h2>
+            {copy.sectionParagraphs.map((para) => (
+              <p key={para.slice(0, 32)} className="max-w-3xl text-base md:text-lg text-muted-foreground leading-relaxed font-body mb-5 last:mb-0">
+                {para}
+              </p>
+            ))}
+          </Section>
+        ) : (
         <Section density="default" className="bg-secondary/40 border-y border-border/60" containerClassName="grid lg:grid-cols-2 gap-12 items-start">
           <ScrollReveal variant="fade">
             <span className="eyebrow mb-4 block">{town.name}, {town.county}</span>
@@ -347,12 +367,13 @@ const TownPage = () => {
             </ul>
           </div>
         </Section>
+        )}
 
         {/* 3. Storm / emergency band */}
         <TownEmergencyBand town={town} />
 
         {/* 4. SERVICES FOR THIS TOWN */}
-        <TownServicesGrid town={town} />
+        <TownServicesGrid town={town} lines={copy?.serviceLines} />
 
         <TownLocalServiceBlocks town={town} />
 
@@ -364,7 +385,9 @@ const TownPage = () => {
         <InspectionForm townName={town.name} county={town.county} />
 
         {/* 5. TWO LOCAL PROOF POINTS — local work, then local voices */}
-        {townProof ? (
+        {copy ? (
+          <CityProofList heading={copy.proofHeading} items={copy.proof} review={copy.review} />
+        ) : townProof ? (
           <>
             <TownProofBlock town={town} content={townProof} />
             {/* Nov 2026 local SEO plan: the Franklin page (strongest town page)
@@ -394,6 +417,13 @@ const TownPage = () => {
         <div className="container-rhythm max-w-7xl pt-8 md:pt-12">
           <AttributedReviews town={town.name} />
         </div>
+
+        {AREAS_ALSO_COVERED[`/service-areas/${town.slug}`] && (
+          <p className="container-rhythm max-w-7xl pt-6 font-body text-body text-foreground" data-areas-we-cover>
+            <span className="font-semibold">Areas we cover around {town.name}:</span>{" "}
+            {proseList([town.name, ...AREAS_ALSO_COVERED[`/service-areas/${town.slug}`]])}.
+          </p>
+        )}
 
         {countyPage && (
           <p className="container-rhythm max-w-7xl pt-6 font-body text-body text-foreground">

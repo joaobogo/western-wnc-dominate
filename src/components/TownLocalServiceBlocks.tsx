@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { possessive } from "@/lib/possessive";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Home, Wrench, Layers, CloudRain, Sun, Hammer, Compass, Trees, Mountain } from "lucide-react";
 import type { TownData } from "@/data/towns";
@@ -49,7 +50,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
     },
     {
       title: `Metal roofing in ${t}, NC`,
-      body: `Standing-seam systems sized for ${t}'s elevation-driven wind and snow loading.`,
+      body: `Standing-seam systems sized for ${possessive(t)} elevation-driven wind and snow loading.`,
       href: serviceTownHref(town.slug, "metal-roofing"),
       icon: Home,
     },

@@ -32,3 +32,15 @@ export const SERVICE_RELATED_GUIDES: Record<string, GuideLink[]> = {
     { href: "/blog/roof-lifespan-western-nc-by-material", anchor: "roof lifespan in Western NC by material" },
   ],
 };
+
+/**
+ * Blog post → city pages it links to (SEO handoff, 30 Nov 2026, optional item:
+ * "add 1–2 contextual links from the growing blog posts to the matching city page").
+ */
+export const BLOG_CITY_LINKS: Record<string, GuideLink[]> = {
+  "pine-needles-on-roof": [
+    { href: "/service-areas/highlands-nc", anchor: "roofing in Highlands, NC" },
+    { href: "/service-areas/cashiers-nc", anchor: "roofing in Cashiers, NC" },
+  ],
+  "roof-sheathing-thickness": [{ href: "/service-areas/franklin-nc", anchor: "roofers in Franklin, NC" }],
+};

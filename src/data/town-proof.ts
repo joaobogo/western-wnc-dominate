@@ -1,5 +1,6 @@
 import { PHONE_DISPLAY, REVIEW_RATING } from "@/data/business";
 import { projectDetails } from "@/data/projects";
+import { getTownBySlug } from "@/data/towns";
 import roofTanDormers from "@/assets/work/roof-tan-dormers-aerial.webp";
 import roofCharcoalHip from "@/assets/work/roof-charcoal-hip-detail.webp";
 import roofSlateGray from "@/assets/gallery/asphalt-006.webp";
@@ -227,7 +228,8 @@ const townProofMap: Record<string, TownProofContent> = {
   },
   "waynesville-nc": {
     stats: [
-      { label: "Elevation", value: "2,800 ft", detail: "Frequent rain, snow, and freeze-thaw cycles" },
+      // Bug 5 (SEO handoff 30 Nov 2026): one elevation per town, read from towns.ts.
+      { label: "Elevation", value: getTownBySlug("waynesville-nc")?.elevation ?? "", detail: "Frequent rain, snow, and freeze-thaw cycles" },
       { label: "Housing Mix", value: "Historic + New", detail: "Older homes and newer builds require different scopes" },
       { label: "Proof", value: "Documented", detail: "Full reroof case study from Waynesville" },
     ],
