@@ -560,7 +560,11 @@ const BlogPostPage = () => {
                     <h2 className="font-heading font-semibold text-sm text-foreground mb-3">Related Services</h2>
                     <div className="w-8 h-px bg-[hsl(var(--highland-gold)/0.3)] mb-4" />
                     <div className="flex flex-wrap gap-2">
-                      {post.relatedServices.map((svc) => (
+                      {post.relatedServices
+                        // Merged city pages (30 Nov 2026) resolve to where they live now; drop a duplicate that results.
+                        .map((svc) => ({ ...svc, path: internalHref(svc.path) }))
+                        .filter((svc, i, all) => all.findIndex((x) => x.path === svc.path) === i)
+                        .map((svc) => (
                         <Link
                           key={svc.path}
                           to={svc.path}
