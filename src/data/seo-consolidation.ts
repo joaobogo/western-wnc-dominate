@@ -15,7 +15,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/sapphire-nc/construction": "/service-areas/sapphire-nc",
   "/service-areas/highlands-nc/additions": "/service-areas/highlands-nc",
   "/service-areas/bryson-city-nc/construction": "/service-areas/bryson-city-nc",
-  "/service-areas/asheville-nc/construction": "/service-areas/asheville-nc",
+  "/service-areas/asheville-nc/construction": "/construction", // round 4: hub is noindex
   "/service-areas/cashiers-nc/home-repairs": "/service-areas/cashiers-nc",
   "/service-areas/lake-glenville-nc/construction": "/service-areas/lake-glenville-nc",
   "/service-areas/cherokee-nc/construction": "/service-areas/cherokee-nc",
@@ -27,12 +27,12 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/waynesville-nc/roof-repair": "/service-areas/waynesville-nc",
   "/service-areas/cullowhee-nc/construction": "/service-areas/cullowhee-nc",
   "/service-areas/franklin-nc/gutters": "/service-areas/franklin-nc",
-  "/service-areas/hendersonville-nc/roof-replacement": "/service-areas/hendersonville-nc",
-  "/service-areas/asheville-nc/roofing": "/service-areas/asheville-nc",
-  "/service-areas/asheville-nc/roof-replacement": "/service-areas/asheville-nc",
+  "/service-areas/hendersonville-nc/roof-replacement": "/roofing/roof-replacement", // round 4: hub is noindex
+  "/service-areas/asheville-nc/roofing": "/roofing", // round 4: hub is noindex
+  "/service-areas/asheville-nc/roof-replacement": "/roofing/roof-replacement", // round 4: hub is noindex
   "/service-areas/waynesville-nc/metal-roofing": "/service-areas/waynesville-nc",
-  "/service-areas/hendersonville-nc/construction": "/service-areas/hendersonville-nc",
-  "/service-areas/asheville-nc/roof-repair": "/service-areas/asheville-nc",
+  "/service-areas/hendersonville-nc/construction": "/construction", // round 4: hub is noindex
+  "/service-areas/asheville-nc/roof-repair": "/roofing/roof-repair", // round 4: hub is noindex
   "/service-areas/lake-toxaway-nc/roofing": "/service-areas/lake-toxaway-nc",
   "/service-areas/scaly-mountain-nc/roof-repair": "/service-areas/scaly-mountain-nc",
   "/service-areas/franklin-nc/metal-roofing": "/service-areas/franklin-nc",
@@ -42,7 +42,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/franklin-nc/roof-replacement": "/service-areas/franklin-nc",
   "/service-areas/cashiers-nc/roofing": "/service-areas/cashiers-nc",
   "/service-areas/otto-nc/roofing": "/service-areas/otto-nc",
-  "/service-areas/asheville-nc/storm-damage": "/service-areas/asheville-nc",
+  "/service-areas/asheville-nc/storm-damage": "/roofing/storm-damage", // round 4: hub is noindex
   "/service-areas/cashiers-nc/roof-repair": "/service-areas/cashiers-nc",
   "/service-areas/sylva-nc/roofing": "/service-areas/sylva-nc",
   "/service-areas/franklin-nc/storm-damage": "/service-areas/franklin-nc",
@@ -57,7 +57,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/waynesville-nc/storm-damage": "/service-areas/waynesville-nc",
   "/service-areas/otto-nc/roof-repair": "/service-areas/otto-nc",
   "/service-areas/sapphire-nc/roof-replacement": "/service-areas/sapphire-nc",
-  "/service-areas/hendersonville-nc/storm-damage": "/service-areas/hendersonville-nc",
+  "/service-areas/hendersonville-nc/storm-damage": "/roofing/storm-damage", // round 4: hub is noindex
   "/service-areas/hayesville-nc/roof-repair": "/service-areas/hayesville-nc",
   "/service-areas/murphy-nc/roofing": "/service-areas/murphy-nc",
   "/service-areas/dillsboro-nc/construction": "/service-areas/dillsboro-nc",
@@ -93,7 +93,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/cherokee-nc/storm-damage": "/service-areas/cherokee-nc",
   "/service-areas/scaly-mountain-nc/construction": "/service-areas/scaly-mountain-nc",
   "/service-areas/brevard-nc/storm-damage": "/service-areas/brevard-nc",
-  "/service-areas/hendersonville-nc/roofing": "/service-areas/hendersonville-nc",
+  "/service-areas/hendersonville-nc/roofing": "/roofing", // round 4: hub is noindex
   "/service-areas/dillsboro-nc/roofing": "/service-areas/dillsboro-nc",
   "/service-areas/bryson-city-nc/storm-damage": "/service-areas/bryson-city-nc",
   "/service-areas/franklin-nc/roof-repair": "/service-areas/franklin-nc",
@@ -129,7 +129,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/county/transylvania-county": "/service-areas/county/jackson-county",
   "/service-areas/county/cherokee-county": "/service-areas/county/macon-county",
   "/service-areas/county/clay-county": "/service-areas/county/macon-county",
-  "/service-areas/asheville-nc/additions": "/service-areas/asheville-nc",
+  "/service-areas/asheville-nc/additions": "/construction/additions", // round 4: hub is noindex
   "/service-areas/canton-nc/construction": "/service-areas/waynesville-nc",
   "/service-areas/canton-nc/metal-roofing": "/service-areas/waynesville-nc",
   "/service-areas/canton-nc/roof-repair": "/service-areas/waynesville-nc",

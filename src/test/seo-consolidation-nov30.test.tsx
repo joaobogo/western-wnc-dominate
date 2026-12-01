@@ -4,6 +4,7 @@ import { render } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import {
   AREAS_ALSO_COVERED,
+  DIVISION_PAGE_FOR_SERVICE,
   MERGE_MAP,
   MERGED_COUNTY_SLUGS,
   MERGED_TOWN_SLUGS,
@@ -39,7 +40,13 @@ const manifest: string[] = JSON.parse(readFileSync("public/prerender-manifest.js
 describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
   it("contains every handoff rule exactly, and 157 rules in all", () => {
     expect(handoffMap.size).toBe(118);
-    for (const [from, to] of handoffMap) expect(MERGE_MAP[from], from).toBe(to);
+    // Round 4 (1 Dec 2026): the Asheville and Hendersonville hubs are noindex, so
+    // John repointed their merged service pages to the division page instead.
+    const round4 = /^\/service-areas\/(asheville|hendersonville)-nc\/[^/]+$/;
+    for (const [from, to] of handoffMap) {
+      if (round4.test(from) && to.startsWith("/service-areas/")) expect(MERGE_MAP[from], from).toBe(DIVISION_PAGE_FOR_SERVICE[from.split("/").pop()!]);
+      else expect(MERGE_MAP[from], from).toBe(to);
+    }
     expect(Object.keys(MERGE_MAP)).toHaveLength(157);
   });
 
