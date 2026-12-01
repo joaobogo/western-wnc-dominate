@@ -86,77 +86,9 @@ export const OUTDOOR_SUBPAGES: OutdoorSubPage[] = [
     ],
     related: [
       { label: "Outdoor Living Overview", href: "/construction/outdoor-living", description: "Decks, porches, screened rooms and pergolas" },
-      { label: "Outdoor Kitchens & Fire Features", href: "/construction/outdoor-living/outdoor-kitchens", description: "Cooking and fire on the same patio" },
       { label: "Retaining Walls & Hardscape", href: "/construction/outdoor-living/hardscape", description: "Walls, steps and walkways for sloped lots" },
       { label: "Home Additions", href: "/construction/additions", description: "When the patio becomes a room" },
       { label: "Metal Roofing", href: "/roofing/metal", description: "Standing seam for patio roofs and main roofs" },
-      { label: "Discuss My Outdoor Project", href: "/request-inspection?context=outdoor_subpage&type=construction-outdoor-living", description: "Start with the short first-contact form" },
-    ],
-  },
-  {
-    slug: "outdoor-kitchens",
-    path: "/construction/outdoor-living/outdoor-kitchens",
-    crumb: "Outdoor Kitchens & Fire Features",
-    title: "Outdoor Kitchens & Fire Features in WNC | Highlander",
-    description:
-      "Outdoor kitchens, grill stations, fire pits and fireplaces for Western NC mountain homes, covered or open, with licensed utility hookups. Get a written scope.",
-    h1: "Outdoor Kitchens, Grill Stations and Fire Features",
-    lead:
-      "An outdoor kitchen in the mountains has to survive rain, freeze-thaw and months of little use, and a fire feature has to sit safely against a wood-framed house. Highlander designs and builds both across Western North Carolina, usually as part of a covered patio or porch so the space gets used more than a few weekends a year.",
-    answer: {
-      question: "What outdoor kitchen and fire features does Highlander build?",
-      answer:
-        "Built-in grill stations and full outdoor kitchens with weather-rated cabinetry and countertops, gas and electrical rough-ins coordinated with licensed trades, and fire pits and outdoor fireplaces in masonry or prefabricated units, all planned with the clearances, ventilation and covered structure a mountain climate calls for.",
-      points: [
-        "Grill stations and full outdoor kitchens",
-        "Fire pits and outdoor fireplaces, wood or gas",
-        "Covered cooking and seating areas built by roofers",
-      ],
-    },
-    scope: {
-      heading: "What we build",
-      intro: "From a single built-in grill to a covered kitchen with a fireplace at the far end.",
-      items: [
-        "Built-in grill stations with masonry or framed bases and weather-rated finishes",
-        "Full outdoor kitchens: countertops, cabinetry, sink, refrigeration and storage",
-        "Gas, water and electrical rough-ins coordinated with licensed plumbing and electrical contractors",
-        "Wood-burning and gas fire pits with proper surrounds and seating walls",
-        "Outdoor fireplaces in masonry or prefabricated units, with chimney and clearance details",
-        "Covered structures over the cooking and fire areas, with roofing that matches the house",
-        "Lighting, ceiling fans and heaters planned into the covered structure",
-      ],
-    },
-    considerations: {
-      heading: "What changes on a mountain lot",
-      intro: "The details that decide whether an outdoor kitchen is still working in ten years.",
-      items: [
-        { title: "Cover it", body: "An uncovered kitchen on the plateau sees more rain than most of the country. A roof over the cooking area protects cabinetry, appliances and countertops and extends the season by months." },
-        { title: "Clearances and ventilation", body: "Grills and fireplaces have manufacturer clearances to combustible framing, and a covered grill needs a vent hood or open sides. We design to the listing, not to the look." },
-        { title: "Utilities", body: "Gas lines, GFCI circuits and water need permits and licensed trades. We coordinate them inside one schedule so you are not managing three contractors." },
-        { title: "Materials that winter well", body: "Stone, brick, stainless, sealed concrete and marine-grade cabinetry. Anything that holds water will crack in freeze-thaw, so drainage is built into the base." },
-        { title: "Fire and the house", body: "A fire feature near a wood-sided home needs setbacks, spark control and, for fireplaces, a chimney that terminates clear of the roofline. We are the ones who will be repairing that roof, so we detail it carefully." },
-      ],
-    },
-    process: [
-      { title: "Site visit", body: "Where the grill goes, where the smoke goes, where you sit, and how the space connects to the kitchen inside." },
-      { title: "Design and written scope", body: "Layout, appliance list, utilities, the structure over it, and a line-item price." },
-      { title: "Permit and schedule", body: "Gas, electrical and structure permits filed where required, with a build window before material is ordered." },
-      { title: "Build", body: "Base and structure, rough-ins, masonry or framing, roofing, finishes and appliances, in that order." },
-      { title: "Walkthrough", body: "Utilities tested, clearances confirmed, and the manufacturer documents handed over." },
-    ],
-    faqs: [
-      { q: "Do you handle the gas and electrical work?", a: "We coordinate it. Gas, electrical and plumbing rough-ins are performed by licensed trades under one schedule and one point of contact, and the permits are part of the scope." },
-      { q: "Should an outdoor kitchen be covered in Western NC?", a: "We recommend it. A covered kitchen protects the appliances and cabinetry from rain and UV and is usable for far more of the year. The cover is a roof, and we build it to the same standard as the roof on your house." },
-      { q: "Wood-burning or gas fire feature?", a: "Wood gives you the fire most people picture; gas gives you instant use and no ash. The site decides as much as preference: clearances to the house and neighboring trees, smoke direction and local burn rules all factor in." },
-      { q: "Can a fire pit go on an existing deck?", a: "Only with a listed unit rated for that use and the required clearances and heat shielding. On many decks the safer answer is a patio-level fire area beside the deck, which we can build as part of the same project." },
-      { q: "How do you keep an outdoor kitchen from cracking over winter?", a: "Drainage in the base, materials that do not hold water, expansion joints in masonry and countertops, and shutting off and draining the water line before the first freeze. We walk you through winterizing at handover." },
-    ],
-    related: [
-      { label: "Outdoor Living Overview", href: "/construction/outdoor-living", description: "Decks, porches, screened rooms and pergolas" },
-      { label: "Patios & Patio Roofs", href: "/construction/outdoor-living/patios", description: "The surface and cover under the kitchen" },
-      { label: "Retaining Walls & Hardscape", href: "/construction/outdoor-living/hardscape", description: "Terraces and seat walls" },
-      { label: "Renovations", href: "/construction/renovations", description: "Indoor kitchens and whole-home work" },
-      { label: "Design & Planning", href: "/construction/design", description: "Layouts before the first footing" },
       { label: "Discuss My Outdoor Project", href: "/request-inspection?context=outdoor_subpage&type=construction-outdoor-living", description: "Start with the short first-contact form" },
     ],
   },
@@ -221,7 +153,6 @@ export const OUTDOOR_SUBPAGES: OutdoorSubPage[] = [
     related: [
       { label: "Outdoor Living Overview", href: "/construction/outdoor-living", description: "Decks, porches, screened rooms and pergolas" },
       { label: "Patios & Patio Roofs", href: "/construction/outdoor-living/patios", description: "The terrace the wall creates" },
-      { label: "Outdoor Kitchens & Fire Features", href: "/construction/outdoor-living/outdoor-kitchens", description: "Cooking and fire on the terrace" },
       { label: "Home Additions", href: "/construction/additions", description: "Additions that need cut-and-fill grading" },
       { label: "Construction Division", href: "/construction", description: "All construction services" },
       { label: "Discuss My Outdoor Project", href: "/request-inspection?context=outdoor_subpage&type=construction-outdoor-living", description: "Start with the short first-contact form" },

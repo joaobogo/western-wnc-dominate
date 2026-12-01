@@ -15,7 +15,6 @@ import Header from "@/components/Header";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
-import StormResponseGuide from "@/components/StormResponseGuide";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ServiceSubtopics from "@/components/service/ServiceSubtopics";
 import { stormSubtopics } from "@/data/service-subtopics";
@@ -25,14 +24,12 @@ import heroImgAvif from "@/assets/gallery/asphalt-005.webp?w=640;960;1280;1600&f
 import heroImgWebp from "@/assets/gallery/asphalt-005.webp?w=640;960;1280;1600&format=webp&as=srcset";
 import HeroImage from "@/components/media/HeroImage";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CostOfWaiting from "@/components/conversion/CostOfWaiting";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
 import SchedulingReality from "@/components/conversion/SchedulingReality";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import UrgentActionSteps from "@/components/emergency/UrgentActionSteps";
-import InsuranceDocHelp from "@/components/emergency/InsuranceDocHelp";
 import RepairPhotoProof from "@/components/emergency/RepairPhotoProof";
 import FastLeadForm from "@/components/FastLeadForm";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
@@ -63,34 +60,6 @@ const damageTypes = [
     icon: TreePine,
     title: "Falling Debris & Tree Impact",
     detail: "Overhanging limbs, wind-thrown branches, and fallen trees cause punctures, structural damage, and displaced flashing. Even smaller branches can crack ridge caps or dislodge vent covers, creating entry points for water during the next rain.",
-  },
-];
-
-const afterStormSteps = [
-  {
-    number: "01",
-    title: "Stay Safe: Assess from the Ground",
-    description: "Do not climb onto your roof after a storm. Look for visible damage from the ground: missing shingles, displaced flashing, fallen branches, or debris in gutters. Photograph anything you notice.",
-  },
-  {
-    number: "02",
-    title: "Check Interior Spaces",
-    description: "Walk your attic if accessible. Look for daylight through the decking, wet insulation, or water stains on sheathing. Check ceilings and walls in upper floors for new stains or dripping.",
-  },
-  {
-    number: "03",
-    title: "Document Everything",
-    description: "Photograph damage from multiple angles — exterior and interior. Note the date, time, and type of storm. This documentation becomes critical for insurance purposes and professional assessment.",
-  },
-  {
-    number: "04",
-    title: "Call a Trusted Local Roofer",
-    description: "Call to explain what happened or send a request to have the roof looked at. Roofers get busy after major storms, so Highlander will discuss the appropriate next step based on the damage, weather, safety, and current scheduling.",
-  },
-  {
-    number: "05",
-    title: "Do Not Sign Anything from Door-Knockers",
-    description: "After major storms, out-of-area storm damage roof repair contractors canvass neighborhoods aggressively. Do not sign contracts, agreements, or assignments of benefits with anyone who shows up unsolicited. Work with local pros you can verify.",
   },
 ];
 
@@ -269,7 +238,6 @@ const StormDamage = () => {
             />
           </div>
         </section>
-        <InsuranceDocHelp />
         <AnswerBlock
           question="What does storm damage to a mountain roof look like?"
           answer="After a storm in the mountains, the damage that matters most is often what you can't see from the ground: lifted shingles that have lost their seal, cracked flashing, and dented metal or gutters. We document it with photos and a written scope you can give your insurer. We don't file claims or act as adjusters. We handle storm damage repair in Franklin and across Macon County, and throughout Western NC."
@@ -328,52 +296,6 @@ const StormDamage = () => {
                   </div>
                 </motion.div>
               ))}
-            </div>
-          </div>
-        </section>
-        {/* ─── WHAT TO DO AFTER A STORM ─── */}
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-5xl">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
-              <span className="eyebrow mb-3 block">Homeowner Guide</span>
-              <h2 className="section-heading mb-4">What to Do<br className="hidden md:block" /> After a Storm.</h2>
-              <p className="text-muted-foreground text-base font-body max-w-lg mx-auto">
-                The first 48 hours after a storm matter. Here's what we recommend — and what to avoid.
-              </p>
-            </motion.div>
-
-            <div className="space-y-4">
-              {afterStormSteps.map((step, i) => (
-                <motion.div key={step.number} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className={`group relative bg-card border rounded-sm p-5 md:p-6 card-lift ${i === 4 ? 'border-destructive/15 bg-destructive/[0.02]' : 'border-border hover:border-primary/15'}`}>
-                  <div className="flex items-start gap-4 md:gap-5">
-                    <span className="text-3xl font-heading font-bold text-muted-foreground/75 select-none flex-shrink-0 w-8 group-hover:text-primary/70 transition-colors">{step.number}</span>
-                    <div>
-                      <h3 className="text-sm font-heading font-bold text-foreground mb-1.5 group-hover:text-primary transition-colors">{step.title}</h3>
-                      <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{step.description}</p>
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-        {/* ─── MID CTA ─── */}
-        <section className="bg-primary text-primary-foreground tartan-dark">
-          <div className="container-tight px-5 md:px-8 py-10 md:py-12">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
-              <div>
-                <h3 className="font-heading font-bold text-xl md:text-2xl mb-1.5">Storm hit your area recently?</h3>
-                <p className="text-primary-foreground text-sm font-body">Call during office hours for active leaks or storm damage; outside office hours, send a request for follow-up.</p>
-              </div>
-              <div className="flex w-full min-w-0 flex-wrap justify-center gap-3 lg:w-auto lg:justify-end lg:flex-shrink-0">
-                <a href={PHONE_TEL} className="btn btn-primary btn-md">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark">
-                  See What My Roof Needs
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
-              </div>
             </div>
           </div>
         </section>
@@ -442,60 +364,16 @@ const StormDamage = () => {
             </div>
           </div>
         </section>
-        {/* ─── MID CTA ─── */}
-        <section className="bg-primary text-primary-foreground tartan-dark">
-          <div className="container-tight px-5 md:px-8 py-10 md:py-12">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
-              <div>
-                <h3 className="font-heading font-bold text-xl md:text-2xl mb-1.5">Need storm damage roof repair services? Start with a clear next step.</h3>
-                <p className="text-primary-foreground text-sm font-body">Professional assessment, complete documentation, honest guidance — from a local team.</p>
-              </div>
-              <div className="flex w-full min-w-0 flex-wrap justify-center gap-3 lg:w-auto lg:justify-end lg:flex-shrink-0">
-                <a href={PHONE_TEL} className="btn btn-primary btn-md">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark">
-                  Get My Storm Damage Documented
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
             </>
           }
           costContext={
             <>
-        <CostOfWaiting variant="storm" />
         <CostContextBlock serviceLabel="storm damage" variant="storm" />
         <SchedulingReality serviceLabel="storm damage" />
             </>
           }
           process={
             <>
-        <section className="section-padding bg-secondary tartan-bg">
-          <div className="container-tight">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
-              <span className="eyebrow mb-3 block">Our Process</span>
-              <h2 className="section-heading mb-4">How Highlander Assesses<br className="hidden md:block" /> Storm Damage.</h2>
-              <p className="text-muted-foreground text-base font-body max-w-lg mx-auto">
-                A structured, professional assessment designed to give you — and your insurance company — a complete picture of what happened and what needs to happen next.
-              </p>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
-              {assessmentProcess.map((step, i) => (
-                <motion.div key={step.title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.07 }} className="group bg-card border border-border rounded-sm p-6 md:p-7 hover:border-primary/15 card-lift">
-                  <div className="w-10 h-10 rounded-sm bg-primary/6 flex items-center justify-center mb-5 group-hover:bg-primary/12 transition-colors">
-                    <step.icon className="w-5 h-5 text-primary" />
-                  </div>
-                  <h3 className="font-heading font-bold text-foreground text-base mb-2.5 group-hover:text-primary transition-colors">{step.title}</h3>
-                  <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{step.detail}</p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
         {/* ─── INSURANCE SUPPORT ─── */}
         <section className="section-padding bg-background">
           <div className="container-tight max-w-5xl">
@@ -537,41 +415,11 @@ const StormDamage = () => {
             </div>
           </div>
         </section>
-        {/* ─── INTERACTIVE STORM ASSESSMENT ─── */}
-        <StormResponseGuide />
             </>
           }
           proof={
             <>
         <RepairPhotoProof variant="storm" excludeImages={[heroImg]} />
-        {/* ─── TRUST & URGENCY BALANCE ─── */}
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-4xl">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4 }}>
-              <div className="text-center mb-10 md:mb-12">
-                <span className="eyebrow mb-3 block">Local. Trusted. Here to Stay.</span>
-                <h2 className="section-heading mb-4">Why Highlander:<br className="hidden md:block" /> Especially After a Storm.</h2>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-4 md:gap-5">
-                {[
-                  { icon: Shield, title: "Licensed, Insured, and Permanent", detail: "We're not a storm-chasing crew that appears after weather events and disappears after cashing checks, and we don't specialize in storm damage alone. Highlander is a licensed, insured, locally established roofing company with a permanent address in Western North Carolina." },
-                  { icon: Clock, title: "Urgent Roof Guidance", detail: "For active leaks or storm damage, call during office hours to explain what is happening. Outside office hours, send a request for follow-up. Temporary protection depends on conditions, safety, and availability." },
-                  { icon: BadgeCheck, title: "Manufacturer Certified", detail: "As CertainTeed ShingleMaster PREMIER credentialed installers, our repair and replacement work meets manufacturer standards — which matters when warranty coverage is part of the conversation after storm damage." },
-                  { icon: Zap, title: "Mountain Storm Experience", detail: "Highlander works on mountain roofs exposed to wind, heavy rain, hail, fallen debris, and seasonal weather across Western North Carolina." },
-                ].map((item, i) => (
-                  <motion.div key={item.title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group bg-card border border-border rounded-sm p-6 hover:border-primary/15 card-lift">
-                    {item.detail.includes("CertainTeed") ? <CertainTeedPremierBadge className="mb-4" /> : <div className="w-10 h-10 rounded-sm bg-primary/6 flex items-center justify-center mb-4 group-hover:bg-primary/12 transition-colors">
-                      <item.icon className="w-5 h-5 text-primary" />
-                    </div>}
-                    <h3 className="font-heading font-bold text-foreground text-sm mb-2 group-hover:text-primary transition-colors">{item.title}</h3>
-                    <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{item.detail}</p>
-                  </motion.div>
-                ))}
-              </div>
-            </motion.div>
-          </div>
-        </section>
         <WhoShowsUpLine />
         <NextStepLine context="storm-damage" />
       <section className="section-padding bg-muted/20">

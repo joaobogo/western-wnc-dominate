@@ -195,7 +195,6 @@ const App = () => (
           <Route path="/construction/additions" element={<HomeAdditions />} />
           <Route path="/construction/outdoor-living" element={<OutdoorLiving />} />
           <Route path="/construction/outdoor-living/patios" element={<OutdoorLivingSubPage slug="patios" />} />
-          <Route path="/construction/outdoor-living/outdoor-kitchens" element={<OutdoorLivingSubPage slug="outdoor-kitchens" />} />
           <Route path="/construction/outdoor-living/hardscape" element={<OutdoorLivingSubPage slug="hardscape" />} />
           <Route path="/construction/consultation" element={<ConstructionConsultation />} />
           <Route path="/construction/design" element={<ConstructionDesign />} />

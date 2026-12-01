@@ -365,6 +365,9 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/roof-repair-vs-replacement-highlands-nc/  /service-areas/highlands-nc  301!
 /blog/roofing-project-planning-highlands-nc  /blog/roof-replacement-timeline  301!
 /blog/roofing-project-planning-highlands-nc/  /blog/roof-replacement-timeline  301!
+# Outdoor kitchens page had no real project; merged into the outdoor living page (round 3).
+/construction/outdoor-living/outdoor-kitchens  /construction/outdoor-living#outdoor-kitchens  301!
+/construction/outdoor-living/outdoor-kitchens/  /construction/outdoor-living#outdoor-kitchens  301!
 
 # Trailing slashes: NOT handled here on purpose. The CDN normalises the
 # trailing slash BEFORE matching rules (a `/*/ /:splat 301!` rule would match
@@ -453,8 +456,8 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /construction/patio                                          /construction/outdoor-living/patios                301!
 /construction/pergolas                                       /construction/outdoor-living                       301!
 /construction/pergola                                        /construction/outdoor-living                       301!
-/construction/outdoor-kitchen                                /construction/outdoor-living/outdoor-kitchens      301!
-/construction/fire-pit                                       /construction/outdoor-living/outdoor-kitchens      301!
+/construction/outdoor-kitchen                                /construction/outdoor-living#outdoor-kitchens      301!
+/construction/fire-pit                                       /construction/outdoor-living#outdoor-kitchens      301!
 /construction/retaining-walls                                /construction/outdoor-living/hardscape             301!
 /gutters/seamless                                            /roofing/gutters                                   301!
 /gutters/guards                                              /roofing/gutters                                   301!
@@ -521,7 +524,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /gutter-protection-systems                                   /roofing/gutters                                   301!
 /gazebos-and-pergolas                                        /construction/outdoor-living                       301!
 /deck-installation                                           /construction/outdoor-living                       301!
-/outdoor-kitchens-and-grills                                 /construction/outdoor-living/outdoor-kitchens      301!
+/outdoor-kitchens-and-grills                                 /construction/outdoor-living#outdoor-kitchens      301!
 /skylight-installation                                       /roofing/skylights                                 301!
 /commercial-re-roof-specialists                              /roofing/commercial                                301!
 /asphalt-shingles-installation                               /roofing/residential                               301!
@@ -542,7 +545,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /contact-dillsboro-nc                                        /service-areas/dillsboro-nc                        301!
 /our-team                                                    /team                                              301!
 /testimonials                                                /reviews                                           301!
-/fire-pits-and-fireplaces                                    /construction/outdoor-living/outdoor-kitchens      301!
+/fire-pits-and-fireplaces                                    /construction/outdoor-living#outdoor-kitchens      301!
 /sunrooms                                                    /construction/additions                            301!
 /vapor-barrier-installation                                  /roofing/roof-repair                               301!
 /aluminum-gutter-installation-services                       /roofing/gutters                                   301!

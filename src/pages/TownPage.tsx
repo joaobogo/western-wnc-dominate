@@ -74,6 +74,11 @@ const TownPage = () => {
   // their intro, local section, proof and FAQ replace the template's.
   const copy = getCityPageCopy(town);
   const townFaqs = copy?.faqs ?? getTownFAQs(town.slug, townProof?.faqs ?? AUTHORED_TOWN_FAQS[town.slug]).slice(0, 6);
+  const costHref = town.slug === "highlands-nc" || town.slug === "cashiers-nc" ? "/roofing-cost-western-nc#highlands" : "/roofing-cost-western-nc";
+  const moreLinks = [
+    ...(KEPT_PAGE_LINKS[town.slug] ?? []),
+    ...(copy ? [{ href: costHref, label: town.slug === "lake-toxaway-nc" ? "What a roof costs at Lake Toxaway" : `What a roof costs in ${town.name}` }] : []),
+  ];
   const localRelevance = getLocalRelevance(town.slug);
   // The showroom this town is actually served from — Sylva for the Jackson,
   // Swain, and Haywood County markets; Franklin for everything else.
@@ -376,11 +381,12 @@ const TownPage = () => {
         <TownServicesGrid town={town} lines={copy?.serviceLines} />
 
         {/* Round 2 (30 Nov 2026): every kept city x service page is linked from its city page. */}
-        {KEPT_PAGE_LINKS[town.slug] && (
+        {/* Round 3 (30 Nov 2026): every city page with hand-written copy also links the cost hub. */}
+        {moreLinks.length > 0 && (
           <Section density="compact" width="wide">
             <p className="font-body text-body text-foreground" data-kept-page-links>
               <span className="font-semibold">More on {town.name}:</span>{" "}
-              {KEPT_PAGE_LINKS[town.slug].map((l, i) => (
+              {moreLinks.map((l, i) => (
                 <span key={l.href}>
                   {i > 0 && " · "}
                   <Link to={l.href} className="text-primary underline underline-offset-4 hover:no-underline">{l.label}</Link>

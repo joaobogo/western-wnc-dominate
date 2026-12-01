@@ -1,13 +1,13 @@
 {
   "source": "scripts/generate-prerender-manifest.ts",
   "counts": {
-    "sitemap": 215,
+    "sitemap": 214,
     "coverageNoindex": 0,
     "counties": 0,
     "noindexTowns": 2,
     "noindexBlogPosts": 20,
     "noindexFunnels": 18,
-    "total": 255
+    "total": 254
   },
   "routes": [
     "/",
@@ -48,7 +48,6 @@
     "/construction/additions",
     "/construction/outdoor-living",
     "/construction/outdoor-living/patios",
-    "/construction/outdoor-living/outdoor-kitchens",
     "/construction/outdoor-living/hardscape",
     "/construction/renovations",
     "/construction/siding",

@@ -45,9 +45,7 @@ import FinancingTeaser from "@/components/conversion/FinancingTeaser";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
-import ConsultationCTA from "@/components/replacement/ConsultationCTA";
 import MaterialComparison from "@/components/replacement/MaterialComparison";
-import WrittenScopeIncludes from "@/components/replacement/WrittenScopeIncludes";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
@@ -138,13 +136,6 @@ const timelineSteps = [
   { number: "04", title: "Material Ordering & Scheduling", duration: "1–3 weeks", description: "Once approved, materials are ordered to your specification and installation is scheduled at a date that works for you." },
   { number: "05", title: "Installation", duration: "2–5 days typical", description: "Complete tear-off, decking inspection, underlayment, new material installation, flashing, ventilation, and cleanup — daily." },
   { number: "06", title: "Final Walkthrough & Warranty", duration: "Same day", description: "Multi-point quality inspection followed by a personal walkthrough. You receive your complete warranty package before we leave." },
-];
-
-const trustProof = [
-  { value: REVIEW_STARS, label: "Google Rating", detail: "Across Highlands, Cashiers, Franklin, Sylva & surrounding communities" },
-  { value: "CertainTeed", label: "ShingleMaster PREMIER", detail: "CertainTeed ShingleMaster PREMIER Credentialed Contractor" },
-  { value: REVIEW_STARS, label: "Google Rating", detail: "Earned through consistent quality, communication, and follow-through" },
-  { value: "Direct", label: "Storm Support", detail: "Call to discuss damage, temporary protection, and the appropriate next step" },
 ];
 
 const galleryItems: { image: string; title: string; category: string; href?: string }[] = [
@@ -393,62 +384,16 @@ const RoofReplacement = () => {
           </div>
         </section>
         <MaterialComparison />
-        <ConsultationCTA
-          heading="Want the material call made for your specific roof?"
-          subline="We spec by elevation, pitch, wind exposure, and how long you plan to hold the home — then put it in writing."
-          label="Get My Material Recommendation"
-        />
-        <WrittenScopeIncludes />
             </>
           }
           costContext={
             <>
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-5xl">
-            <div className="grid lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-              <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="lg:col-span-2">
-                <span className="eyebrow mb-3 block">Why Timing Matters</span>
-                <h2 className="section-heading mb-5">The Real Cost<br /> of Waiting.</h2>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body mb-4">
-                  Delaying a necessary replacement rarely saves money. In most cases, it increases total project cost, expands the scope of damage, and removes your ability to plan on your own terms.
-                </p>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body">
-                  Planning replacement before a roof fails gives you more room to compare materials, review the written scope, and schedule around appropriate weather windows.
-                </p>
-              </motion.div>
-
-              <div className="lg:col-span-3 space-y-4">
-                {risksOfWaiting.map((risk, i) => (
-                  <motion.div key={risk.title} initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="group flex gap-4 p-5 md:p-6 rounded-sm bg-card border border-border hover:border-primary/15 card-lift">
-                    <div className="w-10 h-10 rounded-sm bg-destructive/6 flex items-center justify-center flex-shrink-0 group-hover:bg-destructive/10 transition-colors">
-                      <risk.icon className="w-5 h-5 text-destructive/70" />
-                    </div>
-                    <div>
-                      <h3 className="text-sm font-heading font-bold text-foreground mb-1.5 group-hover:text-foreground transition-colors">{risk.title}</h3>
-                      <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{risk.detail}</p>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-        <ConsultationCTA
-          heading="Not sure whether you're at repair or replacement?"
-          subline="A consultation gets you an honest read on your roof's remaining life and a written scope if replacement is the right call."
-          label="See What My Roof Needs"
-        />
         <CostContextBlock serviceLabel="roof replacement" variant="roofing" />
         <section className="section-padding bg-background">
           <div className="container-tight">
             <FinancingTeaser serviceLabel="roof replacement" />
           </div>
         </section>
-        <ConsultationCTA
-          heading="Get the number for your roof, not a range."
-          subline="Written, grouped-cost proposal after an on-site assessment — with payment options reviewed at the same visit."
-          label="Get My Written Estimate"
-        />
             </>
           }
           process={
@@ -479,24 +424,6 @@ const RoofReplacement = () => {
           }
           proof={
             <>
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-4xl">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10">
-              <span className="eyebrow mb-3 block">Why Homeowners Choose Highlander</span>
-              <h2 className="section-heading">Built on Results,<br className="hidden md:block" /> Not Promises.</h2>
-            </motion.div>
-
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-              {trustProof.map((item, i) => (
-                <motion.div key={item.label} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="text-center p-5 md:p-6 bg-card border border-border rounded-sm">
-                  {item.value === "CertainTeed" ? <CertainTeedPremierBadge className="h-24 w-24 mx-auto mb-2" /> : <span className="text-3xl md:text-4xl font-heading font-bold text-[hsl(var(--gold-ink))] block mb-2">{item.value}</span>}
-                  <span className="font-heading font-semibold text-foreground text-sm block mb-1">{item.label}</span>
-                  <span className="text-muted-foreground text-caption font-body leading-snug">{item.detail}</span>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
         <section className="section-padding bg-secondary/30">
           <div className="container-tight">
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
@@ -529,11 +456,6 @@ const RoofReplacement = () => {
             <AttributedReviews services={["roof-replacement"]} heading="What homeowners say about our roof replacement work" />
           </div>
         </section>
-        <ConsultationCTA
-          heading="See the work, then get your own scope."
-          subline="We'll walk your roof, document conditions with photos, and hand you a written replacement plan."
-          label="Get My Replacement Scoped"
-        />
         <WhoShowsUpLine />
         <NextStepLine context="roof-replacement" />
       <ConversionTrustBlock variant="band" category="roofing" />
