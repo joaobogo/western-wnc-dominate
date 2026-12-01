@@ -52,11 +52,12 @@ describe("section 1: seven overlapping posts merged with 301s", () => {
     }
   });
 
-  it("the redirect sitemap holds 169 URLs and each one redirects in one hop to a live page", () => {
+  it("the redirect sitemap holds 174 URLs and each one redirects in one hop to a live page", () => {
     const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
     const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toHaveLength(169);
-    expect(new Set(locs).size).toBe(169);
+    expect(locs).toHaveLength(174);
+    expect(new Set(locs).size).toBe(174);
+    for (const u of ["/construction/outdoor-living/outdoor-kitchens", "/construction/outdoor-kitchen", "/construction/fire-pit", "/outdoor-kitchens-and-grills", "/fire-pits-and-fireplaces"]) expect(locs).toContain(u);
     for (const from of Object.keys(MERGES)) expect(locs).toContain(from);
     for (const loc of locs) {
       const hit = applyRule(rules, loc);
@@ -174,5 +175,25 @@ describe("outdoor kitchens merged into outdoor living (no real project)", () => 
     expect(inSitemap("/construction/outdoor-living/outdoor-kitchens")).toBe(false);
     expect(readFileSync("src/content/construction/outdoor-living.ts", "utf8")).toContain('id: "outdoor-kitchens"');
     for (const r of rules) expect(r.to, r.from).not.toBe("/construction/outdoor-living/outdoor-kitchens");
+  });
+});
+
+describe("duplicate Lovable domain closed (1 Dec 2026)", () => {
+  const html = readFileSync("index.html", "utf8");
+  const head = html.slice(html.indexOf("<head>"), html.indexOf("</head>"));
+  it("the host redirect is the first thing in <head>, before analytics and the app bundle", () => {
+    expect(head.trimStart().slice("<head>".length).trimStart().startsWith("<script>")).toBe(true);
+    const redirectAt = head.indexOf("western-wnc-dominate.lovable.app");
+    expect(redirectAt).toBeGreaterThan(-1);
+    for (const later of ["googletagmanager", "/src/main.tsx"]) {
+      const at = html.indexOf(later);
+      if (at > -1) expect(at, later).toBeGreaterThan(redirectAt);
+    }
+  });
+  it("matches exact hostnames only and keeps path, query and hash", () => {
+    expect(head).toContain("h === 'western-wnc-dominate.lovable.app' || h === 'www.highlandernc.com'");
+    expect(head).toContain("location.replace('https://highlandernc.com' + location.pathname + location.search + location.hash)");
+    expect(head.replace(/\/\*[\s\S]*?\*\//g, "")).not.toMatch(/lovableproject|endsWith|indexOf\('lovable/); // no wildcard host matching (comments aside)
+    expect(head).toContain("'noindex, nofollow'");
   });
 });

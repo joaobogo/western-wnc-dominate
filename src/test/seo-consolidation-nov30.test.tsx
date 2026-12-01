@@ -210,9 +210,10 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
     const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
     const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
     // Round 3 (30 Nov 2026) replaced the file with a 169-URL version: the 118
-    // city URLs plus 51 redirected blog posts (see seo-round3.test.ts).
-    expect(locs).toHaveLength(169);
-    const city = locs.filter((l) => !l.startsWith("/blog/"));
+    // city URLs plus 51 redirected blog posts; 1 Dec 2026 added the 5 outdoor-
+    // kitchen URLs from PR #61 (see seo-round3.test.tsx).
+    expect(locs).toHaveLength(174);
+    const city = locs.filter((l) => l.startsWith("/service-areas/"));
     expect(new Set(city)).toEqual(new Set(handoffMap.keys()));
     expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");
     expect(rules.some((r) => r[0] === "/sitemap-redirects.xml" || r[0] === "/sitemap-*")).toBe(false);

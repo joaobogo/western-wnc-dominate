@@ -1,6 +1,24 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      /* Duplicate-domain fix (1 Dec 2026): the published Lovable address and the
+         www host send visitors to https://highlandernc.com, keeping path, query
+         (UTM, gclid) and hash. Exact hostnames only, so Lovable editor and preview
+         hosts (*.lovableproject.com, id-preview--*.lovable.app) are untouched. */
+      (function () {
+        var h = location.hostname;
+        if (h === 'western-wnc-dominate.lovable.app' || h === 'www.highlandernc.com') {
+          if (h === 'western-wnc-dominate.lovable.app') {
+            var m = document.createElement('meta');
+            m.name = 'robots';
+            m.content = 'noindex, nofollow';
+            document.head.appendChild(m);
+          }
+          location.replace('https://highlandernc.com' + location.pathname + location.search + location.hash);
+        }
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="J2_S18FiMOo00LfLcklPvWtUtoQjFRJcgQcOaAeQymg" />
