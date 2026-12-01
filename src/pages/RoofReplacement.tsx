@@ -45,7 +45,6 @@ import FinancingTeaser from "@/components/conversion/FinancingTeaser";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
-import MaterialComparison from "@/components/replacement/MaterialComparison";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
@@ -138,25 +137,11 @@ const timelineSteps = [
   { number: "06", title: "Final Walkthrough & Warranty", duration: "Same day", description: "Multi-point quality inspection followed by a personal walkthrough. You receive your complete warranty package before we leave." },
 ];
 
-const galleryItems: { image: string; title: string; category: string; href?: string }[] = [
-  { image: dormerCabin, title: "Dimensional Shingle Re-Roof: Dormered Mountain Home", category: "Shingle" },
-  { image: bravaGlenville, title: "Brava Synthetic Shake: Lake Glenville", category: "Synthetic", href: "/projects/brava-synthetic-shake-glenville" },
-  { image: asphaltHero, title: "CertainTeed Landmark: Waynesville", category: "Shingle", href: "/projects/certainteed-landmark-weathered-wood-waynesville" },
-  { image: metalRoof, title: "Standing Seam Dark Bronze: Highlands", category: "Metal", href: "/projects/standing-seam-metal-dark-bronze-highlands" },
-  { image: metalCabin, title: "Standing Seam on a Log Home", category: "Metal" },
-  { image: cedarRoof, title: "Cedar Shake Estate: Highlands", category: "Cedar", href: "/projects/cedar-shake-estate-highlands" },
-];
-
 const faqs = [
   { q: "How much does a roof replacement cost in Western North Carolina?", a: "Replacement pricing is scope-based — it depends on roof size, material choice, pitch complexity, and access conditions. Rather than publish a generic range, we provide a detailed, grouped-cost proposal after assessing your specific property — no ballpark figures, no surprises." },
   { q: "How long does a full roof replacement take?", a: "Most residential replacements are completed in 2–5 days depending on size, complexity, and weather. Steep-pitch and complex multi-gable homes may take slightly longer. We'll provide a specific timeline in your proposal and communicate daily throughout the project." },
-  { q: "Can I put a new roof over my existing shingles?", a: "We generally recommend full tear-off rather than layering. Overlay hides potential decking damage, adds excessive weight, voids many warranties, and shortens the new roof's lifespan. A clean tear-off lets us inspect every square foot of decking and install to full manufacturer specification." },
   { q: "What's the best roofing material for mountain homes?", a: "It depends on your property's elevation, wind exposure, design theme, and budget. CertainTeed Landmark PRO dimensional shingles offer the best value-to-performance ratio for most WNC homes. Standing seam metal is the premium long-term choice. We'll recommend based on your specific conditions." },
-  { q: "Do you handle the old roof removal and disposal?", a: "Yes. We handle complete tear-off, debris removal, and disposal. Your property is cleaned daily with magnetic nail sweeps and full debris removal. We leave your property cleaner than we found it." },
-  { q: "What warranties come with a roof replacement?", a: "Every replacement includes the manufacturer's material warranty (per the manufacturer's terms for the specified product line) plus Highlander's labor warranty. You receive a complete physical warranty package at your final walkthrough — documentation you can file and reference for decades." },
-  { q: "Will my homeowner's insurance cover roof replacement?", a: "If your roof was damaged by a covered event (storm, hail, fallen tree), your insurance may cover part or all of the replacement. We provide complete damage documentation, meet with your adjuster on-site, and coordinate the claim process from start to finish." },
   { q: "How do I know when it's time to replace rather than repair?", a: "If damage is isolated and your roof is under 15 years old, repair may be the right call. If you're seeing widespread shingle deterioration, recurring leaks, or your roof is 20+ years old, replacement is typically the better long-term investment. We'll assess honestly and explain both options." },
-  { q: "Do you offer financing for roof replacement?", a: "Yes. We offer flexible financing options to make roof replacement accessible regardless of timing. Ask about payment plans during your consultation — there's no obligation and no pressure." },
   { q: "Can I stay in my home during the replacement?", a: "Yes. While roof replacement involves significant noise, most homeowners stay in their homes throughout. We'll brief you on what to expect each day and take every precaution to minimize disruption to your household." },
 ];
 
@@ -383,7 +368,6 @@ const RoofReplacement = () => {
             </div>
           </div>
         </section>
-        <MaterialComparison />
             </>
           }
           costContext={
@@ -424,33 +408,6 @@ const RoofReplacement = () => {
           }
           proof={
             <>
-        <section className="section-padding bg-secondary/30">
-          <div className="container-tight">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
-              <div>
-                <span className="eyebrow mb-3 block">Replacement Projects</span>
-                <h2 className="section-heading">Recent Roof<br className="hidden md:block" /> Replacements.</h2>
-              </div>
-              <Link to="/recent-projects" className="group inline-flex items-center gap-2 text-sm font-semibold text-[hsl(var(--gold-ink))] hover:text-[hsl(var(--gold-ink))]/80 transition-colors font-body">
-                Full Gallery <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-              </Link>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {galleryItems.map((item, i) => (
-                <motion.div key={item.title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group relative aspect-[4/3] rounded-sm overflow-hidden">
-                  {item.href && <Link to={item.href} className="absolute inset-0 z-10" aria-label={`See the project: ${item.title}`} />}
-                  <img width={1600} height={1067} decoding="async" src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.92)] via-[hsl(var(--heritage-charcoal)/0.3)] to-transparent" />
-                  <div className="absolute top-3 left-3 text-caption font-body font-semibold uppercase tracking-[0.14em] bg-primary/90 text-primary-foreground px-2.5 py-1 rounded-sm">{item.category}</div>
-                  <div className="absolute bottom-0 left-0 right-0 p-4">
-                    <h3 className="font-heading font-semibold text-white text-sm">{item.title}</h3>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
         <section className="section-padding bg-background">
           <div className="container-tight">
             <AttributedReviews services={["roof-replacement"]} heading="What homeowners say about our roof replacement work" />
