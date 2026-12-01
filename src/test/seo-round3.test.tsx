@@ -197,3 +197,25 @@ describe("duplicate Lovable domain closed (1 Dec 2026)", () => {
     expect(head).toContain("'noindex, nofollow'");
   });
 });
+
+describe("round 4: every redirect-sitemap URL lands on an indexable sitemap page", () => {
+  const sitemapLocs = new Set([...sitemap.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
+  const redirectLocs = [...readFileSync("public/sitemap-redirects.xml", "utf8").matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
+  it("one 301, final page listed in sitemap.xml (so not noindex), never a noindexed hub", () => {
+    for (const loc of redirectLocs) {
+      const hit = applyRule(rules, loc);
+      expect(hit?.rule.status, loc).toBe(301);
+      const to = hit!.to.split("#")[0];
+      expect(applyRule(rules, to), `${loc} -> ${to} chains`).toBeNull();
+      expect(sitemapLocs.has(to), `${loc} -> ${to} is not in sitemap.xml`).toBe(true);
+      expect(to, loc).not.toMatch(/^\/service-areas\/(asheville|hendersonville)-nc$/);
+    }
+  });
+  it("Hendersonville roof repair stays a live, kept page (John's correction)", () => {
+    expect(applyRule(rules, "/service-areas/hendersonville-nc/roof-repair")).toBeNull();
+    expect(sitemapLocs.has("/service-areas/hendersonville-nc/roof-repair")).toBe(true);
+  });
+  it("no rule anywhere targets the two noindexed hubs", () => {
+    for (const r of rules) expect(r.to.replace(/\/$/, ""), r.from).not.toMatch(/\/service-areas\/(asheville|hendersonville)-nc$/);
+  });
+});
