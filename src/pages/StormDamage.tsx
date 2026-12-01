@@ -112,11 +112,8 @@ const insurancePoints = [
 ];
 
 const faqs = [
-  { q: "What should I do after storm damage?", a: "If water is entering the home, protect the interior if you can do so safely and call Highlander during office hours. Outside office hours, send a request for follow-up. Do not climb onto a wet or damaged roof. Assessment and temporary protection depend on conditions, safety, and availability." },
   { q: "Will you help with my insurance claim?", a: "We provide thorough documentation — photographs, written damage reports, and material/labor scopes — that supports your claim. We'll meet with your insurance adjuster on-site and provide supplemental documentation if the initial assessment misses covered damage. We do not file claims on your behalf or act as public adjusters." },
   { q: "Should I get a tarp on my roof right away?", a: "Temporary weather protection can help limit additional water entry, but it should only be installed when conditions are safe. Call Highlander during office hours to discuss the situation, and do not climb onto a wet or damaged roof yourself." },
-  { q: "How do I know if storm chasers are legitimate?", a: "Legitimate contractors don't go door-to-door pressuring you to sign contracts hours after a storm. When you compare local contractors, check for a permanent address, verifiable licensing and insurance, manufacturer certifications, and an established track record in Western North Carolina. If someone offers to 'waive your deductible,' that's a red flag — it's illegal in North Carolina." },
-  { q: "What if my insurance denies the claim?", a: "If we've documented legitimate storm damage and the claim is denied, we can provide additional documentation and meet with a re-inspector. We'll give you an honest assessment of whether the denial seems justified or whether further pursuit is warranted. We never pressure homeowners to file claims for damage we don't believe exists." },
   { q: "Can hail damage be invisible from the ground?", a: "Absolutely. Hail bruising — where the impact breaks the granule bond without visibly dislodging granules — is extremely common and virtually invisible from ground level. It accelerates aging and voids certain warranty protections. A professional roof inspection is the only reliable way to identify it." },
   { q: "Do I need to replace my whole roof if only part was damaged?", a: "Not necessarily. If damage is isolated to one area and we can match your existing materials, targeted repair is often the right approach. However, if damage is widespread or your roof was already near end-of-life, the storm may have simply accelerated a timeline that was already approaching. We'll give you an honest assessment either way." },
   { q: "What if a tree fell on my roof?", a: "Keep people away from the affected area and do not climb onto the roof or attempt to remove the tree yourself. Contact the appropriate emergency service if there is an immediate safety hazard, then call Highlander during office hours to discuss roof assessment and repair options." },
@@ -243,8 +240,8 @@ const StormDamage = () => {
           answer="After a storm in the mountains, the damage that matters most is often what you can't see from the ground: lifted shingles that have lost their seal, cracked flashing, and dented metal or gutters. We document it with photos and a written scope you can give your insurer. We don't file claims or act as adjusters. We handle storm damage repair in Franklin and across Macon County, and throughout Western NC."
           points={["Damage documentation for your insurance claim", "Temporary protection to stop further water intrusion", "Full repair or replacement once scope is set"]}
         />
-        <aside aria-label="Recent mountain storms" className="container-tight max-w-4xl pb-12">
-          <h2 className="font-heading font-bold text-xl text-foreground mb-2">Recent mountain storms</h2>
+        <aside aria-label="Recent storms we have responded to" className="container-tight max-w-4xl pb-12">
+          <h2 className="font-heading font-bold text-xl text-foreground mb-2">Recent storms we&apos;ve responded to</h2>
           <p className="font-body text-muted-foreground leading-relaxed">
             On July 28, 2026, a Severe Thunderstorm Warning covered Highlands and southeastern Macon County.{" "}
             <Link to="/blog/highlands-nc-storm-damage-july-28-2026" className="font-semibold text-primary underline underline-offset-4">
@@ -375,46 +372,6 @@ const StormDamage = () => {
           process={
             <>
         {/* ─── INSURANCE SUPPORT ─── */}
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-5xl">
-            <div className="grid lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-              <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="lg:col-span-2">
-                <span className="eyebrow mb-3 block">Insurance Support</span>
-                <h2 className="section-heading mb-5">We Document.<br /> You Decide.</h2>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body mb-4">
-                  Filing an insurance claim after storm damage can feel overwhelming. While we are not public adjusters and do not decide coverage, we can provide contractor documentation and on-site information about the observed damage and proposed work.
-                </p>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body">
-                  Our goal is to document the roof condition and proposed work clearly so you have useful contractor information for conversations with your carrier or adjuster.
-                </p>
-              </motion.div>
-
-              <div className="lg:col-span-3">
-                <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-sm p-6 md:p-8">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="w-10 h-10 rounded-sm bg-primary/6 flex items-center justify-center">
-                      <FileText className="w-4 h-4 text-primary" aria-hidden="true" />
-                    </div>
-                    <h3 className="font-heading font-bold text-foreground text-lg">What We Provide for Your Claim</h3>
-                  </div>
-                  <ul className="space-y-3.5">
-                    {insurancePoints.map((point) => (
-                      <li key={point} className="flex items-start gap-3">
-                        <CheckCircle className="w-4 h-4 mt-0.5 text-primary/80 flex-shrink-0" aria-hidden="true" />
-                        <span className="text-muted-foreground text-body-xs font-body leading-snug">{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-6 pt-5 border-t border-border">
-                    <p className="text-muted-foreground text-xs font-body italic">
-                      Note: Highlander Building Services provides documentation and contractor support for insurance claims. We do not act as public adjusters, and we never recommend filing claims for damage we have not verified.
-                    </p>
-                  </div>
-                </motion.div>
-              </div>
-            </div>
-          </div>
-        </section>
             </>
           }
           proof={

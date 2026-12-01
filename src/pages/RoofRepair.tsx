@@ -30,7 +30,6 @@ import CostContextBlock from "@/components/conversion/CostContextBlock";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
-import UrgentActionSteps from "@/components/emergency/UrgentActionSteps";
 import RepairPhotoProof from "@/components/emergency/RepairPhotoProof";
 import FastLeadForm from "@/components/FastLeadForm";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
@@ -78,10 +77,7 @@ const faqs = [
   { q: "What should I do if my roof is leaking?", a: "If water is entering the home, protect the interior if you can do so safely and call Highlander during office hours. Outside office hours, send a request for follow-up. Do not climb onto a wet or damaged roof. Temporary weather protection may be discussed when conditions and scheduling allow." },
   { q: "How much does a roof repair cost?", a: "Repair pricing is scope-based — it depends on the type of damage, materials involved, and accessibility. Rather than publish a generic range, we provide exact, itemized pricing after an on-site assessment so the number reflects the actual work." },
   { q: "Will you try to sell me a new roof when I only need a repair?", a: "No. We diagnose honestly and recommend based on what your roof actually needs. If a targeted repair will solve the problem, that's what we'll recommend — and we'll document our reasoning so you can verify our logic." },
-  { q: "Do your repair services come with a warranty?", a: "Yes. Every repair we perform comes with a Highlander labor warranty covering the work we completed. The duration depends on the scope, and we'll specify it clearly before work begins." },
-  { q: "Can you repair a roof during rain or winter?", a: "Permanent roof repairs require suitable weather and safe working conditions. When water is entering the home, call to discuss temporary protection options; the appropriate response depends on the roof, weather, access, and crew availability." },
   { q: "How do I know if the leak is coming from my roof and not somewhere else?", a: "Not all interior water stains come from the roof — condensation, plumbing issues, and window failures can mimic roof problems. Our diagnostic process identifies the actual source before recommending a solution. If it's not your roof, we'll tell you." },
-  { q: "Do you handle insurance claims for storm damage?", a: "Yes. We provide complete damage documentation with photographs and measurements, meet with your insurance adjuster on-site if needed, and coordinate the repair process through your claim." },
   { q: "What if the repair reveals bigger problems underneath?", a: "If we discover additional issues during repair — like decking damage or widespread underlayment failure — we stop, document what we've found, and discuss your options before proceeding. You always approve the scope of work." },
 ];
 
@@ -180,7 +176,6 @@ const RoofRepair = () => {
           }
           quickAnswer={
             <>
-        <UrgentActionSteps variant="repair" />
         <AnswerBlock
           question="What does roof repair cover, and when is repair the right call?"
           answer="Roof repair addresses a specific, contained failure — a leak, wind-lifted shingles, damaged flashing, or a compromised penetration — without replacing the entire roof. Repair is usually the right call when the roof is otherwise sound and has meaningful service life left. Highlander inspects first and tells you plainly whether repair or replacement makes more sense."
@@ -228,29 +223,6 @@ const RoofRepair = () => {
                 <div className="w-2 h-2 rounded-full bg-[hsl(var(--heritage-green)/0.5)]" />
               </div>
             </motion.div>
-          </div>
-        </section>
-        <section className="section-padding bg-background">
-          <div className="container-tight">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
-              <span className="eyebrow mb-3 block">Our Repair Philosophy</span>
-              <h2 className="section-heading mb-4">We Fix the Cause,<br className="hidden md:block" /> Not Just the Symptom.</h2>
-              <p className="text-muted-foreground text-base font-body max-w-lg mx-auto">
-                Too many patch jobs fail because they treat where the water shows up — not where it gets in. Our approach is diagnostic first, repair second.
-              </p>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
-              {repairPhilosophy.map((item, i) => (
-                <motion.div key={item.title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.07 }} className="group bg-card border border-border rounded-sm p-6 md:p-7 hover:border-primary/15 card-lift">
-                  <div className="w-10 h-10 rounded-sm bg-primary/6 flex items-center justify-center mb-5 group-hover:bg-primary/12 transition-colors">
-                    <item.icon className="w-5 h-5 text-primary" />
-                  </div>
-                  <h3 className="font-heading font-bold text-foreground text-base mb-2.5 group-hover:text-primary transition-colors">{item.title}</h3>
-                  <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{item.detail}</p>
-                </motion.div>
-              ))}
-            </div>
           </div>
         </section>
         <section className="bg-primary text-primary-foreground tartan-dark">
@@ -337,36 +309,7 @@ const RoofRepair = () => {
         </section>
             </>
           }
-          whatsIncluded={
-            <>
-        <section className="section-padding bg-muted/20">
-          <div className="container-tight max-w-4xl">
-            <div className="text-center mb-8">
-              <span className="eyebrow mb-3 block">Ongoing Care</span>
-              <h2 className="section-heading mb-4">Preventive Maintenance for<br className="hidden md:block" /> Western NC Roofs.</h2>
-              <p className="text-muted-foreground text-base font-body max-w-2xl mx-auto">
-                The local climate — freeze-thaw cycles, wind-driven rain, heavy pollen and organic debris — creates unique roofing challenges. Regular roof maintenance catches small failures at seams, sealants, and fasteners before they turn into interior damage, and it helps extend roof life.
-              </p>
-            </div>
-            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-4 max-w-3xl mx-auto">
-              {[
-                "Flashing, boot, and penetration inspection",
-                "Sealant refresh at exposed fasteners and terminations",
-                "Debris cleared from the roof and gutters",
-                "Documented condition report with photos",
-                "Repair-vs-replace guidance you can plan around",
-                "Priority scheduling on future service calls",
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-3">
-                  <CheckCircle className="w-4 h-4 text-[hsl(var(--gold-ink))] shrink-0 mt-0.5" aria-hidden="true" />
-                  <span className="text-foreground/80 font-body leading-relaxed">{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-            </>
-          }
+          whatsIncluded={null}
           costContext={
             <>
         <CostContextBlock serviceLabel="roof repair" variant="repair" />
