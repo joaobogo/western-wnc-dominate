@@ -53,6 +53,18 @@ export const outdoorLivingContent: ConstructionPageContent = {
     ],
   },
   featuredProjects: { heading: "A Sylva deck rebuild, start to finish", slugs: ["deck-railing-rebuild-sylva"] },
+  // SEO round 3 (30 Nov 2026): /construction/outdoor-living/outdoor-kitchens had no
+  // real project behind it, so per John's handoff it was merged here and 301s here.
+  secondAngle: {
+    id: "outdoor-kitchens",
+    eyebrow: "Outdoor kitchens & fireplaces",
+    heading: "Outdoor kitchens, grill stations and fireplaces",
+    paragraphs: [
+      "We build grill stations, full outdoor kitchens, fire pits and outdoor fireplaces, usually under a covered patio or porch so the space gets used more than a few weekends a year. Our Cashiers screened porch has a stone fireplace at its center.",
+      "Cover it: an uncovered kitchen on the plateau sees more rain than most of the country, and a roof over the cooking area protects cabinetry and appliances and adds months to the season. Grills and fireplaces have clearances to wood framing, and a covered grill needs a vent hood or open sides.",
+      "Gas lines, GFCI circuits and water need permits and licensed trades, and we coordinate them inside one schedule. Stone, brick, stainless and sealed concrete winter well; anything that holds water cracks in freeze-thaw, so drainage is built into the base.",
+    ],
+  },
   faqs: [
     {
       question: "Should I build a deck or a screened porch?",
@@ -68,7 +80,7 @@ export const outdoorLivingContent: ConstructionPageContent = {
   ],
   related: [
     { label: "All construction services", href: "/construction", description: "Additions, porches, decks and remodels" },
-    { label: "Outdoor kitchens", href: "/construction/outdoor-living/outdoor-kitchens", description: "Cooking and dining outside" },
     { label: "Hardscape", href: "/construction/outdoor-living/hardscape", description: "Walls, steps and paths" },
+    { label: "Home additions", href: "/construction/additions", description: "More room, tied into the roof" },
   ],
 };

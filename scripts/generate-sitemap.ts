@@ -81,7 +81,6 @@ const staticRoutes: SitemapEntry[] = [
   { path: "/construction/additions" },
   { path: "/construction/outdoor-living" },
   { path: "/construction/outdoor-living/patios" },
-  { path: "/construction/outdoor-living/outdoor-kitchens" },
   { path: "/construction/outdoor-living/hardscape" },
   { path: "/construction/renovations" },
   { path: "/construction/siding" },

@@ -102,18 +102,18 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       },
       {
         question: "What does a new roof cost in Franklin?",
-        answer: "Most Franklin homes are dimensional shingle re-roofs. Valley homes cost less to roof than plateau homes because access and snow load are easier. Current ranges are in our Western NC roof cost guide.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs in Franklin" },
+        answer: "Most Franklin homes are dimensional shingle re-roofs. See current ranges on our Western NC roof cost guide. Valley homes cost less to roof than plateau homes because access and snow load are easier.",
+        link: { href: "/roofing-cost-western-nc", label: "Western NC roof cost guide" },
       },
       {
         question: "How long will a new roof last in Franklin?",
         answer: "At about 2,100 ft, a dimensional shingle roof usually lasts 18–25 years here, and standing seam metal 40+. Wind off the Little Tennessee valley is what shortens it most.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
+        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "Roof lifespan guide" },
       },
       {
-        question: "Should I repair or replace my roof after a storm in Franklin?",
-        answer: "If the damage is in one spot and the decking is sound, repair. If shingles have lost their seal across a whole slope, replace. We document it either way for your insurer.",
-        link: { href: "/roofing/storm-damage", label: "Storm damage repair" },
+        question: "Should I repair or replace after a storm in Franklin?",
+        answer: "If the damage is local and the decking is sound, repair. If shingles have lost their seal across a whole slope, replace. We document either way for your insurer.",
+        link: { href: "/roofing/storm-damage", label: "Storm damage" },
       },
     ],
   }),
@@ -136,8 +136,8 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     ],
     faqs: [
       {
-        question: "I'm not in Highlands most of the year. How does that work?",
-        answer: "We do the inspection, send you a written scope and photos, and update you with photos while the work happens.",
+        question: "Can you replace my roof while I'm away for the season?",
+        answer: "Yes. Most of our Highlands clients are seasonal. We send photos at each stage.",
       },
       {
         question: "Brava or standing seam?",
@@ -150,17 +150,12 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "What's the best roof for a house at 4,000 ft in Highlands?",
         answer: "Standing seam metal or Brava synthetic shake, with ice-and-water shield in every valley and along the eaves. Dimensional shingles age faster up here.",
-        link: { href: "/blog/best-roofing-materials-highlands-nc", label: "Best roofing materials for NC mountain homes" },
+        link: { href: "/blog/best-roofing-materials-highlands-nc", label: "Best materials guide" },
       },
       {
         question: "How much does a metal roof cost in Highlands?",
         answer: "Standing seam runs $1,300–$2,100 per square installed in Western NC. Steep pitches and complex estate roofs on the plateau usually land at the upper end.",
-        link: { href: "/roofing/metal/cost", label: "Metal roofing cost in Western NC" },
-      },
-      {
-        question: "Why does a new roof cost more in Highlands than in Franklin?",
-        answer: "Steep lots, long carries, more ice-and-water shield and more complex estate roofs all add labor. Our cost guide has a section on Highlands and the plateau.",
-        link: { href: "/roofing-cost-western-nc#highlands", label: "What a roof costs in Highlands" },
+        link: { href: "/roofing/metal/cost", label: "Metal roofing cost" },
       },
     ],
     serviceLines: {
@@ -194,8 +189,8 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
         answer: "Yes. We match the color and profile, and we upgrade what you can't see: underlayment, flashing and ventilation.",
       },
       {
-        question: "Why do so many Waynesville roofs get ice dams?",
-        answer: "Poor attic ventilation. Heat escapes, melts the snow, and the water refreezes at the cold eave. We fix the airflow as part of the re-roof.",
+        question: "Why does my Waynesville roof get ice dams?",
+        answer: "Poor attic ventilation. Heat melts the snow and it refreezes at the cold eave. We fix intake and ridge ventilation as part of the re-roof.",
       },
       {
         question: "Do you do small jobs in Waynesville?",
@@ -204,18 +199,13 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       },
       {
         question: "Can a historic home in Waynesville get a metal roof?",
-        answer: "Often, yes. Inside a local historic district, the town may review the change first. We help you pick a profile and color that fit the house.",
+        answer: "Often yes. Inside the historic district, the town reviews it. We help pick a profile and color that fit the house.",
         link: { href: "/roofing/metal", label: "Metal roofing" },
       },
       {
         question: "How long does a re-roof take in Waynesville?",
-        answer: "Our documented Waynesville job, a 4,100 sq ft CertainTeed Landmark re-roof, took 4 days. Most homes take 1 to 3 days on the roof, depending on size and weather.",
+        answer: "Our documented Waynesville job, a 4,100 sq ft CertainTeed Landmark re-roof, took 4 days. Most homes take 2–5 days depending on size and weather.",
         link: { href: "/projects/certainteed-landmark-weathered-wood-waynesville", label: "See the Waynesville re-roof" },
-      },
-      {
-        question: "What does a new roof cost in Waynesville?",
-        answer: "Most Waynesville homes are dimensional shingle or standing seam re-roofs. Pitch, access and tear-off layers move the price; current ranges are in our cost guide.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs in Waynesville" },
       },
     ],
   }),
@@ -240,13 +230,13 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     ],
     faqs: [
       {
-        question: "Why does my Cashiers roof grow moss so fast?",
-        answer:
-          "Shade, fog and rain keep it damp. Algae-resistant shingles, cutting back overhanging branches, and keeping the valleys clear make the biggest difference.",
+        question: "Why is there moss on my Cashiers roof?",
+        answer: "Shade, fog and 80+ inches of rain keep it damp. Algae-resistant shingles, trimming overhanging limbs and clear valleys fix most of it.",
       },
       {
-        question: "Synthetic or real cedar in Cashiers?",
-        answer: "We usually recommend Brava synthetic shake or slate here. You get the look without the rot risk that comes with this much moisture.",
+        question: "Is Brava synthetic shake worth it in Cashiers?",
+        answer: "On wooded, wet lots, usually yes. You get the shake look without the rot and moss risk of real cedar.",
+        link: { href: "/roofing/brava-synthetic", label: "Brava synthetic roofing" },
       },
       {
         question: "Do you work at Lake Glenville and in Sapphire?",
@@ -255,17 +245,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "Should we rebuild our deck with composite in Cashiers?",
         answer: "In this much moisture, composite outlasts wood by years and doesn't need yearly sealing. We check the ledger and footings first.",
-        link: { href: "/construction/decks", label: "Deck building and rebuilds" },
-      },
-      {
-        question: "How long does a roof last in Cashiers?",
-        answer: "At about 3,500 ft, wind, UV, ice and 80+ inches of rain shorten roof life. Dimensional shingles sit at the low end of their range up here; standing seam metal still lasts 40+ years.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
-      },
-      {
-        question: "What does a new roof cost in Cashiers?",
-        answer: "Plateau roofs cost more than valley roofs: steeper lots, more ice-and-water shield and more complex rooflines. Our cost guide covers Cashiers and Highlands in its own section.",
-        link: { href: "/roofing-cost-western-nc#highlands", label: "What a roof costs in Cashiers" },
+        link: { href: "/construction/decks", label: "Decks" },
       },
     ],
   }),
@@ -288,12 +268,12 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     ],
     faqs: [
       {
-        question: "Where is your Sylva showroom?",
-        answer: `${napLine(SYLVA)}, open ${SYLVA.hours[0].label}. Come by and see materials in person.`,
+        question: "Do you have a showroom in Sylva?",
+        answer: `Yes: ${SYLVA.streetAddress}, ${SYLVA.hours[0].label}.`,
       },
       {
-        question: "Do you work on rental properties?",
-        answer: "Yes. We do repairs and replacements on rentals, give you the scope and price in writing, and schedule around your tenants.",
+        question: "Can you fix a roof between tenants on a Sylva rental?",
+        answer: "Yes. Written scope and price up front, scheduled around your tenants.",
       },
       {
         question: "Can you re-roof an older downtown home without changing its look?",
@@ -307,16 +287,6 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
         question: "What roof problems are most common in Sylva?",
         answer: "River-valley humidity: moss on north slopes, rotted decking at the eaves, and old chimney flashing.",
         link: { href: "/roofing/roof-repair", label: "Roof repair" },
-      },
-      {
-        question: "How long will a new roof last in Sylva?",
-        answer: "At about 2,000 ft, a dimensional shingle roof usually lasts 18–25 years and standing seam metal 40+. Shade and damp north slopes are what shorten it here.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
-      },
-      {
-        question: "What does a new roof cost in Sylva?",
-        answer: "Most Sylva homes are dimensional shingle re-roofs, with standing seam on steeper or longer-held homes. Current ranges are in our Western NC roof cost guide.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs in Sylva" },
       },
     ],
   }),
@@ -332,32 +302,22 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     proof: [franklinAdditionNearby],
     faqs: [
       {
-        question: "Do you work around rental bookings?",
-        answer: "Yes. We plan the start date and crew schedule around your calendar so the house is back in service as fast as possible.",
+        question: "Can you work around my vacation rental bookings?",
+        answer: "Yes. We set the start date around your calendar.",
       },
       {
         question: "Metal or shingles for a Murphy home?",
-        answer:
-          "Both work well here. Dimensional shingles (CertainTeed Landmark Pro) cost less up front. Standing seam lasts longer and handles summer storms and falling branches better.",
+        answer: "Shingles cost less up front. Standing seam lasts longer and handles summer storms and falling limbs better.",
+        link: { href: "/roofing/metal/cost", label: "Metal roofing cost" },
       },
       {
         question: "Do you serve Hiwassee Dam, Bear Paw and Hanging Dog?",
         answer: "Yes, along with the rest of Cherokee County.",
       },
       {
-        question: "Who handles permits for a roof in Murphy?",
-        answer: "Cherokee County building inspections, in Murphy. Inside town limits the Town of Murphy is involved. We pull the permits and book the inspections.",
+        question: "Who handles permits in Murphy?",
+        answer: "Cherokee County inspections, in Murphy. Inside town limits the Town of Murphy is involved. We pull them.",
         link: { href: "/service-areas/murphy-nc/roof-repair", label: "Roof repair in Murphy" },
-      },
-      {
-        question: "How long will a new roof last in Murphy?",
-        answer: "At about 1,600 ft, heat, humidity and falling limbs matter more than snow. A dimensional shingle roof usually lasts 18–25 years and standing seam metal 40+.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
-      },
-      {
-        question: "What does a new roof cost in Murphy?",
-        answer: "Shingles cost less up front; standing seam costs more and lasts longer. Our cost guide has current ranges, and metal runs $650–$2,100 per square installed.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs in Murphy" },
       },
     ],
   }),
@@ -374,13 +334,14 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     proof: [franklinAdditionNearby],
     faqs: [
       {
-        question: "Can you build an outdoor kitchen on our lake deck?",
-        answer: "Yes. We design the deck to carry it, run the gas and electric with licensed trades, and roof it if you want it covered.",
+        question: "Can you build an outdoor kitchen on our lakefront deck?",
+        answer: "Yes. We size the deck for it and roof it if you want it covered.",
         link: { href: "/construction/outdoor-living", label: "Outdoor living" },
       },
       {
-        question: "Composite or wood for a Lake Chatuge deck?",
-        answer: "Composite, in most cases. In lake humidity, wood needs yearly upkeep and rots at the joists. Composite doesn't.",
+        question: "What's the best decking for Lake Chatuge?",
+        answer: "Composite with hidden fasteners. Lake humidity rots wood joists and cups boards.",
+        link: { href: "/construction/decks", label: "Decks" },
       },
       {
         question: "Do you work in Shooting Creek and Tusquittee?",
@@ -391,19 +352,8 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
         answer: "Clay County building inspections, in Hayesville. We pull the permit and book the inspections.",
       },
       {
-        question: "Do lake houses on Chatuge need a different roof?",
+        question: "Do lake houses need a different roof?",
         answer: "Wind across the open water needs tight edge metal and high-wind nailing at the eaves and rakes.",
-        link: { href: "/blog/best-roofing-materials-highlands-nc", label: "Best roofing materials for NC mountain homes" },
-      },
-      {
-        question: "How long will a new roof last in Hayesville?",
-        answer: "At about 1,900 ft, lake humidity and summer storms matter more than snow. A dimensional shingle roof usually lasts 18–25 years and standing seam metal 40+.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
-      },
-      {
-        question: "What does a new roof cost in Hayesville?",
-        answer: "Lake and valley homes here are mostly dimensional shingle or standing seam re-roofs. Current ranges are in our Western NC roof cost guide.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs in Hayesville" },
       },
     ],
   }),
@@ -430,35 +380,20 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     faqs: [
       {
         question: "My metal roof leaks at the screws. Do I need a new roof?",
-        answer:
-          "Usually not. Replacing the fasteners and re-sealing the penetrations fixes most of those leaks for a fraction of the cost. We'll tell you honestly if the panels themselves are done.",
+        answer: "Usually not. Replacing the fasteners and re-sealing the penetrations fixes most of those leaks. We did exactly that for Tom Scott's Lake Toxaway cabin.",
       },
       {
-        question: "Can you work with our designer?",
-        answer: "Yes. We build to the design team's drawings and coordinate the roof tie-ins on porches and additions.",
+        question: "Can you build to our designer's plans?",
+        answer: "Yes. We build to the design team's drawings and handle the roof tie-ins.",
       },
       {
         question: "Standing seam or Brava for a lake lodge?",
-        answer: "Standing seam for a clean line and the longest life. Brava synthetic shake if you want the classic shake look without the upkeep.",
+        answer: "Standing seam for the longest life and a clean line. Brava for the shake look without the upkeep.",
+        link: { href: "/roofing/brava-synthetic", label: "Brava synthetic roofing" },
       },
       {
         question: "Who handles permits at Lake Toxaway?",
         answer: "Transylvania County. We pull the permit and book the inspections.",
-      },
-      {
-        question: "How long does a metal roof last at Lake Toxaway?",
-        answer: "Standing seam usually lasts 40+ years here. Exposed-fastener metal lasts 25–35, as long as the screws and gaskets are kept up.",
-        link: { href: "/blog/roof-lifespan-mountain-home-wnc", label: "How long roofs last in the NC mountains" },
-      },
-      {
-        question: "Is standing seam worth it over screw-down metal on a lake house?",
-        answer: "Usually, yes. Standing seam has no exposed screws to back out, which is where screw-down roofs leak. Screw-down panels still make sense on outbuildings.",
-        link: { href: "/roofing/metal/cost", label: "Metal roofing cost in Western NC" },
-      },
-      {
-        question: "What does a new roof cost at Lake Toxaway?",
-        answer: "At about 3,000 ft, steep lots and lake access move the price. Our cost guide has current ranges for metal and other roofs.",
-        link: { href: "/roofing-cost-western-nc", label: "What a roof costs at Lake Toxaway" },
       },
     ],
   }),

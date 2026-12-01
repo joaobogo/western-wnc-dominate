@@ -53,7 +53,7 @@ const ConstructionServicePage = ({ c, serviceType, form, featured, after }: Prop
     {c.serviceCards && <ServiceCards {...c.serviceCards} />}
     {c.included && <IconCards {...c.included} />}
     {c.angle && <AngleBlock {...c.angle} />}
-    {c.secondAngle && <AngleBlock {...c.secondAngle} id="second-angle-heading" />}
+    {c.secondAngle && <AngleBlock {...c.secondAngle} id={c.secondAngle.id ?? "second-angle-heading"} />}
     {featured}
     {c.cost && <CostSection {...c.cost} />}
     <HowItWorks />

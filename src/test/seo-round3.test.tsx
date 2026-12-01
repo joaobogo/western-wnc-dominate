@@ -130,22 +130,49 @@ describe("section 2: repeated sections trimmed on the service pages", () => {
   });
 });
 
-const CITIES = ["franklin-nc", "highlands-nc", "waynesville-nc", "cashiers-nc", "sylva-nc", "murphy-nc", "hayesville-nc", "lake-toxaway-nc"];
+// The handoff's exact questions ("architect's" written as "designer's": banned word).
+const PDF_QUESTIONS: Record<string, string[]> = {
+  "franklin-nc": ["What does a new roof cost in Franklin?", "How long will a new roof last in Franklin?", "Should I repair or replace after a storm in Franklin?"],
+  "highlands-nc": ["What's the best roof for a house at 4,000 ft in Highlands?", "How much does a metal roof cost in Highlands?", "Can you replace my roof while I'm away for the season?"],
+  "waynesville-nc": ["Why does my Waynesville roof get ice dams?", "Can a historic home in Waynesville get a metal roof?", "How long does a re-roof take in Waynesville?"],
+  "cashiers-nc": ["Why is there moss on my Cashiers roof?", "Is Brava synthetic shake worth it in Cashiers?", "Should we rebuild our deck with composite in Cashiers?"],
+  "sylva-nc": ["Do you have a showroom in Sylva?", "Can you fix a roof between tenants on a Sylva rental?", "What roof problems are most common in Sylva?"],
+  "murphy-nc": ["Metal or shingles for a Murphy home?", "Can you work around my vacation rental bookings?", "Who handles permits in Murphy?"],
+  "hayesville-nc": ["What's the best decking for Lake Chatuge?", "Can you build an outdoor kitchen on our lakefront deck?", "Do lake houses need a different roof?"],
+  "lake-toxaway-nc": ["My metal roof leaks at the screws. Do I need a new roof?", "Can you build to our designer's plans?", "Standing seam or Brava for a lake lodge?"],
+};
 
 describe("section 4: long-question Q&As on the eight city pages", () => {
-  for (const slug of CITIES) {
-    it(`${slug}: links the cost hub and the deeper guides, no brackets`, () => {
+  const townPage = readFileSync("src/pages/TownPage.tsx", "utf8");
+  it("every hand-written city page links the cost hub (What a roof costs in {town})", () => {
+    expect(townPage).toContain("What a roof costs in ${town.name}");
+    expect(townPage).toContain('"/roofing-cost-western-nc#highlands"');
+    expect(townPage).toMatch(/moreLinks\.map/);
+  });
+  for (const [slug, wanted] of Object.entries(PDF_QUESTIONS)) {
+    it(`${slug}: the handoff's three questions, live links, no brackets, no duplicates`, () => {
       const town = allTowns.find((t) => t.slug === slug)!;
       const copy = getCityPageCopy(town)!;
-      const links = copy.faqs.flatMap((f) => (f.link ? [f.link] : []));
-      expect(links.some((l) => l.href.startsWith("/roofing-cost-western-nc")), slug).toBe(true);
-      expect(links.length, slug).toBeGreaterThanOrEqual(3);
-      for (const l of links) expect(applyRule(rules, l.href.split("#")[0]), `${slug} ${l.href}`).toBeNull();
+      const questions = copy.faqs.map((f) => f.question);
+      for (const q of wanted) expect(questions, slug).toContain(q);
+      expect(new Set(questions).size, slug).toBe(questions.length);
       for (const f of copy.faqs) {
         expect(`${f.question} ${f.answer}`, slug).not.toMatch(/[[\]]|architect/i);
+        if (f.link) expect(applyRule(rules, f.link.href.split("#")[0]), `${slug} ${f.link.href}`).toBeNull();
       }
-      const questions = copy.faqs.map((f) => f.question);
-      expect(new Set(questions).size, slug).toBe(questions.length);
     });
   }
+});
+
+describe("outdoor kitchens merged into outdoor living (no real project)", () => {
+  it("301s in one hop to the outdoor living section and is gone from the sitemap", () => {
+    for (const v of ["/construction/outdoor-living/outdoor-kitchens", "/construction/outdoor-living/outdoor-kitchens/"]) {
+      const hit = applyRule(rules, v);
+      expect(hit?.rule.force, v).toBe(true);
+      expect(hit?.to, v).toBe("/construction/outdoor-living#outdoor-kitchens");
+    }
+    expect(inSitemap("/construction/outdoor-living/outdoor-kitchens")).toBe(false);
+    expect(readFileSync("src/content/construction/outdoor-living.ts", "utf8")).toContain('id: "outdoor-kitchens"');
+    for (const r of rules) expect(r.to, r.from).not.toBe("/construction/outdoor-living/outdoor-kitchens");
+  });
 });

@@ -26,13 +26,11 @@ import asphalt003Avif from "@/assets/gallery/asphalt-003.webp?w=640;960;1280;160
 import asphalt003Webp from "@/assets/gallery/asphalt-003.webp?w=640;960;1280;1600&format=webp&as=srcset";
 import HeroImage from "@/components/media/HeroImage";
 import AnswerBlock from "@/components/seo/AnswerBlock";
-import CostOfWaiting from "@/components/conversion/CostOfWaiting";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import UrgentActionSteps from "@/components/emergency/UrgentActionSteps";
-import InsuranceDocHelp from "@/components/emergency/InsuranceDocHelp";
 import RepairPhotoProof from "@/components/emergency/RepairPhotoProof";
 import FastLeadForm from "@/components/FastLeadForm";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
@@ -43,22 +41,6 @@ import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
-
-const commonProblems = [
-  { icon: Droplets, title: "Active Leaks & Water Intrusion", detail: "Water stains on ceilings, dripping during rain, or moisture in the attic. We trace the water back to its true origin point — which is often far from where it appears inside." },
-  { icon: Wind, title: "Wind-Damaged or Missing Shingles", detail: "High-altitude gusts can lift, crack, or strip shingles entirely. Even a few bare spots expose underlayment and decking to rapid deterioration if left unaddressed." },
-  { icon: Layers, title: "Flashing Failures", detail: "Step, counter, and chimney flashing are the most common failure points on mountain roofs. Improper or aged flashing is behind the majority of the calls we receive." },
-  { icon: AlertTriangle, title: "Pipe Boot & Penetration Leaks", detail: "Rubber pipe boots degrade over time, especially at elevation where UV exposure is more intense. Cracked boots are a leading cause of hidden moisture on roofs that are otherwise in good condition." },
-  { icon: ThermometerSun, title: "Ice Dam & Ridge Vent Issues", detail: "Inadequate ventilation causes ice damming in winter and heat buildup in summer. Both accelerate material degradation and can cause interior water damage." },
-  { icon: TrendingDown, title: "Sagging, Soft Spots, or Decking Damage", detail: "Soft spots underfoot or visible sag lines indicate moisture has compromised the structural decking. This requires immediate assessment to prevent further structural damage." },
-];
-
-const escalationReasons = [
-  { title: "A small flashing gap becomes interior water damage", detail: "A quarter-inch gap at a chimney base can channel gallons of water into wall cavities during a single heavy rain — damaging insulation, framing, and interior finishes." },
-  { title: "A missing shingle exposes underlayment to UV breakdown", detail: "Underlayment is designed to be a secondary barrier, not a primary one. Once exposed to direct sunlight, it degrades within months — turning a small repair into a full section replacement." },
-  { title: "A cracked pipe boot lets moisture into your attic for months", detail: "Slow drips often go unnoticed until mold has spread across sheathing and insulation. The cost multiplies with every month of undetected moisture." },
-  { title: "Ice damming from poor ventilation damages soffits and fascia", detail: "Recurring ice dams don't just damage shingles — they force water behind gutters and fascia boards and into soffit cavities, causing wood rot that extends well beyond the roof surface." },
-];
 
 const repairPhilosophy = [
   { icon: Search, title: "Diagnose the Root Cause", detail: "We don't patch where water appears — we trace it to where it enters. Water often travels along rafters and decking before showing up inside, making accurate diagnosis critical." },
@@ -199,7 +181,6 @@ const RoofRepair = () => {
           quickAnswer={
             <>
         <UrgentActionSteps variant="repair" />
-        <InsuranceDocHelp variant="repair" />
         <AnswerBlock
           question="What does roof repair cover, and when is repair the right call?"
           answer="Roof repair addresses a specific, contained failure — a leak, wind-lifted shingles, damaged flashing, or a compromised penetration — without replacing the entire roof. Repair is usually the right call when the roof is otherwise sound and has meaningful service life left. Highlander inspects first and tells you plainly whether repair or replacement makes more sense."
@@ -247,78 +228,6 @@ const RoofRepair = () => {
                 <div className="w-2 h-2 rounded-full bg-[hsl(var(--heritage-green)/0.5)]" />
               </div>
             </motion.div>
-          </div>
-        </section>
-        <section className="section-padding bg-secondary tartan-bg">
-          <div className="container-tight">
-            <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="max-w-2xl mx-auto text-center mb-12 md:mb-14">
-              <span className="eyebrow mb-3 block">What We See Most</span>
-              <h2 className="section-heading mb-4">Roofing Problems We Diagnose{" "}<br className="hidden md:block" /> and Resolve.</h2>
-              <p className="text-muted-foreground text-base font-body max-w-lg mx-auto">
-                These are the most common calls we receive from homeowners across Western North Carolina — and the conditions we're best equipped to resolve.
-              </p>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
-              {commonProblems.map((problem, i) => (
-                <motion.div key={problem.title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.06 }} className="group bg-card border border-border rounded-sm p-6 hover:border-primary/15 card-lift">
-                  <div className="w-10 h-10 rounded-sm bg-primary/6 flex items-center justify-center mb-4 group-hover:bg-primary/12 transition-colors">
-                    <problem.icon className="w-5 h-5 text-primary" />
-                  </div>
-                  <h3 className="font-heading font-bold text-foreground text-sm mb-2 group-hover:text-primary transition-colors">{problem.title}</h3>
-                  <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{problem.detail}</p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-        <section className="section-padding bg-background">
-          <div className="container-tight max-w-5xl">
-            <div className="grid lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-              <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="lg:col-span-2">
-                <span className="eyebrow mb-3 block">Don't Ignore It</span>
-                <h2 className="section-heading mb-5">Small Problems<br /> Become Big Problems.</h2>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body mb-4">
-                  The most expensive jobs we take on are the ones that should have been addressed months earlier. Water is persistent, patient, and destructive — and mountain weather accelerates every timeline.
-                </p>
-                <p className="text-muted-foreground text-sm leading-relaxed font-body">
-                  A small flashing problem left unaddressed for six months can easily become a full section replacement with interior damage remediation. The math always favors acting early.
-                </p>
-              </motion.div>
-
-              <div className="lg:col-span-3 space-y-4">
-                {escalationReasons.map((reason, i) => (
-                  <motion.div key={reason.title} initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="group p-5 md:p-6 rounded-sm bg-card border border-border hover:border-destructive/15 card-lift">
-                    <div className="flex items-start gap-3">
-                      <AlertTriangle className="w-4 h-4 text-destructive/50 mt-1 flex-shrink-0" aria-hidden="true" />
-                      <div>
-                        <h3 className="text-sm font-heading font-bold text-foreground mb-1.5">{reason.title}</h3>
-                        <p className="text-muted-foreground text-body-xs leading-relaxed font-body">{reason.detail}</p>
-                      </div>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-        <section className="bg-primary text-primary-foreground tartan-dark">
-          <div className="container-tight px-5 md:px-8 py-10 md:py-12">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
-              <div>
-                <h3 className="font-heading font-bold text-xl md:text-2xl mb-1.5">Noticed something that doesn't look right?</h3>
-                <p className="text-primary-foreground text-sm font-body">The sooner it's assessed, the less it costs to fix. Call us or schedule online.</p>
-              </div>
-              <div className="flex w-full min-w-0 flex-wrap justify-center gap-3 lg:w-auto lg:justify-end lg:flex-shrink-0">
-                <a href={PHONE_TEL} className="btn btn-primary btn-md">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark">
-                  See What My Roof Needs
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
           </div>
         </section>
         <section className="section-padding bg-background">
@@ -460,7 +369,6 @@ const RoofRepair = () => {
           }
           costContext={
             <>
-        <CostOfWaiting variant="repair" />
         <CostContextBlock serviceLabel="roof repair" variant="repair" />
             </>
           }
