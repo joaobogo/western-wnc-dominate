@@ -199,7 +199,7 @@ const RoofingCostWNC = () => {
     <>
       <SEOHead
         title="New Roof Cost in North Carolina (2026) | Highlander"
-        description={`2026 new roof cost in North Carolina: metal roofs $650–$2,100 per square, Class 4 shingles $450–$750. Free written estimate. Call ${PHONE_DISPLAY}.`}
+        description={`2026 new roof cost in North Carolina: metal roofs $650 to $2,100 per square, Class 4 shingles $450 to $750. Free written estimate: ${PHONE_DISPLAY}.`}
         path="/roofing-cost-western-nc"
         jsonLd={buildPageSchema({
           type: "service",

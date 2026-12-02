@@ -38,7 +38,7 @@ export const allCounties: CountyData[] = [
     name: "Macon County",
     description: "Macon County is Highlander's home county and original operating base. From Highlands to Franklin, the company provides roofing and construction services across a mix of plateau and valley properties.",
     towns: ["Highlands", "Franklin", "Scaly Mountain", "Otto"],
-    metaTitle: "Macon County, NC Roofing | Roofers Based in Franklin",
+    metaTitle: "Macon County, NC Roofing | Franklin Roofers | Highlander",
     metaDescription: `Roofing across Macon County, NC: Otto, Cowee, Iotla, Scaly Mountain and the Highlands road, from our Franklin base. Free estimates: ${PHONE_DISPLAY}.`,
     places: [
       { name: "Otto", line: "A Little Tennessee valley community just south of Franklin, at about 2,050 ft, where valley moisture and wind funneling wear on ridge caps, valleys and gutters.", href: "/service-areas/otto-nc" },

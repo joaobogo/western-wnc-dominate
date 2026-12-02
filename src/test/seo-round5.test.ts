@@ -37,7 +37,7 @@ describe("round 5: titles and descriptions", () => {
     expect(cost).toContain('q: "Are hail-resistant shingles worth the cost?"');
     expect(cost).toContain("data-mid-cta");
     const metal = readFileSync("src/pages/MetalRoofing.tsx", "utf8");
-    expect(metal).toContain('title="Metal Roofing Contractors in Western NC | Free Estimate"');
+    expect(metal).toContain('title="WNC Metal Roofing Contractors | Free Estimate | Highlander"');
     expect(metal).toContain('id="metal-roof-quote"');
     expect(metal).toContain('q: "How do I get a metal roof quote?"');
     expect(metal).toContain('to="/blog/standing-seam-vs-exposed-fastener"');

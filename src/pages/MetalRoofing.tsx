@@ -47,7 +47,7 @@ const MetalRoofing = () => {
   return (
     <>
       <SEOHead
-        title="Metal Roofing Contractors in Western NC | Free Estimate"
+        title="WNC Metal Roofing Contractors | Free Estimate | Highlander"
         description={`Metal roofing contractors in Western NC: standing seam from $1,300 per square installed. Free written estimate after we measure. Call ${PHONE_DISPLAY}.`}
         path="/roofing/metal"
         jsonLd={buildPageSchema({

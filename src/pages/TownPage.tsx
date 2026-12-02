@@ -231,12 +231,12 @@ const TownPage = () => {
                 transition={{ duration: 0.4, delay: 0.15 }}
                 className="mb-6 md:mb-10 max-w-2xl line-clamp-3 md:line-clamp-none border-l-2 border-[hsl(var(--highland-gold))] pl-4 text-body-sm md:text-base text-white/90 font-body leading-relaxed drop-shadow-md"
               >
-                <span className="font-bold text-[hsl(var(--highland-gold-light))]">{town.name} reality: </span>
+                <span className="font-bold text-[hsl(var(--highland-gold-light))]">{isPrimaryTownPage ? "Local reality" : `${town.name} reality`}: </span>
                 {town.climateExposure}
               </motion.p>
               
 
-              <CTAProofLine tone="dark" align="start" area={`${town.name} and ${town.county}`} base={showroom.location.locality} className="mt-4" />
+              <CTAProofLine tone="dark" align="start" area={isPrimaryTownPage ? town.county : `${town.name} and ${town.county}`} base={showroom.location.locality} className="mt-4" />
 
               {/* T12: the price question is the one every town page gets asked. */}
               <p className="mt-4 text-body-sm font-body text-white/85">
@@ -328,9 +328,13 @@ const TownPage = () => {
           </div>
         </Section>
 
-        <Section density="compact" width="wide">
-          <ShowroomCommute location={showroom.location} showroomSlug={showroom.slug} originHint={town.name} />
-        </Section>
+        {/* Round 5: on the Franklin service page the drive-time tool and visit block
+            belong to the showroom page (/locations/franklin-nc), not here. */}
+        {!isPrimaryTownPage && (
+          <Section density="compact" width="wide">
+            <ShowroomCommute location={showroom.location} showroomSlug={showroom.slug} originHint={town.name} />
+          </Section>
+        )}
 
 
 
@@ -491,7 +495,7 @@ const TownPage = () => {
         )}
 
         {/* 8. PHYSICAL SHOWROOM IN THIS TOWN */}
-        {showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (
+        {!isPrimaryTownPage && showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (
           <ShowroomVisitBlock location={showroom.location} />
         )}
 
