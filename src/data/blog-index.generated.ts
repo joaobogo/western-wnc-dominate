@@ -14,6 +14,22 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "copper-chimney-flashing_1",
+    "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
+    "excerpt": "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
+    "category": "Roofing",
+    "date": "2026-12-02",
+    "town": "Franklin"
+  },
+  {
+    "slug": "unvented-roof-assembly",
+    "title": "Unvented Roof Assemblies: How Hot Roofs Work in Western NC",
+    "excerpt": "How an unvented (hot) roof assembly works, which insulation layers code requires, and what Western NC mountain homes need to keep roof sheathing dry.",
+    "category": "Roofing",
+    "date": "2026-12-02",
+    "town": "Highlands"
+  },
+  {
     "slug": "gutter-slope-problems",
     "title": "Gutter Slope Problems: Signs, Correct Pitch and Fixes",
     "excerpt": "Water standing in your gutters or spilling over a clean run? Learn how to spot gutter slope problems, what pitch is right and when a full re-hang is the fix.",

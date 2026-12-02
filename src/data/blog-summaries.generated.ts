@@ -13,6 +13,24 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "copper-chimney-flashing_1",
+    "slug": "copper-chimney-flashing_1",
+    "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
+    "excerpt": "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
+    "category": "Roofing",
+    "date": "2026-12-02",
+    "readTime": "12 min"
+  },
+  {
+    "id": "unvented-roof-assembly",
+    "slug": "unvented-roof-assembly",
+    "title": "Unvented Roof Assemblies: How Hot Roofs Work in Western NC",
+    "excerpt": "How an unvented (hot) roof assembly works, which insulation layers code requires, and what Western NC mountain homes need to keep roof sheathing dry.",
+    "category": "Roofing",
+    "date": "2026-12-02",
+    "readTime": "12 min"
+  },
+  {
     "id": "gutter-slope-problems",
     "slug": "gutter-slope-problems",
     "title": "Gutter Slope Problems: Signs, Correct Pitch and Fixes",
@@ -101,23 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Materials",
     "date": "2026-11-23",
     "readTime": "10 min"
-  },
-  {
-    "id": "screened-porch-vs-sunroom",
-    "slug": "screened-porch-vs-sunroom",
-    "title": "Screened Porch vs. Sunroom: Which Fits a Mountain Home?",
-    "excerpt": "Compare screened porches, three-season rooms and four-season sunrooms on cost, comfort, permits and resale value for Western North Carolina mountain homes.",
-    "category": "Outdoor Living",
-    "date": "2026-10-20",
-    "readTime": "9 min"
-  },
-  {
-    "id": "hip-roof-vs-gable-roof",
-    "slug": "hip-roof-vs-gable-roof",
-    "title": "Hip Roof vs. Gable Roof: Which Is Better for a Mountain Home?",
-    "excerpt": "Compare hip and gable roofs on wind, snow, cost, attic space, venting and insurance to choose the right shape for a Western North Carolina mountain home.",
-    "category": "Materials",
-    "date": "2026-10-19",
-    "readTime": "8 min"
   }
 ];

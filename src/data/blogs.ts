@@ -1,3 +1,5 @@
+import december2Hero0 from "@/assets/blog/unvented-roof-assembly-hero.webp";
+import december2Hero1 from "@/assets/blog/copper-chimney-flashing_1-hero.webp";
 import november30Hero0 from "@/assets/blog/copper-roof-maintenance-hero.webp";
 import november30Hero1 from "@/assets/blog/timber-frame-porch-hero.webp";
 import november30Hero2 from "@/assets/blog/cathedral-ceiling-insulation-hero.webp";
@@ -623,6 +625,299 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
+  {
+    slug: "unvented-roof-assembly",
+    title: "Unvented Roof Assemblies: How Hot Roofs Work in Western NC",
+    excerpt: "How an unvented (hot) roof assembly works, which insulation layers code requires, and what Western NC mountain homes need to keep roof sheathing dry.",
+    category: "Roofing",
+    date: "2026-12-02",
+    town: "Highlands",
+    readTime: "12 min",
+    metaTitle: "Unvented Roof Assemblies: Hot Roofs in WNC | Highlander",
+    metaDescription: "How an unvented (hot) roof assembly works, which insulation layers code requires, and what Western NC mountain homes need to keep roof sheathing dry.",
+    imageAlt: "Mountain home re-roof with rigid foam insulation boards installed over the roof deck in Western NC",
+    faqs: [{"question": "Is a hot roof the same as an unvented roof?", "answer": "Yes. Hot roof and compact roof are other names for an unvented roof assembly. The Building America Solution Center uses these terms interchangeably for assemblies with no ventilation openings and the insulation at the roof deck."}, {"question": "Do unvented roofs require spray foam?", "answer": "No, though spray foam is a common air-impermeable choice. The IRC also allows rigid insulation board above the sheathing with air-permeable insulation below, and a vapor diffusion port option exists in warmer zones 1 through 3. Which arrangement fits depends on your zone, roof slope and the code edition your jurisdiction uses."}, {"question": "Can I switch a vented attic to unvented during a re-roof?", "answer": "Often yes, and the re-roof is the natural time because the deck is exposed. The vents must be closed off, the insulation must meet the code table, and the interior needs air sealing and moisture control. Ask for the design to be written into the estimate so the inspector and your insurer can see it."}, {"question": "Is an unvented roof allowed on a roof with shingles?", "answer": "Generally yes, provided the assembly follows the code layers. Field research has tested unvented roofs under asphalt shingles in cold climates, and the results show why climate-appropriate insulation and moisture control matter. Your building department can confirm any local requirement."}, {"question": "What roof slope does a vapor diffusion port need?", "answer": "The IRC option for air-permeable insulation in zones 1 through 3 requires a roof slope of at least 3:12, which means 3 inches of rise for every 12 inches of run. The port must sit within 12 inches of the roof’s highest point and use a membrane of at least 20 perms, per the 2021 IRC text. HighlanderncTalk Through Your Roof AssemblyCall Highlander to discuss roofing for your mountain home, including the project estimate and inspection approach described in this article.+1 828 524 7773Call Highlander"}],
+    relatedServices: [{"label": "Roof Replacement", "path": "/roofing/roof-replacement"}, {"label": "Roofing", "path": "/roofing"}, {"label": "Additions", "path": "/construction/additions"}],
+    image: december2Hero0,
+    content: `An unvented roof assembly, often called a hot roof, has no ventilation openings under the roof deck. The insulation, air barrier and moisture control all move up to the underside of the roof sheathing, so the attic or rafter space becomes part of the heated house. It works well when the layers are chosen for your climate and installed in the right order, and it fails quietly when they are not. On a mountain home with valleys, dormers, cathedral ceilings and heavy wind-driven moisture, the design decision belongs in the written scope before the old roof comes off. That is how we approach it at Highlander Building Services, and it is the reason this guide exists.
+
+[Explore Highlander services](https://highlandernc.com/roofing)
+
+## TL;DR
+
+- An unvented (hot) roof assembly removes attic ventilation and brings the roof deck inside the home’s thermal envelope, per the [Department of Energy’s Building America program](https://basc.pnnl.gov/resource-guides/unvented-attic-insulation).
+- The International Residential Code (IRC) section R806.5 sets the rules: air-impermeable insulation against the sheathing, or rigid board above it, with minimum R-values by climate zone.
+- Cold-climate roofs are the hardest: field tests show the roof deck must stay warm and the interior humidity must stay controlled.
+- North Carolina has moved toward an alternative path for unvented attics under Session Law 2023-108, so ask for the code basis in writing.
+- On mountain homes, the assembly, the roofing material and the flashing details all need to be in one written estimate.
+
+## What an unvented roof assembly is
+
+A traditional vented roof lets outdoor air flow under the deck through soffit and ridge vents, and the insulation sits on the attic floor. An unvented assembly does the opposite. The Building America Solution Center explains that these assemblies [eliminate ventilation openings and move the thermal, moisture and air control boundaries to the roof deck](https://basc.pnnl.gov/resource-guides/unvented-attic-insulation). It also calls them compact or hot roof assemblies.
+
+The term “hot roof” refers to the deck staying close to indoor temperature in winter, since heat is no longer separated from it by a vented air space. That is the whole point. A warm deck does not collect condensation.
+
+Why would a homeowner or builder choose this over venting?
+
+- **Complex rooflines.** Valleys, hips and dormers make continuous ventilation paths hard to build. One industry summary of the choice puts it plainly: roofs like that [are better suited to an unvented assembly](https://www.greenbuildingadvisor.com/article/vented-vs-unvented-roofs-need-primer) (the vented-versus-unvented primer discusses this trade-off at length).
+- **Cathedral ceilings and exposed rafters.** There is little or no cavity to ventilate, and the ceiling plane is difficult to make airtight.
+- **HVAC in the attic.** Keeping ducts and equipment inside conditioned space reduces losses. If that is your situation, the sealing of those ducts matters, and an overview of [duct sealing methods compared](https://brightonaircorp.com/post/duct-sealing-methods) shows how the common options differ.
+- **Low-slope sections.** A city of Philadelphia code FAQ notes that venting a low-slope roof can [draw more moisture-laden interior air through a leaky ceiling](https://www.phila.gov/media/20250519132029/PB_014_FAQ-Moisture-and-condensation-control-of-low-slope-roof-assembly-FAQ-2021-Codes.pdf), which can make moisture worse rather than better.
+
+If you want the vented side of the picture for a mountain home, our guides on [mountain roof ventilation science](https://highlandernc.com/blog/mountain-roof-ventilation-science) and [roof ventilation requirements](https://highlandernc.com/blog/roof-ventilation-requirements) cover it.
+
+## How the layers must be arranged
+
+Unvented does not mean unregulated. The IRC’s section R806.5 spells out what has to be there. The [2021 IRC chapter on roof-ceiling construction](https://images.greenbuildingadvisor.com/app/uploads/2022/02/02234723/CHAPTER_8_ROOF-CEILING_CONSTRUCTION-1.pdf) requires:
+
+1. The unvented attic space sits completely within the building’s thermal envelope, meaning the insulated, air-sealed boundary of the heated house.
+2. No interior Class I vapor retarder on the ceiling side. A Class I retarder is the most vapor-tight kind, such as polyethylene sheet or foil facing.
+3. One of three insulation arrangements: air-impermeable insulation in direct contact with the underside of the sheathing; air-impermeable insulation against the sheathing with air-permeable insulation directly beneath it; or rigid board above the sheathing with air-permeable insulation below.
+4. In climate zones 5 through 8, the air-impermeable insulation must be, or have, a Class II vapor retarder in direct contact with its underside. Class II is semi-impermeable, like kraft facing or a vapor-retarding coating.
+5. Any preformed insulation board must be sealed around its perimeter so it forms a continuous layer.
+
+Air-impermeable means air cannot pass through it. Closed-cell spray foam is the familiar example, and rigid foam board is another. Air-permeable insulation, such as fiberglass batts or cellulose, lets air move through.
+
+Philadelphia’s code office restates the same point for its readers: where air-permeable insulation is used below the deck, the rule calls for [R-15 rigid board above the sheathing](https://www.phila.gov/media/20250519132029/PB_014_FAQ-Moisture-and-condensation-control-of-low-slope-roof-assembly-FAQ-2021-Codes.pdf). The details depend on the code edition your jurisdiction has adopted, so the written scope should name it.
+
+### Minimum R-values by climate zone
+
+The air-impermeable layer must reach a minimum R-value, which is a measure of resistance to heat flow. Per [IRC Table R806.5](https://images.greenbuildingadvisor.com/app/uploads/2022/02/02234723/CHAPTER_8_ROOF-CEILING_CONSTRUCTION-1.pdf):
+
+| Climate zone | Minimum air-impermeable R-value |
+|---|---|
+| 1, 2A, 2B, 3A, 3B, 3C | R-5 (none for tile roofs in 2B and 3B) |
+| 4C | R-10 |
+| 4A, 4B | R-15 |
+| 5 | R-20 |
+| 6 | R-25 |
+| 7 | R-30 |
+| 8 | R-35 |
+
+There is an alternative. Continuous insulation above the sheathing can be used if the underside of the sheathing stays above a monthly average of 45°F, calculated with 68°F indoors and the average outdoor temperature of the three coldest months. This 45°F figure is not arbitrary. Building Science Corporation’s research report on unvented roofs states that [the key is keeping the roof deck, the main condensing surface, warm year-round](https://buildingscience.com/documents/reports/rr-0108-unvented-roof-systems/view).
+
+Counties in Western North Carolina straddle the middle zones, and higher elevations run colder. Confirm your county’s zone and adopted code edition with your local building department before you choose an assembly.
+
+## What field testing says about moisture
+
+Moisture is the reason the layers matter. The roof deck can only shed water vapor in a few directions, and roofing on top is usually vapor-tight. The Building America Solution Center notes that in cold and mixed climates most roof cladding is vapor-impermeable, [effectively a vapor barrier on the wrong side](https://basc.pnnl.gov/resource-guides/below-deck-spray-foam-insulation-existing-roofs), so the sheathing is more vulnerable to rainwater that gets in.
+
+Three findings are worth knowing:
+
+- **Fibrous insulation alone is the weak design in cold weather.** In a Department of Energy cold-climate test in Illinois, a dense-pack cellulose unvented roof showed sheathing moisture contents [well over 40% at the ridge](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/unvented-roofs-asphalt-shingles-cold-hothumid.pdf), while a roof with a vapor-open “diffusion vent” detail dried much faster in spring. The lesson is to pick an assembly designed for your climate, not to copy one from a warmer region.
+- **Spray foam done to code performs well.** Building Science Corporation’s study of foam under plywood and OSB found that code-compliant spray-foam roofs [carry no known moisture risk](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/spray_foam_insulation_osb.pdf) when the roof membrane is fully adhered and leak-free, the sheathing is below 18% moisture before installation, and open-cell foam gets its required Class II coating.
+- **Indoor humidity counts.** The same study found interior relative humidity directly drives sheathing moisture, and recommends keeping winter indoor humidity below 40% in climate zone 6 homes. A tight, hot-roof home may need mechanical ventilation and humidity control to match.
+
+The practical takeaway for a homeowner: the roof deck must be dry when it is covered, the roof covering must be leak-free, and the insulation must be the type and thickness the code table requires. Nothing here is exotic, but all of it has to be done in sequence.
+
+## What changed in North Carolina
+
+North Carolina has been working on an alternative route. A proposal for the 2024 NC Energy Conservation Code would let unvented assemblies meet the ceiling insulation requirement with [air-impermeable insulation at the roof deck: R-20 in zone 3 and R-25 in zones 4 and 5](https://www.ncosfm.gov/b-6-2024-ncecc-r402-building-thermal-envelope/open), provided the home meets conditions covering mechanical ventilation, rafter wrapping, air-tightness (ACH50) and HVAC location. The proposal cites Session Law 2023-108, which took effect August 16, 2023.
+
+The state’s Building Code Council then moved the unvented-attic alternative forward: its [June 11, 2024 minutes](https://www.ncosfm.gov/june-11-2024-bcc-minutes-final/open) show it advanced to rulemaking for both the 2018 and 2024 NC Energy Conservation Codes. Code adoption steps and effective dates change, so check the current Council and building department pages, or ask for the code citation in your written estimate.
+
+If your project also involves solar on a low-slope or flat section, the roof assembly and the array planning interact. A list of [flat roof solar questions to ask](https://goindigoenergy.com/blog/flat-roof-solar) is worth reading before the roof design is final.
+
+## Unvented roofs on mountain homes
+
+Mountain homes put the assembly under more stress than a typical valley subdivision house. Elevation means colder winters, so the deck needs more insulation to stay above the condensation threshold. Wind-driven rain and snow test the roof covering, and any leak in an unvented roof stays hidden against foam or cellulose rather than dripping into an open attic. Complex roof shapes, common on mountain custom builds, are often the reason an unvented design is chosen in the first place.
+
+That is why the decisions cluster around a few points:
+
+1. **Roof covering and underlayment.** The Building Science findings above depend on a leak-free membrane. Metal, synthetic slate and shake, and dimensional shingles all work, but flashing at valleys, chimneys, skylights and walls decides whether the deck stays dry.
+2. **Insulation type and thickness.** It must meet the code table for your zone and the vapor-control rule that applies.
+3. **Interior air sealing and humidity.** The ceiling plane and penetrations such as recessed lights need to be sealed.
+4. **Mechanical systems.** If HVAC equipment moves into conditioned space, the ductwork and combustion appliances need review.
+5. **Documentation.** The scope should record which assembly was used and why, since insurers, inspectors and future buyers ask.
+
+Our article on [cathedral ceiling insulation for Western NC](https://highlandernc.com/blog/cathedral-ceiling-insulation) goes deeper on the rafter-space version of this question.
+
+## Questions to settle before a re-roof or addition
+
+Whether you are replacing a roof, converting an attic, or building an addition, put these questions in writing before work starts:
+
+- Is the roof being vented or unvented, and what code section is the design based on?
+- Which insulation sits against the deck, at what R-value, and with what vapor control layer?
+- How will the roof deck’s moisture content be checked before it is covered?
+- Who flashes valleys, dormers, chimneys and skylights, and what products are used?
+- How is the interior air-sealed, and does the house need humidity control or mechanical ventilation?
+- Who is the single point of contact if something on site needs a decision?
+
+These questions are what a detailed written estimate should answer. A line that says only “insulate roof” does not.
+
+## Where Highlander fits
+
+We are a roofing and construction contractor serving Franklin, Highlands, Cashiers and Sylva and the surrounding Western North Carolina mountains. We handle [roof repair and replacement](https://highlandernc.com/roofing), including metal, synthetic slate and cedar shake, and we build [additions and suites](https://highlandernc.com/construction) where the roof assembly is part of a larger design. Our estimates are written scopes with prices, you have one point of contact throughout, and our work is done by in-house crews under direct owner oversight.
+
+If you are weighing a hot-roof design for a re-roof, a cathedral ceiling or a new addition, ask us for a written estimate that spells out the assembly. You can start from our [roofing page](https://highlandernc.com/roofing).
+
+> Our perspective A mountain roof is a system, and the insulation under the deck is as much a part of it as the shingles or metal on top. We work in a region where winters are cold, wind pushes rain sideways and many homes have rooflines that make plain venting hard. For those homes, a carefully planned unvented assembly is a sound answer, because it keeps the deck warm and the air control in one place. What we care about is that the decision is made deliberately and written down. We believe in detailed, transparent estimates, so the assembly, the products and the flashing details are in the scope and the price, not left to be sorted out mid-job. We keep a single point of contact on every project, so questions about the roof deck, the interior air sealing or the code basis go to one person who knows the job. Our in-house crews and owner oversight exist so that the sequence is respected: dry deck, correct layers, clean flashing, then the finish roof. That is the difference we want our neighbors in Franklin, Highlands, Cashiers and Sylva to see on their own roofs. *Highlander Building Services*
+
+## Sources
+
+- [Unvented Attic Insulation, Building America Solution Center](https://basc.pnnl.gov/resource-guides/unvented-attic-insulation)
+- [Below Deck Spray Foam Insulation for Existing Roofs, Building America Solution Center](https://basc.pnnl.gov/resource-guides/below-deck-spray-foam-insulation-existing-roofs)
+- [International Residential Code, Chapter 8 Roof-Ceiling Construction](https://images.greenbuildingadvisor.com/app/uploads/2022/02/02234723/CHAPTER_8_ROOF-CEILING_CONSTRUCTION-1.pdf)
+- [Moisture and condensation control of low-slope roof assemblies FAQ, City of Philadelphia](https://www.phila.gov/media/20250519132029/PB_014_FAQ-Moisture-and-condensation-control-of-low-slope-roof-assembly-FAQ-2021-Codes.pdf)
+- [Field Testing Unvented Roofs with Asphalt Shingles in Cold Climates, U.S. Department of Energy](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/unvented-roofs-asphalt-shingles-cold-hothumid.pdf)
+- [Application of Spray Foam Insulation Under Plywood and OSB, U.S. Department of Energy](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/spray_foam_insulation_osb.pdf)
+- [RR-0108: Unvented Roof Systems, Building Science Corporation](https://buildingscience.com/documents/reports/rr-0108-unvented-roof-systems/view)
+- [Code change proposal B-6, 2024 NC Energy Conservation Code](https://www.ncosfm.gov/b-6-2024-ncecc-r402-building-thermal-envelope/open)
+- [June 11, 2024 Building Code Council minutes, NC Office of State Fire Marshal](https://www.ncosfm.gov/june-11-2024-bcc-minutes-final/open)
+
+## Recommended
+
+- [Roof Ventilation for Mountain Homes](https://highlandernc.com/blog/understanding-roof-ventilation-mountain-homes)
+- [Mountain Roof Ventilation Science](https://highlandernc.com/blog/mountain-roof-ventilation-science)
+- [High-Elevation Roofing for Mountain Homes](https://highlandernc.com/blog/high-elevation-roofing)
+- [Cathedral Ceiling Insulation for Western NC](https://highlandernc.com/blog/cathedral-ceiling-insulation)
+`,
+  },
+  {
+    slug: "copper-chimney-flashing_1",
+    title: "Copper Chimney Flashing: Cost, Lifespan and Installation",
+    excerpt: "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
+    category: "Roofing",
+    date: "2026-12-02",
+    town: "Franklin",
+    readTime: "12 min",
+    metaTitle: "Copper Chimney Flashing: Cost & Lifespan | Highlander",
+    metaDescription: "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
+    imageAlt: "New copper step flashing and counterflashing on a stone chimney with a dimensional shingle roof in Western NC",
+    faqs: [{"question": "Is copper chimney flashing worth the extra cost?", "answer": "For most chimneys on long-lived roofs, yes. Copper costs more up front, but the Journal of Light Construction’s field guide notes it can last as long as the roof and lower the life-cycle cost. It also avoids the tear-off that replacing shorter-lived flashing can force later. Its look ages well, and a mountain home with a stone or brick chimney shows it."}, {"question": "What is the best material for chimney flashing?", "answer": "Copper is the longest-lived common option, per This Old House, which puts it at 100 years or longer. Stainless steel is rated at over 50 years, and aluminum and galvanized steel at 20 to 40 years. Fine Homebuilding’s authors favor 16-ounce copper because it bends crisply, resists corrosion in wet mortar and does not rust."}, {"question": "How long does copper chimney flashing last?", "answer": "The metal itself can last 50 to 100 years or more. In practice the life of the assembly is set by the laps, the seams and the counterflashing sealant. Fine Homebuilding’s mechanically fastened counterflashing method is reported to let the top sealant last up to 20 years, so a periodic check and a sealant renewal keep the system watertight."}, {"question": "How much does copper flashing cost for a chimney?", "answer": "A 2026 national cost guide puts copper at $15 to $30 per linear foot, with about 20 to 30 feet needed for a typical chimney. Whole chimney flashing replacement runs $300 to $1,800, and a full copper rebuild with a cricket on a wide chimney can reach about $1,800 to $4,100. Your price depends on chimney size, roof pitch and masonry condition, so a written estimate after an inspection is the reliable figure. HighlanderncDiscuss Your Chimney FlashingCall to discuss your roofing needs and Highlander’s thorough inspections, detailed project estimates, and approach to mountain conditions.+1 828 524 7773Call us"}],
+    relatedServices: [{"label": "Roof Repair", "path": "/roofing/roof-repair"}, {"label": "Specialty Roofing", "path": "/roofing/specialty"}, {"label": "Roof Replacement", "path": "/roofing/roof-replacement"}],
+    image: december2Hero1,
+    content: `Copper chimney flashing is the best-performing way to seal the joint where a roof meets a masonry chimney. Done right, it can outlast the roof around it. Done wrong, even the best metal leaks. The result depends on how the pieces are laid, lapped and sealed. This guide covers the parts, the installation order, what it costs and what Western North Carolina weather asks of it. If you want a specialist to look at your chimney, [our roof repair team](https://highlandernc.com/roofing/roof-repair) serves Franklin, Highlands, Cashiers and Sylva.
+
+[Explore Highlander services](https://highlandernc.com/)
+
+## TL;DR
+
+- Copper flashing can last [100 years or longer](https://www.thisoldhouse.com/roofing/what-is-roof-flashing), against 20 to 40 years for aluminum and galvanized steel.
+- A proper chimney flashing has several layers: apron, step flashing, a cricket on the uphill side and counterflashing. A single continuous strip is the classic leak.
+- Replacement of chimney flashing runs [$300 to $1,800 nationally](https://theroofingbrief.com/chimney-flashing-replacement-cost/), with copper at the top of that range.
+- Never let copper touch aluminum or steel, and keep it away from wet cedar shakes. Dissimilar metals corrode each other.
+- On a mountain home, wind-driven rain and freeze-thaw cycles make the details more important than the metal alone.
+
+## How copper flashing keeps water out of a chimney joint
+
+A chimney is a rigid masonry mass poking through a roof that moves, expands and sheds water. The gap between the two can never be sealed once and forgotten. Flashing solves it by shingling: every piece of metal laps over the one below it, so water always runs onto the roof surface and never behind anything. North Carolina builder John Carroll, writing in [Fine Homebuilding](https://www.finehomebuilding.com/project-guides/roofing/flashing-a-chimney), puts the whole discipline in one idea: an upper piece of flashing always laps over a lower one, and the lower piece always laps over a shingle.
+
+The [U.S. Department of Energy’s building science guidance](https://bsesc.energy.gov/energy-basics/waterproofing-chimneys) describes the same goal in technical terms. The roof’s water control layer must connect to the chimney’s. Base flashing is bedded in mastic over the underlayment, step flashing is woven with the shingles, and counterflashing is set into the brick mortar joints so it overlaps both.
+
+Why multiple pieces instead of one? The USDA Forest Service’s [preservation guide](https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf15232802/Part08-Pages-165-196.pdf) explains that brick, metal and wood expand and contract at different rates. Separate pieces slide past each other without opening gaps. It also notes that overlaps last nearly forever while sealants eventually fail, which is why a good design relies on laps first and sealant second.
+
+## The four parts of a complete chimney flashing
+
+If you are reading an estimate, these are the terms you should see. Our guide to [roof flashing types](https://highlandernc.com/blog/roof-flashing-types) covers the rest of the roof, but the chimney uses these four:
+
+1. **Apron (base) flashing.** A bent piece at the downslope face of the chimney, the lowest point where water meets masonry. It laps over the shingles below it.
+2. **Step flashing.** Small L-shaped pieces, one per shingle course, running up each side. The horizontal leg goes under the shingle, the vertical leg climbs the chimney.
+3. **Cricket or saddle flashing.** A small peaked roof built on the uphill side so water splits and goes around the chimney instead of pooling behind it. The [Building America Solution Center](https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure) calls for one where a sloping roof meets the upper face of a brick chimney. Our article on the [30-inch cricket rule](https://highlandernc.com/blog/chimney-cricket-requirements) explains when one is expected.
+4. **Counterflashing.** The cap piece that covers the top of the vertical legs and is anchored in the masonry, not the roof. It is the part that makes the system forgiving when the house settles.
+
+This Old House’s guide, updated in 2026, is blunt about the shortcut: a [single continuous piece up the chimney side](https://www.thisoldhouse.com/roofing/leakproof-flashing) instead of woven step flashing lets water get behind the metal and under the roof. If a bid describes the sides as one long strip, ask for step flashing in writing.
+
+## How copper flashing is installed, step by step
+
+The order matters, because each layer has to shed onto the one below it. A well-run installation looks like this.
+
+**1. Prepare the deck and underlayment.** The surface around the chimney is cleaned and a self-adhering membrane is lapped up the masonry. In high-wind zones, the [Building America guide](https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure) calls for a fully adhered underlayment tied into the chimney’s water control layer. Where it goes wrong: skipping this layer and relying on the metal alone.
+
+**2. Set the apron.** The apron goes on the downslope side, lapping over the shingles below. The Department of Energy describes bedding the base flashing in a full bed of mastic on the membrane.
+
+**3. Weave in step flashing.** Each L-shaped piece sits between the chimney and one shingle course. Fine Homebuilding’s roofer Dyami Plotke notes that step flashing is [usually easier and cheaper to buy than to make](https://www.finehomebuilding.com/project-guides/roofing/how-to-bend-copper-chimney-flashing), and that it helps to under-bend flashing at roof-to-vertical transitions so it stays tight to the surfaces. Where it goes wrong: a piece that is skipped or doubled up, or a shingle course that is not interleaved.
+
+**4. Build and flash the cricket.** On the uphill side, a one-piece copper pan or a soldered cricket directs water around the chimney.
+
+**5. Install counterflashing.** In [Fine Homebuilding’s 2013 method](https://www.finehomebuilding.com/project-guides/roofing/time-tested-approach-to-chimney-flashing), a groove 1-3/4 inches deep is cut with an angle grinder about 6 inches above the roof deck, all the way around. The copper is held with folded-copper wedges spaced 8 to 12 inches apart, corners are riveted with copper pop rivets, and the groove is sealed with polyether sealant. The article says that this mechanical approach helps the sealant last up to 20 years. Where it goes wrong: surface-mounting the counterflashing with caulk alone, or dabbing sealant over a leak without ever correcting the laps.
+
+Copper also forgives the installer in one useful way. It is soft enough that bends can be adjusted by hand, while aluminum is stiffer and harder to re-bend, per the same Fine Homebuilding video guide. That makes tight, crisp corners on an irregular stone or brick chimney easier to achieve.
+
+## Why copper for a chimney
+
+Carroll recommends [16-ounce copper](https://www.finehomebuilding.com/project-guides/roofing/flashing-a-chimney) because it bends crisply and has enough body to stay straight. It also does not corrode when embedded in wet portland cement the way aluminum does, never rusts like steel, and gets better looking with age. The USDA preservation guide recommends 20-gauge copper as a balance of strength, durability and workability.
+
+There is a practical business case too. The Journal of Light Construction’s [field guide to flashing](https://www.jlconline.com/how-to/roofing/flashing/flashing-field-guide/) notes that copper costs more up front than aluminum but can last as long as the roof, lowering life-cycle cost. Replacing aluminum flashing on a long-lived roof can mean tearing the roof off. That matters most when the roof itself is metal, slate or a long-life shingle. For a sense of how roof material choices compare on durability and weather resistance, see this overview of [metal roof system performance](https://steelcobuildings.com/metal-building-roof-systems-panel-types-insulation-and-long-term-performance).
+
+Contractor Plotke almost always chooses copper for chimney flashing, citing its appearance, endurance, solderability and malleability. Soldered copper corners also make a watertight joint, a point This Old House makes as well.
+
+## How long copper chimney flashing lasts
+
+This Old House puts copper roof flashing at [100 years or longer](https://www.thisoldhouse.com/roofing/what-is-roof-flashing), stainless steel at over 50 years and aluminum and galvanized steel at 20 to 40 years. The cost guide we cite below gives copper a range of 50 to 100 years. Either way, the metal is rarely what fails first. A chimney flashing lasts as long as three things hold together: the metal, the laps and seams, and the sealant at the counterflashing. The weakest sets the service life.
+
+Three habits protect that lifespan:
+
+- **Keep metals apart.** Direct contact between copper and aluminum or steel in a wet location causes galvanic corrosion, which is why copper needs copper or stainless steel fasteners. This Old House warns that aluminum nails will corrode it.
+- **Watch the wood.** The Forest Service guide warns that copper may corrode in contact with wet cedar shingles or shakes. On a cedar roof, the flashing details need to be planned around that contact.
+- **Check the seams and sealant.** Inspect soldered seams and the counterflashing joint periodically, and renew sealant before it fails rather than after a stain appears on the ceiling.
+
+For the full picture on copper as a roofing material in the mountains, read our piece on [copper roof lifespan](https://highlandernc.com/blog/copper-roof-lifespan).
+
+## What copper chimney flashing costs
+
+The cost guide published by The Roofing Brief for 2026 puts [copper flashing at $15 to $30 per linear foot](https://theroofingbrief.com/chimney-flashing-replacement-cost/), against $6 to $10 for galvanized steel. A typical chimney needs 20 to 30 feet of 12-inch, 16-ounce copper stock, about $400 to $600 in material at roughly $20 a foot. The same source puts chimney flashing replacement overall at $300 to $1,800, with a national average near $1,000. A full copper rebuild with a cricket on a wide chimney can total about $1,800 to $4,100.
+
+[Forbes Home](https://www.forbes.com/home-improvement/roofing/cost-to-replace-flashing-around-chimney/) reports a similar average of about $1,000, ranging from $400 to $1,600, with labor from $25 to $175 per hour. These are national figures from 2024 and 2026. Real prices move with material markets, and copper in particular, so treat them as a way to check an estimate’s order of magnitude.
+
+What drives a mountain-home price up:
+
+- **Chimney size and shape.** A wide chimney needs more linear feet and usually a larger cricket.
+- **Roof pitch and height.** Steep roofs and second-story chimneys mean more staging and safety work.
+- **Masonry condition.** Failing mortar joints have to be repaired before counterflashing can be anchored.
+- **Roof covering.** Flashing has to be woven into the shingle, metal or shake around it, so the type of roof sets the details.
+
+We publish no standard price list because every chimney is different. What we give is a detailed written scope and price after we look at the work.
+
+## What mountain weather asks of the flashing
+
+Elevation, wind exposure and moisture are the conditions that decide whether a chimney joint stays dry in Highlands, Cashiers, Franklin or Sylva. Wind pushes rain sideways and upward under laps that would be fine on a sheltered lot. Chimneys on ridge lines and open slopes take that exposure at full strength. Freeze-thaw cycles move masonry and metal at different rates, which is exactly the movement the multi-piece design absorbs. Moss and debris hold water against the joint where the roof meets the chimney.
+
+This is why the high-wind guidance from the Building America Solution Center, with adhered underlayment, a cricket and layered base, step and counterflashing, is the right baseline here and not an upgrade. Our own write-up on [chimney flashing repair in Western NC](https://highlandernc.com/blog/chimney-flashing-repair) goes into the local failure patterns.
+
+## How to read a copper flashing estimate
+
+A good written scope names each element, so you can see what you are paying for. Look for:
+
+1. Copper weight (16 ounce is the common choice for chimneys) and whether the step flashing is individual pieces.
+2. Whether a cricket is included, and its size.
+3. How the counterflashing is attached: cut into the mortar joint or surface mounted.
+4. Copper or stainless fasteners, and a plan for any cedar or other dissimilar materials nearby.
+5. How the new flashing ties into the underlayment and shingles.
+6. Who will be on site and who answers your questions during the job.
+
+A scope that answers all six is the difference between a repair that holds and a patch that returns.
+
+## Our perspective
+
+> Most chimney leaks we are asked about were not caused by a bad metal. They came from a good metal installed as one strip, caulked to the brick, with no cricket on the uphill side. Copper rewards careful work and punishes shortcuts. On a mountain home, we think the right question is how the whole joint sheds water in a hard wind, not which metal is cheapest per foot. We write down every element of the flashing in a detailed estimate, so you know what is going on your roof before work begins. Our in-house crews handle the work, and you have a single point of contact from the estimate through the last nail, with direct owner oversight. *Highlander Building Services*
+
+## Get the chimney looked at
+
+If you have a stain on a ceiling near the chimney, flashing that has pulled away or a roof coming up for replacement, we can look at it and give you a detailed written scope. We handle [roof repair](https://highlandernc.com/roofing/roof-repair), including leaks and flashing, and [full roof replacement](https://highlandernc.com/roofing/roof-replacement) across Franklin, Highlands, Cashiers and Sylva. Storm damage is part of what we do too, including the insurance side of it. See [our roofing page](https://highlandernc.com/roofing) or [contact us through our site](https://highlandernc.com).
+
+## Sources
+
+- [Flashing a Chimney, Fine Homebuilding](https://www.finehomebuilding.com/project-guides/roofing/flashing-a-chimney)
+- [Time-Tested Approach to Chimney Flashing, Fine Homebuilding](https://www.finehomebuilding.com/project-guides/roofing/time-tested-approach-to-chimney-flashing)
+- [How to Bend Copper Chimney Flashing, Fine Homebuilding](https://www.finehomebuilding.com/project-guides/roofing/how-to-bend-copper-chimney-flashing)
+- [Waterproofing Chimneys, Building Science Education, U.S. Department of Energy](https://bsesc.energy.gov/energy-basics/waterproofing-chimneys)
+- [Chimneys Connected to Roof Structure, Building America Solution Center](https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure)
+- [Dovetails and Broadaxes: Hands-on Log Cabin Preservation, USDA Forest Service](https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf15232802/Part08-Pages-165-196.pdf)
+- [Leakproof Flashing, This Old House](https://www.thisoldhouse.com/roofing/leakproof-flashing)
+- [What Is Roof Flashing?, This Old House](https://www.thisoldhouse.com/roofing/what-is-roof-flashing)
+- [Cost to Replace Chimney Flashing (2026), The Roofing Brief](https://theroofingbrief.com/chimney-flashing-replacement-cost/)
+- [Cost To Replace Flashing Around A Chimney, Forbes Home](https://www.forbes.com/home-improvement/roofing/cost-to-replace-flashing-around-chimney/)
+- [JLC Field Guide: Flashing, Journal of Light Construction](https://www.jlconline.com/how-to/roofing/flashing/flashing-field-guide/)
+
+## Recommended
+
+- [Copper Roof Lifespan for Mountain Homes](https://highlandernc.com/blog/copper-roof-lifespan)
+- [Chimney Flashing Repair in Western NC](https://highlandernc.com/blog/chimney-flashing-repair)
+- [Copper Roof Cost for Mountain Homes](https://highlandernc.com/blog/copper-roof-cost)
+- [Roof Flashing Types: What Each Does & Where](https://highlandernc.com/blog/roof-flashing-types)
+`,
   },
   {
     slug: "copper-roof-maintenance",
