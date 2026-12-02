@@ -1,4 +1,4 @@
-import { REVIEW_RATING } from "@/data/business";
+import { PHONE_DISPLAY, REVIEW_RATING } from "@/data/business";
 import { MERGED_COUNTY_SLUGS } from "@/data/seo-consolidation";
 export interface CountyFact {
   label: string;
@@ -27,6 +27,8 @@ export interface CountyData {
   /** Practical permitting and inspection notes for this county. */
   permitting?: string;
   faqs?: { q: string; a: string }[];
+  /** Round 5: places outside the main town, one true line each (no template paragraphs). */
+  places?: { name: string; line: string; href?: string }[];
 }
 
 /** Every county hub we have had, merged ones included (lead and town lookups). */
@@ -36,8 +38,15 @@ export const allCounties: CountyData[] = [
     name: "Macon County",
     description: "Macon County is Highlander's home county and original operating base. From Highlands to Franklin, the company provides roofing and construction services across a mix of plateau and valley properties.",
     towns: ["Highlands", "Franklin", "Scaly Mountain", "Otto"],
-    metaTitle: "Macon County, NC Roofing & Roofers | Highlander Building Services",
-    metaDescription: "Roofing and home construction across Macon County, NC, served from Highlander's Franklin base with project-specific materials and written scopes.",
+    metaTitle: "Macon County, NC Roofing | Franklin Roofers | Highlander",
+    metaDescription: `Roofing across Macon County, NC: Otto, Cowee, Iotla, Scaly Mountain and the Highlands road, from our Franklin base. Free estimates: ${PHONE_DISPLAY}.`,
+    places: [
+      { name: "Otto", line: "A Little Tennessee valley community just south of Franklin, at about 2,050 ft, where valley moisture and wind funneling wear on ridge caps, valleys and gutters.", href: "/service-areas/otto-nc" },
+      { name: "Cowee", line: "North of Franklin in the Cowee valley, where many of the roofs we replace are 20 to 30 year asphalt shingles on ranch and farmhouse-style homes." },
+      { name: "Iotla", line: "Older valley farmhouses here often carry a second or third layer of shingles, and sometimes plank decking that has to be checked before anything new goes on." },
+      { name: "Scaly Mountain", line: "Between Franklin and Highlands at roughly 3,700 ft, with heavy wind, ice loading and fast freeze-thaw that punish underlayment and flashing.", href: "/service-areas/scaly-mountain-nc" },
+      { name: "The Highlands road (US 64)", line: "The climb from Franklin at about 2,100 ft to Highlands at 4,118 ft, so roofs along it range from valley specs to plateau specs." },
+    ],
     heroImage: "/media/wnc-town-overlook.jpg",
     facts: [
       { label: "Dispatch", value: "Franklin Hub" },

@@ -376,6 +376,34 @@ const CountyPage = () => {
           </div>
         </section>
 
+        {county.places?.length ? (
+          <section className="py-16 bg-background border-t border-border" aria-labelledby="county-places-heading">
+            <div className="container-tight max-w-3xl">
+              <h2 id="county-places-heading" className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
+                Roofing outside town in {county.name}
+              </h2>
+              <ul className="space-y-4 font-body text-muted-foreground leading-relaxed">
+                {county.places.map((p) => (
+                  <li key={p.name}>
+                    <span className="font-semibold text-foreground">
+                      {p.href ? <Link to={p.href} className="text-primary underline underline-offset-4">{p.name}</Link> : p.name}:
+                    </span>{" "}
+                    {p.line}
+                  </li>
+                ))}
+              </ul>
+              {county.slug === "macon-county" && (
+                <p className="mt-6 font-body text-foreground">
+                  In town, see{" "}
+                  <Link to="/service-areas/franklin-nc" className="font-semibold text-primary underline underline-offset-4">roof repair and replacement in Franklin</Link>
+                  ; on the plateau, see{" "}
+                  <Link to="/service-areas/highlands-nc" className="font-semibold text-primary underline underline-offset-4">roofing in Highlands</Link>.
+                </p>
+              )}
+            </div>
+          </section>
+        ) : null}
+
         {/* 5. Final Conversion Pathway */}
         {(county.permitting || county.faqs?.length) && (
           <section className="py-24 bg-muted/20 border-t border-border">

@@ -472,7 +472,7 @@ Oregon State University’s extension service advises cleaning leaf litter, coni
 
 ### After storms
 
-Check after hail, a severe wind event or heavy snow. Storm damage does not automatically mean a new roof: according to the Insurance Institute for Business & Home Safety (IBHS), [cedar roofs can be repaired](https://ibhs.org/guidance/ricowi-roof-guide-cedar-shingles-and-shakes/), and new shakes typically weather to match the surrounding roof within six to nine months on average.
+Check after hail, a severe wind event or heavy snow. [Storm damage](/roofing/storm-damage) does not automatically mean a new roof: according to the Insurance Institute for Business & Home Safety (IBHS), [cedar roofs can be repaired](https://ibhs.org/guidance/ricowi-roof-guide-cedar-shingles-and-shakes/), and new shakes typically weather to match the surrounding roof within six to nine months on average.
 
 ## What to look for during an inspection
 
@@ -1075,7 +1075,7 @@ Elevation, wind exposure and moisture are the conditions we build for every day 
 
 ## Get the ventilation right during a re-roof
 
-A replacement is the best moment to fix airflow, because the decking is exposed and every vent opening can be cut, sized and flashed correctly. If you are planning one, our [roof replacement for mountain homes](/roofing/roof-replacement) work includes a written scope and price, and ventilation is part of that conversation. For leaks and flashing trouble on an existing roof, see our [roof repair services](/roofing/roof-repair). Skylights, metal roofing and gutters also affect how a roof breathes and sheds water; the full list is on our [roofing page](/roofing).
+A replacement is the best moment to fix airflow, because the decking is exposed and every vent opening can be cut, sized and flashed correctly. If you are planning one, our [roof replacement for mountain homes](/roofing/roof-replacement) work includes a written scope and price, and ventilation is part of that conversation. For leaks and flashing trouble on an existing roof, see our [roof repair services](/roofing/roof-repair). Skylights, [metal roofing](/roofing/metal) and gutters also affect how a roof breathes and sheds water; the full list is on our [roofing page](/roofing).
 
 Want the numbers for your own attic? [Contact Highlander](/contact) for an inspection and a detailed written estimate. We will measure the attic floor, check existing intake and exhaust, and tell you what the roof needs.
 
@@ -1715,7 +1715,7 @@ That is why a written, itemized diagnosis matters. A repair of one flashing is a
 
 ## Roof repair and storm damage help from Highlander
 
-If the stain points to your roof, we handle [roof repair](/roofing/roof-repair) for homes in Franklin, Highlands, Cashiers and Sylva, including storm damage and insurance-related work. You get a detailed written estimate, one point of contact from the first visit through the finished job, and our own crews on the roof. We are certified in CertainTeed roofing materials, VELUX skylights and James Hardie siding.
+If the stain points to your roof, we handle [roof repair](/roofing/roof-repair) for homes in Franklin, Highlands, Cashiers and Sylva, including [storm damage](/roofing/storm-damage) and insurance-related work. You get a detailed written estimate, one point of contact from the first visit through the finished job, and our own crews on the roof. We are certified in CertainTeed roofing materials, VELUX skylights and James Hardie siding.
 
 If the inspection shows the roof is near the end of its life, we also handle [full roof replacement](/roofing/roof-replacement), and if clogged or undersized gutters are sending water where it should not go, we install [seamless gutters](/roofing/gutters). To start, send us photos of the stain and the roof through [our website](/).
 
@@ -1878,7 +1878,7 @@ If someone has taken a deposit and vanished, pressured you or misrepresented ins
 
 ## When you are ready for a local estimate
 
-If storm damage has left your roof leaking, missing shingles or flashing, we handle [roof repair](/roofing/roof-repair), full [roof replacement](/roofing/roof-replacement), storm damage and insurance work, and metal, synthetic slate and cedar shake roofing across Western North Carolina. You get a detailed written estimate and a single point of contact from the first visit to the last.
+If [storm damage](/roofing/storm-damage) has left your roof leaking, missing shingles or flashing, we handle [roof repair](/roofing/roof-repair), full [roof replacement](/roofing/roof-replacement), storm damage and insurance work, and metal, synthetic slate and cedar shake roofing across Western North Carolina. You get a detailed written estimate and a single point of contact from the first visit to the last.
 
 See everything we do on our [roofing page](/roofing), or reach us through [highlandernc.com](/) to set up an estimate.
 
@@ -2033,7 +2033,7 @@ Mountain roofs are rarely simple. Steep pitches, multiple valleys, dormers, chim
 
 **Think about the whole roof, not just the main slope.** Many homes use copper as an accent, over a bay window, entry or porch, with another material on the main roof. Our specialty roofing work also covers synthetic slate and cedar shake, and accent copper is worth discussing if you want the look without covering the entire roof.
 
-**Plan skylights and gutters together with the roof.** Skylight flashings and gutter connections are where copper details are most intricate. We are certified in VELUX skylight installation, and seamless gutters are part of what we offer, so these pieces can be coordinated with the roof instead of added later.
+**Plan skylights and gutters together with the roof.** Skylight flashings and gutter connections are where copper details are most intricate. We are certified in VELUX skylight installation, and [seamless gutters](/roofing/gutters) are part of what we offer, so these pieces can be coordinated with the roof instead of added later.
 
 **Be realistic about timing.** A copper roof is a considered project. Allow time for design, material ordering and installation, and talk through scheduling at the estimate.
 
@@ -2043,7 +2043,7 @@ Mountain roofs are rarely simple. Steep pitches, multiple valleys, dormers, chim
 
 If you are considering a copper roof or want an expert opinion on an existing one, we can walk the roof, review the details that decide its lifespan and put a written scope and price in your hands. Highlander Building Services is certified in CertainTeed, VELUX and James Hardie, and our own crews handle roofing, repairs and construction across Franklin, Highlands, Cashiers and Sylva. Start with our [roofing services](/roofing) page, or contact us through [our website](/) to schedule an estimate.
 
-If the roof already has a leak, a lifted panel or a damaged flashing, our [roof repair service](/roofing/roof-repair) handles leaks, flashing and storm damage.
+If the roof already has a leak, a lifted panel or a damaged flashing, our [roof repair service](/roofing/roof-repair) handles leaks, flashing and [storm damage](/roofing/storm-damage).
 
 ## Sources
 
@@ -2149,7 +2149,7 @@ If the measurement is close to 30 inches, or the chimney is oddly shaped with a 
 
 ## Why mountain roofs make crickets matter more
 
-The code rule is the same in Franklin as in Raleigh, but the weather is not. Mountain homes see steeper pitches, heavy rain events, wet snow that sits, freeze-thaw cycles, and wind that drives water sideways and uphill under flashing edges. A chimney in that setting is a wide obstacle in the middle of a roof slope where all of this lands.
+The code rule is the same in [Franklin](/service-areas/franklin-nc) as in Raleigh, but the weather is not. Mountain homes see steeper pitches, heavy rain events, wet snow that sits, freeze-thaw cycles, and wind that drives water sideways and uphill under flashing edges. A chimney in that setting is a wide obstacle in the middle of a roof slope where all of this lands.
 
 We see the cricket as a way to shorten the path water takes past the chimney. Fewer seconds of water pressing on the flashing means fewer chances for a leak. It also keeps leaves, needles and slow-melting snow from stacking up against the stack. Our article on [why roofs fail early in Western NC](/blog/common-roofing-problems-western-nc) covers the other recurring failure points on mountain homes, and chimney joints show up on that list often.
 
@@ -2198,7 +2198,7 @@ A written estimate should show the cricket as its own line, so you see what is b
 
 ## Where we build crickets
 
-We handle roof repair, roof replacement and storm damage work for homes in Franklin, Highlands, Cashiers and Sylva, and crickets and chimney flashing are part of that work. If you have a chimney that is leaking, a roof going on that has one, or a wide stone chimney you want assessed, start with our [roof repair and replacement services](/roofing). Our estimates are written and detailed, with a single point of contact from the first visit to the last, so the chimney detail is described before work starts. If your chimney joint is already leaking, our [chimney flashing repair page](/roofing/roof-repair) explains how we approach it.
+We handle roof repair, roof replacement and [storm damage](/roofing/storm-damage) work for homes in Franklin, Highlands, Cashiers and Sylva, and crickets and chimney flashing are part of that work. If you have a chimney that is leaking, a roof going on that has one, or a wide stone chimney you want assessed, start with our [roof repair and replacement services](/roofing). Our estimates are written and detailed, with a single point of contact from the first visit to the last, so the chimney detail is described before work starts. If your chimney joint is already leaking, our [chimney flashing repair page](/roofing/roof-repair) explains how we approach it.
 
 We work with certified materials from CertainTeed, and we use our own crews, so the people who frame and flash your cricket are the same ones who answer for it. To have a chimney measured and priced, [reach out through our site](/).
 
@@ -2255,7 +2255,7 @@ That is why our estimates describe the chimney detail in writing, and why we kee
 
 Yes, particularly on asphalt shingles. The Asphalt Roofing Manufacturers Association (ARMA), the trade body for shingle makers, says that unlike algae, [moss can harm shingle performance](https://www.asphaltroofing.org/algae-moss-prevention-cleaning-asphalt-roofing-systems/). It can lift or curl the leading edges of shingles, which makes blow-off more likely in high wind. In severe cases the buildup moves water sideways under the shingles, which can damage the roof deck or cause leaks.
 
-The mechanism is simple. Oregon State University Extension explains that moss [traps soil and debris and holds moisture](https://extension.oregonstate.edu/news/how-control-roof-moss-prevent-long-term-damage) against the roof, and that on asphalt and metal roofs it can lift shingles and let water reach the layers below. On wood roofs, it keeps the wood wet longer, which invites fungi and speeds decay.
+The mechanism is simple. Oregon State University Extension explains that moss [traps soil and debris and holds moisture](https://extension.oregonstate.edu/news/how-control-roof-moss-prevent-long-term-damage) against the roof, and that on asphalt and [metal roofs](/roofing/metal) it can lift shingles and let water reach the layers below. On wood roofs, it keeps the wood wet longer, which invites fungi and speeds decay.
 
 One more point matters on a mountain home: Oregon State’s pest guidance notes that [dried-out moss and debris on a roof is flammable](https://solvepestproblems.oregonstate.edu/moss) and can ignite from embers.
 
@@ -2467,7 +2467,7 @@ The ideas above appear in every national gallery. What those galleries rarely co
 - **Snow and rain load.** A solid roof adds dead load, snow load and wind load, so [posts and footings must be sized for the deck and roof together](https://deckmath.com/covered-deck-cost). Under the 2021 IRC patio cover appendix, the minimum live load is 10 pounds per square foot, and snow load governs wherever it is higher.
 - **Frost depth.** In the mountain counties, [local footing requirements may be 18 to 24 inches](https://permitsguide.com/deck/north-carolina) to account for frost at elevation. Your local building department sets the number for your lot.
 - **Wind uplift.** The same guide says a new ledger must be [bolted and flashed to the house framing with wind-uplift-rated connectors](https://deckmath.com/covered-deck-cost). Ridgeline and gap exposure make this more than a detail.
-- **Drainage.** Gutters, downspouts and grading have to carry the shed water away. In cold climates, Fine Homebuilding does not recommend internal roof drains because [they may clog with ice](https://www.finehomebuilding.com/project-guides/decks/a-porch-with-a-rooftop-deck). Seamless gutters on the new roof edge are a natural fit.
+- **Drainage.** Gutters, downspouts and grading have to carry the shed water away. In cold climates, Fine Homebuilding does not recommend internal roof drains because [they may clog with ice](https://www.finehomebuilding.com/project-guides/decks/a-porch-with-a-rooftop-deck). [Seamless gutters](/roofing/gutters) on the new roof edge are a natural fit.
 - **Moisture.** A deck beneath a roof stays shaded and damp longer. Material choice and ventilation matter for beams, decking and the connection to the house wall.
 We go deeper on these conditions in our guides to [decks and porches for mountain weather](/construction/outdoor-living) and [porch and deck design for WNC homes](/construction/outdoor-living).
 
@@ -2505,7 +2505,7 @@ In North Carolina, [most new deck construction needs a building permit](https://
 
 We see a covered deck as a small addition to the house, not an accessory. The roof is the part that decides whether the space gets used in April, October and January, so it is the part we put the most thought into.
 
-Mountain homes face elevation, wind exposure and moisture that a standard backyard plan does not account for. That is why we are a roofing contractor first. We install metal roofing, synthetic slate and shake, seamless gutters and VELUX skylights, and we use our own crews. The roof over your deck can be built by the same people who understand how your main roof sheds water and snow.
+Mountain homes face elevation, wind exposure and moisture that a standard backyard plan does not account for. That is why we are a roofing contractor first. We install [metal roofing](/roofing/metal), synthetic slate and shake, seamless gutters and VELUX skylights, and we use our own crews. The roof over your deck can be built by the same people who understand how your main roof sheds water and snow.
 
 We provide detailed written scopes and prices, and you have a single point of contact from the first walkthrough to the last fastener. Our certifications include CertainTeed, VELUX and James Hardie, which means the roof, skylights and siding that meet at a covered deck can all be handled together.
 

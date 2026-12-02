@@ -49,6 +49,8 @@ const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
   "murphy-nc": { title: "Murphy, NC Roofing: Homes, Rentals & Hiwassee Lake Houses", h1: "Murphy, NC Roofing — From Town Center to Hiwassee Lake" },
   "hayesville-nc": { title: "Hayesville, NC Roofing & Lakefront Decks: Lake Chatuge", h1: "Hayesville, NC Roofing and Lakefront Building on Lake Chatuge" },
   "lake-toxaway-nc": { title: "Lake Toxaway Roofing: Standing Seam & Shake for Lake Homes", h1: "Lake Toxaway, NC Roofing for Lake Homes — Metal, Brava Shake & Additions" },
+  // Round 5 (2 Dec 2026): "glenville roofing company" ranked #16 with no clicks.
+  "lake-glenville-nc": { title: "Glenville Roofing Company | Lake Glenville, NC | Highlander", h1: "Glenville Roofing Company — Lake Glenville, NC" },
 };
 
 describe("handoff city pages (30 Nov 2026)", () => {

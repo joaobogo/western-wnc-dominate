@@ -28,7 +28,7 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 
 // T13 (15 Sep 2026 SEO spec): the ranges carry a visible review date. Bump this
 // whenever the figures in src/data/metal-roof-cost.ts are re-checked — quarterly.
-const COST_UPDATED = "September 2026";
+const COST_UPDATED = "December 2026";
 
 type Material = {
   name: string;
@@ -165,7 +165,15 @@ const drivers = [
 
 const faqs = [
   {
-    q: "Why doesn't this page list dollar amounts per square for every material?",
+    q: "How much does a new roof cost in North Carolina?",
+    a: "In Western North Carolina, a new metal roof runs $650–$2,100 per square installed, with standing seam at $1,300–$2,100. Hail-resistant Class 4 shingles are published at about $450–$750 per square. A 2,000 sq ft mountain home with a steep pitch commonly measures 24–30 squares. Size, pitch, material, tear-off layers and access set where your roof lands, and we put the number in writing after we measure.",
+  },
+  {
+    q: "Are hail-resistant shingles worth the cost?",
+    a: "They can be when your roof sees hail or falling limbs, when your insurer gives a discount for them, or when you are already replacing the roof. Published figures put the premium over standard dimensional shingles at roughly $2,500 to $5,000 on a 25-square roof. In North Carolina, the Department of Insurance describes mitigation credits for qualifying coastal homes, so mountain homeowners should ask their agent what applies.",
+  },
+  {
+    q: "Why doesn't this page list a dollar amount per square for every material?",
     a: "Because a published number would be wrong for most of the homes we quote. Metal is the exception — homeowners ask for it constantly, so we publish real roofing cost data: installed ranges per square on the metal roofing cost page. Pitch, access, decking condition, elevation, and detail count move mountain roofing prices more than the material choice does. We would rather measure your roof and put an accurate roof estimate in writing than post an average roofing cost that sets a false expectation.",
   },
   {
@@ -190,8 +198,8 @@ const RoofingCostWNC = () => {
   return (
     <>
       <SEOHead
-        title="Roof Replacement Cost in Western NC (2026)"
-        description="A 2026 roofing cost guide for Western NC: material tiers, repair bands, what moves the price, financing, and how to decide between repair and replacement."
+        title="New Roof Cost in North Carolina (2026) | Highlander"
+        description={`2026 new roof cost in North Carolina: metal roofs $650 to $2,100 per square, Class 4 shingles $450 to $750. Free written estimate: ${PHONE_DISPLAY}.`}
         path="/roofing-cost-western-nc"
         jsonLd={buildPageSchema({
           type: "service",
@@ -231,8 +239,8 @@ const RoofingCostWNC = () => {
               2026 Cost Guide · Updated {COST_UPDATED}
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight mb-6 max-w-4xl">
-              Roof Replacement Cost in{" "}
-              <span className="text-[hsl(var(--gold-ink))]">Western NC</span> (2026)
+              New Roof Cost in{" "}
+              <span className="text-[hsl(var(--gold-ink))]">Western North Carolina</span> (2026)
             </h1>
             <p className="text-white/95 text-lg md:text-xl max-w-2xl leading-relaxed font-body mb-8">
               How the materials rank against each other, what repair work actually involves, and the five
@@ -259,9 +267,95 @@ const RoofingCostWNC = () => {
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
             <AnswerBlock
-              question="How much does a new roof cost in Western North Carolina?"
-              answer="A new metal roof in Western North Carolina costs $650–$2,100 per square installed, and standing seam is $1,300–$2,100 per square. Dimensional shingles (we install CertainTeed Landmark Pro most) are the least expensive complete roof, and we give you that number in writing after we measure. Pitch, access, tear-off layers and elevation move the price inside those ranges; a 2,000 sq ft mountain home with a steep pitch commonly measures 24–30 squares."
+              question="How much does a new roof cost in North Carolina?"
+              answer="In Western North Carolina a new metal roof costs $650–$2,100 per square installed (a square is 100 sq ft of roof), with standing seam at $1,300–$2,100. Hail-resistant Class 4 shingles are published at about $450–$750 per square, and we price dimensional shingles in writing after we measure. Roof size, pitch, material, tear-off layers and site access move the number inside those ranges."
             />
+            <p className="mt-6 font-body text-body text-foreground" data-mid-cta>
+              Want a written number for your roof?{" "}
+              <a href={PHONE_TEL} className="font-semibold text-primary underline underline-offset-4">Call {PHONE_DISPLAY}</a>
+              {" "}or{" "}
+              <Link to="/request-inspection" className="font-semibold text-primary underline underline-offset-4">request a free written estimate</Link>.
+            </p>
+          </div>
+        </section>
+
+
+        {/* COST BY ROOF TYPE — round 5: only ranges already published on the site */}
+        <section className="section-padding bg-secondary" id="cost-by-roof-type">
+          <div className="container-tight max-w-5xl">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
+              New roof cost by roof type
+            </h2>
+            <p className="text-muted-foreground font-body max-w-3xl mb-8 leading-relaxed">
+              Installed prices per square (100 sq ft of roof surface). Where we don&apos;t publish a range, it is
+              because pitch, access and decking move that system too much for one number to be honest; you get it in
+              writing after we measure.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left font-body text-sm md:text-base border border-border bg-background">
+                <thead className="bg-muted/40">
+                  <tr>
+                    <th scope="col" className="p-3 font-bold text-foreground">Roof type</th>
+                    <th scope="col" className="p-3 font-bold text-foreground">Installed price per square</th>
+                    <th scope="col" className="p-3 font-bold text-foreground">Typical life in the mountains</th>
+                  </tr>
+                </thead>
+                <tbody className="text-muted-foreground">
+                  {[
+                    ["Dimensional asphalt shingle", "Free written estimate", "18–25 years", "/roofing/roof-replacement"],
+                    ["Class 4 impact-resistant shingle", "About $450–$750 (published national range)", "22–32 years", "/blog/class-4-shingles-cost"],
+                    ["Exposed-fastener metal", metalSystems[1].rangePerSquare, "25–35 years", "/roofing/metal/cost"],
+                    ["Metal shingles", metalSystems[2].rangePerSquare, metalSystems[2].lifespan, "/roofing/metal/cost"],
+                    ["Standing seam metal", metalSystems[0].rangePerSquare, "40+ years", "/roofing/metal/cost"],
+                    ["Brava synthetic shake or slate", "Free written estimate", "40–50 years", "/roofing/brava-synthetic"],
+                  ].map(([type, price, life, href]) => (
+                    <tr key={type} className="border-t border-border align-top">
+                      <th scope="row" className="p-3 font-semibold text-foreground">
+                        <Link to={href} className="text-primary underline underline-offset-4">{type}</Link>
+                      </th>
+                      <td className="p-3">{price}</td>
+                      <td className="p-3">{life}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-muted-foreground font-body mt-4 max-w-3xl">
+              Life spans are what we see on Western NC roofs, from our{" "}
+              <Link to="/blog/roof-lifespan-mountain-home-wnc" className="text-primary underline underline-offset-4">roof lifespan guide</Link>.
+              The Class 4 range comes from the national and regional sources cited in our Class 4 shingle cost guide.
+            </p>
+          </div>
+        </section>
+
+        {/* CLASS 3 VS CLASS 4 */}
+        <section className="section-padding bg-background" id="class-3-vs-class-4">
+          <div className="container-tight max-w-4xl">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
+              Class 3 vs Class 4 shingles: cost and when it pays off
+            </h2>
+            <div className="space-y-4 font-body text-muted-foreground leading-relaxed">
+              <p>
+                Class 4 is the top rating in the UL 2218 impact test: the shingle stays functional after two hits in
+                the same spot from a 2-inch steel ball. Class 3 passes the same test with a smaller ball. The
+                Colorado Roofing Association reports Class 4 materials at about $1 to $1.50 more per square foot than
+                Class 3, with similar labor, and published guides put the premium over standard dimensional shingles at
+                roughly $2,500 to $5,000 on a 25-square roof.
+              </p>
+              <p>
+                It pays off when your roof has real hail or falling-limb exposure, when your insurer gives a discount
+                for it, or when you are already replacing the roof and the upgrade is only the difference in
+                material. The North Carolina Department of Insurance describes mitigation credits for qualifying
+                homes in beach and coastal areas, so mountain homeowners should ask their own agent what applies.
+              </p>
+              <p>
+                The full breakdown, with sources, is in our{" "}
+                <Link to="/blog/class-4-shingles-cost" className="font-semibold text-primary underline underline-offset-4">
+                  hail-resistant (Class 4) shingles cost guide
+                </Link>
+                .
+              </p>
+            </div>
           </div>
         </section>
 
@@ -529,6 +623,28 @@ const RoofingCostWNC = () => {
               See financing options <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
+        </section>
+
+        <section className="container-tight py-8" aria-label="Roof costs by town">
+          <p className="font-body text-body text-foreground">
+            <span className="font-semibold">Roof costs by town:</span>{" "}
+            {[
+              ["Franklin", "/service-areas/franklin-nc"],
+              ["Highlands", "/service-areas/highlands-nc"],
+              ["Cashiers", "/service-areas/cashiers-nc"],
+              ["Lake Glenville", "/service-areas/lake-glenville-nc"],
+              ["Sylva", "/service-areas/sylva-nc"],
+              ["Waynesville", "/service-areas/waynesville-nc"],
+              ["Murphy", "/service-areas/murphy-nc"],
+              ["Hayesville", "/service-areas/hayesville-nc"],
+              ["Lake Toxaway", "/service-areas/lake-toxaway-nc"],
+            ].map(([name, href], i) => (
+              <span key={href}>
+                {i > 0 && " · "}
+                <Link to={href} className="text-primary underline underline-offset-4">{name}</Link>
+              </span>
+            ))}
+          </p>
         </section>
 
         <TownServiceLinks

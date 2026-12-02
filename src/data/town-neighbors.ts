@@ -9,8 +9,9 @@ import { towns, type TownData } from "@/data/towns";
  * Shared geographic adjacency for Western NC towns. Single source of truth so
  * the nearby-town module and every cross-linking block agree.
  */
+// Round 5 (2 Dec 2026): Lake Glenville, Highlands, Cashiers and Sapphire list each other as nearby areas.
 export const TOWN_ADJACENCY: Record<string, string[]> = {
-  "highlands-nc": ["cashiers-nc", "franklin-nc", "scaly-mountain-nc", "lake-glenville-nc"],
+  "highlands-nc": ["cashiers-nc", "sapphire-nc", "lake-glenville-nc", "franklin-nc"],
   "cashiers-nc": ["highlands-nc", "sapphire-nc", "lake-glenville-nc", "sylva-nc"],
   "franklin-nc": ["highlands-nc", "otto-nc", "sylva-nc", "cashiers-nc"],
   "sylva-nc": ["dillsboro-nc", "cullowhee-nc", "whittier-nc", "waynesville-nc"],
@@ -23,8 +24,8 @@ export const TOWN_ADJACENCY: Record<string, string[]> = {
   "hendersonville-nc": ["asheville-nc", "brevard-nc", "waynesville-nc", "sapphire-nc"],
   "brevard-nc": ["hendersonville-nc", "lake-toxaway-nc", "sapphire-nc", "asheville-nc"],
   "lake-toxaway-nc": ["sapphire-nc", "cashiers-nc", "brevard-nc", "lake-glenville-nc"],
-  "sapphire-nc": ["cashiers-nc", "lake-toxaway-nc", "highlands-nc", "lake-glenville-nc"],
-  "lake-glenville-nc": ["cashiers-nc", "tuckasegee-nc", "highlands-nc", "sylva-nc"],
+  "sapphire-nc": ["cashiers-nc", "highlands-nc", "lake-glenville-nc", "lake-toxaway-nc"],
+  "lake-glenville-nc": ["cashiers-nc", "highlands-nc", "sapphire-nc", "sylva-nc"],
   "scaly-mountain-nc": ["highlands-nc", "franklin-nc", "otto-nc", "cashiers-nc"],
   "otto-nc": ["franklin-nc", "highlands-nc", "scaly-mountain-nc", "hayesville-nc"],
   "hayesville-nc": ["murphy-nc", "franklin-nc", "otto-nc", "cherokee-nc"],

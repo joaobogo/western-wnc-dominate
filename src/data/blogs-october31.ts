@@ -333,7 +333,7 @@ We put every scope and price in writing and give you one point of contact, so yo
 
 ## Getting help from Highlander
 
-If the needles have exposed leaks, damaged flashing or worn shingles, our team handles [roof repair and replacement across Western North Carolina](/roofing), including storm damage response and detailed written estimates. For specific leak and flashing problems, see our [roof repair page](/roofing/roof-repair).
+If the needles have exposed leaks, damaged flashing or worn shingles, our team handles [roof repair and replacement across Western North Carolina](/roofing), including [storm damage](/roofing/storm-damage) response and detailed written estimates. For specific leak and flashing problems, see our [roof repair page](/roofing/roof-repair).
 
 If your roof is overdue for a bigger decision, a metal roof sheds needles and weather very differently from asphalt shingles. Our [metal roofing options](/roofing/metal) include standing seam, exposed-fastener and metal shingle systems, and our [roof replacement for mountain homes](/roofing/roof-replacement) page explains how we approach a full replacement.
 

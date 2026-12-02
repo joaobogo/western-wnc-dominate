@@ -1,4 +1,5 @@
 import type { BlogPost } from "./blogs";
+import { PHONE_DISPLAY } from "@/data/business";
 import windMitigationHero from "@/assets/blog/roof-wind-mitigation-hero.jpg";
 import blisteringHero from "@/assets/blog/shingle-blistering-hero.jpg";
 import deckingHero from "@/assets/blog/roof-decking-replacement-hero.jpg";
@@ -30,7 +31,7 @@ export const october21Posts: BlogPost[] = [
       { label: "Roof Repair", path: "/roofing/roof-repair" },
       { label: "Franklin Service Area", path: "/service-areas/franklin-nc" },
     ],
-    content: `A roof wind mitigation inspection documents the features that keep your roof attached and your home dry in high wind. The biggest ones are roof-to-wall connections, a sealed roof deck and a wind-rated roof covering. Each one lowers your risk of storm damage, and where your insurer offers credits for them, the paperwork can also help your premium.
+    content: `A roof wind mitigation inspection documents the features that keep your roof attached and your home dry in high wind. The biggest ones are roof-to-wall connections, a sealed roof deck and a wind-rated roof covering. Each one lowers your risk of [storm damage](/roofing/storm-damage), and where your insurer offers credits for them, the paperwork can also help your premium.
 
 ## Key Takeaways
 
@@ -127,16 +128,17 @@ If your roof is due for a wind upgrade, we turn the checklist above into a docum
   },
   {
     slug: "shingle-blistering",
-    title: "Shingle Blistering: 3 Stages, Hail Clues and Mountain Home Checks",
+    title: "Roof Blistering vs Hail Damage: How to Tell Them Apart",
     excerpt: "How to spot shingle blistering safely, tell it apart from hail damage, and fix the heat and ventilation problems behind it on a Western NC mountain home.",
     category: "Maintenance",
     date: "2026-10-21",
+    updated: "2026-12-02",
     town: "Franklin",
     readTime: "8 min",
     image: blisteringHero,
     imageAlt: "Generated illustration of blistered dimensional shingles on a mountain home roof with Blue Ridge ridges in the background",
-    metaTitle: "Shingle Blistering: Causes, Stages and Fixes | Highlander",
-    metaDescription: "Spot shingle blistering safely from the ground, tell it apart from hail damage, and fix the attic ventilation behind it on Western NC mountain homes.",
+    metaTitle: "Roof Blistering vs Hail Damage: How to Tell | Highlander",
+    metaDescription: `Roof blistering vs hail damage: pattern, shape, timing and granule loss compared, plus what each means for your roof. Call ${PHONE_DISPLAY} today.`,
     faqs: [
       { question: "Is shingle blistering covered under a roofing warranty?", answer: "It depends on the manufacturer and the cause. Some warranties exclude minor cosmetic blistering, while blistering tied to a ventilation or installation problem may be handled differently. Review your warranty terms with a contractor." },
       { question: "Can shingle blistering cause a roof leak?", answer: "Yes, once a blister top wears away and exposes the shingle mat, that spot becomes vulnerable to water. Closed blisters are mainly cosmetic, but open pits raise leak risk." },
@@ -149,7 +151,11 @@ If your roof is due for a wind upgrade, we turn the checklist above into a docum
       { label: "Roof Replacement", path: "/roofing/roof-replacement" },
       { label: "Franklin Service Area", path: "/service-areas/franklin-nc" },
     ],
-    content: `Shingle blistering happens when trapped gas or moisture inside an asphalt shingle pushes up through the surface, forming small raised bumps. It usually comes from manufacturing volatiles, heat buildup or poor attic ventilation rather than a single storm. If you spot blisters, photograph them from the ground, stay off the roof, and schedule an inspection if the bumps have lost granules or a leak has appeared.
+    content: `Roof blistering vs hail damage comes down to pattern and timing: blisters are round bumps that repeat across sun-exposed slopes and develop over months, while hail leaves scattered impact marks that appear after one storm. On a mountain home, blisters usually point to attic heat and ventilation, and hail damage points to an insurance conversation. Both can show up on the same roof, so document them separately.
+
+**Want a written number for your roof?** Call [${PHONE_DISPLAY}](tel:+18285247773) or [request a free written estimate](/request-inspection).
+
+Shingle blistering happens when trapped gas or moisture inside an asphalt shingle pushes up through the surface, forming small raised bumps. It usually comes from manufacturing volatiles, heat buildup or poor attic ventilation rather than a single storm. If you spot blisters, photograph them from the ground, stay off the roof, and schedule an inspection if the bumps have lost granules or a leak has appeared.
 
 ## Key Takeaways
 
@@ -190,14 +196,19 @@ Most roofs that blister have more than one cause at work.
 
 **Installation.** Shingles applied directly over insulation, without the airspace ventilation depends on, are flagged by the same industry guidance as a factor in premature failure, blistering included.
 
-## Hail Damage vs. Blistering
+## Hail Damage vs Blistering: How to Tell
 
-- **Pattern:** hail leaves random, scattered marks. Blistering forms clustered bumps that repeat on sun-exposed slopes.
-- **Shape:** hail marks usually show a clear point of impact. Blisters are rounder and softer.
-- **Timing:** hail damage appears suddenly after a specific storm. Blistering develops over months or years.
-- **Granules:** hail knocks granules loose in a localized impact zone. Blistering wears granules off the tops of raised bumps as they age.
+| | Blistering | Hail damage |
+| --- | --- | --- |
+| Pattern | Clustered bumps that repeat on sun-exposed slopes | Random, scattered marks across the roof |
+| Shape | Round, raised, soft-edged | A clear point of impact, often with a bruise or crack |
+| Timing | Develops over months or years | Appears after one specific storm |
+| Granules | Worn off the tops of raised bumps as they age | Knocked loose in a small zone at each hit |
+| Nearby metal | Gutters, vents and flashing look normal | Dents or spatter marks on gutters, vents and AC fins |
+| Usual cause | Attic heat, poor ventilation, trapped volatiles | Hailstones, often an inch or larger |
+| What to do | Fix ventilation; replace badly worn shingles | Document the storm date and call your insurer |
 
-The two can overlap. A blister top already thinned by heat is easier for hail to knock off, which can make storm damage look worse. If your roof took a hailstorm and also shows repeating bumps elsewhere, document both separately. Our [hail damage roof checklist](/blog/hail-damage-roof) covers storm marks in more detail.
+The two can overlap. A blister top already thinned by heat is easier for hail to knock off, which can make storm damage look worse. If your roof took a hailstorm and also shows repeating bumps elsewhere, document both separately. Our [hail damage roof checklist](/blog/hail-damage-roof) covers storm marks by roofing material and how to document them for an insurer.
 
 ## Prevention and Maintenance
 
@@ -216,6 +227,20 @@ Call a qualified professional once blister tops have ruptured, the mat is expose
 
 Ask about a ventilation assessment, whether the fix is a spot repair, partial reroof or full replacement, and how the manufacturer's warranty treats blistering versus storm damage. Your policy and your warranty decide coverage; many draw a line between cosmetic blistering and functional damage from an identifiable storm.
 
+## Pros and cons of repairing vs replacing a blistered roof
+
+**Repairing pros:** fixes the cause (ventilation) and the worst shingles for far less than a new roof, and buys years on a roof that is otherwise sound.
+
+**Repairing cons:** blisters keep forming if the attic stays hot, and patched areas rarely match an older roof.
+
+**Replacing pros:** the right answer when blisters have opened across whole slopes; the new roof goes on over balanced intake and exhaust ventilation.
+
+**Replacing cons:** the [cost of a new roof](/roofing-cost-western-nc), and it still fails early if the ventilation isn't corrected.
+
+## What we install in WNC and why
+
+When we re-roof a blistered home we start in the attic: balanced soffit intake and ridge exhaust, then CertainTeed Landmark Pro dimensional shingles or standing seam metal on top. On hail-exposed sites we talk through Class 4 shingles as an option.
+
 ## Our Perspective
 
 On mountain homes, we start a blistering inspection in the attic, checking ventilation balance and decking condition before looking at the shingles, because elevation and tree cover change how heat and moisture move. We map granule loss across the roof to separate isolated cosmetic spots from a ventilation-driven pattern.
@@ -232,8 +257,9 @@ Our roof inspections map blistering, check attic ventilation and document deckin
 - [Asphalt Roofing Manufacturers Association: Why Ventilation Is Important](https://www.asphaltroofing.org/wp-content/uploads/2023/02/Why-Ventilation-is-Important_20230201_11_FINAL.pdf)
 - [Florida Solar Energy Center: Shingle Temperature and Reflectance Report](https://publications.energyresearch.ucf.edu/wp-content/uploads/2018/06/FSEC-CR-1496-05.pdf)
 
-**Related reading:** [asphalt shingle roofing](https://smartroofingpros.com/roofing/asphalt-shingle)
-`,
+Think a storm did the damage? See our [storm damage repair](/roofing/storm-damage) service or call [${PHONE_DISPLAY}](tel:+18285247773) for a free written estimate.
+
+**Related reading:** [asphalt shingle roofing](https://smartroofingpros.com/roofing/asphalt-shingle)`,
   },
   {
     slug: "roof-decking-replacement",
@@ -322,7 +348,7 @@ A small patch of one or two sheets around a leak costs far less than a full rede
 
 Because nobody knows the full extent until tear-off, most contractors price decking as an allowance: a per-sheet rate in the estimate, with a change order only if actual damage exceeds it. Get that structure in writing before signing. A verbal promise to "handle whatever we find" is how homeowners end up with surprise invoices. Our guide to [roof replacement cost factors in Western NC](/roofing-cost-western-nc) covers what else moves the number.
 
-Insurance depends on your policy. Policies often cover decking damaged by a sudden covered event, such as wind-driven rain through storm damage or a tree limb puncture, and usually exclude rot from long-term wear or ventilation problems. If you file a claim, keep dated photos, receipts for temporary repairs and your contractor's written assessment of the cause. If storm damage is the trigger, see our [storm damage roof inspection guide](/blog/storm-damage-roof-inspection_1).
+Insurance depends on your policy. Policies often cover decking damaged by a sudden covered event, such as wind-driven rain through [storm damage](/roofing/storm-damage) or a tree limb puncture, and usually exclude rot from long-term wear or ventilation problems. If you file a claim, keep dated photos, receipts for temporary repairs and your contractor's written assessment of the cause. If storm damage is the trigger, see our [storm damage roof inspection guide](/blog/storm-damage-roof-inspection_1).
 
 ## Preventing Future Decking Damage
 

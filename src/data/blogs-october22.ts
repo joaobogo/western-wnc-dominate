@@ -115,7 +115,7 @@ Moisture is the other half. Low slope assemblies need insulation and ventilation
 
 ## Cool Roofs: Useful, but Not Automatic
 
-Reflective membranes are often sold as energy savers. The [U.S. Department of Energy's consumer guide to cool roofs](https://www.energy.gov/sites/default/files/2021-08/ES-CoolRoofs_080921.pdf) puts the potential cooling savings at 5 to 20 percent, with the biggest benefit in hot climates. In a mixed climate with cold winters, you have to weigh summer savings against winter heating. A white membrane in Franklin is not the same decision as one in Florida.
+Reflective membranes are often sold as energy savers. The [U.S. Department of Energy's consumer guide to cool roofs](https://www.energy.gov/sites/default/files/2021-08/ES-CoolRoofs_080921.pdf) puts the potential cooling savings at 5 to 20 percent, with the biggest benefit in hot climates. In a mixed climate with cold winters, you have to weigh summer savings against winter heating. A white membrane in [Franklin](/service-areas/franklin-nc) is not the same decision as one in Florida.
 
 Cool roof performance depends on solar reflectance and thermal emittance, not on the membrane type. Choose the material for durability and drainage first, then pick a surface color that suits your heating and cooling profile.
 

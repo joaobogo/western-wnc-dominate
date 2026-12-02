@@ -1,4 +1,4 @@
-import { FRANKLIN, FRANKLIN_STREET, LICENSE_NUMBER, SYLVA } from "@/data/business";
+import { FRANKLIN, FRANKLIN_STREET, LICENSE_NUMBER, PHONE_DISPLAY, SYLVA } from "@/data/business";
 import { MERGED_TOWN_SLUGS } from "@/data/seo-consolidation";
 
 export interface TownData {
@@ -177,7 +177,7 @@ export const allTowns: TownData[] = [
     // 54 chars after the brand is shortened; targets "roofing services franklin".
     metaTitle: `Roofers in Franklin, NC — Local Crews from ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} | Highlander`,
     h1: `Roofers in Franklin, NC — Based on ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} Since 2017`,
-    metaDescription: `Franklin roofers based at ${FRANKLIN_STREET} since 2017. Roof repair, replacement and metal roofing in Cartoogechaye, Iotla, Holly Springs and across Macon County.`,
+    metaDescription: `Franklin, NC roofers at ${FRANKLIN_STREET} since 2017: roof repair, replacement and metal roofing across Macon County. Free estimates: ${PHONE_DISPLAY}.`,
     housingProfile: "Traditional single-family homes, ridgetop residences, and historic valley farmhouses across Macon County.",
     climateExposure: "Challenging seasonal swings and high winds channeled through the Little Tennessee River Valley.",
     localVibe: "A stable, year-round community where local accountability, quality of work and family-business reliability are the primary priorities.",
@@ -453,8 +453,9 @@ export const allTowns: TownData[] = [
     elevation: "3,494 ft",
     description: "Lake Glenville — often referred to as Glenville, NC — is the highest major lake east of the Mississippi. Steep lots, premium lake homes, and Plateau rainfall drive every roofing and exterior decision here.",
     features: ["Lakefront specialists", "Standing seam metal", "Gutter capacity upgrades", "Design & construction"],
-    metaTitle: "Glenville & Lake Glenville, NC Roofing Company | Highlander Building Services",
-    metaDescription: "Highlander serves Lake Glenville, NC with roofing, repair, replacement, metal roofing, gutters, skylights, and construction for lakefront homes.",
+    metaTitle: "Glenville Roofing Company | Lake Glenville, NC | Highlander",
+    h1: "Glenville Roofing Company — Lake Glenville, NC",
+    metaDescription: `Glenville roofing company for Lake Glenville, NC: Brava synthetic shake, standing seam metal and repairs. Free written estimate. Call ${PHONE_DISPLAY}.`,
     housingProfile: "Lakefront estates, steep-lot cabins, and long-term second-home properties around Lake Glenville and the Highway 107 corridor.",
     climateExposure: "Plateau elevation with 70+ inches of rainfall, persistent fog, and ice loading that demand oversized drainage and high-temperature underlayment.",
     localVibe: "A quiet, high-end lake community where owners plan projects around the summer season and expect crews who protect landscaping, docks, and driveways.",
