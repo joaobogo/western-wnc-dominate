@@ -274,7 +274,7 @@ Water is heavy. A University of Arizona Cooperative Extension publication says a
 
 A copper chain hung on an aluminum gutter sets up electrolysis, where dissimilar metals in contact speed up corrosion. The same Arizona publication says to put a non-conductive barrier, such as a plastic sleeve or rubber coating, between them. Match metals where you can.
 
-Metal compatibility matters on the roof too. If you have or plan a metal roof, how gutters attach to the panels is also a warranty question, so confirm it before you hang anything on the eave.
+Metal compatibility matters on the roof too. If you have or plan a [metal roof](/roofing/metal), how gutters attach to the panels is also a warranty question, so confirm it before you hang anything on the eave.
 
 ### Wind and sway
 
@@ -312,7 +312,7 @@ For most homes, the answer we point people toward is a hybrid: keep downspouts f
 
 We see the results of drainage decisions every season: soft fascia, stained siding, wet crawlspaces, deck framing that never dries. When a homeowner asks whether a rain chain can replace the downspout, we start with the roof and the ground, not the hardware.
 
-Mountain homes have steep roofs that shed water fast, and rain can arrive in bursts. That is a hard test for a rain chain, which depends on water staying gentle enough to cling. A downspout tied into a buried line has no such limit. So we usually recommend seamless gutters with properly sized downspouts as the foundation, and treat a rain chain as a finishing detail on a covered entry or a low-flow section, never on the biggest roof plane.
+Mountain homes have steep roofs that shed water fast, and rain can arrive in bursts. That is a hard test for a rain chain, which depends on water staying gentle enough to cling. A downspout tied into a buried line has no such limit. So we usually recommend [seamless gutters](/roofing/gutters) with properly sized downspouts as the foundation, and treat a rain chain as a finishing detail on a covered entry or a low-flow section, never on the biggest roof plane.
 
 We also look at what the water does after it leaves the pipe. A downspout that dumps beside a foundation does more harm than a good chain with a stone basin and clean grading. The hardware is secondary to where the water ends up.
 
@@ -816,7 +816,7 @@ When a project touches framing or involves a case-study area, we expect an engin
 
 ## Planning a Roof for Snow Load in Western NC
 
-If you are replacing a roof, repairing storm damage or planning an addition, we can walk the roof, check ventilation and flashing, and put the scope in writing. Start with our [roofing services](/roofing) or, if you are concerned about storm damage right now, our [roof repair page](/roofing/roof-repair). For additions and new construction, see our [construction services](/construction).
+If you are replacing a roof, repairing [storm damage](/roofing/storm-damage) or planning an addition, we can walk the roof, check ventilation and flashing, and put the scope in writing. Start with our [roofing services](/roofing) or, if you are concerned about storm damage right now, our [roof repair page](/roofing/roof-repair). For additions and new construction, see our [construction services](/construction).
 
 ## Sources
 
@@ -968,7 +968,7 @@ You do not automatically need new sheathing with a new roof. You do need a sound
 
 Where the old deck is thin but sound, one option the NRCA raises for OSB is installing plywood over it. Where it is damaged, replace the panels. If the deck is open anyway, it is also the moment to consider ventilation and insulation improvements.
 
-For a closer look at how we approach tear-off, decking and the full job, see our page on [roof replacement for mountain homes](/roofing/roof-replacement). If you only have a leak, flashing issue or storm damage, [roof repair](/roofing/roof-repair) is usually the right starting point.
+For a closer look at how we approach tear-off, decking and the full job, see our page on [roof replacement for mountain homes](/roofing/roof-replacement). If you only have a leak, flashing issue or [storm damage](/roofing/storm-damage), [roof repair](/roofing/roof-repair) is usually the right starting point.
 
 ## How to Check What Is on Your Roof Now
 
@@ -1031,7 +1031,7 @@ At Highlander Building Services, our roofing estimates are written and detailed,
 - Ice and water shield is a peel-and-stick, polymer-modified bitumen membrane that seals around nails and blocks water pushed under shingles.
 - Standard locations are eaves, rake edges, valleys, and around chimneys, vent stacks, dormers and skylights.
 - North Carolina's residential code calls for an ice barrier at the eaves, running at least 24 inches inside the exterior wall line, where the January average daily temperature is 25 degrees F or less or the local criteria say so.
-- Installed cost is commonly quoted at about $4 to $5.50 per square foot, and covering the full roof costs far more than treating only the vulnerable areas.
+- Installed cost is commonly quoted at about $4 to $5.50 per square foot, and covering the full [roof costs](/roofing-cost-western-nc) far more than treating only the vulnerable areas.
 - It does not prevent ice dams. Insulation, air sealing and ventilation still have to do that job.
 
 ## What Ice and Water Shield Is and How It Works
@@ -1122,7 +1122,7 @@ Western North Carolina mountain roofs sit awkwardly across those categories. The
 - **Roof complexity.** More valleys, hips, dormers and skylights mean more cutting and fitting.
 - **Overhang width.** A deep eave takes more membrane to reach the 24-inch line inside the wall.
 - **Tear-off condition.** Rotted sheathing has to be replaced before the membrane goes on.
-- **Product grade.** High-temperature versions for metal roofing cost more than standard ones.
+- **Product grade.** High-temperature versions for [metal roofing](/roofing/metal) cost more than standard ones.
 
 The membrane is usually a modest share of a re-roof. The dollars at stake are the ones that a leak would cost later: wet insulation, stained ceilings, and rotted decking. This is why it is worth specifying at the vulnerable spots even when the budget is tight.
 

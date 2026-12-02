@@ -34,6 +34,8 @@ export interface CityPageCopy {
   proof: CityProofItem[];
   review?: { quote: string; author: string; source: string };
   faqs: { question: string; answer: string; link?: { href: string; label: string } }[];
+  /** Round 5: a documented project shown right under the hero, with one line on the job. */
+  featuredProject?: { slug: string; line: string };
   /** One true, town-specific line per service card (handoff bug 6). */
   serviceLines?: Partial<Record<TownServiceCardLabel, string>>;
 }
@@ -394,6 +396,50 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "Who handles permits at Lake Toxaway?",
         answer: "Transylvania County. We pull the permit and book the inspections.",
+      },
+    ],
+  }),
+  // Round 5 (2 Dec 2026): "glenville roofing company" ranked #16 with no clicks.
+  // Every fact below is already on the site: towns.ts, town-proof.ts, showrooms.ts
+  // and the documented Brava project (projects.ts).
+  "lake-glenville-nc": (town) => ({
+    intro: `Highlander Building Services is a Glenville roofing company serving Lake Glenville, NC from our Sylva showroom, about 30 minutes away. Around the lake we install Brava synthetic shake and standing seam metal, repair leaks and size gutters for 70+ inches of rain a year. Our latest Glenville job is an 80-square Brava synthetic shake re-roof with ten new VELUX skylights.`,
+    featuredProject: {
+      slug: "brava-synthetic-shake-glenville",
+      line: "80+ squares of worn wood shake replaced with Brava synthetic cedar shake and ten new VELUX skylights in Glenville's Stillpoint community.",
+    },
+    sectionHeading: "Roofing in Glenville",
+    sectionParagraphs: [
+      `Lake Glenville sits at about ${town.elevation}, the highest major lake east of the Mississippi, and gets 70+ inches of rain a year with persistent fog. Pine cover holds needles and moisture against the roof, which is what wore out the wood shake on our Stillpoint job.`,
+      "Most lake homes here get standing seam metal or Brava synthetic shake, with ice-and-water shield, high-temperature underlayment and oversized gutters and downspouts sized for plateau rainfall and ice loading.",
+      "We work all around the lake and along the Highway 107 corridor, including Trillium, Norton and the Pines at Lake Glenville. Owners here plan around the summer season, so we schedule early and stage materials to protect docks, landscaping and steep drives.",
+    ],
+    proofHeading: "Recent work at Lake Glenville",
+    proof: [
+      {
+        title: "Brava synthetic shake re-roof, Glenville",
+        text: "A staged tear-off of 80+ squares of aging wood shake, new 3/4\" decking, full ice-and-water shield under a Class A fire-rated underlayment, Brava synthetic cedar shake in New Cedar and ten new VELUX skylights. Each section was dried in the day it was opened.",
+        href: "/projects/brava-synthetic-shake-glenville",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you serve both Lake Glenville and Glenville, NC?",
+        answer: "Yes. Lake Glenville and Glenville refer to the same community. Our Jackson County work covers the whole Lake Glenville and Highway 107 corridor.",
+      },
+      {
+        question: "What roof do you recommend for a Lake Glenville home?",
+        answer: "For most lakefront homes, standing seam metal or Brava synthetic shake, with oversized gutters and high-temperature underlayment sized to plateau rainfall and ice loading.",
+        link: { href: "/roofing/brava-synthetic", label: "Brava synthetic roofing" },
+      },
+      {
+        question: "Have you done a roof in Glenville before?",
+        answer: "Yes. In Glenville's Stillpoint community we replaced more than 80 squares of wood shake with Brava synthetic shake and installed ten new VELUX skylights.",
+        link: { href: "/projects/brava-synthetic-shake-glenville", label: "See the Glenville project" },
+      },
+      {
+        question: "Can Highlander handle construction at Lake Glenville too?",
+        answer: "Yes. Our construction side builds screened porches, decks and additions, coordinated with our roofing crews when the project touches both.",
       },
     ],
   }),

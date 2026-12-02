@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { isPrerender } from "@/lib/prerender";
 
 interface AnimatedCounterProps {
   value: string;
@@ -19,6 +20,10 @@ const AnimatedCounter = ({ value, className = "", duration = 1500 }: AnimatedCou
   useEffect(() => {
     if (!isInView || hasAnimated.current) return;
     hasAnimated.current = true;
+    // Round 5 (2 Dec 2026): crawlers that run JavaScript captured these stats
+    // mid-animation ("0 Google Reviews", "0.0★"). Bots and the prerender keep
+    // the real value; only people see the count-up.
+    if (isPrerender() || (typeof navigator !== "undefined" && /bot|crawl|spider|slurp|firecrawl|headless|lighthouse/i.test(navigator.userAgent))) return;
 
     // Parse numeric portion
     const match = value.match(/^([^\d]*)([\d.]+)(.*)$/);

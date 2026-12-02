@@ -68,6 +68,13 @@ export const TownEmergencyBand = ({ town }: { town: TownData }) => (
  * ────────────────────────────────────────────────────────── */
 
 /**
+ * Round 5 (2 Dec 2026): the Franklin page repeated "Franklin" 103 times in about
+ * 2,000 words. On it, the template's labels drop the town name; the page's own
+ * copy still names Franklin where it reads naturally.
+ */
+const isLean = (town: TownData) => town.slug === "franklin-nc";
+
+/**
  * Service cards. SEO handoff (30 Nov 2026), bug 6: every town showed the same
  * sentence per card with only the town name swapped. A card now shows the
  * service name and link, plus a one-line description only where a town page
@@ -91,7 +98,7 @@ export const TownServicesGrid = ({ town, lines }: { town: TownData; lines?: Part
     <div className="container-tight relative z-10">
       <div className="max-w-3xl mb-14">
         <ScrollReveal variant="fade">
-          <span className="eyebrow mb-4 block">Services in {town.name}</span>
+          <span className="eyebrow mb-4 block">{isLean(town) ? "Our services" : `Services in ${town.name}`}</span>
         </ScrollReveal>
         <HeadingReveal>
           <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground leading-tight mb-5">
@@ -133,7 +140,7 @@ export const TownServicesGrid = ({ town, lines }: { town: TownData; lines?: Part
             to="/request-inspection"
             className="btn btn-primary btn-lg"
           >
-            Start Your {town.name} Project <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            {isLean(town) ? "Start Your Project" : `Start Your ${town.name} Project`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
           <a
             href={PHONE_TEL}
@@ -279,7 +286,7 @@ const TownFAQAnswerLinks = ({
         to={service.href}
         className="text-primary font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity"
       >
-        {service.label} in {town.name}
+        {isLean(town) ? service.label : `${service.label} in ${town.name}`}
       </Link>
       {county && (
         <>
@@ -347,7 +354,7 @@ export const TownFAQ = ({
         <div className="mb-12 text-center">
           <ScrollReveal variant="fade">
             <span className="eyebrow mb-4 block flex items-center justify-center gap-2">
-              <HelpCircle className="w-4 h-4" aria-hidden="true" /> {town.name} FAQs
+              <HelpCircle className="w-4 h-4" aria-hidden="true" /> {isLean(town) ? "FAQs" : `${town.name} FAQs`}
             </span>
           </ScrollReveal>
           <HeadingReveal>
@@ -427,16 +434,15 @@ export const TownEstimateCTA = ({ town }: { town: TownData }) => {
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[hsl(var(--highland-gold)/0.5)] to-transparent" />
 
             <span className="eyebrow mb-4 flex items-center justify-center gap-2">
-              <MapPin className="w-4 h-4" aria-hidden="true" /> {town.name}, {town.state}
+              <MapPin className="w-4 h-4" aria-hidden="true" /> {isLean(town) ? "Free written estimate" : `${town.name}, ${town.state}`}
             </span>
 
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground leading-tight">
-              Get my written estimate in{" "}
-              <span className="italic text-primary">{town.name}</span>
+              Get my written estimate{isLean(town) ? null : <>{" "}in{" "}<span className="italic text-primary">{town.name}</span></>}
             </h2>
 
             <p className="mt-4 text-body-sm font-body text-muted-foreground leading-relaxed max-w-xl mx-auto">
-              Tell us what you&rsquo;re seeing at your {town.name} property. A local Highlander
+              Tell us what you&rsquo;re seeing at your {isLean(town) ? "" : `${town.name} `}property. A local Highlander
               team member responds during business hours to arrange an on-site visit in{" "}
               {town.county} and a written, transparent estimate, with no obligation.
             </p>
@@ -447,7 +453,7 @@ export const TownEstimateCTA = ({ town }: { town: TownData }) => {
                 data-gtm-cta="request_quote"
                 className="btn-primary inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-[48px] px-8"
               >
-                Get my written estimate in {town.name} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                {isLean(town) ? "Get my written estimate" : `Get my written estimate in ${town.name}`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <a
                 href={PHONE_TEL}

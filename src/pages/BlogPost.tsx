@@ -107,11 +107,13 @@ const extractTakeaways = (content: string): string[] => {
 /* ─── Render markdown content ─── */
 const linkify = (text: string) =>
   text.replace(
-    /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g,
+    /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*|tel:\+\d{11})\)/g,
     (_m, label: string, rawHref: string) => {
       // Posts written before the 30 Nov 2026 consolidation may link a merged
       // city page; send the reader (and the crawler) straight to its new home.
       // Our own absolute URLs are internal links too (same tab, merged-page aware).
+      // Round 5: phone CTAs in posts ("[phone](tel:+1…)" links).
+      if (rawHref.startsWith("tel:")) return `<a href="${rawHref}" class="text-primary underline underline-offset-4 hover:text-[hsl(var(--gold-ink))]">${label}</a>`;
       const local = rawHref.replace(/^https:\/\/(www\.)?highlandernc\.com(?=\/)/, "");
       const href = local.startsWith("/") ? internalHref(local) : rawHref;
       return href.startsWith("http")

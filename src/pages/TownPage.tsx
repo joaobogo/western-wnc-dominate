@@ -1,5 +1,5 @@
 import { HERO_SIZES, mediaSrcSet, mediaWebp } from "@/lib/media-srcset";
-import { formatPhoneDisplay, napLine, PHONE_PLAIN, telHref, callPhoneE164 } from "@/data/business";
+import { BUSINESS, FRANKLIN, formatPhoneDisplay, napLine, PHONE_PLAIN, telHref, callPhoneE164 } from "@/data/business";
 import { nearestShowroom } from "@/data/showrooms";
 import CTAProofLine from "@/components/trust/CTAProofLine";
 import AnswerBlock from "@/components/seo/AnswerBlock";
@@ -44,6 +44,7 @@ import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
 import { counties } from "@/data/counties";
 import CityProofList from "@/components/town/CityProofList";
+import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
 
 const TownPage = () => {
@@ -270,6 +271,8 @@ const TownPage = () => {
           </div>
         </section>
 
+        {copy?.featuredProject && <FeaturedProjectStrip slug={copy.featuredProject.slug} line={copy.featuredProject.line} />}
+
         {isPrimaryTownPage && (
           <Section density="compact" width="wide">
             <p className="font-body text-body text-muted-foreground">
@@ -282,6 +285,18 @@ const TownPage = () => {
           </Section>
         )}
 
+        {isPrimaryTownPage ? (
+          <AnswerBlock
+            question="Who are the local roofers in Franklin, NC?"
+            answer={`Highlander Building Services, Inc. has been roofing from ${napLine(showroom.location)} since ${BUSINESS.foundingYear}. We handle roof repair, roof replacement, metal roofing and gutters in town and across ${town.county}, and you get a free written estimate before any work starts.`}
+            points={[
+              `Crews and showroom at ${FRANKLIN.streetAddress}`,
+              `Call ${PHONE_PLAIN} to reach the team directly`,
+              `${town.county} permitting handled for you`,
+              "Free written estimates after an on-site look",
+            ]}
+          />
+        ) : (
         <AnswerBlock
           question={`Does Highlander do roofing and construction in ${town.name}, ${town.state}?`}
           answer={`Yes. Highlander Building Services, Inc. serves ${town.name} and the rest of ${town.county} from our ${isPrimaryTownPage ? "" : `${showroom.location.locality} `}showroom at ${napLine(showroom.location)}. We handle ${isPrimaryTownPage ? "roof inspections, roof leaks and repairs, roof replacement, new metal roofs, gutters, and general contracting services" : "roof repair, roof replacement, metal roofing, gutters, and construction work"} built for ${town.name} conditions.`}
@@ -292,6 +307,7 @@ const TownPage = () => {
             `${isPrimaryTownPage ? "Free estimates" : "Estimates"} scoped in person, not over guesswork`,
           ]}
         />
+        )}
 
         {/* Nearest physical showroom — service-area pages point at a real building */}
         <Section density="compact" width="wide">
@@ -396,9 +412,10 @@ const TownPage = () => {
           </Section>
         )}
 
-        <TownLocalServiceBlocks town={town} />
+        {/* Round 5: the Franklin page drops the template blocks that repeated the town name card by card. */}
+        {!isPrimaryTownPage && <TownLocalServiceBlocks town={town} />}
 
-        <TownCTAStrip town={town} />
+        {!isPrimaryTownPage && <TownCTAStrip town={town} />}
 
         {/* Mobile audit F6: the intake sat ~16,000px (24 screens) down on a
             375px screen. It now follows the first CTA strip; TownEstimateCTA
@@ -435,9 +452,12 @@ const TownPage = () => {
           </div>
         )}
 
-        <div className="container-rhythm max-w-7xl pt-8 md:pt-12">
-          <AttributedReviews town={town.name} />
-        </div>
+        {/* A hand-written page already quotes its review in the proof block; don't show it twice. */}
+        {!copy?.review && (
+          <div className="container-rhythm max-w-7xl pt-8 md:pt-12">
+            <AttributedReviews town={town.name} />
+          </div>
+        )}
 
         {AREAS_ALSO_COVERED[`/service-areas/${town.slug}`] && (
           <p className="container-rhythm max-w-7xl pt-6 font-body text-body text-foreground" data-areas-we-cover>
@@ -462,11 +482,13 @@ const TownPage = () => {
         {/* 7. NEARBY COVERAGE */}
         <NearbyTowns currentTown={town} />
 
-        <LocalLinkWeb
-          heading={`Everything we cover in and around ${town.name}, NC`}
-          intro={`Local service pages, neighboring towns, ${town.county} coverage, and field guides written for ${town.name} conditions.`}
-          groups={getTownLinkWeb(town)}
-        />
+        {!isPrimaryTownPage && (
+          <LocalLinkWeb
+            heading={`Everything we cover in and around ${town.name}, NC`}
+            intro={`Local service pages, neighboring towns, ${town.county} coverage, and field guides written for ${town.name} conditions.`}
+            groups={getTownLinkWeb(town)}
+          />
+        )}
 
         {/* 8. PHYSICAL SHOWROOM IN THIS TOWN */}
         {showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (

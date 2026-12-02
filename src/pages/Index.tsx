@@ -1,4 +1,4 @@
-import { FRANKLIN_NAP, PHONE_PLAIN, REVIEW_LINE, FRANKLIN, SYLVA, napLine } from "@/data/business";
+import { FRANKLIN_NAP, PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL, REVIEW_LINE, FRANKLIN, SYLVA, napLine } from "@/data/business";
 import { Link } from "react-router-dom";
 import { homeFaqs } from "@/data/home-faqs";
 import AnswerBlock from "@/components/seo/AnswerBlock";
@@ -156,6 +156,21 @@ const Index = () => {
             secondaryTo="/recent-projects"
           />
         </LazyFallback>
+
+        {/* Round 5 (2 Dec 2026): the homepage is the Franklin headquarters page, so the
+            address, hours and phone sit in plain view above the footer. */}
+        <section aria-labelledby="franklin-hq" className="bg-secondary/40 border-t border-border">
+          <div className="container-tight px-6 py-10 md:py-12 grid gap-3 md:grid-cols-[1fr_auto] md:items-center">
+            <div className="font-body text-body text-foreground">
+              <h2 id="franklin-hq" className="font-heading font-bold text-xl md:text-2xl text-foreground mb-2">Franklin headquarters and showroom</h2>
+              <p>{napLine(FRANKLIN)}</p>
+              <p className="text-muted-foreground">Open {FRANKLIN.hours[0].label} · <a href={PHONE_TEL} className="font-semibold text-primary underline underline-offset-4">{PHONE_DISPLAY}</a></p>
+            </div>
+            <Link to="/service-areas/franklin-nc" className="btn btn-secondary">
+              <span>Roofing services in Franklin</span>
+            </Link>
+          </div>
+        </section>
 
         <SectionDivider variant="gold-fade" />
       </main>

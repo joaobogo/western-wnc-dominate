@@ -77,6 +77,16 @@ const LocationPage = ({ slug: slugProp }: { slug?: string }) => {
             <p className="mb-8 max-w-2xl font-body text-base leading-relaxed text-dark-section-muted md:text-lg">
               {showroom.intro[0]}
             </p>
+            {showroom.slug === "franklin-nc" && (
+              // Round 5: this page is the showroom visit page; roofing services live on the Franklin service page.
+              <p className="mb-8 max-w-2xl font-body text-base text-dark-section-foreground">
+                Looking for roofing services rather than a visit?{" "}
+                <Link to="/service-areas/franklin-nc" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">
+                  See roof repair and replacement in Franklin
+                </Link>
+                .
+              </p>
+            )}
             {showroom.slug === "sylva-nc" && (
               // The Sylva town page is the main page for roofing in Sylva (John, Nov 18 2026).
               <p className="mb-8 max-w-2xl font-body text-base text-dark-section-foreground">

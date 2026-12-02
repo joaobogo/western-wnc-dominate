@@ -18,6 +18,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { getServiceTownEntriesForService, isServiceTownIndexable, serviceTownHref } from "@/data/service-town-content";
 import { getTownBySlug } from "@/data/towns";
 import AnswerBlock from "@/components/seo/AnswerBlock";
+import FastLeadForm from "@/components/FastLeadForm";
 import FinancingTeaser from "@/components/conversion/FinancingTeaser";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
@@ -29,6 +30,7 @@ import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const faqs = [
+  { q: "How do I get a metal roof quote?", a: `Call ${PHONE_DISPLAY} or send the short form on this page. We visit, measure every roof plane, check the decking from the attic where we can, photograph the conditions and talk through panel type, gauge, finish and snow retention. You then get a free written estimate that lists the metal system, underlayment, flashing and trim, snow retention, and a per-sheet decking rate agreed before tear-off.` },
   { q: "How long does a metal roof last in Western NC?", a: "A properly installed metal roof can last 40 years or more when it is a correctly specified standing seam system. When that lifespan gets cut short in the field, the cause is almost always workmanship at flashings and terminations — not panel failures." },
   { q: "Is metal louder than asphalt inside the home?", a: "Properly installed metal over solid decking and underlayment is not noticeably louder than asphalt. The 'tin roof' sound comes from open framing, not residential metal systems." },
   { q: "Can metal go directly over my existing roof?", a: "Sometimes, but in these mountains we almost always recommend a full tear-off so we can inspect the deck, replacing rotted sheets where we find them, and install proper underlayment before panels go down." },
@@ -45,8 +47,8 @@ const MetalRoofing = () => {
   return (
     <>
       <SEOHead
-        title="Standing Seam Metal Roofing in Western NC | Highlander"
-        description="Standing seam and exposed-fastener metal roofing in Franklin, Highlands, Cashiers, and Sylva — built for mountain weather by a licensed contractor."
+        title="Metal Roofing Contractors in Western NC | Free Estimate"
+        description={`Metal roofing contractors in Western NC: standing seam from $1,300 per square installed. Free written estimate after we measure. Call ${PHONE_DISPLAY}.`}
         path="/roofing/metal"
         jsonLd={buildPageSchema({
           type: "service",
@@ -110,7 +112,7 @@ const MetalRoofing = () => {
 
                 <div className="overflow-hidden mb-2">
                   <motion.h1 initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.4, delay: 0.3, ease: [0.22, 1, 0.36, 1] }} className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white leading-[1.05] tracking-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]">
-                    Metal Roofing in Western NC
+                    Metal Roofing Contractors in Western NC
                   </motion.h1>
                 </div>
                 <div className="overflow-hidden mb-8">
@@ -136,11 +138,30 @@ const MetalRoofing = () => {
           </section>
         }
         quickAnswer={
+          <>
           <AnswerBlock
-            question="What is metal roofing, and is it right for a Western North Carolina home?"
-            answer="Metal roofing is a long-lasting roof system — standing seam or exposed-fastener panels — installed as a complete assembly with underlayment, flashing, and trim. It suits mountain homes that face high wind, hail, heavy rainfall, snow load, and shade-driven moisture at elevation. Highlander installs metal roofs across Franklin, Highlands, Cashiers, Sylva, and the surrounding mountain communities southwest of Asheville."
+            question="Who installs metal roofs in Western North Carolina?"
+            answer="Highlander Building Services is a licensed metal roofing contractor based in Franklin, installing standing seam and exposed-fastener metal roofs across Western North Carolina. Standing seam runs $1,300–$2,100 per square installed and exposed-fastener panels $650–$1,100. We measure the roof and give you a free written estimate before any work starts."
             points={["Standing seam and exposed-fastener systems", "Weather resistance designed for wind, snow load, and heavy mountain rainfall", "Installed as a full system, not panels alone", "Free on-site assessment before any recommendation"]}
           />
+          <section className="section-padding bg-secondary" id="metal-roof-quote" aria-labelledby="metal-roof-quote-heading">
+            <div className="container-tight max-w-2xl">
+              <h2 id="metal-roof-quote-heading" className="section-heading mb-3">Get a metal roof quote</h2>
+              <p className="text-muted-foreground font-body leading-relaxed mb-6">
+                Send three quick fields or call{" "}
+                <a href={PHONE_TEL} className="font-semibold text-primary underline underline-offset-4">{PHONE_DISPLAY}</a>.
+                We measure the roof and put the system, gauge, finish and snow retention in a free written estimate.
+                Compare the panels first in{" "}
+                <Link to="/blog/standing-seam-vs-exposed-fastener" className="font-semibold text-primary underline underline-offset-4">standing seam vs exposed fastener</Link>
+                , or see{" "}
+                <Link to="/roofing/metal/cost" className="font-semibold text-primary underline underline-offset-4">metal roofing cost per square</Link>
+                {" "}and the full{" "}
+                <Link to="/roofing-cost-western-nc" className="font-semibold text-primary underline underline-offset-4">North Carolina roof cost guide</Link>.
+              </p>
+              <FastLeadForm ctaLabel="Get My Metal Roof Quote" serviceLabel="Metal Roofing" />
+            </div>
+          </section>
+          </>
         }
         whatWeDo={
           <section className="section-padding bg-background">
