@@ -119,7 +119,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "hip-roof-vs-gable-roof",
-    "title": "Hip Roof vs. Gable Roof: Which Is Better for a Mountain Home?",
+    "title": "Hip Roof vs Gable Roof: Which Is Better for a Mountain Home?",
     "excerpt": "Compare hip and gable roofs on wind, snow, cost, attic space, venting and insurance to choose the right shape for a Western North Carolina mountain home.",
     "category": "Materials",
     "date": "2026-10-19",
@@ -175,7 +175,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "drip-edge-vs-gutter-apron",
-    "title": "Drip Edge vs. Gutter Apron on Mountain Roofs",
+    "title": "Drip Edge vs Gutter Apron: Which Does a Mountain Roof Need?",
     "excerpt": "Understand drip edge, gutter aprons and roof-edge drainage. Check flashing sequence, fascia condition and gutter fit on Western North Carolina homes.",
     "category": "Materials",
     "date": "2026-10-12",
@@ -343,7 +343,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "standing-seam-vs-exposed-fastener",
-    "title": "Standing Seam vs Exposed Fastener for Mountain Homes",
+    "title": "Standing Seam vs Exposed Fastener: Which Metal Roof Is Better?",
     "excerpt": "Compare standing seam and exposed-fastener metal roofing by construction, maintenance, slope, wind exposure, appearance, and long-term cost for Western North Ca",
     "category": "Materials",
     "date": "2026-09-15",
