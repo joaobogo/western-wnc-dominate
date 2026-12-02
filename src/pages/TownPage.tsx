@@ -472,7 +472,7 @@ const TownPage = () => {
 
         {countyPage && (
           <p className="container-rhythm max-w-7xl pt-6 font-body text-body text-foreground">
-            {town.name} is one of the {countyPage.name} towns we serve.{" "}
+            {isPrimaryTownPage ? "Outside town?" : `${town.name} is one of the ${countyPage.name} towns we serve.`}{" "}
             <Link to={`/service-areas/county/${countyPage.slug}`} className="text-primary font-semibold underline underline-offset-4 hover:no-underline">
               See roofing and construction across {countyPage.name}
             </Link>

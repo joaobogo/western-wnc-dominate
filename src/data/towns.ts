@@ -177,7 +177,7 @@ export const allTowns: TownData[] = [
     // 54 chars after the brand is shortened; targets "roofing services franklin".
     metaTitle: `Roofers in Franklin, NC — Local Crews from ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} | Highlander`,
     h1: `Roofers in Franklin, NC — Based on ${FRANKLIN_STREET.replace(/^\d+\s+/, "")} Since 2017`,
-    metaDescription: `Franklin roofers based at ${FRANKLIN_STREET} since 2017. Roof repair, replacement and metal roofing in Cartoogechaye, Iotla, Holly Springs and across Macon County.`,
+    metaDescription: `Franklin, NC roofers at ${FRANKLIN_STREET} since 2017: roof repair, replacement and metal roofing across Macon County. Free estimates: ${PHONE_DISPLAY}.`,
     housingProfile: "Traditional single-family homes, ridgetop residences, and historic valley farmhouses across Macon County.",
     climateExposure: "Challenging seasonal swings and high winds channeled through the Little Tennessee River Valley.",
     localVibe: "A stable, year-round community where local accountability, quality of work and family-business reliability are the primary priorities.",

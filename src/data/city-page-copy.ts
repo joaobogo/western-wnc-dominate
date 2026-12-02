@@ -68,7 +68,7 @@ const highlandsStandingSeam: CityProofItem = {
 export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = {
   "franklin-nc": (town) => ({
     intro: `We're not a crew that drives in from Asheville. Highlander started in Franklin in ${BUSINESS.foundingYear}, and our showroom is still at ${FRANKLIN_STREET}. You can walk in, hold the shingle samples and talk to the people who'll be on your roof. Most of our Franklin work is CertainTeed Landmark Pro dimensional shingles, standing seam metal on the newer builds, and leak repairs on homes in the valley.`,
-    sectionHeading: "What Franklin roofs deal with",
+    sectionHeading: "What roofs in the valley deal with",
     sectionParagraphs: [
       `Franklin sits low for these mountains, at ${town.elevation}, so our roofs see less snow than the plateau. The big threat here is wind. Storms funnel up the Little Tennessee River valley, and the damage shows up the same way every time: lifted shingle tabs on ridgelines, torn ridge caps, and flashing pulled loose around chimneys.`,
       "Older valley farmhouses in Iotla and Cartoogechaye often have a second or third layer of shingles, and sometimes plank decking that has to be checked before anything new goes on. Newer homes on the ridges around Holly Springs and Burningtown get more wind than their builders planned for. On those we use the high-wind nailing pattern and seal the starter course at the eaves and rakes.",
@@ -85,7 +85,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     review: franklinReview(),
     faqs: [
       {
-        question: "Where is your Franklin office?",
+        question: "Where is your office?",
         answer: `${napLine(FRANKLIN)}, open ${FRANKLIN.hours[0].label}. You can come by without an appointment.`,
       },
       {
