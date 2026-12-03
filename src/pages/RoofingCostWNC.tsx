@@ -20,7 +20,9 @@ import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import TrustStrip from "@/components/TrustStrip";
 import InspectionForm from "@/components/InspectionForm";
-import AnswerBlock from "@/components/seo/AnswerBlock";
+import QuickAnswer from "@/components/seo/QuickAnswer";
+import { COST_QUICK_ANSWER, withQuickAnswerFaq } from "@/data/quick-answers";
+import { CostRangesVisual } from "@/components/visuals/QuestionVisuals";
 import RelatedLinks from "@/components/RelatedLinks";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { metalSystems, metalCostAnswer, METAL_COST_YEAR } from "@/data/metal-roof-cost";
@@ -215,7 +217,7 @@ const RoofingCostWNC = () => {
             { name: "Roofing", url: "/roofing" },
             { name: "Roofing Costs", url: "/roofing-cost-western-nc" },
           ],
-          faqs: faqs.map((f) => ({ question: f.q, answer: f.a })),
+          faqs: withQuickAnswerFaq(COST_QUICK_ANSWER, faqs.map((f) => ({ question: f.q, answer: f.a }))),
         })}
       />
       <Header />
@@ -242,6 +244,8 @@ const RoofingCostWNC = () => {
               New Roof Cost in{" "}
               <span className="text-[hsl(var(--gold-ink))]">Western North Carolina</span> (2026)
             </h1>
+            {/* December 2026 core update guide: the answer first, under the H1. */}
+            <QuickAnswer qa={COST_QUICK_ANSWER} className="mb-8" />
             <p className="text-white/95 text-lg md:text-xl max-w-2xl leading-relaxed font-body mb-8">
               How the materials rank against each other, what repair work actually involves, and the five
               conditions that move a mountain roofing price more than the shingle you pick.
@@ -266,10 +270,7 @@ const RoofingCostWNC = () => {
         {/* ANSWER */}
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
-            <AnswerBlock
-              question="How much does a new roof cost in North Carolina?"
-              answer="In Western North Carolina a new metal roof costs $650–$2,100 per square installed (a square is 100 sq ft of roof), with standing seam at $1,300–$2,100. Hail-resistant Class 4 shingles are published at about $450–$750 per square, and we price dimensional shingles in writing after we measure. Roof size, pitch, material, tear-off layers and site access move the number inside those ranges."
-            />
+            <CostRangesVisual />
             <p className="mt-6 font-body text-body text-foreground" data-mid-cta>
               Want a written number for your roof?{" "}
               <a href={PHONE_TEL} className="font-semibold text-primary underline underline-offset-4">Call {PHONE_DISPLAY}</a>

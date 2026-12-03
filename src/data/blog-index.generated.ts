@@ -304,7 +304,7 @@ export const blogIndex: BlogIndexEntry[] = [
   {
     "slug": "architectural-shingle-lifespan",
     "title": "How Long Do Dimensional Shingles Last?",
-    "excerpt": "Most dimensional shingle roofs last about 22 to 30 years, but Western North Carolina weather, ventilation, installation, and maintenance can shift that range.",
+    "excerpt": "Manufacturers rate dimensional shingles for 25–30 years; on Western North Carolina homes we usually see 18–25, and weather, ventilation, installation, and maint",
     "category": "Materials",
     "date": "2026-09-22",
     "town": "Franklin"

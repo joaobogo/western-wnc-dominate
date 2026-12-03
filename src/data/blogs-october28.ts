@@ -833,6 +833,7 @@ If you are replacing a roof, repairing [storm damage](/roofing/storm-damage) or 
     excerpt: "Code minimums are 3/8 inch at 16-inch spacing and 7/16 at 24-inch, but the NRCA recommends thicker. What thickness, span rating, plywood vs OSB and nailing actually decide on a mountain roof.",
     category: "Materials",
     date: "2026-10-28",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "10 min",
     image: roofSheathingHero,

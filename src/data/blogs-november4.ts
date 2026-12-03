@@ -350,6 +350,7 @@ If your roof has aging flashing, a leak near a wall, or a chimney that has never
     excerpt: "How a roof insurance claim works, step by step: what to check in your policy, how to document damage, the adjuster visit, timelines, and what to do if a claim is denied.",
     category: "Insurance",
     date: "2026-11-04",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "11 min",
     image: roofInsuranceClaimProcessHero,

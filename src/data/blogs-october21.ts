@@ -132,7 +132,7 @@ If your roof is due for a wind upgrade, we turn the checklist above into a docum
     excerpt: "How to spot shingle blistering safely, tell it apart from hail damage, and fix the heat and ventilation problems behind it on a Western NC mountain home.",
     category: "Maintenance",
     date: "2026-10-21",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "8 min",
     image: blisteringHero,

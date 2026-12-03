@@ -2200,7 +2200,7 @@ It is usually the best time. The opening is framed before the panels go down, th
     excerpt: "Compare hip and gable roofs on wind, snow, cost, attic space, venting and insurance to choose the right shape for a Western North Carolina mountain home.",
     category: "Materials",
     date: "2026-10-19",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "8 min",
     image: hipGableHero,
@@ -2705,7 +2705,7 @@ The foundation plan affects cost and timeline. Before you commit, read our guide
       excerpt: "Understand drip edge, gutter aprons and roof-edge drainage. Check flashing sequence, fascia condition and gutter fit on Western North Carolina homes.",
       category: "Materials",
       date: "2026-10-12",
-      updated: "2026-12-02",
+      updated: "2026-12-03",
       town: "Franklin",
       image: october12Image1,
       imageAlt: "Generated illustration of roof-edge flashing directing runoff into a gutter on a timber mountain home",
@@ -2957,6 +2957,7 @@ Need the roof edge and gutters looked at together? See our [seamless gutter inst
       excerpt: "Learn how decking, insulation and panel installation affect metal roof rain noise. Compare inspection points and compatible fixes for mountain homes.",
       category: "Materials",
       date: "2026-10-12",
+      updated: "2026-12-03",
       town: "Franklin",
       image: october12Image4,
       imageAlt: "Generated illustration of rain droplets on a standing seam metal roof with misty mountain ridges beyond",
@@ -4046,6 +4047,7 @@ Highlander Building Services, Inc. serves Western North Carolina homeowners. [Co
     excerpt: "Learn how roof replacement affects home basis, rental depreciation and disaster-loss records, plus why the federal residential solar credit ended after 2025.",
     category: "Cost",
     date: "2026-10-08",
+    updated: "2026-12-03",
     image: octoberBlogImage5,
     imageAlt: "Generated illustration of a mountain home with a new shingle roof and a folder of improvement records",
     readTime: "5 min",
@@ -4724,9 +4726,10 @@ Highlander Building Services, Inc. inspects chimney flashing and surrounding roo
     slug: "architectural-shingle-lifespan",
     title: "How Long Do Dimensional Shingles Last?",
     excerpt:
-      "Most dimensional shingle roofs last about 22 to 30 years, but Western North Carolina weather, ventilation, installation, and maintenance can shift that range.",
+      "Manufacturers rate dimensional shingles for 25–30 years; on Western North Carolina homes we usually see 18–25, and weather, ventilation, installation, and maintenance decide where a roof lands.",
     category: "Materials",
     date: "2026-09-22",
+    updated: "2026-12-03",
     image: dimensionalShingleLifespanHero,
     imageAlt:
       "Roofing professional inspecting dimensional shingles on a Western North Carolina mountain home",
@@ -4748,7 +4751,7 @@ Highlander Building Services, Inc. inspects chimney flashing and surrounding roo
       { question: "Can maintenance extend a dimensional shingle roof's life?", answer: "Professional maintenance can address debris buildup, flashing defects, drainage problems, and ventilation issues before they cause broader damage. It cannot reverse advanced material deterioration." },
       { question: "How can I check an aging roof safely?", answer: "Use binoculars or a zoom lens from the ground, photograph visible changes, watch for granules at downspout outlets, and check accessible attic areas for staining only when conditions are safe. Leave steep-roof and surface inspections to a qualified roofing professional." },
     ],
-    content: `Most dimensional shingle roofs provide roughly 22 to 30 years of service, but that range is a planning guide rather than a promise. Two roofs installed in the same year can age very differently when one has balanced attic ventilation and limited exposure while the other faces strong sun, wind-driven rain, shaded moisture, and repeated freeze-thaw cycles.
+    content: `Manufacturers rate dimensional shingles for 25–30 years; on Western North Carolina homes we usually see 18–25. Either range is a planning guide rather than a promise. Two roofs installed in the same year can age very differently when one has balanced attic ventilation and limited exposure while the other faces strong sun, wind-driven rain, shaded moisture, and repeated freeze-thaw cycles.
 
 The number printed on product literature describes warranty terms, not a guaranteed service life. The more useful question is whether the complete roof system is still shedding water reliably and whether localized repairs remain practical.
 
@@ -6603,7 +6606,7 @@ If water is entering now, [request an inspection](/request-inspection) or call $
       "Compare standing seam and exposed-fastener metal roofing by construction, maintenance, slope, wind exposure, appearance, and long-term cost for Western North Carolina homes.",
     category: "Materials",
     date: "2026-09-15",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     image: standingSeamVsExposedFastenerHero,
     imageAlt:
       "Standing-seam metal roof on a mountain home beside an exposed-fastener metal roof on a workshop in Western North Carolina",
@@ -8090,7 +8093,7 @@ Learn more about [roof replacement](/roofing/roof-replacement), see when [roof r
     excerpt: "How long roofs really last in the North Carolina mountains, by material and by elevation: dimensional shingles, metal, synthetic, cedar and slate.",
     category: "Materials",
     date: "2026-07-07",
-    updated: "2026-11-30",
+    updated: "2026-12-03",
     image: "/media/wnc-roof-tearoff-crew.jpg",
     readTime: "7 min",
     metaTitle: "How Long Do Roofs Last in NC? Real Lifespans (2026)",

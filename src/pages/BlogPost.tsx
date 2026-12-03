@@ -27,6 +27,9 @@ import BlogMidArticleCTA from "@/components/blog/BlogMidArticleCTA";
 import BlogClosingCTA from "@/components/blog/BlogClosingCTA";
 import BlogSidebarCTA from "@/components/blog/BlogSidebarCTA";
 import ArticleTOC, { type TocItem } from "@/components/blog/ArticleTOC";
+import QuickAnswer from "@/components/seo/QuickAnswer";
+import { BLOG_QUICK_ANSWERS, withQuickAnswerFaq } from "@/data/quick-answers";
+import { BLOG_VISUALS } from "@/components/visuals/QuestionVisuals";
 
 /** Split article markdown at the H2 closest to the midpoint so the mid-article
  *  CTA lands between sections instead of interrupting a paragraph. */
@@ -331,6 +334,9 @@ const BlogPostPage = () => {
     day: "numeric",
     year: "numeric",
   });
+  // December 2026 core update guide: Quick answer box + one visual per question page.
+  const quickAnswer = BLOG_QUICK_ANSWERS[post.slug];
+  const QuestionVisual = BLOG_VISUALS[post.slug];
   const formattedUpdated = post.updated
     ? localDate(post.updated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })
     : null;
@@ -362,7 +368,7 @@ const BlogPostPage = () => {
             { name: "Blog", url: "/blog" },
             { name: post.title, url: `/blog/${post.slug}` },
           ],
-          faqs: post.faqs,
+          faqs: withQuickAnswerFaq(quickAnswer, post.faqs),
         })}
       />
       <Header />
@@ -421,11 +427,14 @@ const BlogPostPage = () => {
                 {post.title}
               </h1>
 
-              {/* Excerpt */}
-              <p className="text-body-lg md:text-body-xl text-white/85 max-w-2xl leading-relaxed font-medium drop-shadow-sm">
-                {post.excerpt}
-              </p>
+              {/* Excerpt (question pages show the Quick answer here instead) */}
+              {!quickAnswer && (
+                <p className="text-body-lg md:text-body-xl text-white/85 max-w-2xl leading-relaxed font-medium drop-shadow-sm">
+                  {post.excerpt}
+                </p>
+              )}
             </motion.div>
+            {quickAnswer && <QuickAnswer qa={quickAnswer} />}
           </div>
         </section>
 
@@ -435,6 +444,7 @@ const BlogPostPage = () => {
             <div className="grid lg:grid-cols-3 gap-10 lg:gap-14">
               {/* Main content */}
               <div className="lg:col-span-2">
+                {QuestionVisual && <QuestionVisual />}
                 {/* Key Takeaways */}
                 {takeaways.length > 0 && (
                   <motion.div
