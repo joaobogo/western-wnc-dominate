@@ -11,6 +11,7 @@ export const october31Posts: BlogPost[] = [
     excerpt: "No. Metal roofs do not attract lightning. Height, shape and isolation decide where a bolt lands. Here is what happens in a strike and when a mountain home should consider lightning protection.",
     category: "Materials",
     date: "2026-10-31",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "10 min",
     image: lightningMetalRoofsHero,
@@ -29,9 +30,7 @@ export const october31Posts: BlogPost[] = [
       { label: "Metal Roofing Cost", path: "/roofing/metal/cost" },
       { label: "Storm Damage Repair", path: "/roofing/storm-damage" },
     ],
-    content: `No. A metal roof does not attract lightning and does not make your home more likely to be struck. The National Weather Service says height, pointed shape and isolation are the [dominant factors in where a bolt lands](https://www.weather.gov/safety/lightning-myths), not the roofing material. What a metal roof changes is what happens after a strike, and for a home on a ridge or a hillside in Western North Carolina, the details of grounding, wiring and storm habits matter more than the material on top.
-
-## Key Takeaways
+    content: `## Key Takeaways
 
 * Metal roofs do not attract lightning. Height, pointed shapes and isolation decide where lightning strikes, not roofing material.
 * A metal roof is no more dangerous in a strike than other materials. It is noncombustible, and when properly grounded it can spread the energy of a strike over a wider area.

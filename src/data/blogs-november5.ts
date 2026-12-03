@@ -23,7 +23,7 @@ export const november5Posts: BlogPost[] = [
     excerpt: "Class 4 impact-resistant shingles are commonly quoted at about $450 to $750 per square installed. Here is the premium over standard shingles, what moves the price on a mountain roof, and how insurance works in North Carolina.",
     category: "Materials",
     date: "2026-11-05",
-    updated: "2026-11-30",
+    updated: "2026-12-03",
     town: "Franklin",
     readTime: "10 min",
     image: class4ShinglesCostHero,

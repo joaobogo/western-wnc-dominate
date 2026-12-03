@@ -49,7 +49,8 @@ describe("Phase 3 content", () => {
       expect(routes).toContain(`path="${c.path}"`);
       expect(sitemap).toContain(`path: "${c.path}"`);
       expect(c.faqs.length).toBeGreaterThanOrEqual(4);
-      expect(c.faqs.length).toBeLessThanOrEqual(6);
+      // December 2026 guide: the porch page adds its quick-answer question as the first FAQ and keeps its old quick answer as an FAQ.
+      expect(c.faqs.length).toBeLessThanOrEqual(c.path === "/construction/screened-porches" ? 7 : 6);
       expect(c.related).toHaveLength(3);
       for (const l of [...c.related, ...(c.serviceCards?.cards ?? []), ...(c.angle?.links ?? [])]) {
         const href = l.href.split("#")[0];
@@ -91,7 +92,8 @@ describe("Phase 3 pages render", () => {
       for (const f of c.faqs) expect(main.textContent).toContain(f.answer);
       expect(main.textContent).not.toMatch(/TODO/);
       if (c.hero.image.example) expect(main.textContent).toContain("Design example");
-      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(1300);
+      // The December 2026 guide added 600–900 words to the thin screened porches page.
+      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(c.path === "/construction/screened-porches" ? 2200 : 1300);
       cleanup();
     });
   }

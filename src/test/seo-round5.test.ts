@@ -54,7 +54,8 @@ describe("round 5: titles and descriptions", () => {
     expect(p.metaTitle!.startsWith(phrase)).toBe(true);
     expect(titleOk(p.metaTitle!)).toBe(true);
     expect(descOk(p.metaDescription!)).toBe(true);
-    expect(p.updated).toBe("2026-12-02");
+    // December 2026 guide: Quick answer boxes moved these four to 3 Dec.
+    expect(p.updated).toBe("2026-12-03");
     expect(p.content).toMatch(/^For a mountain home|^Roof blistering vs hail damage comes down/);
     expect(p.content).toMatch(/\n\| /);
     expect(p.content).toMatch(/## Pros and cons/);
