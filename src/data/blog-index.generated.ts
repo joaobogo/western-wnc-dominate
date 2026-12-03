@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "snow-guards-metal-roof",
+    "title": "Snow Guards for Metal Roofs: Where They Go and Why",
+    "excerpt": "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",
+    "category": "Roofing",
+    "date": "2026-12-03",
+    "town": "Highlands"
+  },
+  {
     "slug": "copper-chimney-flashing_1",
     "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
     "excerpt": "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",

@@ -1,3 +1,4 @@
+import december3Hero0 from "@/assets/blog/snow-guards-metal-roof-hero.webp";
 import december2Hero0 from "@/assets/blog/unvented-roof-assembly-hero.webp";
 import december2Hero1 from "@/assets/blog/copper-chimney-flashing_1-hero.webp";
 import november30Hero0 from "@/assets/blog/copper-roof-maintenance-hero.webp";
@@ -625,6 +626,160 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
+  {
+    slug: "snow-guards-metal-roof",
+    title: "Snow Guards for Metal Roofs: Where They Go and Why",
+    excerpt: "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",
+    category: "Roofing",
+    date: "2026-12-03",
+    town: "Highlands",
+    readTime: "11 min",
+    metaTitle: "Snow Guards for Metal Roofs: Placement | Highlander",
+    metaDescription: "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",
+    imageAlt: "Standing seam metal roof with a row of snow guard clamps on a Western NC mountain home in winter",
+    faqs: [{"question": "Do metal roofs need snow guards?", "answer": "Often they do, particularly where snow could fall on entrances, walkways, lower roofs or equipment. The Army Corps of Engineers notes that many metal roofs need them to protect people and property. Walk the perimeter of your home and check what sits under each eave to see where they matter."}, {"question": "Are snow stops the same as snow guards?", "answer": "In everyday use, yes. People also say snow stops, snow retention or snow fences. The terms cover individual cleats and continuous rails or fences that hold snow on the roof so it releases gradually."}, {"question": "Will snow guards put holes in my standing seam roof?", "answer": "Not when seam clamps are used. Standing seam roofs generally use non-penetrating clamps that grip the seam, with torque set to the clamp maker’s guidance for panel gauge and snow load. Screw-down roofs use through-roof attachment that is waterproofed at each fastener."}, {"question": "How many rows of snow guards do I need?", "answer": "That comes from a calculation using design roof snow load, slope and eave-to-ridge length. Published guidance favors several rows spread up the lower part of the slope, with the first near the eave, over one row at the edge. Long runs and steep slopes call for more."}, {"question": "Can I add snow guards after the roof is installed?", "answer": "Yes. The panel fix points and structure should be checked first, because held snow adds load and drag to the roof. A planned layout over the whole slope works better than a few guards added above a problem area."}],
+    relatedServices: [{"label": "Metal Roofing", "path": "/roofing/metal"}, {"label": "Roofing", "path": "/roofing"}, {"label": "Highlands Service Area", "path": "/service-areas/highlands-nc"}],
+    image: december3Hero0,
+    content: `A metal roof sheds snow fast, and on a mountain home that can put a slab of snow and ice on your steps, your car or your gutters in one sudden slide. Snow guards (also sold as snow stops or snow retention) are the fix: they hold snow on the roof so it melts and releases gradually. The right type, spacing and attachment depend on your panel profile and your site’s snow load, which is why we write snow retention into the detailed written scope of a metal roof instead of treating it as an afterthought.
+
+[Explore Highlander services](https://highlandernc.com/roofing/metal)
+
+## TL;DR
+
+- Snow guards are devices that hold snow on slippery roofs. The U.S. Army Corps of Engineers says [many metal and slate roofs need them](https://www.poa.usace.army.mil/Portals/34/docs/engineering/MP-01-5663,%20Minimizing%20the%20Adverse%20Effects%20of%20Snow%20and%20Ice%20on%20Roofs.pdf) to protect people and property.
+- Prioritize anything under the eaves: entrances, walkways, lower roofs, decks, gutters and roof penetrations such as vents.
+- Standing seam roofs generally use non-penetrating seam clamps. Face-fastened (screw-down) roofs use through-roof attachment that is properly designed and waterproofed.
+- Layout comes from your design roof snow load, slope and eave-to-ridge length, not from a rule of thumb. Several rows beat a single row at the eave.
+- Adding guards to an existing roof is possible, but the roof’s structure and panel fix points must be checked first.
+
+## What snow guards actually do
+
+Smooth, sealed metal gives snow very little to grip. Instead of melting off in pieces the way it does on a rougher shingle surface, a snowpack can let go all at once, especially when the sun warms the panels or a thaw follows a cold snap. That is an avalanche in miniature, and it can injure someone, crush a shrub, tear off a gutter or damage a lower roof.
+
+Snow-retention devices add resistance so the snow leaves through [gradual thaw, sublimation or evaporation](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/) instead of a sudden slide, as IIBEC’s Melany Elwell explains. The same idea applies whether the device is a small cleat or a continuous rail. They do not hold snow forever. They slow its departure and break it into pieces small enough to do no harm.
+
+One point from the Army Corps report is worth knowing as a homeowner: [multiple well-spaced rows](https://www.poa.usace.army.mil/Portals/34/docs/engineering/MP-01-5663,%20Minimizing%20the%20Adverse%20Effects%20of%20Snow%20and%20Ice%20on%20Roofs.pdf) hold snow more effectively and reduce the dynamic loads from sliding snow than a single row near the eaves. A lone row of guards at the bottom has to stop the whole roof’s snow at once. Rows spread up the slope share that work.
+
+## Do metal roofs need snow guards?
+
+On a mountain home, usually yes, and the question is where. The Army Corps report says snow guards may be needed on slippery roofs and points to vulnerable spots: [entrances under eaves, lower roofs, roof penetrations](https://www.poa.usace.army.mil/Portals/34/docs/engineering/MP-01-5663,%20Minimizing%20the%20Adverse%20Effects%20of%20Snow%20and%20Ice%20on%20Roofs.pdf) and other places where sliding snow could cause harm.
+
+The Metal Construction Association’s cold-climate guidance goes further: natural shedding is [less predictable and more hazardous](https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Technical%20Documents/MCA-ColdClimates.pdf), so retention should be left off only in carefully selected situations. It also prefers designing the site so the area where snow lands is unoccupied, and treating retention as the answer where the hazard cannot practically be avoided. On a hillside lot with a front door under an eave, a driveway along the roofline or a deck below a roof plane, it usually cannot be avoided.
+
+### Slope matters, but it is not the whole story
+
+FEMA’s Building America Solution Center notes that snow sliding is generally [not significant on roofs below 30 degrees](https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks). It adds that real behavior varies with snow consistency, surface texture and the presence of snow guards. For reference, a 6:12 pitch is about 26.6 degrees and a 12:12 pitch is 45 degrees, so many mountain roofs sit right where behavior is hard to predict. Wet, heavy snow, which is common at elevation when temperatures hover near freezing, slides differently from dry powder.
+
+### A quick walk-around test
+
+Stand under each roof edge and ask what is below it:
+
+- A front or side door, or a covered walkway
+- A driveway, parking spot or garage entry
+- A deck, porch roof or lower roof section
+- Gutters, a meter, an HVAC unit or a propane tank
+- Vents, chimneys, skylights or other penetrations on the roof itself
+
+Every yes is a place snow retention should be considered. Skylights on a metal roof are a classic example, since sliding snow can strike the curb and glazing, which is why we treat the skylight and the retention layout as one conversation.
+
+## Types of snow guards for metal roofing
+
+IIBEC describes the two principal designs as [continuous rails or fences and individual cleats](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/). Which one suits you depends on the panel type.
+
+| Roof type | Common retention approach | What to know |
+| --- | --- | --- |
+| Standing seam | Seam clamps that grip the raised seam | Non-penetrating, so no new holes in the panel. Must be a tested product with clamp torque set per the maker’s guidance |
+| Exposed-fastener (screw-down) | Guards or rails attached through the roof into the structure | Suitable when properly tested, designed, installed and waterproofed |
+| Metal shingles and stamped panels | Guards fastened under or integrated with the shingle | Details depend on the specific shingle profile |
+| Any metal | Adhesive-mounted guards | Industry guidance advises against adhesives as primary components |
+
+The table follows IIBEC’s summary: standing seam roofs can use [tested nonpenetrating seam clamps](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/), through-roof attachment into the structure suits face-fastened roofs when done right, and adhesives are not recommended as the primary retention.
+
+### Why standing seam leans on clamps
+
+The ATAS installation manual notes that standing seam roofs generally favor [nonpenetrating seam-clamp systems](https://www.atas.com/wp-content/uploads/2019/05/MCA_Roofing_Installation_Ch_8.pdf) because through-fastened devices risk punctures. It also says clamp torque has to follow the clamp manufacturer’s guidance for panel gauge, snow load and clamp size. Too loose and the clamp can slip. Too tight and it can mark or deform the seam.
+
+### Matching the metal
+
+The same manual says a snow guard should be compatible with the roof metal. Aluminum is compatible with most metals except copper, and [300-series stainless steel](https://www.atas.com/wp-content/uploads/2019/05/MCA_Roofing_Installation_Ch_8.pdf) is compatible with all roof materials. On a copper accent roof over a porch, that detail decides which hardware is allowed.
+
+## Where snow guards go on the roof
+
+Placement is where most retrofits go wrong. A few principles from the published guidance:
+
+- **First row near the eave.** The Metal Construction Association guidance reproduced in an ATAS bulletin recommends the first row generally [within 12 inches of the panel eave end](https://www.atas.com/wp-content/uploads/2019/07/0618a-Snow-Retention.pdf), with further rows in the lower half of the slope, subject to project calculations.
+- **More rows on longer or steeper runs.** One Sentrigard technical bulletin recommends [multiple rows on long runs or steep slopes](https://www.sentrigard.com/resources-files/Technical-Documents-Bulletins/Snowguards.pdf) and eave guards located above the bearing wall.
+- **Valleys.** The same bulletin places guards in valley sections about 3 to 4 feet above the valley, so snow from two planes does not pile into the channel.
+- **Protect the whole eave line, not one doorway.** The MCA guidance says the full eave line should generally be protected rather than an isolated stretch above a door, because the load on a short isolated run is [difficult to estimate](https://www.atas.com/wp-content/uploads/2019/07/0618a-Snow-Retention.pdf). Isolated guards need extra engineering checks.
+- **Rethink the entry.** MCA’s cold-climate guidance says entries are preferably [under gables rather than eaves](https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Technical%20Documents/MCA-ColdClimates.pdf), and walkways should avoid snow-shed zones. On new construction that is a design decision worth making before framing.
+
+A caution on those “standard layouts”: the Sentrigard bulletin says its standard recommendations apply only to [standard gable roofs with a 2.5:12 to 8:12 pitch and a ground snow load of 30 psf or less](https://www.sentrigard.com/resources-files/Technical-Documents-Bulletins/Snowguards.pdf). Nonstandard roofs go to engineering review. Hips, dormers, steep pitches and complex intersections are the norm on mountain homes, so plan on a layout designed for your roof.
+
+## Snow load: why mountain roofs are different
+
+Snow guards do not just keep snow off your steps. Once they hold it, they carry it. That means the layout is a structural calculation, and the inputs are specific.
+
+IIBEC lists the basic project inputs as [design roof snow load, roof slope and eave-to-ridge rafter length](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/). Its worked example: 35 psf design roof snow, a 6:12 slope, a 40-foot eave-to-ridge length and 18-inch panel spacing produce about 938.7 pounds of vector force per panel seam. That figure is an illustration, not your number, but it shows why a few small clips at the bottom of a long roof are not a plan.
+
+### Ground snow load is not roof snow load
+
+FEMA’s guidance says local authorities should establish the correct site roof snow load. Ground snow load is [not itself the roof snow load](https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks), because roof shape, snow type, ice, drifting, roof heat and snow sliding all change what accumulates. It also warns that wind and roof geometry can create sheltered drift areas where local loads are significantly higher than the ground value. Ridgetop and cove sites around Highlands and Cashiers, with wind and roof transitions, are exactly that situation. We cover how this plays out locally in our guide to [roof snow load requirements in Western NC](https://highlandernc.com/blog/roof-snow-load-requirements).
+
+### Zero friction, and a margin of safety
+
+The Army Corps report advises calculating snow guard design loads [assuming zero friction](https://www.poa.usace.army.mil/Portals/34/docs/engineering/MP-01-5663,%20Minimizing%20the%20Adverse%20Effects%20of%20Snow%20and%20Ice%20on%20Roofs.pdf) between snow and roof, because friction cannot be relied on as the restraint. It also recommends design loads below half the reported failure load, and lower still in high-risk locations. The MCA bulletin hosted by ATAS specifies a [minimum factor of safety of 2.0](https://www.atas.com/wp-content/uploads/2019/07/0618a-Snow-Retention.pdf) for allowable loads and wants calculations that are project-specific and supported by test data for the actual roof profile.
+
+### What the code says
+
+The 2024 North Carolina Residential Code requires buildings to support applicable loads, including roof and snow loads, with a [complete load path](https://shop.iccsafe.org/media/wysiwyg/material/5711L24-Sample.pdf). That code became [effective January 1, 2025](https://ncbia.org/wp-content/uploads/2025/06/2025-WCS-Monday-2024-NC-Residential-Code-Updates.pdf). Snow guards themselves are different: IIBEC notes they are not subject to industry standards or mandates for design, manufacture, use or testing, so it recommends a [tested and engineered system](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/) specific to your profile and expected snow loads. In practice, that makes a documented layout and tested hardware the thing to look for.
+
+## Adding guards to an existing metal roof
+
+Retrofits are common, and they are workable. The Sentrigard bulletin says snow guards can be retrofitted, but retaining snow [increases roof loading and drag loads at standing-seam panel fix points](https://www.sentrigard.com/resources-files/Technical-Documents-Bulletins/Snowguards.pdf), so structural capacity should be checked first. Substitutions of one product for another should demonstrate equivalent holding strength by testing or mathematical proof, using site- and product-specific factors.
+
+That is also why a roof that has already shed snow onto a porch is better corrected with a planned layout than with a few clips added where the damage happened. The area near a gutter or door is where the damage shows, but the load is carried by the whole slope above.
+
+Moisture belongs in the same conversation. Snow held on a roof melts slowly, and that water has to go somewhere: gutters, drip edges and underlayment details all matter. Our write-up on [mountain roof ventilation](https://highlandernc.com/blog/mountain-roof-ventilation-science) covers how attic conditions affect ice and melt. If you are weighing broader [roof upgrades and coating systems](https://proofterior.com/roof-upgrades-renotec-roof-coating-system), settle the snow retention layout alongside them so the work is planned together.
+
+## What to settle before you hire
+
+Whether you are replacing a roof, building new or adding retention to an existing one, these are the points to have in writing:
+
+1. **The roof snow load used**, from the local authority, not a guess from the ground value.
+2. **The panel profile and the matching guard type**: seam clamps, through-roof attachment or shingle-specific hardware.
+3. **The layout**: number of rows, distance from the eave, valley and penetration treatment.
+4. **The metal and the hardware metal**, so they are compatible.
+5. **Waterproofing details** wherever anything passes through the roof.
+6. **Who is responsible** for the retention work, so there is one answer when something needs attention.
+
+Our estimates are detailed written scopes with prices, and you deal with a single point of contact from first walk-through to final inspection, which keeps these items from falling between trades.
+
+## Metal roofing with Highlander
+
+We install and repair metal roofing across Franklin, Highlands, Cashiers and Sylva: [standing seam](https://highlandernc.com/roofing/metal), exposed-fastener, and metal shingles and stamped panels, with in-house crews. If you are comparing options, our [metal roofing cost page](https://highlandernc.com/roofing/metal/cost) lays out the three panel types, and our [roofing services](https://highlandernc.com/roofing) page covers repair and replacement. You can see a finished standing seam job in our [Highlands estate project](https://highlandernc.com/service-areas/highlands-nc). To plan snow retention for your own roof, start with a written estimate through [highlandernc.com](https://highlandernc.com).
+
+## Our perspective
+
+> Mountain roofs are not valley roofs. Elevation, wind exposure and moisture change how snow lands, drifts and leaves, and a metal roof makes that more visible because nothing slows the snow down by itself. We think snow retention should be decided at the same moment as the panel profile, not after the first winter. Where the door sits, where the driveway runs, where the lower roof meets the upper one: those facts decide the layout, and they are easiest to solve on paper. That is why we put the scope and the price in writing and keep one person accountable for the job. Our crews are in-house and local, and the owner stays involved. A roof that is built for a mountain winter, from the first estimate onward, is the one you stop thinking about. *Highlander Building Services*
+
+## Sources
+
+- [Minimizing the Adverse Effects of Snow and Ice on Roofs (U.S. Army Corps of Engineers, 2001)](https://www.poa.usace.army.mil/Portals/34/docs/engineering/MP-01-5663,%20Minimizing%20the%20Adverse%20Effects%20of%20Snow%20and%20Ice%20on%20Roofs.pdf)
+- [The Art and Science of Snow Mitigation on Metal Rooftops (IIBEC, 2021)](https://iibec.org/the-art-and-science-of-snow-mitigation-on-metal-rooftops/)
+- [Managing Snow Loads on Roofs and Decks (Building America Solution Center)](https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks)
+- [Guidelines for Commercial Roofing in Cold Climates (Metal Construction Association, 2019)](https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Technical%20Documents/MCA-ColdClimates.pdf)
+- [Snow Guards Technical Bulletin (Sentrigard)](https://www.sentrigard.com/resources-files/Technical-Documents-Bulletins/Snowguards.pdf)
+- [Snow Retention: Does Your Product Meet Code Requirements (MCA guidance, 2018)](https://www.atas.com/wp-content/uploads/2019/07/0618a-Snow-Retention.pdf)
+- [Metal Roof Installation Manual, Chapter 8](https://www.atas.com/wp-content/uploads/2019/05/MCA_Roofing_Installation_Ch_8.pdf)
+- [2024 North Carolina Residential Code (ICC sample)](https://shop.iccsafe.org/media/wysiwyg/material/5711L24-Sample.pdf)
+- [2024 North Carolina Residential Code Updates (NCBIA, 2025)](https://ncbia.org/wp-content/uploads/2025/06/2025-WCS-Monday-2024-NC-Residential-Code-Updates.pdf)
+
+## Recommended
+
+- [Metal Roofing Benefits in Highlands, NC](https://highlandernc.com/roofing/metal)
+- [Metal Roof Maintenance in Franklin, NC](https://highlandernc.com/roofing/metal)
+- [Metal Roofing in Western NC: Is It Right?](https://highlandernc.com/roofing/metal)`,
   },
   {
     slug: "unvented-roof-assembly",

@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "snow-guards-metal-roof",
+    "slug": "snow-guards-metal-roof",
+    "title": "Snow Guards for Metal Roofs: Where They Go and Why",
+    "excerpt": "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",
+    "category": "Roofing",
+    "date": "2026-12-03",
+    "readTime": "11 min"
+  },
+  {
     "id": "copper-chimney-flashing_1",
     "slug": "copper-chimney-flashing_1",
     "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
@@ -110,14 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Outdoor Living",
     "date": "2026-11-23",
     "readTime": "12 min"
-  },
-  {
-    "id": "synthetic-slate-roofing",
-    "slug": "synthetic-slate-roofing",
-    "title": "Synthetic Slate Roofing: Cost, Wind Rating and Mountain Installation",
-    "excerpt": "Compare synthetic slate roofing costs, product ratings and installation details for Western NC homes. Learn what to check before choosing a roof.",
-    "category": "Materials",
-    "date": "2026-11-23",
-    "readTime": "10 min"
   }
 ];
