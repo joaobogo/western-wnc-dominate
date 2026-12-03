@@ -383,7 +383,37 @@ export const ClaimChecklistVisual = () => {
   );
 };
 
-/** Blog slug → its visual (guide summary table, §6). Shingle blistering waits for Robert's real photos. */
+/* 8 · /blog/shingle-blistering — the two patterns (a diagram, not a photo). */
+const HAIL_HITS = [[38, 30], [112, 22], [176, 58], [64, 84], [150, 104], [228, 36], [250, 92], [96, 130], [204, 140], [30, 120]];
+const BLISTERS = Array.from({ length: 4 }, (_, r) => Array.from({ length: 6 }, (_, c) => [30 + c * 42 + (r % 2) * 18, 30 + r * 34])).flat();
+export const HailBlisterVisual = () => (
+  <Figure id="qv-hail" title="Hail hits vs blisters: the pattern tells them apart" caption="Diagram of the two patterns, not a photo. Hail marks are random and match a storm date; blisters repeat across the sunniest slope and build up over months.">
+    <div className="qv-grid2">
+      <div>
+        <p className="qv-sub" style={{ color: C.blue }}>Hail</p>
+        <svg viewBox="0 0 280 170" className="qv-svg" role="img" aria-labelledby="qv-hail-t">
+          <title id="qv-hail-t">Hail: dark impact marks scattered at random across the roof slope, with a dent in the gutter</title>
+          <rect x="10" y="10" width="260" height="140" rx="3" fill={C.grey} />
+          {HAIL_HITS.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="7" fill={C.charcoal} />)}
+          <rect x="10" y="150" width="260" height="12" fill={C.slate} />
+          <path d="M150 150 q8 7 16 0" fill={C.grey} />
+        </svg>
+        <p className="qv-note">Random dark spots where granules were knocked off, on every slope, often with dented vents and gutters.</p>
+      </div>
+      <div>
+        <p className="qv-sub" style={{ color: C.gold }}>Blistering</p>
+        <svg viewBox="0 0 280 170" className="qv-svg" role="img" aria-labelledby="qv-blister-t">
+          <title id="qv-blister-t">Blistering: small raised bumps repeating evenly across the sunny slope</title>
+          <rect x="10" y="10" width="260" height="140" rx="3" fill={C.grey} />
+          {BLISTERS.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="5" fill={C.tan} stroke={C.slate} strokeWidth="1.5" />)}
+        </svg>
+        <p className="qv-note">Raised bumps in a repeating pattern on the sunniest slopes, usually from heat and poor attic ventilation.</p>
+      </div>
+    </div>
+  </Figure>
+);
+
+/** Blog slug → its visual (guide summary table, §6). Shingle blistering uses a pattern diagram until Robert's real photos arrive. */
 export const BLOG_VISUALS: Record<string, () => JSX.Element> = {
   "roof-sheathing-thickness": RoofLayersVisual,
   "class-4-shingles-cost": Class4BarsVisual,
@@ -391,6 +421,7 @@ export const BLOG_VISUALS: Record<string, () => JSX.Element> = {
   "roof-replacement-tax-deductible": TaxPathsVisual,
   "standing-seam-vs-exposed-fastener": SeamProfilesVisual,
   "hip-roof-vs-gable-roof": HipGableVisual,
+  "shingle-blistering": HailBlisterVisual,
   "metal-roof-noise": NoiseLayersVisual,
   "lightning-and-metal-roofs": LightningRidgeVisual,
   "drip-edge-vs-gutter-apron": EaveFlashingVisual,

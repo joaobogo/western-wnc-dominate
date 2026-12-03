@@ -36,7 +36,7 @@ const PAGE_LABELS: Record<string, { label: string; description: string }> = {
  */
 export const SERVICE_RELATED: Record<string, string[]> = {
   "roof-replacement": ["/roofing-cost-western-nc", "/roofing/metal/cost", "/blog/roof-lifespan-mountain-home-wnc", "/blog/roof-replacement-timeline", "/blog/roof-underlayment-types"],
-  "roof-repair": ["/blog/brown-ceiling-stains", "/blog/shingle-nail-pops_1", "/roofing/storm-damage", "/roofing/roof-replacement", "/roofing-cost-western-nc"],
+  "roof-repair": ["/blog/brown-ceiling-stains", "/blog/shingle-nail-pops", "/roofing/storm-damage", "/roofing/roof-replacement", "/roofing-cost-western-nc"],
   "storm-damage": ["/blog/storm-damage-roof-inspection_1", "/blog/roof-insurance-claim-process", "/blog/storm-chaser-roofing", "/roofing/roof-repair", "/roofing-cost-western-nc"],
   "metal-roofing": ["/roofing/metal/cost", "/blog/metal-vs-shingle-roof-western-nc", "/blog/metal-shingles-vs-standing-seam", "/blog/best-roofing-materials-highlands-nc", "/blog/skylights-on-metal-roofs"],
   gutters: ["/blog/gutter-size-western-nc-mountain-homes", "/blog/gutter-guards-worth-it-western-nc", "/blog/5-inch-vs-6-inch-gutters", "/blog/copper-gutters-cost", "/blog/gutter-installation-franklin-nc"],
@@ -66,7 +66,7 @@ export const BLOG_LABELS: Record<string, string> = {
   "roof-lifespan-mountain-home-wnc": "How Long Do Roofs Last in NC? Real Lifespans for Mountain Homes (2026)",
   "roof-replacement-timeline": "Roof Replacement Timeline: What to Expect in Western NC",
   "roof-underlayment-types": "Roof Underlayment Types: Felt, Synthetic and Peel-and-Stick",
-  "shingle-nail-pops_1": "Shingle Nail Pops: Causes, Risks and the Right Repair",
+  "shingle-nail-pops": "Shingle Nail Pops: Causes, Risks and the Right Repair",
   "skylight-leak-repair": "Skylight Leak Repair for Western NC Mountain Homes",
   "skylight-placement": "Even Daylight, Less Risk: Skylight Placement for Mountain Homes",
   "skylight-replacement-cost_1": "Skylight Replacement Costs in Western NC: 2026 Guide",

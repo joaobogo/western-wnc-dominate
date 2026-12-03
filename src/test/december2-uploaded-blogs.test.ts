@@ -24,7 +24,7 @@ const suppliedLinks = {
     "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/spray_foam_insulation_osb.pdf",
     "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/unvented-roofs-asphalt-shingles-cold-hothumid.pdf"
   ],
-  "copper-chimney-flashing_1": [
+  "copper-chimney-flashing": [
     "https://basc.pnnl.gov/resource-guides/chimneys-connected-roof-structure",
     "https://bsesc.energy.gov/energy-basics/waterproofing-chimneys",
     "https://highlandernc.com",
@@ -72,8 +72,8 @@ describe("December 2 uploaded blogs", () => {
       }
     });
   }
-  it("copper-chimney-flashing forwards once to the uploaded filename", () => {
-    const r = resolveUrl(rules, "/blog/copper-chimney-flashing", {isLive: inventory.isLive});
+  it("the old copper-chimney-flashing_1 URL forwards once to the clean slug (Dec 2026 guide)", () => {
+    const r = resolveUrl(rules, "/blog/copper-chimney-flashing_1", {isLive: inventory.isLive});
     expect(r.hops).toHaveLength(1);
     expect(r.terminal).toBe("live");
   });
