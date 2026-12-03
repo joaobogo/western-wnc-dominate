@@ -3001,10 +3001,9 @@ div[style*="Edit with Lovable"],
 .qv-root { margin: 0 auto 0.9rem; width: fit-content; background: hsl(var(--primary)); color: #fff; font-weight: 700; padding: 0.45rem 1.25rem; border-radius: 999px; font-size: 0.9375rem; }
 .qv-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.65rem; }
 @media (min-width: 640px) { .qv-cards { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1024px) { .qv-cards { grid-template-columns: repeat(4, 1fr); } }
 .qv-card { border: 1px solid; border-radius: 6px; padding: 0.75rem 0.85rem; font-size: 0.9375rem; line-height: 1.45; }
-.qv-card p { margin: 0; }
-.qv-card-head { font-weight: 700; margin-bottom: 0.3rem !important; }
+.qv-card p { margin: 0; font-size: 0.9375rem; line-height: 1.45; }
+.qv-card .qv-card-head { font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem; }
 .qv-card-green { background: hsl(158 25% 95%); border-color: hsl(158 20% 80%); }
 .qv-card-blue { background: hsl(210 50% 96%); border-color: hsl(210 35% 82%); }
 .qv-card-gold { background: hsl(38 80% 95%); border-color: hsl(38 60% 80%); }
