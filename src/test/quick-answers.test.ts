@@ -78,7 +78,7 @@ describe("December 2026 guide: Quick answer boxes", () => {
   it("the reviewer line names the team until Luke confirms", () => {
     expect(QA_REVIEWER).toBe("Reviewed by the Highlander roofing team");
     const box = readFileSync("src/components/seo/QuickAnswer.tsx", "utf8");
-    for (const cls of ['className={`quick-answer', 'aria-labelledby="qa-title"', 'id="qa-title" className="qa-label"', 'className="qa-lede"', 'className="qa-facts"', 'className="qa-meta"', "<time dateTime="]) {
+    for (const cls of ['className={`quick-answer', 'aria-labelledby="qa-title"', 'id="qa-title" className="qa-label"', 'className="qa-question"', 'className="qa-lede"', 'className="qa-facts"', 'className="qa-meta"', "<time dateTime="]) {
       expect(box).toContain(cls);
     }
   });
@@ -125,7 +125,7 @@ describe("December 2026 guide: page fixes", () => {
     expect(readFileSync("src/pages/RoofingCostWNC.tsx", "utf8")).toContain("<CostRangesVisual />");
     const v = readFileSync("src/components/visuals/QuestionVisuals.tsx", "utf8");
     expect((v.match(/<svg /g) ?? []).length).toBe((v.match(/<title id=/g) ?? []).length);
-    expect(readFileSync("src/index.css", "utf8")).toMatch(/@media \(prefers-reduced-motion: no-preference\) \{\n  \.anim \.qv-grow/);
+    expect(readFileSync("src/index.css", "utf8")).toMatch(/@media \(prefers-reduced-motion: no-preference\) \{\n {2}\.anim \.qv-grow/);
   });
 
   it("the insurance checklist PDF exists", () => {

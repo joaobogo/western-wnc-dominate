@@ -40,6 +40,8 @@ interface Props {
 const QuickAnswer = ({ qa, className = "" }: Props) => (
   <section className={`quick-answer ${className}`} aria-labelledby="qa-title" data-quick-answer>
     <p id="qa-title" className="qa-label">Quick answer</p>
+    {/* The question is visible so the FAQPage entry it feeds matches the page. */}
+    <p className="qa-question">{qa.question}</p>
     <p className="qa-lede">{renderLede(qa.lede)}</p>
     <ul className="qa-facts">
       {qa.facts.map((f) => (
