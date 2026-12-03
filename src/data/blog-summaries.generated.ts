@@ -22,8 +22,8 @@ export const blogSummaries: BlogSummary[] = [
     "readTime": "11 min"
   },
   {
-    "id": "copper-chimney-flashing_1",
-    "slug": "copper-chimney-flashing_1",
+    "id": "copper-chimney-flashing",
+    "slug": "copper-chimney-flashing",
     "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
     "excerpt": "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
     "category": "Roofing",
@@ -85,8 +85,8 @@ export const blogSummaries: BlogSummary[] = [
     "readTime": "10 min"
   },
   {
-    "id": "shingle-nail-pops_1",
-    "slug": "shingle-nail-pops_1",
+    "id": "shingle-nail-pops",
+    "slug": "shingle-nail-pops",
     "title": "Shingle Nail Pops: Causes, Risks and the Right Repair",
     "excerpt": "Shingle nail pops lift shingles and open the door to leaks. Learn how to spot them, what causes them and what a lasting repair looks like on a mountain roof.",
     "category": "Roofing",
