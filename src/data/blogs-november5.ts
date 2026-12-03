@@ -1894,9 +1894,6 @@ See everything we do on our [roofing page](/roofing), or reach us through [highl
 
 ## Recommended
 
-- [Storm Damage Roof Checklist for Western NC](/blog/storm-damage-checklist-western-nc)
-- [Storm Damage Roof Checklist for Western NC](/blog/storm-damage-checklist-western-nc)
-- [Storm Damage Roof Checklist for Western NC](/blog/storm-damage-checklist-western-nc)
 - [Storm Damage Roof Checklist for Western NC](/blog/storm-damage-checklist-western-nc)`,
   },
   {

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { blogPosts } from "@/data/blogs";
 import { loadRedirectRules, loadSiteInventory, resolveUrl } from "../../scripts/lib/redirect-rules.mjs";
 const suppliedLinks = {
-  "shingle-nail-pops_1": [
+  "shingle-nail-pops": [
     "https://basc.pnnl.gov/resource-guides/asphalt-shingle-roofs",
     "https://blog.airanddryerventcleaningavondale.com/blog/dryer-vent-roof-problems",
     "https://highlandernc.com/",
@@ -46,8 +46,8 @@ describe("November 25 uploaded blogs", () => {
       }
     });
   }
-  it("shingle-nail-pops forwards once to the uploaded filename", () => {
-    const r = resolveUrl(rules, "/blog/shingle-nail-pops", {isLive: inventory.isLive});
+  it("the old shingle-nail-pops_1 URL forwards once to the clean slug (Dec 2026 guide)", () => {
+    const r = resolveUrl(rules, "/blog/shingle-nail-pops_1", {isLive: inventory.isLive});
     expect(r.hops).toHaveLength(1);
     expect(r.terminal).toBe("live");
   });

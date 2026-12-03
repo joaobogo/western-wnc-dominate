@@ -635,7 +635,7 @@ const authorNode = (author?: string) => {
       "@type": "Person",
       name: person.name,
       jobTitle: person.jobTitle,
-      url: `${BASE_URL}/about#${person.slug}`,
+      url: `${BASE_URL}/team#${person.slug}`,
       worksFor: { "@id": `${BASE_URL}/#organization` },
     };
   }
@@ -655,10 +655,10 @@ export const personSchema = (slug: string, extra?: { image?: string; description
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": `${BASE_URL}/about#${person.slug}`,
+    "@id": `${BASE_URL}/team#${person.slug}`,
     name: person.name,
     jobTitle: person.jobTitle,
-    url: `${BASE_URL}/about#${person.slug}`,
+    url: `${BASE_URL}/team#${person.slug}`,
     worksFor: { "@id": `${BASE_URL}/#organization` },
     ...(extra?.image ? { image: extra.image } : {}),
     ...(extra?.description ? { description: extra.description } : {}),

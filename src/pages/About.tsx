@@ -3,13 +3,12 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import logo from "@/assets/logo.svg";
 import { ArrowRight, Phone, Shield, Users, Mountain, Award, Heart, Eye, Hammer, TreePine, Home, CheckCircle, Star, MapPin, Calendar, Quote, Mail } from "lucide-react";
-import SEOHead, { breadcrumbSchema, organizationSchema, localBusinessSchema, personSchema } from "@/components/SEOHead";
+import SEOHead, { breadcrumbSchema, organizationSchema, localBusinessSchema } from "@/components/SEOHead";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import teamPhoto from "@/assets/team-photo.webp";
 import { ScrollReveal } from "@/components/motion";
-import { teamMembers as approvedTeam } from "@/data/team";
 
 const storyImg = "/media/wnc-valley-fog-sunrise.webp"; // Smoky Mountains focused picture
 const heritageImg = "/media/wnc-town-overlook.webp";
@@ -28,41 +27,6 @@ const values = [
   { icon: Shield, title: "Licensed & Credentialed", description: "Licensed NC General Contractor. CertainTeed ShingleMaster PREMIER Credentialed Contractor. VELUX Certified Installer. Verification details are linked on our certifications page." },
   { icon: Award, title: "Local Accountability", description: "Highlander has operated from Franklin since 2017, with showrooms in Franklin and Sylva and a team serving Western North Carolina homeowners." },
 ];
-
-const pickMember = (slug: string) => approvedTeam.find((m) => m.slug === slug)!;
-
-const leadership = [pickMember("luke-smith"), pickMember("kristy-smith")].map((m) => ({
-  slug: m.slug,
-  name: m.name,
-  role: m.role,
-  bio: m.bio[0],
-  image: m.image,
-  srcSet: m.srcSet,
-  alt: m.alt,
-  credentials: m.details.slice(0, 3).map((d) => d.value),
-  community: m.details.find((d) => d.label === "Community Involvement")?.value,
-}));
-
-/** Person schema for the two named owners. */
-const ownerSchemas = leadership
-  .map((m) => personSchema(m.slug, { description: m.bio }))
-  .filter(Boolean);
-
-const teamMembers = [
-  pickMember("david-bourque"),
-  pickMember("robert-harrison"),
-  pickMember("kyle-poindexter"),
-  pickMember("alex-hurst"),
-].map((m) => ({
-  slug: m.slug,
-  name: m.name,
-  role: m.role,
-  specialty: m.details.find((d) => d.label === "Specialty")?.value ?? m.role,
-  bio: m.bio[0],
-  image: m.image,
-  srcSet: m.srcSet,
-  alt: m.alt,
-}));
 
 const craftsmanshipPrinciples = [
   { title: "Material Selection", detail: "We spec materials based on your property's exposure, not the lowest bid. Every component is rated for WNC conditions." },
@@ -131,7 +95,6 @@ const About = () => {
         jsonLd={[
           organizationSchema(),
           localBusinessSchema(),
-          ...ownerSchemas,
           breadcrumbSchema([{ name: "Home", url: "/" }, { name: "About", url: "/about" }]),
         ]}
       />
@@ -217,111 +180,21 @@ const About = () => {
           </div>
         </section>
 
-        {/* ── MEET THE TEAM — Integrated Team Content ── */}
-        <section id="team-section" className="section-padding bg-background relative overflow-hidden">
-          <div className="container-tight">
-            <div className="text-center mb-16 relative">
-              <span className="eyebrow mb-3 block">Family-Owned. Locally Run. Team-Driven.</span>
-              <h2 className="section-heading">Every Team Member Makes a Difference</h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto mt-6 leading-relaxed font-body">
-                Highlander is family-owned, but the experience customers receive is shaped by the entire team. From ownership and customer relations to inspections, repairs, scheduling, project management, and crews, every person plays a role in helping Western North Carolina homeowners protect and improve their properties.
-              </p>
-              <div className="w-12 h-px bg-[hsl(var(--highland-gold)/0.4)] mx-auto mt-4" />
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-12 lg:gap-20 mb-24">
-              {leadership.map((person, i) => (
-                <motion.div 
-                  key={person.name}
-                  id={person.slug}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: i * 0.15, duration: 0.4, ease: HIGHLAND_EASE }}
-                  className="flex flex-col md:flex-row gap-8 items-start"
-                >
-                  <div className="w-full md:w-48 lg:w-56 aspect-square overflow-hidden bg-muted flex items-center justify-center border border-border relative">
-                    {person.image ? (
-                      <img width={1600} height={1067} loading="lazy" decoding="async" src={person.image} srcSet={person.srcSet} sizes="(min-width: 1024px) 224px, (min-width: 768px) 192px, 100vw" alt={person.alt} className="w-full h-full object-cover object-top hover:scale-[1.02] transition-all duration-700" />
-                    ) : (
-                      <div className="text-center p-4">
-                        <div className="w-16 h-16 mx-auto mb-3 rounded-full bg-[hsl(var(--highland-gold)/0.12)] border border-[hsl(var(--highland-gold)/0.35)] flex items-center justify-center">
-                          <span className="font-heading font-bold text-2xl text-[hsl(var(--gold-ink))]">{person.name.charAt(0)}</span>
-                        </div>
-                        <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.2em] text-muted-foreground">Highlander Leadership</span>
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-heading font-bold mb-1">{person.name}</h3>
-                    <p className="text-[hsl(var(--gold-ink))] font-heading font-bold text-body-sm mb-4 uppercase tracking-wider">{person.role}</p>
-                    <p className="text-muted-foreground text-body md:text-body leading-relaxed mb-6 font-body font-bold">{person.bio}</p>
-                    {person.community && (
-                      <p className="text-body-xs font-body text-muted-foreground mb-4">
-                        Community: {person.community}
-                      </p>
-                    )}
-                    <div className="flex flex-wrap gap-2">
-                      {person.credentials.map(cred => (
-                        <span key={cred} className="text-body-xs md:text-body-xs font-body font-bold uppercase tracking-wider px-3 py-1.5 bg-primary/10 text-primary border border-primary/20 rounded-none">
-                          {cred}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-
-            <div className="text-center mb-16">
-              <span className="eyebrow mb-3 block">Division Experts</span>
-              <h2 className="section-heading">Your Project Specialists</h2>
-              <p className="text-muted-foreground max-w-xl mx-auto mt-4 font-body text-body-sm md:text-body font-bold">
-                From first consultation to final inspection, these are the professionals leading our crews and coordinating your build.
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {teamMembers.map((person, i) => (
-                <motion.div 
-                  key={person.name}
-                  id={person.slug}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: i * 0.1, duration: 0.4 }}
-                  className="group bg-card border border-border overflow-hidden hover:border-primary/20 hover:shadow-raised transition-all duration-300"
-                >
-                  <div className="aspect-[4/5] overflow-hidden bg-muted flex items-center justify-center relative">
-                    {person.image ? (
-                      <img width={1600} height={1067} loading="lazy" decoding="async" src={person.image} srcSet={person.srcSet} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" alt={person.alt} className="w-full h-full object-cover object-top group-hover:scale-[1.02] group-hover:scale-105 transition-all duration-700" />
-                    ) : (
-                      <div className="text-center p-6">
-                        <div className="w-14 h-14 mx-auto mb-3 rounded-full bg-[hsl(var(--highland-gold)/0.12)] border border-[hsl(var(--highland-gold)/0.35)] flex items-center justify-center">
-                          <span className="font-heading font-bold text-xl text-[hsl(var(--gold-ink))]">{person.name.charAt(0)}</span>
-                        </div>
-                        <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.2em] text-muted-foreground">Highlander Team Member</span>
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="p-6">
-                    <h3 className="text-lg font-heading font-bold mb-1">{person.name}</h3>
-                    <p className="text-primary font-heading font-bold text-body-sm uppercase tracking-[0.15em] mb-4">{person.role}</p>
-                    <p className="text-body-sm md:text-body text-muted-foreground leading-relaxed font-body mb-4 font-bold">{person.bio}</p>
-                    <div className="pt-4 border-t border-border flex items-center gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-[hsl(var(--highland-gold))]" />
-                      <span className="text-body-xs font-body font-bold uppercase tracking-wider text-muted-foreground">{person.specialty}</span>
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
+        {/* ── THE PEOPLE — December 2026 guide §7: /about tells the story; the
+            team profiles live on /team only (they used to repeat here). ── */}
+        <section id="team-section" className="section-padding bg-background">
+          <div className="container-tight max-w-3xl text-center">
+            <span className="eyebrow mb-3 block">Family-Owned. Locally Run. Team-Driven.</span>
+            <h2 className="section-heading">The People Behind Highlander</h2>
+            <p className="text-muted-foreground mt-6 leading-relaxed font-body">
+              Highlander is owned and run by {BUSINESS.people.map((p) => `${p.name} (${p.jobTitle})`).join(" and ")}. From customer relations and inspections to
+              scheduling, project management and the crews on your roof, every person on the team plays a part in the work.
+            </p>
+            <Link to="/team" className="btn btn-secondary btn-md mt-8 inline-flex">
+              Meet the whole team <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
           </div>
         </section>
-
-
 
         {/* ── BRAND STORY — Two-column editorial ── */}
         <section className="section-padding bg-secondary relative overflow-hidden">
