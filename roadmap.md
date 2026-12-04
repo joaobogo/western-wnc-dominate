@@ -1,3 +1,8 @@
+# December 3 uploaded blog
+- [x] Add snow-guards-metal-roof once with the exact uploaded filename slug, a matching optimized cover, FAQs and preserved article links; regenerate sitemap/search files.
+- [x] Verify links and image tests: all 906 tests passed initially and five focused tests passed after repository updates; seven external sources opened, three block automated access (403), and their supplied addresses remain intact. Automatic build passed.
+- [ ] Confirm the finished article visually and on the public site after publication; the local preview remains blank without a reported page error, and hosting completion is external.
+
 # November 23 uploaded blogs
 - [x] Add synthetic-slate-roofing, hillside-deck-foundation and roof-leaks-in-rain once, with exact filename slugs, matching covers and all 53 supplied article-link destinations retained.
 - [x] Verify articles, links and search metadata; regenerate sitemap (243 URLs). All 793 tests passed; three desktop/mobile article checks passed. Eight external sources block automated access or timed out; original URLs remain intact.
