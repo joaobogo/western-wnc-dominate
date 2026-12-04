@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "outdoor-fireplace-on-deck",
+    "slug": "outdoor-fireplace-on-deck",
+    "title": "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
+    "excerpt": "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",
+    "category": "Outdoor Living",
+    "date": "2026-12-04",
+    "readTime": "11 min"
+  },
+  {
     "id": "snow-guards-metal-roof",
     "slug": "snow-guards-metal-roof",
     "title": "Snow Guards for Metal Roofs: Where They Go and Why",
@@ -110,14 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Repairs",
     "date": "2026-11-23",
     "readTime": "11 min"
-  },
-  {
-    "id": "hillside-deck-foundation",
-    "slug": "hillside-deck-foundation",
-    "title": "Hillside Deck Foundations: Piers, Footings and Slope Basics",
-    "excerpt": "Plan a hillside deck foundation in Western NC with guidance on concrete footings, helical piers, drainage, slope stability and local permits.",
-    "category": "Outdoor Living",
-    "date": "2026-11-23",
-    "readTime": "12 min"
   }
 ];

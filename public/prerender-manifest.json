@@ -1,13 +1,13 @@
 {
   "source": "scripts/generate-prerender-manifest.ts",
   "counts": {
-    "sitemap": 217,
+    "sitemap": 218,
     "coverageNoindex": 0,
     "counties": 0,
     "noindexTowns": 2,
     "noindexBlogPosts": 20,
     "noindexFunnels": 18,
-    "total": 257
+    "total": 258
   },
   "routes": [
     "/",
@@ -103,6 +103,7 @@
     "/projects/brava-synthetic-shake-glenville",
     "/projects/living-room-addition-franklin",
     "/projects/deck-railing-rebuild-sylva",
+    "/blog/outdoor-fireplace-on-deck",
     "/blog/snow-guards-metal-roof",
     "/blog/unvented-roof-assembly",
     "/blog/copper-chimney-flashing",

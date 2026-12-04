@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "outdoor-fireplace-on-deck",
+    "title": "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
+    "excerpt": "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",
+    "category": "Outdoor Living",
+    "date": "2026-12-04",
+    "town": ""
+  },
+  {
     "slug": "snow-guards-metal-roof",
     "title": "Snow Guards for Metal Roofs: Where They Go and Why",
     "excerpt": "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",

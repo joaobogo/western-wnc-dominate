@@ -60,3 +60,5 @@
 
 ## Nov 24 upload
 - [x] Add skylights-on-metal-roofs with exact slug, cover, all links kept; sitemap 244 URLs.
+
+- 2026-12-04: Posted /blog/outdoor-fireplace-on-deck (cover, links kept, sitemap updated); publish requested.

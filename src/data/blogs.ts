@@ -1,3 +1,4 @@
+import december4Hero0 from "@/assets/blog/outdoor-fireplace-on-deck-hero.webp";
 import december3Hero0 from "@/assets/blog/snow-guards-metal-roof-hero.webp";
 import december2Hero0 from "@/assets/blog/unvented-roof-assembly-hero.webp";
 import december2Hero1 from "@/assets/blog/copper-chimney-flashing_1-hero.webp";
@@ -626,6 +627,134 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
+  {
+    slug: "outdoor-fireplace-on-deck",
+    title: "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
+    excerpt: "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",
+    category: "Outdoor Living",
+    date: "2026-12-04",
+    town: 'Franklin',
+    readTime: "11 min",
+    metaTitle: "Outdoor Fireplace on a Deck: Safety Guide | Highlander",
+    metaDescription: "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",
+    imageAlt: "Stacked-stone gas fireplace built into a covered wood deck overlooking Western NC mountains at dusk",
+    faqs: [{"question": "Can I put a wood-burning fireplace on a wood deck?", "answer": "It’s the hardest case to make safe. Embers and radiant heat reach the boards, and Trex notes that embers can burn composite decking even when a barrier is used. A gas unit built into the deck with a noncombustible base is the better fit, and any wood-burning unit needs the manufacturer’s written approval for deck use."}, {"question": "Can I put a gas fireplace on a composite deck?", "answer": "Yes, when it’s installed the way the decking maker describes. Trex says to cut around the decking, put fire-resistant material underneath, and surround the unit with a protective wall of stone or similar material. Check your unit’s manual too, since it sets its own surface and clearance rules."}, {"question": "How far does an outdoor fireplace need to be from the house?", "answer": "It depends on the unit and the local rules. A listed gas unit’s manual gives its own clearances, for example 36 inches to a ceiling or soffit on one model. Some cities set stricter limits, so your county or town building office has the final say for your address."}, {"question": "Do I need a permit for an outdoor fireplace on a deck?", "answer": "Usually yes for the gas line and for any structural change to the deck, and sometimes for the fireplace itself. Ask your local building office before work starts, since requirements vary by county and town."}],
+    relatedServices: [{"label": "Outdoor Living", "path": "/construction/outdoor-living"}, {"label": "Decks", "path": "/construction/decks"}, {"label": "Construction", "path": "/construction"}],
+    image: december4Hero0,
+    content: `You can put an outdoor fireplace on a deck, but the fireplace is the easy part. What decides whether it works is the deck underneath it: how much weight the framing carries, what the surface is made of, how far the flame sits from the roof edge, and whether the unit is listed for deck use at all. In the mountains, where decks are often elevated, covered and surrounded by trees, those questions come up before any design talk. A gas unit set into a deck planned for it is a very different job from a wood-burning fireplace dropped onto boards that were never meant to carry it.
+
+If you’re planning one in Franklin, Highlands, Cashiers or Sylva, the sensible order is to settle the fuel, then the location and clearances, then the structure, then the permits. This article walks through each.
+
+[Outdoor Living & Decks](https://highlandernc.com/construction)
+
+## TL;DR
+
+- Gas is the practical fuel for most decks. Wood-burning fireplaces throw sparks and embers and are a poor match for wood or composite decking.
+- Every listed unit comes with a manual that sets its clearances to the deck surface, the ceiling and the soffit. Those numbers outrank any rule of thumb you read online.
+- Composite decking makers such as Trex say gas units should be built into the deck with fire-resistant material underneath, not set on top of the boards.
+- A masonry-look fireplace is heavy. Have the framing and footings checked before you buy.
+- Gas lines, permits and inspections belong to licensed trades and your local building office, so plan them into the budget and schedule from the start.
+
+## Choose the fuel first
+
+Everything else follows from fuel. It decides the clearances, the weight, whether you need a gas line or a woodpile, and how often you’ll actually use the thing.
+
+**Gas** (natural gas or propane) is the fuel most decks can take. A listed gas appliance has a tested, published clearance set, it has no sparks to speak of, and it lights with a switch. The tradeoff is the fuel connection: natural gas means a line run to the deck, and propane means a tank you can hide and refill. The [Majestic Courtyard installation manual](https://downloads.hearthnhome.com/installManuals/COURTYARD_OD_36-42_INSTALL_4608-901.pdf) is a good example of what a listed outdoor gas fireplace comes with: it’s certified to ANSI Z21.97 and CSA 2.41 and spells out what surface it may sit on and how close a ceiling or soffit may be.
+
+**Wood-burning** fireplaces give you the crackle and the smell, and they put embers in the air. Trex’s [2025 installation guide](https://www.timbertown.com/wp-content/uploads/2025/11/2025_Trex_Decking_Installation_Guideupdated070725.pdf) doesn’t recommend wood-burning fire pits directly on its composite decking unless a protective thermal barrier is used, and even then says embers can fly past the barrier and burn the deck. Think of that as the reasoning for the whole category: a deck is a place where a stray ember has something to land on. In the Southern Appalachians, with dry leaf litter in fall and spring and trees close to many decks, that matters twice over.
+
+**Ethanol and electric** units are decorative on a deck. They suit a small seating corner, but they won’t heat a gathering the way a gas fireplace does.
+
+If you already have a gas fireplace indoors and want to understand what keeps that kind of appliance working, this guide to [gas fireplace valve replacement](https://blog.myprimechimney.com/blog/gas-fireplace-valve-replacement) explains the valve and safety components that gas units rely on. The same logic applies outside: a gas appliance is only as safe as its controls and connections.
+
+Our recommendation for most deck projects in the mountains is a listed gas fireplace, built into the deck plan rather than added afterward.
+
+## Where it can go: clearances in three directions
+
+A fireplace has to clear things horizontally, overhead and downward into the deck itself. People plan the first one and forget the other two.
+
+### Overhead and to the sides
+
+On a covered deck, the roof or ceiling above the fireplace is usually the limiting factor. The Majestic manual lists 36 inches to a ceiling and below soffits, and 60 inches below vinyl soffits or electrical service. Those are that one model’s numbers, not a universal rule. A different unit may need more, so the manual for the exact model you buy is what to design around.
+
+The manual also defines what counts as “outdoors.” A space with a roof and no more than two side walls qualifies. A space with three walls qualifies only if 30% or more of the perimeter is permanently open. If you’re thinking of screening in a porch or deck around the fireplace, that definition matters. The [same manufacturer’s manual](https://amsfireplace.com/content/Majestic/courtyard/Courtyard-Outdoor-Fireplace-Manual-Majestic.pdf) approves 14x18 or 16x18 screen mesh on open sides but not solar or no-see-um screening. A screened porch in the mountains is a popular idea, so this is worth knowing before you order the screen.
+
+If you’re deciding between an open deck and a roofed one, our [covered deck ideas for mountain homes](https://highlandernc.com/blog/covered-deck-ideas) show how roof lines and a fireplace can work together.
+
+### Down into the deck
+
+Heat travels through the floor too. The Majestic manual allows its gas unit on wood, composite or noncombustible flat surfaces that extend the full width and depth of the appliance, with 0 inches of clearance above the deck. That’s a feature of that listed unit. Many fire features need a noncombustible pad beneath them, and fire departments say so plainly: the Monarch Fire Protection District’s [portable fireplace guide](https://monarchfpd.org/resources/Portable-Outdoor-Fireplace-Guide-04-25-13.pdf) calls for noncombustible protective materials, such as pavers or a hearth pad, when these are used on combustible decks, unless the manufacturer prohibits deck use.
+
+Some cities go further. Madison, Wisconsin’s [outdoor burning guide](https://www.cityofmadison.com/fire/documents/Outdoor%20and%20Open%20Burning%20Guide.pdf) prohibits outdoor fireplaces on any combustible deck, porch or patio, and keeps them 15 feet from a building or lot line. Those are one city’s ordinance, not North Carolina’s, but they show how much local rules can differ. Ask your county or town building office what applies at your address before you commit to a layout.
+
+## Wood and composite decks: build it in, don’t set it on top
+
+For a gas fireplace on composite decking, Trex’s installation guide says the unit is installed by cutting around the decking, not on top of it. A fire-resistant material goes underneath, and a protective wall of stone or another fire-resistant material holds the unit in place and shields the deck from heat. That’s a framing and finishing job, and it’s far easier to do while the deck is being built than to retrofit.
+
+For wood-burning units on composite, the same guide says to use a thermal barrier that the barrier’s maker confirms is compatible with composite, and to move the barrier periodically to clean beneath it. That’s a lot of upkeep for a feature meant to be relaxing, which is another reason gas is the easier choice.
+
+On pressure-treated or hardwood decks, the same principle holds: the fireplace should sit on a noncombustible base, ideally a hearth built into the deck design so the heat has nowhere to go but up and out.
+
+## Weight: the part nobody sees
+
+A freestanding gas fire table is light. A masonry-look fireplace with a chimney stack is not, and a stacked stone surround adds more. Residential decks are designed for modest loads: the 2024 International Residential Code cycle, per a [municipal summary of the 2024 code changes](https://www.oak-park.us/files/assets/oakpark/v/1/businessdevelopmentplanning/2024-residential-code-presentation-clif-notes.pdf), keeps the live load for residential decks at 40 psf (pounds per square foot). A concentrated, heavy fireplace is a point load far beyond what a lounge-chair deck was framed to carry.
+
+In practice that means:
+
+- Heavier fireplaces usually want their own footing or pier, not just extra joists under the deck boards.
+- On hillside lots, where the deck is already high and on piers, the footing design matters even more. Our article on [hillside deck foundations, piers and footings](https://highlandernc.com/blog/hillside-deck-foundation) explains how that’s handled on sloped mountain sites.
+- The deck’s ledger, beams and posts should be evaluated before the fireplace is ordered, not after it arrives on a truck.
+
+If you’re building a new deck, put the fireplace on the first drawing. If you’re adding to an existing one, have a builder look at the framing first. Lighting matters here too, because the deck’s underside, posts and rail all get more visible once a fire is going. Planning [under-deck lighting layouts](https://foreverglowlighting.com/under-deck-lighting-ideas/) at the same time as the framing means the wiring goes in once.
+
+## Gas connections, venting and fill material
+
+Gas piping is work for a licensed professional. A line needs the right sizing, an accessible shutoff and a leak test, and in most places it needs a permit. Treat it as a separate trade on the schedule, and ask your building office what inspection it requires.
+
+Two other points come up often:
+
+- **Enclosed bases.** If a gas feature sits in a closed enclosure, such as a stone-clad base, propane can pool at the low point, since it’s heavier than air. [Anvilfield’s field guide](https://anvilfield.com/field-guides/landscaping/outdoor-fire-feature-pit-fireplace/) says enclosed gas features need low vents on opposite sides, and that the manufacturer’s instructions and listing govern the venting. Follow the manual for your unit.
+- **What goes in the burner area.** The same guide warns that ordinary stone traps water that flashes to steam under fire and can burst, and that river rock is the worst for this. Use only the fire glass or lava rock your unit’s manufacturer specifies.
+
+## Permits and codes
+
+Deck fireplaces touch several permits at once: the deck or structural work, the gas line, and sometimes electrical for ignition or lighting. The 2024 IRC cycle took effect for work permitted on or after January 1, 2026, according to that [Oak Park summary](https://www.oak-park.us/files/assets/oakpark/v/1/businessdevelopmentplanning/2024-residential-code-presentation-clif-notes.pdf). The summary notes it also adds fireplace inserts to the restrictions on unvented gas logs unless they’re tested, listed and labeled to UL 127. Which edition your county enforces, and what it adds, is for your local building office to say.
+
+Work that’s part of a signed project goes through your builder’s permit process, which keeps the deck, the structure and the fire feature on the same set of drawings.
+
+## Our perspective
+
+> We build for mountain homes, and the fireplace conversations that go best start with the deck, not the fireplace. Elevation, wind and moisture all affect how a deck is framed and finished, and a fire feature adds heat and weight to every one of those decisions.
+>
+> Our view is that a listed gas fireplace, planned with the deck, is the right answer for most Western North Carolina homeowners. It lets the structure, the noncombustible base, the roof or soffit clearances and the finish materials be designed together, rather than patched around a unit that was bought first.
+>
+> We work with in-house crews and give you a written scope and price, with a single point of contact from design through finish. For a project with a fireplace in it, that matters: the person who knows the clearance numbers in the manual is the same person who knows what the framing is doing.
+>
+> *Highlander Building Services*
+
+## Working with Highlander on a deck fireplace
+
+If you’re planning a new deck, a covered deck or a porch with a fireplace, our [fire pits and fireplaces page](https://highlandernc.com/construction/outdoor-living) shows how we approach outdoor fire features in Western NC. For the deck itself, see our [deck builder page for Franklin](https://highlandernc.com/construction/decks) or our [outdoor living work](https://highlandernc.com/construction/outdoor-living). When you’re ready to talk through your site, [our construction team](https://highlandernc.com/construction) can give you a detailed written estimate.
+
+## Sources
+
+- [Majestic Courtyard outdoor fireplace installation manual](https://downloads.hearthnhome.com/installManuals/COURTYARD_OD_36-42_INSTALL_4608-901.pdf)
+- [Majestic Courtyard outdoor fireplace manual, definition of outdoors](https://amsfireplace.com/content/Majestic/courtyard/Courtyard-Outdoor-Fireplace-Manual-Majestic.pdf)
+- [Trex 2025 decking installation guide](https://www.timbertown.com/wp-content/uploads/2025/11/2025_Trex_Decking_Installation_Guideupdated070725.pdf)
+- [Monarch Fire Protection District portable outdoor fireplaces guide](https://monarchfpd.org/resources/Portable-Outdoor-Fireplace-Guide-04-25-13.pdf)
+- [City of Madison Fire Department outdoor and open burning guide](https://www.cityofmadison.com/fire/documents/Outdoor%20and%20Open%20Burning%20Guide.pdf)
+- [Residential 2024 building code presentation notes](https://www.oak-park.us/files/assets/oakpark/v/1/businessdevelopmentplanning/2024-residential-code-presentation-clif-notes.pdf)
+- [Outdoor fire feature field guide](https://anvilfield.com/field-guides/landscaping/outdoor-fire-feature-pit-fireplace/)
+- [Gas fireplace valve replacement](https://blog.myprimechimney.com/blog/gas-fireplace-valve-replacement)
+- [Under deck lighting ideas](https://foreverglowlighting.com/under-deck-lighting-ideas/)
+
+## Recommended
+
+- [WNC Outdoor Living Trends 2026](https://highlandernc.com/construction/outdoor-living)
+- [Covered Deck Ideas for Mountain Homes: 9 Designs](https://highlandernc.com/blog/covered-deck-ideas)
+- [Deck or Porch Layout Comparison](https://highlandernc.com/blog/deck-vs-porch-planning-wnc)
+- [Deck & Railing Rebuild in Sylva, NC](https://highlandernc.com/projects/deck-railing-rebuild-sylva)`,
   },
   {
     slug: "snow-guards-metal-roof",
