@@ -78,6 +78,8 @@ const faqs = [
   { q: "How much does a roof repair cost?", a: "Repair pricing is scope-based — it depends on the type of damage, materials involved, and accessibility. Rather than publish a generic range, we provide exact, itemized pricing after an on-site assessment so the number reflects the actual work." },
   { q: "Will you try to sell me a new roof when I only need a repair?", a: "No. We diagnose honestly and recommend based on what your roof actually needs. If a targeted repair will solve the problem, that's what we'll recommend — and we'll document our reasoning so you can verify our logic." },
   { q: "How do I know if the leak is coming from my roof and not somewhere else?", a: "Not all interior water stains come from the roof — condensation, plumbing issues, and window failures can mimic roof problems. Our diagnostic process identifies the actual source before recommending a solution. If it's not your roof, we'll tell you." },
+  { q: "Do you repair roofs in Highlands and Cashiers?", a: "Yes. Highlands sits at about 4,118 feet and Cashiers at about 3,484 feet, so roofs there see more snow, ice and wind than the valley towns. Repairs on the plateau focus on ice-and-water protection at eaves and valleys, flashing at chimneys and walls, and fastening on exposed ridgelines. Both towns are served from our Franklin showroom." },
+  { q: "Which Western North Carolina towns do you cover for roof repair?", a: "Our main roof repair area is Franklin, Highlands, Cashiers and Sylva, plus nearby towns such as Otto, Scaly Mountain, Sapphire, Lake Toxaway, Cullowhee, Dillsboro and Bryson City. Call the office during business hours, Monday to Friday, 8 AM to 5 PM Eastern, and we will confirm your address." },
   { q: "What if the repair reveals bigger problems underneath?", a: "If we discover additional issues during repair — like decking damage or widespread underlayment failure — we stop, document what we've found, and discuss your options before proceeding. You always approve the scope of work." },
 ];
 
@@ -88,8 +90,8 @@ const RoofRepair = () => {
   return (
     <>
       <SEOHead
-        title="Roof Repair in Western NC: Leaks and Flashing"
-        description="Targeted roof repairs across Western North Carolina. We diagnose the real cause, complete the fix correctly, and document the work with photos."
+        title="Roof Repair in Western NC: Highlands to Sylva | Highlander"
+        description="Roof leak and flashing repair in Franklin, Highlands, Cashiers and Sylva. We find the real cause, fix it properly and document the work with photos."
         path="/roofing/roof-repair"
         jsonLd={[
           serviceSchema({ name: "Roof Repair", description: "Expert roof leak diagnosis and permanent repair for Western North Carolina homes.", url: "/roofing/roof-repair" }),
@@ -178,7 +180,7 @@ const RoofRepair = () => {
             <>
         <AnswerBlock
           question="What does roof repair cover, and when is repair the right call?"
-          answer="Roof repair addresses a specific, contained failure — a leak, wind-lifted shingles, damaged flashing, or a compromised penetration — without replacing the entire roof. Repair is usually the right call when the roof is otherwise sound and has meaningful service life left. Highlander inspects first and tells you plainly whether repair or replacement makes more sense."
+          answer="Across Western North Carolina, from Franklin and Highlands to Cashiers and Sylva, roof repair addresses a specific, contained failure — a leak, wind-lifted shingles, damaged flashing, or a compromised penetration — without replacing the entire roof. Repair is usually the right call when the roof is otherwise sound and has meaningful service life left. Highlander inspects first and tells you plainly whether repair or replacement makes more sense."
           points={["Leak diagnosis before any work is quoted", "Flashing, penetrations, and storm damage repairs", "Honest repair-versus-replace recommendation"]}
         />
             </>

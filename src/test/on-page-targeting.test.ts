@@ -40,7 +40,8 @@ describe("homepage head (P3.6)", () => {
 // Franklin, Highlands, Waynesville and Cashiers. Each renders in full (no cut
 // words) inside the 60-char guard; the brand suffix gives way to the keywords.
 const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
-  "franklin-nc": { title: "Roofers in Franklin, NC: Local Crews from Depot Street", h1: "Roofers in Franklin, NC — Based on Depot Street Since 2017" },
+  // Franklin updated 5 Dec 2026 (John): Macon County added; "roofing macon nc" sat at position 8 in Search Console.
+  "franklin-nc": { title: "Roofers in Franklin, NC & Macon County | Highlander", h1: "Roofers in Franklin, NC — Roofing Across Macon County Since 2017" },
   "highlands-nc": { title: "Highlands, NC Roofers: Standing Seam, Brava Shake & Cedar", h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar" },
   "waynesville-nc": { title: "Waynesville NC Roofing Contractor: Historic Homes & Re-roofs", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
   "cashiers-nc": { title: "Cashiers, NC Roofers: Roofs for Rain, Fog & Wooded Lots", h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home" },
