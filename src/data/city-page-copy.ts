@@ -67,7 +67,7 @@ const highlandsStandingSeam: CityProofItem = {
 
 export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = {
   "franklin-nc": (town) => ({
-    intro: `We're not a crew that drives in from Asheville. Highlander started in Franklin in ${BUSINESS.foundingYear}, and our showroom is still at ${FRANKLIN_STREET}. You can walk in, hold the shingle samples and talk to the people who'll be on your roof. Most of our Franklin work is CertainTeed Landmark Pro dimensional shingles, standing seam metal on the newer builds, and leak repairs on homes in the valley.`,
+    intro: `We're not a crew that drives in from Asheville. Highlander started in Franklin in ${BUSINESS.foundingYear}, and our showroom is still at ${FRANKLIN_STREET}. You can walk in, hold the shingle samples and talk to the people who'll be on your roof. We roof across Macon County, from Otto and Cartoogechaye to Iotla and Burningtown. Most of our Franklin work is CertainTeed Landmark Pro dimensional shingles, standing seam metal on the newer builds, and leak repairs on homes in the valley.`,
     sectionHeading: "What roofs in the valley deal with",
     sectionParagraphs: [
       `Franklin sits low for these mountains, at ${town.elevation}, so our roofs see less snow than the plateau. The big threat here is wind. Storms funnel up the Little Tennessee River valley, and the damage shows up the same way every time: lifted shingle tabs on ridgelines, torn ridge caps, and flashing pulled loose around chimneys.`,

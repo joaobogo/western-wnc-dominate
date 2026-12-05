@@ -35,6 +35,8 @@ const faqs = [
   { q: "Do you install gutter guards?", a: "Yes. We install micro-mesh and reverse-curve gutter guards that prevent leaves, pine needles, and debris from clogging your gutters — especially important in WNC's heavily wooded areas." },
   { q: "Can you repair existing gutters instead of replacing them?", a: "Often, yes. We repair leaking seams, rehang sagging sections, and replace damaged segments. We'll recommend repair vs. replacement based on your gutter's age and overall condition." },
   { q: "Do you install seamless gutters?", a: "Yes — seamless aluminum is our standard. Seams are the most common failure point on older gutter runs, so we roll continuous lengths on-site to match each elevation of the home." },
+  { q: "Do you repair gutters in Western North Carolina?", a: "Yes. We reseal leaking seams and corners, rehang sagging runs, replace bent sections and reroute downspouts that dump water against the foundation. If a run has failed in several places, we show you photos and tell you plainly whether repair or a new seamless run makes more sense." },
+  { q: "Which towns do you install seamless gutters in?", a: "Our main gutter area is Franklin, Highlands, Cashiers and Sylva, plus nearby towns such as Otto, Scaly Mountain, Sapphire, Lake Glenville, Cullowhee, Dillsboro and Bryson City. Call the office during business hours, Monday to Friday, 8 AM to 5 PM Eastern, and we will confirm your address." },
   { q: "Can you coordinate gutters with a new roof install?", a: "Yes. When we replace a roof, we detail the eaves, drip edge, and gutter attachment as one system. Gutters installed after a fresh roof by a separate crew often leak at the transition — we plan the two together." },
 ];
 
@@ -43,7 +45,7 @@ const Gutters = () => {
     <>
       <SEOHead
         title="Seamless Gutters & Gutter Guards in Western NC | Highlander"
-        description="Seamless 5-inch and 6-inch gutters, micro-mesh guards, copper and repairs across Western NC. Sized for plateau rainfall, not a catalogue average."
+        description="Seamless gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva. 5-inch and 6-inch runs sized for Western NC mountain rainfall."
         path="/roofing/gutters"
         jsonLd={buildPageSchema({
           type: "service",
@@ -140,7 +142,7 @@ const Gutters = () => {
         quickAnswer={<>
         <AnswerBlock
           question="What gutters does a Western NC mountain home need?"
-          answer="We install seamless 5-inch and 6-inch aluminum gutters and copper gutters across Western NC. Most mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
+          answer="We install and repair seamless 5-inch and 6-inch aluminum gutters and copper gutters across Western NC, from Franklin and Highlands to Cashiers and Sylva. Most mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
           points={["Sizing matched to roof area and local rainfall", "Downspout routing that protects foundations on sloped lots", "Coordinated with roof edge, drip edge, and fascia detail"]}
         />
         </>}
