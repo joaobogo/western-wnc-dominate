@@ -14,6 +14,30 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "steep-slope-roofing",
+    "title": "Steep Slope Roofing for Western NC Mountain Homes",
+    "excerpt": "What counts as a steep slope roof, which materials and code rules apply on mountain homes in Western NC, and what to ask for in a written roofing estimate.",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "town": ""
+  },
+  {
+    "slug": "soffit-venting-problems",
+    "title": "Soffit Venting Problems: Causes, Signs and Fixes",
+    "excerpt": "Blocked, missing or mismatched soffit vents cause ice dams, moldy sheathing and hot attics. Learn the signs, the ventilation math and the fixes for mountain hom",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "town": ""
+  },
+  {
+    "slug": "copper-roof-benefits",
+    "title": "Copper Roof Benefits for Western NC Mountain Homes",
+    "excerpt": "Copper roof benefits for Western NC homes: lifespan, patina, wind and hail performance, fire rating and real costs, plus what to settle before you sign.",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "town": ""
+  },
+  {
     "slug": "outdoor-fireplace-on-deck",
     "title": "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
     "excerpt": "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",

@@ -13,6 +13,33 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "steep-slope-roofing",
+    "slug": "steep-slope-roofing",
+    "title": "Steep Slope Roofing for Western NC Mountain Homes",
+    "excerpt": "What counts as a steep slope roof, which materials and code rules apply on mountain homes in Western NC, and what to ask for in a written roofing estimate.",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "readTime": "11 min"
+  },
+  {
+    "id": "soffit-venting-problems",
+    "slug": "soffit-venting-problems",
+    "title": "Soffit Venting Problems: Causes, Signs and Fixes",
+    "excerpt": "Blocked, missing or mismatched soffit vents cause ice dams, moldy sheathing and hot attics. Learn the signs, the ventilation math and the fixes for mountain homes.",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "readTime": "13 min"
+  },
+  {
+    "id": "copper-roof-benefits",
+    "slug": "copper-roof-benefits",
+    "title": "Copper Roof Benefits for Western NC Mountain Homes",
+    "excerpt": "Copper roof benefits for Western NC homes: lifespan, patina, wind and hail performance, fire rating and real costs, plus what to settle before you sign.",
+    "category": "Roofing",
+    "date": "2026-12-07",
+    "readTime": "10 min"
+  },
+  {
     "id": "outdoor-fireplace-on-deck",
     "slug": "outdoor-fireplace-on-deck",
     "title": "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
@@ -92,32 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Roofing",
     "date": "2026-11-26",
     "readTime": "10 min"
-  },
-  {
-    "id": "shingle-nail-pops",
-    "slug": "shingle-nail-pops",
-    "title": "Shingle Nail Pops: Causes, Risks and the Right Repair",
-    "excerpt": "Shingle nail pops lift shingles and open the door to leaks. Learn how to spot them, what causes them and what a lasting repair looks like on a mountain roof.",
-    "category": "Roofing",
-    "date": "2026-11-25",
-    "readTime": "11 min"
-  },
-  {
-    "id": "skylights-on-metal-roofs",
-    "slug": "skylights-on-metal-roofs",
-    "title": "Skylights on Metal Roofs: How They Are Installed and Flashed",
-    "excerpt": "Yes, a skylight fits a metal roof. Learn how curbs, flashing and panel type decide whether it stays dry, and what to expect in Western NC.",
-    "category": "Roofing",
-    "date": "2026-11-24",
-    "readTime": "12 min"
-  },
-  {
-    "id": "roof-leaks-in-rain",
-    "slug": "roof-leaks-in-rain",
-    "title": "Roof Leaks in Rain: What to Do and Where Water Gets In",
-    "excerpt": "Roof leaking in heavy rain? Learn safe steps to contain water, trace flashing and vent problems, and plan a lasting repair for your Western NC home.",
-    "category": "Repairs",
-    "date": "2026-11-23",
-    "readTime": "11 min"
   }
 ];
