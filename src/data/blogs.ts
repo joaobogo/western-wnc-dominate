@@ -1,3 +1,4 @@
+import december8Hero0 from "@/assets/blog/solar-on-metal-roof-hero.webp";
 import december7Hero0 from "@/assets/blog/copper-roof-benefits-hero.webp";
 import december7Hero1 from "@/assets/blog/soffit-venting-problems-hero.webp";
 import december7Hero2 from "@/assets/blog/steep-slope-roofing-hero.webp";
@@ -630,6 +631,121 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
+  {
+    slug: "solar-on-metal-roof",
+    title: "Solar on a Metal Roof: What Works and What to Fix First",
+    excerpt: "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
+    category: "Roofing",
+    date: "2026-12-08",
+    town: 'Franklin',
+    readTime: "13 min",
+    metaTitle: "Solar on a Metal Roof: What Works | Highlander",
+    metaDescription: "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
+    imageAlt: "Black solar panels mounted on a charcoal standing seam metal roof above forested Western North Carolina ridgelines",
+    faqs: [{"question":"Can you put solar on a metal roof?","answer":"Yes. Standing seam roofs are the simplest because clamps attach to the seams without penetrating the metal. Exposed-fastener and metal shingle roofs can also hold panels with flashed, sealed mounts. In every case the roof should have plenty of service life left."},{"question":"Will solar panels void my metal roof warranty?","answer":"The answer depends on the roof manufacturer’s terms and on the mounting method. Seam clamps are designed so the roof stays unpenetrated, and mounting hardware makers warn that screwing through a standing seam can void the roof warranty. Get the manufacturer’s solar guidance in writing before the contract is signed."},{"question":"Do solar panels on a metal roof cause leaks?","answer":"Seam-clamp systems on standing seam roofs avoid holes, which removes the main leak path. On roofs that need penetrations, leaks come from poor flashing or sealant, so insist on flashed brackets, gaskets and the correct washers at each fastener."},{"question":"How old can the roof be?","answer":"FM Global suggests replacing roofs over 10 years old before PV goes on. A newer metal roof in good condition is a good candidate, and a roof showing leaks or deterioration should be repaired first."}],
+    relatedServices: [{"label": "Metal Roofing", "path": "/roofing/metal"}, {"label": "Roofing", "path": "/roofing"}, {"label": "Franklin Service Area", "path": "/service-areas/franklin-nc"}],
+    image: december8Hero0,
+    content: `Yes, you can put solar panels on a metal roof, and a standing seam roof is the easiest kind to do it on. The order of the work decides whether it goes well. A metal roof should be in sound condition, with decades of life left, before panels go on, and in the Western North Carolina mountains the roof also has to carry wind and snow loads that a flatland guide never mentions. If your roof is near the end of its life, replacing it with metal first is the sequence that keeps you from pulling panels off a few years later. At Highlander Building Services we install and repair metal roofs in Franklin, Highlands, Cashiers and Sylva, so this guide covers the roof side of the project, which is the part that has to be right before any installer arrives.
+
+[Metal Roofing](https://highlandernc.com/roofing)
+
+## TL;DR
+
+- Standing seam metal is the most solar-friendly roof because clamps grip the raised seams and [need no holes in the roof](https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels).
+- Exposed-fastener (screw-down) metal can carry panels too, but the mounts penetrate the roof, so flashing and sealing matter a great deal.
+- An existing roof [more than 10 years old](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf) should be replaced or re-covered before a 25 to 30 year solar system goes on top.
+- Mountain snow and wind change the mounting plan, so ask for the attachment layout and snow behavior to be worked out before the panels are ordered.
+
+## Which metal roofs take solar best
+
+Metal roofing comes in three forms that matter here, and they handle solar differently.
+
+Standing seam panels have raised ribs that run from eave to ridge, with the fasteners hidden underneath. Solar installers clamp rail or mounting hardware straight onto those ribs. The PNNL Building America Solution Center, a U.S. Department of Energy resource, notes that [clips can attach to raised-seam metal roofing without any roof penetration](https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels), while most other roof types need penetrations for rack mounts. The Insurance Institute for Business & Home Safety says low-slope standing seam roofs are [the optimal foundation for PV](https://ibhs.org/guidance/ricowi-roof-guide-low-slope-metal/) because the roof is expected to outlast the system it supports.
+
+Exposed-fastener roofs, also called screw-down or corrugated panels, show their screws on the surface. Panels can mount to them, but EnergySage explains that [corrugated roofs usually require drilled holes](https://www.energysage.com/solar/installing-solar-panels-on-different-roof-types/solar-metal-roofs-top-5-things-need-know/), with mounting blocks that sit on the ridges and a screw driven into the roof. Each of those holes is a spot that has to stay watertight for decades.
+
+Metal shingles and stamped panels look like slate, shake or tile. They can carry solar, but the attachment is usually a flashed bracket under or through an individual shingle, so the installer needs to know the exact profile before quoting.
+
+A quick way to sort your own roof: if you can see ribs standing up every 12 to 18 inches with no screw heads on the flat, it’s standing seam. If you can see rows of screws with rubber washers, it’s exposed-fastener. If you’re unsure, a roofer can tell in one look from the ground.
+
+## Fix the roof before you add panels
+
+This is the step that homeowners most often get in the wrong order. A solar system is meant to run 25 to 30 years. IIBEC, the building-envelope professional body, reports a PV service life of [28 to 37 years, averaging 32.5](https://iibec.org/publication-post/roof-mounted-solar-roi-and-best-practices/), and says a standing seam metal roof is the only commercial roof type with a service life beyond the PV system. The Metal Roofing Alliance puts coated standing seam steel at [up to 70 years](https://www.metalroofing.com/solar). Put a good metal roof under panels and the roof will still be fine when the panels are due for replacement.
+
+Put panels on a tired roof and you pay twice. FM Global’s data sheet recommends replacing or re-covering a roof [older than 10 years](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf) before installing PV, and says panels should not go over a roof showing leaks, cracks, delamination or blisters. That guidance is written for commercial property, but the logic holds for your house: removing an array to fix the roof under it means paying an installer to detach and reset every panel.
+
+Here is how that plays out on a typical Western NC house:
+
+- **A 20-year-old asphalt shingle roof.** Roughly mid-life or later for this climate, so replace it first. Our guide to [roof lifespan in Western NC by material](https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc) shows how elevation, shade and moisture shorten shingle life in the mountains. Replacing with standing seam metal gives you the best surface for panels.
+- **A metal roof under 10 years old with no leaks.** Usually ready. Have any loose flashing, failed sealant around penetrations or moss damp spots dealt with before the installer starts.
+- **A metal roof with rusted screws, backed-out fasteners or old patches.** Repair first. Exposed-fastener roofs in particular need worn washers and fasteners addressed, because solar mounts will add more penetrations to the same surface.
+
+One caution if you plan to wait: panel mounting leaves roofing underneath hard to reach. Anything you’d want to do to the roof, such as adding a skylight, replacing gutters, or sealing around a chimney, belongs before the array, not after. Our post on [skylights on metal roofs](https://highlandernc.com/blog/skylights-on-metal-roofs) explains how flashing works on metal, which also helps you plan where panels won’t conflict.
+
+## How panels attach, and how leaks are prevented
+
+On a standing seam roof, the mount is a seam clamp. It bites onto the raised rib with set screws and does not pierce the metal. The ICC-UES evaluation criteria for these systems describe seam clamps as devices that [clamp onto standing seams without penetrating the metal](https://floridabuilding.org/upload/PR_Stds_Equiv/FL47050_R0_Equiv_EC%20029-2025.pdf) so the roof remains watertight. Clamps also let the roof expand and contract with temperature, which a metal roof does constantly. Drive a screw through a standing seam panel instead and you restrict that movement and risk the roof’s warranty, which is why mounting manufacturers [advise against it](https://design.roof-tech.us/PDF/Installation-Manuals/RT-APEX-installation-Manual.pdf).
+
+FM Global’s data sheet adds a detail that matters in windy places: clamps go on each standing seam rib near the up-slope and down-slope edges of the array, spaced at roughly [3 to 10 square feet per clamp](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf), otherwise wind loads can buckle the ribs or pull out the internal clip and screws. Clamp count is a legitimate line item to look for in a solar quote.
+
+On an exposed-fastener roof the mount goes through the panel into the structure below. Done well, that means a bracket with a gasket or butyl sealant at the base, a fastener into framing rather than just the thin metal, and sealant at every screw head. IBHS says through-fastened roofs [must include EPDM washers](https://ibhs.org/guidance/ricowi-roof-guide-low-slope-metal/) on fasteners, tightened neither too much nor too little. The PNNL guide says sealants alone have historically broken down from UV, oxidation and movement, so [flashing plus butyl tape or quality polyurethane caulking](https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels) is the better practice, and the International Residential Code now requires rooftop PV penetrations to be flashed and sealed.
+
+Warranty is the other piece. Your metal roof’s material warranty is held by the manufacturer, and your roofer’s workmanship warranty covers the install. Before signing a solar contract, get the roof manufacturer’s written attachment guidance for solar and give it to the solar installer. Ask the installer to put a workmanship warranty on any penetrations in the contract.
+
+## Mountain wind, snow and structure
+
+This is where Highlands and Cashiers differ from a guide written for Phoenix. A roof at 4,000 feet or more sees heavier snow, stronger gusts across ridgelines and long periods of moisture, and panels change how all of that behaves.
+
+**Snow.** IBHS points out that panels can change a roof’s exposure, [increase sliding snow loads and create drift zones](https://ibhs.org/guidance/ricowi-roof-guide-low-slope-metal/) behind the array. FM Global adds that snow can accumulate under and around PV installations, creating high drifts and extra dead load. On a slick metal roof, snow sheds in sheets, and an array sitting mid-slope will release it onto whatever is below: a deck, an entry, a lower roof. Plan the array location and talk through snow retention with your roofer, because the placement of snow guards and the placement of panels need to be designed together.
+
+**Wind.** The U.S. Department of Energy says rooftop PV suitability depends on roof compatibility, structural strength, age and wind exposure, and that in high-wind areas [mechanical attachments are preferred over ballast](https://www.energy.gov/cmei/femp/life-cycle-photovoltaic-systems-install-and-commission-photovoltaic-system). On a pitched metal roof you’re using mechanical attachment anyway. The point to carry into your quote is that exposed ridge-top and edge zones see the highest uplift, so the installer should lay out clamps or brackets accordingly rather than spacing them evenly everywhere. The PNNL guide notes that many PV modules are rated for [50 to 55 pounds per square foot](https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels) of loading and that mounting structures in hurricane-prone zones must be designed for much higher intermittent wind loads.
+
+**Weight and framing.** Panels are light for a roof. IIBEC puts the collateral load at [about 2.5 psf for modules](https://iibec.org/publication-post/roof-mounted-solar-roi-and-best-practices/) and 3 psf or more for rail-mounted systems, and rail-less direct-attached mounting can cut that sharply. Weight rarely controls on a typical home, but the combination of that load plus mountain snow deserves a look at the rafters, especially on older cabins and additions. A reference on [roof structural load checks for solar](https://solarenergymgmt.com/roof-structural-load-solar) explains what an assessment covers.
+
+**Code and listing.** The 2018 North Carolina Building Code requires rooftop PV systems to be [tested, listed and fire-classified under UL 1703](https://codes.iccsafe.org/content/NCBC2018/chapter-15-roof-assemblies-and-rooftop-structures), and the same chapter requires metal panel roof systems to be applied over a solid or closely fitted deck. Your local building department confirms which edition and permits apply to your address. Mounting components should also be certified to [UL 2703](https://pv-magazine-usa.com/2022/02/15/the-relationship-of-pv-and-metal-roofs-mounting-system-installation/), the safety standard for PV mounting systems.
+
+## Costs, resale and upkeep
+
+Solar and roof costs are separate budgets, but they interact. If your roof needs replacing in the next few years, the sensible approach is to price the new roof and the solar system as one project timeline, even if two companies do the work. A new standing seam roof costs more than a new asphalt roof up front. Our [metal roof cost page](https://highlandernc.com/roofing/metal/cost) walks through how standing seam, exposed-fastener and metal shingle options compare, and you should have a written roof scope in hand before you collect solar bids so the solar installer designs around the real roof.
+
+Once panels are on, upkeep is modest but real. FM Global’s data sheet calls for a visual inspection of all mechanical connections, including fasteners, [one year after operation begins](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf), repair of anything found, and annual inspections after that. For a home, that translates into a yearly look at clamp tightness, sealant at any penetrations, and debris or moss around the array. Our [metal roof maintenance guide for Franklin](https://highlandernc.com/roofing/metal) lists what to look for on the roof itself.
+
+On resale, a metal roof helps. The Metal Roofing Alliance’s buyer’s guide says [vertical seam metal roofs improve resale value](https://www.metalroofing.com/_files/ugd/14ee74_693128cbda1a41d8a50f8c306f222276.pdf) and typically carry 30 to 50 plus year transferable warranties. Keep the roof warranty, the solar paperwork and your roofer’s records together so a buyer sees the whole file. Also tell your homeowners insurer about the array after installation, since panels are a permanent attachment to the house.
+
+## Perspective from the roofing side
+
+> We put a lot of metal on mountain homes, and the first thing we tell anyone planning solar is to think of the roof as the foundation. Panels sit on it for decades, so the roof has to be right the day they go up.
+> That’s why we favor standing seam when a homeowner knows solar is coming. The seams give the solar crew a clean place to clamp, the roof stays unpunctured, and it is built to handle the elevation, wind exposure and moisture that mountain houses live with. If you prefer exposed-fastener metal or metal shingles, those work too, and the details of flashing and fastener placement get more attention.
+> Our approach is to put the roof scope in writing, with a single point of contact from first walk-through to final inspection, so the solar installer gets exact information on panel type, seam spacing, underlayment and flashing. Our crews are in-house, and we coordinate roof details with your solar installer when a project also touches skylights or siding near the array.
+> If your roof is ready, get your solar bids. If it’s not, replace it first.
+> *Highlander Building Services*
+
+## Getting the roof ready with Highlander
+
+If your roof needs repair or replacement before panels, our [roofing services](https://highlandernc.com/roofing) cover metal roofing, repairs and replacements for homes in Franklin, Highlands, Cashiers and Sylva, and we give detailed written estimates. If standing seam is on your shortlist, start with our page on [standing seam metal roofing in Western NC](https://highlandernc.com/roofing/metal), then [contact us through our site](https://highlandernc.com) to have your roof assessed.
+
+## Sources
+
+- [PNNL Building America Solution Center: Roof Anchor System for Solar Panels](https://basc.pnnl.gov/resource-guides/roof-anchor-system-solar-panels)
+- [IBHS: Low-Slope Metal roof guide](https://ibhs.org/guidance/ricowi-roof-guide-low-slope-metal/)
+- [FM Global Data Sheet 1-15: Roof Mounted Solar Photovoltaic Panels](https://www.fm.com/-/media/project/publicwebsites/fmglobal/documentum-new/data-sheet-individual/01-construction/fmds0115.pdf)
+- [EnergySage: Can I Install Solar Panels On a Metal Roof?](https://www.energysage.com/solar/installing-solar-panels-on-different-roof-types/solar-metal-roofs-top-5-things-need-know/)
+- [IIBEC: Roof-Mounted Solar ROI and Best Practices](https://iibec.org/publication-post/roof-mounted-solar-roi-and-best-practices/)
+- [Metal Roofing Alliance: Solar](https://www.metalroofing.com/solar)
+- [Metal Roofing Alliance: Buyer’s Guide](https://www.metalroofing.com/_files/ugd/14ee74_693128cbda1a41d8a50f8c306f222276.pdf)
+- [ICC-UES EC 029: Metal Roof Attachment Methods for Photovoltaic Modules](https://floridabuilding.org/upload/PR_Stds_Equiv/FL47050_R0_Equiv_EC%20029-2025.pdf)
+- [U.S. Department of Energy: Life Cycle of Photovoltaic Systems](https://www.energy.gov/cmei/femp/life-cycle-photovoltaic-systems-install-and-commission-photovoltaic-system)
+- [2018 North Carolina Building Code, Chapter 15](https://codes.iccsafe.org/content/NCBC2018/chapter-15-roof-assemblies-and-rooftop-structures)
+- [pv magazine USA: The relationship of PV and metal roofs](https://pv-magazine-usa.com/2022/02/15/the-relationship-of-pv-and-metal-roofs-mounting-system-installation/)
+- [Roof-Tech APEX Installation Manual](https://design.roof-tech.us/PDF/Installation-Manuals/RT-APEX-installation-Manual.pdf)
+
+## Recommended
+
+- [Skylights on Metal Roofs: Install and Flashing](https://highlandernc.com/blog/skylights-on-metal-roofs)
+- [Metal Roof Maintenance in Franklin, NC](https://highlandernc.com/roofing/metal)
+- [Metal Shingles vs. Standing Seam Roofs](https://highlandernc.com/blog/metal-shingles-vs-standing-seam)
+- [Metal Roofing in Western NC: Is It Right?](https://highlandernc.com/roofing/metal)`,
   },
   {
     slug: "copper-roof-benefits",

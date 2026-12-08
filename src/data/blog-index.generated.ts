@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "solar-on-metal-roof",
+    "title": "Solar on a Metal Roof: What Works and What to Fix First",
+    "excerpt": "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
+    "category": "Roofing",
+    "date": "2026-12-08",
+    "town": ""
+  },
+  {
     "slug": "steep-slope-roofing",
     "title": "Steep Slope Roofing for Western NC Mountain Homes",
     "excerpt": "What counts as a steep slope roof, which materials and code rules apply on mountain homes in Western NC, and what to ask for in a written roofing estimate.",

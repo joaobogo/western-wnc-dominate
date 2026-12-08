@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "solar-on-metal-roof",
+    "slug": "solar-on-metal-roof",
+    "title": "Solar on a Metal Roof: What Works and What to Fix First",
+    "excerpt": "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
+    "category": "Roofing",
+    "date": "2026-12-08",
+    "readTime": "13 min"
+  },
+  {
     "id": "steep-slope-roofing",
     "slug": "steep-slope-roofing",
     "title": "Steep Slope Roofing for Western NC Mountain Homes",
@@ -109,15 +118,6 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "How to maintain a copper roof in Western NC: what to inspect, why the patina should stay, how to clean it gently, and when a leak means calling a roofer.",
     "category": "Maintenance",
     "date": "2026-11-30",
-    "readTime": "10 min"
-  },
-  {
-    "id": "cedar-shake-roofing",
-    "slug": "cedar-shake-roofing",
-    "title": "Cedar Shake Roofing in the Mountains: Lifespan and Care",
-    "excerpt": "What a cedar shake roof costs, how long it lasts and how to maintain it in Western North Carolina's wet, windy mountain climate, plus when to repair or replace.",
-    "category": "Roofing",
-    "date": "2026-11-26",
     "readTime": "10 min"
   }
 ];
