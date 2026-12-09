@@ -61,6 +61,8 @@ export const allCounties: CountyData[] = [
       { q: "Do I need a permit to replace a roof in Macon County?", a: "In most cases yes, and we handle it. Permitting differs between unincorporated Macon County and work inside the Town of Highlands limits, so we confirm jurisdiction before scheduling." },
       { q: "How different are Highlands and Franklin projects?", a: "Substantially. Highlands sits above 4,000 feet with ice loading and high UV, while Franklin sits near 2,100 feet in a valley with storm funneling and heavy canopy. Materials and detailing are specified differently for each." },
       { q: "Is Highlander actually based in Macon County?", a: "Yes. Franklin is Highlander's home base and primary showroom. Scheduling depends on the project, weather, access, and current workload." },
+      { q: "What roof repairs do you see most here?", a: "In the valley it is mostly wind damage: lifted shingle tabs on ridgelines, torn ridge caps and flashing pulled loose around chimneys. Older farmhouses often have two or three layers of shingles and plank decking that has to be checked before a tear-off." },
+      { q: "Should I repair or replace my roof?", a: "If the damage is local and the decking is sound, repair it. If shingles have lost their seal across a whole slope, replace. Either way we document the roof for your insurer." },
     ]
   },
   {

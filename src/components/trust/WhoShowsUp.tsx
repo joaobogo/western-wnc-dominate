@@ -156,7 +156,7 @@ const WhoShowsUp = ({
                 <MapPin className="w-4 h-4 mt-0.5 text-[hsl(var(--gold-ink))] flex-shrink-0" aria-hidden="true" />
                 <div>
                   <p className={`text-body-xs font-heading font-bold ${textMain}`}>
-                    {isRepair ? "Local crews" : "Western NC crews"}
+                    Local crews
                   </p>
                   <p className={`text-body-xs font-body leading-relaxed ${textMuted}`}>
                     {isRepair ? "Based in Franklin, southwest of Asheville, not a traveling subcontractor network." : "Based in Franklin, not a traveling subcontractor network."}

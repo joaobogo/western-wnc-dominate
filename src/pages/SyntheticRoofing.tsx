@@ -24,6 +24,7 @@ import NextStepLine from "@/components/conversion/NextStepLine";
 
 const faqs = [
   { q: "How does Brava compare to real cedar shake?", a: "Brava holds color and profile dramatically longer than cedar in mountain climates. Real cedar cups, splits, and grows moss in the moisture and UV conditions across Highlands and Cashiers." },
+  { q: "Is Brava a composite shake or a tile?", a: "Both names are used. Brava sells composite roof tiles in two looks, cedar shake and slate, and they go on one tile at a time like the real thing. On the plateau we install them where owners want the cedar or slate look without real cedar's maintenance." },
   { q: "Is Brava heavy enough to need framing reinforcement?", a: "No. Brava is significantly lighter than natural slate and roughly comparable to standard asphalt shingles. Existing framing almost always accepts it without modification." },
   { q: "Will Brava be approved by my club community ARB?", a: "Most WNC club community ARBs approve Brava with documentation. We prepare and submit the package including profile and color samples." },
   { q: "What's the lead time on a Brava order?", a: "Brava is made-to-order in your specified color blend. We plan for several weeks of lead time and quote accordingly." },
@@ -115,8 +116,8 @@ const SyntheticRoofing = () => {
         }
         quickAnswer={
           <AnswerBlock
-            question="What is synthetic roofing, and who chooses it?"
-            answer="Synthetic roofing uses engineered composite materials made to look like slate or cedar shake while weighing far less and standing up to weather better than natural equivalents. It is often chosen for mountain homes that want a heritage appearance without the weight or upkeep of natural slate. Highlander installs synthetic roof systems throughout Western North Carolina."
+            question="What is Brava synthetic roofing, and who chooses it?"
+            answer="Brava makes composite roof tiles molded to look like hand-split cedar shake or natural slate, while weighing far less and standing up to weather better than the natural materials. Mountain homes choose it for the heritage look without the weight or upkeep of slate or the splitting of real cedar. Highlander installs Brava composite shake and slate across Western North Carolina."
             points={["Slate and shake appearance at lower weight", "Engineered for wind and moisture exposure", "Installed as a complete system with matched flashing"]}
           />
         }

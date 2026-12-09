@@ -478,7 +478,7 @@ const RoofingDivision = () => {
           >
             <span className="eyebrow mb-3 block">Roofing FAQs</span>
             <h2 className="section-heading mb-4">
-              Common Questions{" "}<br className="hidden md:block" /> for Your Western NC Roofing Contractor.
+              Common Questions{" "}<br className="hidden md:block" /> Before You Hire a Roofer.
             </h2>
           </motion.div>
 

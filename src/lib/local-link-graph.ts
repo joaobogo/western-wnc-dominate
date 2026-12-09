@@ -123,7 +123,7 @@ export const getTownLinkWeb = (town: TownData): LinkGroup[] =>
   dedupe(
     [
       {
-        title: `Services in ${town.name}`,
+        title: "Local service pages",
         links: serviceTownLinks(town.slug).slice(0, 6),
       },
       {
@@ -131,11 +131,11 @@ export const getTownLinkWeb = (town: TownData): LinkGroup[] =>
         links: getNeighborTowns(town.slug, 4).map(townLink),
       },
       {
-        title: `${town.name} Field Guides`,
+        title: "Field guides",
         links: getLocalBlogLinks(town, 4),
       },
       {
-        title: `Recent Work Near ${town.name}`,
+        title: "Recent work nearby",
         links: [nearestProjectLink(town)].filter(Boolean) as RelatedLinkItem[],
       },
       {

@@ -695,7 +695,7 @@ Bury it when a surface pipe is in the way: across a walkway, a patio, a lawn you
 The details decide whether it lasts:
 
 - **Pipe type.** Prince George’s County advises PVC over corrugated pipe for buried extensions, because corrugated ridges [collect debris and thin walls can let roots in](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf).
-- **Pitch.** Building America’s sequence calls for lateral piping pitched away from the foundation at [at least 5/8 inch per foot](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts). Over a 20-foot run that’s a drop of about 12.5 inches, so the exit end needs to sit that much lower than the start.
+- **Pitch.** Building America’s sequence calls for lateral piping pitched away from the foundation by [at least 5/8 inch per foot](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts). Over a 20-foot run that’s a drop of about 12.5 inches, so the exit end needs to sit that much lower than the start.
 - **Bends.** NRCS says to [avoid bends over 45 degrees](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf). Sharp elbows catch leaves and pine needles.
 - **Outlet.** The line has to end at sloping grade, a catchment system, a storm sewer or another approved point. A pipe that ends in the middle of a flat spot just moves the puddle.
 
@@ -954,7 +954,7 @@ The CDA handbook recommends a minimum slope of 3 inches of rise per foot for sta
 
 ### Fasteners and other metals
 
-The North Carolina code requires copper, brass, bronze, copper alloy or 300-series stainless steel fasteners on copper roofs. Using the wrong ones invites corrosion at every screw. APT strongly discourages mixing metals on a roof: water running off copper carries copper ions that cause rapid, severe corrosion on aluminum, zinc or iron below. If you have an aluminum gutter run under a copper roof, plan to replace it. [Copper gutters](https://highlandernc.com/blog/copper-gutters-cost) and [copper chimney flashing](https://highlandernc.com/blog/copper-chimney-flashing_1) keep the whole system compatible.
+The North Carolina code requires copper, brass, bronze, copper alloy or 300-series stainless steel fasteners on copper roofs. Using the wrong ones invites corrosion at every screw. APT strongly discourages mixing metals on a roof: water running off copper carries copper ions that cause rapid, severe corrosion on aluminum, zinc or iron below. If you have an aluminum gutter run under a copper roof, plan to replace it. [Copper gutters](https://highlandernc.com/blog/copper-gutters-cost) and [copper chimney flashing](https://highlandernc.com/blog/copper-chimney-flashing) keep the whole system compatible.
 
 ### Runoff staining
 
@@ -1089,7 +1089,7 @@ Soffit work lands in a trade crack on many houses: roofers handle shingles, carp
 
 A safe look costs nothing. From the ground, use binoculars on the soffits. From the attic hatch on a bright day, look toward the eaves for daylight. Take care in an attic: step only on framing, wear a mask around old insulation and stay out in extreme heat. If you find buried vents, soaked insulation, dark sheathing or mold, that’s the point to bring in a roofer who can fix both the ventilation and whatever it has damaged. Mold on sheathing can mean the roof deck needs replacement, and that’s a decision made with the roof open.
 
-> Our view on soffit ventilation Ventilation is the part of a roof nobody photographs, and it’s where a lot of premature failures start. In Western NC mountain homes, elevation, wind exposure and moisture all push on the attic, so we treat intake and exhaust as one system and write them into the same estimate as the shingles, metal or specialty roofing. When we replace a roof, our approach is to look at the eaves as closely as the ridge: whether the soffit is open, whether the airflow path is clear, and whether the exhaust we’re installing has intake to match. Our crews are in-house, and the owner stays involved, so the person who sees a blocked eave is accountable for fixing it. A detailed written estimate should name the ventilation work, not bury it. That’s how we write ours, and it’s why you’ll see soffit, fascia and trim work listed beside the roofing scope. *Highlander Building Services*
+> Our view on soffit vents Ventilation is the part of a roof nobody photographs, and it’s where a lot of premature failures start. In Western NC mountain homes, elevation, wind exposure and moisture all push on the attic, so we treat intake and exhaust as one system and write them into the same estimate as the shingles, metal or specialty roofing. When we replace a roof, our approach is to look at the eaves as closely as the ridge: whether the soffit is open, whether the airflow path is clear, and whether the exhaust we’re installing has intake to match. Our crews are in-house, and the owner stays involved, so the person who sees a blocked eave is accountable for fixing it. A detailed written estimate should name the ventilation work, not bury it. That’s how we write ours, and it’s why you’ll see soffit, fascia and trim work listed beside the roofing scope. *Highlander Building Services*
 
 ## Soffit and roof ventilation work in Western NC
 

@@ -30,9 +30,10 @@ import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 const faqs = [
-  { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
+  { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch K-style seamless gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
   { q: "How much do new gutters cost in Western NC?", a: "Pricing is based on linear footage, drop count, material, and whether guards are added. We provide a tailored estimate after measuring your home." },
   { q: "Do you install gutter guards?", a: "Yes. We install micro-mesh and reverse-curve gutter guards that prevent leaves, pine needles, and debris from clogging your gutters — especially important in WNC's heavily wooded areas." },
+  { q: "How often should gutters be cleaned?", a: "Under mountain tree cover, plan on two cleanings each fall: one before the heavy leaf drop and a follow-up once the canopy is bare. Gutter cleaning is also part of a roof maintenance visit, so we can check the gutters and the roofline in the same trip." },
   { q: "Can you repair existing gutters instead of replacing them?", a: "Often, yes. We repair leaking seams, rehang sagging sections, and replace damaged segments. We'll recommend repair vs. replacement based on your gutter's age and overall condition." },
   { q: "Do you install seamless gutters?", a: "Yes — seamless aluminum is our standard. Seams are the most common failure point on older gutter runs, so we roll continuous lengths on-site to match each elevation of the home." },
   { q: "Do you repair gutters in Western North Carolina?", a: "Yes. We reseal leaking seams and corners, rehang sagging runs, replace bent sections and reroute downspouts that dump water against the foundation. If a run has failed in several places, we show you photos and tell you plainly whether repair or a new seamless run makes more sense." },

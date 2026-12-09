@@ -1,5 +1,5 @@
 import type { ConstructionPageContent } from "./types";
-import { constructionCrumb, financingFaq, permitFaq } from "./shared";
+import { constructionCrumb, financingFaq, permitFaq, plateauFaq } from "./shared";
 
 import heroImg from "@/assets/work/patio-cashiers-deck-view.webp?w=1280&quality=70&format=webp";
 import heroAvif from "@/assets/work/patio-cashiers-deck-view.webp?w=640;960;1280&format=avif&quality=45&as=srcset";
@@ -15,9 +15,9 @@ import patioSet from "@/assets/work/patio-cashiers-cover.webp?w=480;800&format=w
 /** /construction/outdoor-living, rebuilt as a short mini-hub (plan §4 row 5 and page notes 3 & 4). */
 export const outdoorLivingContent: ConstructionPageContent = {
   path: "/construction/outdoor-living",
-  title: "Outdoor Living Contractor in Western NC | Highlander",
+  title: "Deck Builder & Outdoor Living in Highlands, NC | Highlander",
   description:
-    "Screened porches, decks, covered patios, outdoor kitchens and fireplaces for Western NC mountain homes, roofed and flashed by our own roofers.",
+    "Custom decks, screened porches, covered patios and outdoor kitchens for Highlands, Cashiers and Western NC homes, roofed and flashed by our own roofers.",
   serviceName: "porch, deck or patio",
   serviceKey: "outdoor-living",
   areaServed: ["Cashiers", "Sylva"],
@@ -37,7 +37,7 @@ export const outdoorLivingContent: ConstructionPageContent = {
   quickAnswer: {
     question: "Who builds outdoor living spaces in Western NC?",
     answer:
-      "Highlander builds outdoor living spaces for mountain homes across Western NC: screened porches, decks, covered patios, outdoor kitchens and stone fireplaces. Because we're roofers too, every covered space is roofed and flashed by our own crew, so the porch roof doesn't become the next leak. Recent work includes a screened porch with a stone fireplace and a covered patio with a metal roof, both in Cashiers, and a deck rebuild in Sylva.",
+      "Highlander designs and builds outdoor living space for mountain homes across Western NC, from Franklin to Highlands and Cashiers: custom decks, screened porches, covered patios, outdoor kitchens and stone fireplaces. Because we're roofers too, every covered space is roofed and flashed by our own crew, so the porch roof doesn't become the next leak. Recent work includes a screened porch with a stone fireplace and a covered patio with a metal roof, both in Cashiers, and a deck rebuild in Sylva.",
   },
   gallery: {
     heading: "Outdoor living we have built",
@@ -72,6 +72,12 @@ export const outdoorLivingContent: ConstructionPageContent = {
         "A deck is open and usually costs less; a screened porch adds a roof and screens so you can sit out in rain and bug season. We look at the site and how you want to use it before we recommend one.",
     },
     permitFaq("decks, porches and patio roofs"),
+    {
+      question: "Which decking holds up best in the mountains?",
+      answer:
+        "Composite decking (like Trex or TimberTech) handles moisture, UV and temperature swings with less maintenance than natural wood. Pressure-treated lumber is the traditional choice, as on our Sylva deck rebuild, and we also install hardwoods like Ipe for a natural look. We walk you through the trade-offs on site.",
+    },
+    plateauFaq("decks, porches and outdoor rooms"),
     {
       question: "Do you handle the roof over a porch or patio?",
       answer: "Yes. Highlander is a roofing company as well as a general contractor, so porch and patio roofs are flashed into the house by our own roofing side.",

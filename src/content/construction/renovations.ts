@@ -1,5 +1,5 @@
 import type { ConstructionPageContent } from "./types";
-import { awayFaq, constructionCrumb, financingFaq, permitFaq } from "./shared";
+import { awayFaq, constructionCrumb, financingFaq, permitFaq, plateauFaq } from "./shared";
 
 import kitchenImg from "@/assets/construction-examples/kitchen-example-1.webp?w=480&format=webp";
 import kitchenSet from "@/assets/construction-examples/kitchen-example-1.webp?w=480;800&format=webp&as=srcset";
@@ -17,7 +17,7 @@ const HERO = "/media/highlander-renovated-kitchen-living.webp";
  */
 export const renovationsContent: ConstructionPageContent = {
   path: "/construction/renovations",
-  title: "Home Renovations in Franklin, NC | Highlander",
+  title: "Home Renovations in Highlands & Franklin, NC | Highlander",
   description:
     "Whole-home and interior renovations in Franklin, Highlands, Cashiers and Western NC. Indoor work runs all winter, while you're away for the season.",
   serviceName: "renovation",
@@ -62,7 +62,8 @@ export const renovationsContent: ConstructionPageContent = {
     eyebrow: "For seasonal owners",
     heading: "Renovate while you're away",
     paragraphs: [
-      "Indoor work is not stopped by snow or rain, so winter is a good time to renovate a second home. Tell us how to reach the house and how you want updates, and we can send photos as the work moves along.",
+      "Indoor work is not stopped by snow or rain, so winter is a good time to renovate a second home on the Highlands-Cashiers plateau. Tell us how to reach the house and how you want updates, and we can send photos as the work moves along.",
+      "Whole-home renovations usually start with a plan. Our design and planning service draws the layout first, so the design and the build stay with one licensed team instead of three contractors.",
     ],
     links: [{ label: "Plan the layout first: design & planning", href: "/construction/design" }],
   },
@@ -77,6 +78,7 @@ export const renovationsContent: ConstructionPageContent = {
       answer: "It depends on the rooms, the systems and what we find once things are opened up. After the walk-through you get a written scope with the price before you commit.",
     },
     awayFaq("renovation"),
+    plateauFaq("renovations"),
     permitFaq("renovations that move walls, plumbing or wiring"),
     {
       question: "Can you renovate in winter?",
