@@ -1,3 +1,4 @@
+import december9Hero0 from "@/assets/blog/downspout-extensions-vs-drains-hero.webp";
 import december8Hero0 from "@/assets/blog/solar-on-metal-roof-hero.webp";
 import december7Hero0 from "@/assets/blog/copper-roof-benefits-hero.webp";
 import december7Hero1 from "@/assets/blog/soffit-venting-problems-hero.webp";
@@ -631,6 +632,129 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
+  {
+    slug: "downspout-extensions-vs-drains",
+    title: "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
+    excerpt: "Downspout extensions, buried lines and French drains solve different problems. Here's how to pick the right one for a sloped Western NC lot.",
+    category: "Roofing",
+    date: "2026-12-09",
+    town: 'Franklin',
+    readTime: "9 min",
+    metaTitle: "Downspout Extensions vs. Drains | Highlander",
+    metaDescription: "Downspout extensions, buried lines and French drains solve different problems. Learn how to pick the right one for a sloped Western NC lot, with distances.",
+    imageAlt: "Dark bronze downspout feeding a white extension pipe onto a river stone apron on a sloped mountain lawn in Western North Carolina",
+    faqs: [{"question": "Are downspout extensions worth it?", "answer": "Yes. They’re the least expensive way to move roof water off the wall, and the research guidance calls for roof runoff to land at least 5 feet from the foundation on sloping grade. Pick an extension that ends on a vegetated or protected surface, not bare soil."}, {"question": "Can I connect my downspouts to a French drain?", "answer": "No. Building America says not to connect gutter drain piping to the perforated foundation drain, because the roof flow can saturate the soil around the foundation. Run the downspouts in solid pipe to their own outlet, and keep any French drain on a separate line."}, {"question": "Is it a good idea to bury downspouts?", "answer": "It’s a good idea when a surface pipe would be in the way and the line has a safe outlet. Use sealed PVC, pitch it at least 5/8 inch per foot, and avoid sharp bends. Without a lower exit point, a dry well or surface extension is usually the better route."}, {"question": "How far should a downspout discharge from the house?", "answer": "At least 5 feet on sloping ground, and 10 feet if the line ends at an underground catchment. Slow-draining soil or a large roof section is a reason to go to the longer end of the 5 to 10 foot range."}],
+    relatedServices: [{"label": "Gutters", "path": "/roofing/gutters"}, {"label": "Roofing", "path": "/roofing"}, {"label": "Construction", "path": "/construction"}],
+    image: december9Hero0,
+    content: `A downspout extension and a drain do different jobs, and mixing them up is how water ends up against a foundation. An extension or buried solid pipe carries roof water away from the house. A French drain collects groundwater out of the soil. On a sloped Western North Carolina lot, the roof, the gutters, the downspout outlets and the grade all share one water path, so the best result comes from planning them together instead of fixing each piece after it fails.
+
+## TL;DR
+
+- Roof water belongs in an extension or a solid buried pipe. A French drain is for water already in the ground.
+- Aim to discharge at least [5 feet from the foundation on sloping grade, or 10 feet if it ends at an underground catchment](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts).
+- Never tie a downspout line into the perforated foundation drain. It can saturate the soil you’re trying to keep dry.
+- On a hillside, a buried line needs somewhere lower to come out. If it has no exit, a surface extension or a dry well is the better choice.
+- The roof, gutters and downspout layout work best as one scope, written down before anyone digs.
+
+## What each option does
+
+A **downspout extension** is a pipe or channel that continues the downspout and drops roof water farther from the wall. It can run [above ground or be buried](https://www.thisoldhouse.com/gutters/how-to-extend-a-downspout). Above-ground versions are the easiest. Underground PVC is more discreet but needs trenching. Flexible versions suit places where you want the routing to be movable.
+
+A **buried downspout** is the same idea, hidden. A solid, sealed pipe takes the water from the downspout to a chosen outlet. Building America calls for [nonperforated ABS or Schedule 40 PVC](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts), sealed at the downspout connection and sloped away from the home.
+
+A **French drain** is a different animal. Prince George’s County describes it as a [gravel-filled trench with perforated pipe](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf) that collects water from the surrounding soil and carries it off. It’s built for seepage, a soggy lawn or a wet slab edge, and it isn’t a roof-water pipe.
+
+A **dry well** is a porous, gravel-surrounded underground structure that holds water and lets it soak in slowly. The same county manual separates it from a **yard drain**, which just removes water from a low spot. Both can be an endpoint for a downspout line.
+
+## Why roof water and a French drain shouldn’t meet
+
+People search “downspout extensions vs. drains” because they suspect a French drain might swallow the downspouts too. The idea sounds efficient, and it’s the one connection Building America specifically says to avoid: don’t [connect the gutter drain pipe to the perforated foundation drain](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts). Perforated pipe leaks by design. Feed it the full flow off a roof during a heavy mountain downpour and it pushes that water into the soil beside the footing.
+
+So the choice isn’t really extension versus drain. It’s two questions asked in order:
+
+1. Where does the roof water go? That’s an extension, a solid buried line, a dry well or a surface dispersal area.
+2. Is there also groundwater or a seep around the foundation? That’s a separate French drain or yard drain, with its own outlet.
+
+Some houses need only the first. Some need both, kept apart.
+
+## When a simple extension is enough
+
+A surface extension works when the ground slopes gently away from the house and there’s room and vegetation to take the water. Washington State University Extension lists what splash-block or surface dispersal needs: [adequate vegetation, well-draining soil, a safe flow path, room to spread out and gentle slope away from the foundation](https://ruralstormwater.wsu.edu/documents/2022/03/options-for-managing-drainage.pdf/). Distance varies with how much water arrives and how fast the soil drinks it.
+
+For distance, Prince George’s County advises directing downspouts [at least 5 to 10 feet from the foundation](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf). Use the longer number where the soil is slow to drain or the downspout serves a big roof section.
+
+Two cautions from the guidance apply to hillside yards. Don’t discharge onto bare soil or erosion-prone ground, since a stream of roof water will cut a channel in it. And NRCS recommends [protecting outlets on surfaces without substantial vegetation](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf), which on a mountain lot usually means a rock apron or a splash pad at the end of the pipe.
+
+If the vegetated path below your outlet is shorter than about 25 feet, WSU says a [perforated stub-out or dispersion trench](https://ruralstormwater.wsu.edu/documents/2022/03/options-for-managing-drainage.pdf/) may be needed to spread the flow. That’s a place where perforated pipe is used on purpose, at the end of a line, far from the foundation drain.
+
+## When to bury the line
+
+Bury it when a surface pipe is in the way: across a walkway, a patio, a lawn you mow, or a path you walk with groceries. Bury it also when the best discharge point is farther than a surface extension can sensibly reach.
+
+The details decide whether it lasts:
+
+- **Pipe type.** Prince George’s County advises PVC over corrugated pipe for buried extensions, because corrugated ridges [collect debris and thin walls can let roots in](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf).
+- **Pitch.** Building America’s sequence calls for lateral piping pitched away from the foundation at [at least 5/8 inch per foot](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts). Over a 20-foot run that’s a drop of about 12.5 inches, so the exit end needs to sit that much lower than the start.
+- **Bends.** NRCS says to [avoid bends over 45 degrees](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf). Sharp elbows catch leaves and pine needles.
+- **Outlet.** The line has to end at sloping grade, a catchment system, a storm sewer or another approved point. A pipe that ends in the middle of a flat spot just moves the puddle.
+
+That last point is where mountain lots get tricky. On a hillside you often have plenty of fall, which helps the pitch, but the water that exits at the bottom lands on someone’s slope, maybe a neighbor’s, maybe a creek bank. A buried pipe with no safe daylight is a mistake you’ve paid to hide.
+
+## When a dry well or catchment makes sense
+
+When there’s no lower place to send the water, the answer is usually to let it soak in. The county manual notes a [dry well may help in a flat yard](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf). That fits a level building pad cut into a slope, a common setup in the mountains.
+
+If the line ends in an underground catchment, Building America puts it at least 10 feet from the foundation. It also calls for [overflow protection, a cleanout, geotextile filter fabric and coarse 1 to 1½-inch gravel](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts), since small gravel clogs more readily. The overflow matters most. In a long soaking rain any catchment fills, and the extra needs a planned path that isn’t your crawlspace.
+
+## A worked example
+
+Say you have a mountain house with a 60-foot eave run on the downhill side, and the downspouts currently drop onto the soil next to the foundation. Guidance puts downspouts [every 20 to 50 feet](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf), so two downspouts at the ends of that run is the minimum, and a third in the middle isn’t excessive on a big roof.
+
+Each one gets an outlet. The corner nearest a gentle, wooded slope takes a surface extension running at least 5 feet, ending on a rock apron. The corner by the walkout patio gets a buried solid PVC line, pitched at 5/8 inch per foot, running 20 feet to a daylight outlet down the slope. If the soil along the footing is also wet in spring, that’s a separate seep, and a French drain with its own outlet can handle it. The two systems never share a pipe.
+
+## Maintenance decides whether any of this works
+
+The cheapest part of a drainage system is the cleaning, and it’s what keeps the expensive parts working. NRCS says to clean gutters at the [start of each rainy season and as needed through winter](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf), after severe storms, and to keep at least 24 inches of clearance from trees and vines. Walk the outlets too, looking for leaks and new erosion. Prince George’s County suggests cleaning gutters at least once a year as a floor.
+
+If you’re heading into winter, our notes on [gutter and roof maintenance before winter in the mountains](https://highlandernc.com/roofing/gutters) cover what to look at while the leaves are still coming down. For a heavy-rain perspective, see [heavy rain, roofs and gutters in Western NC](https://highlandernc.com/blog/heavy-rain-roofs-gutters-western-nc).
+
+If you’re weighing a different look for the water exit, [rain chains versus downspouts](https://highlandernc.com/blog/rain-chains-vs-downspouts) is worth reading first, because a chain still needs a basin or an extension at the bottom.
+
+## Plan the water path with the roof
+
+Downspouts are the end of the roof, not a separate project. Their number and location depend on the roof’s valleys and eaves. Their capacity depends on the gutters feeding them. Their discharge depends on grade, soil and what’s below your lot. When a roof replacement, new gutters and a drainage fix are handled by three different crews, each assumes the other solved the water, and the outlet is what gets forgotten.
+
+If you’re replacing a roof or gutters anyway, that’s the right moment to settle where every downspout lands. Our page on [mountain home drainage planning](https://highlandernc.com/blog/designing-for-drainage-foundation-safety) walks through the foundation side of it. If a deck sits over the area where water exits, [under-deck drainage for WNC homes](https://highlandernc.com/blog/under-deck-drainage) covers that layout.
+
+## Our view from the roof down
+
+> We think the downspout is the part of the roof most homeowners meet last and think about least. Mountain homes take steep roofs, wind-driven rain and long wet seasons, so a lot of water leaves a small number of corners. If those corners dump at the foundation, a good roof can still leave you with a wet crawlspace.
+>
+> That’s why we like to talk about the roof, the gutters and the water’s exit in the same conversation. We’re a roofing and construction company focused on mountain homes in Franklin, Highlands, Cashiers and Sylva, and our crews are our own. You get a single point of contact from first walk-through to finish, and a written estimate that spells out the scope, so downspout locations don’t get decided on the fly.
+>
+> Our advice is simple. Get the water off the roof into a clean, sealed system, give every outlet a real place to go, and keep groundwater drains separate from roof-water lines.
+>
+> *Highlander Building Services*
+
+## Getting it done with your roof or gutters
+
+If you’re planning a re-roof, new seamless gutters, or a deck or addition that changes where water lands, Highlander can price it as one project with one point of contact. See our [seamless gutters and gutter guards](https://highlandernc.com/roofing/gutters) page, our [roofing services](https://highlandernc.com/roofing), or our [construction work](https://highlandernc.com/construction) for decks and additions, then ask for a detailed written estimate that names each downspout outlet.
+
+## Sources
+
+- [A Homeowner’s Guide to Drainage Problems and Solutions, Prince George’s County](https://www.princegeorgescountymd.gov/sites/default/files/media-document/PGC_Residential%20Manual.pdf)
+- [Gutters and Downspouts, Building America Solution Center](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts)
+- [Options for Managing Surface Water Drainage, Washington State University Extension](https://ruralstormwater.wsu.edu/documents/2022/03/options-for-managing-drainage.pdf/)
+- [Slow it. Spread it. Sink it!, NRCS](https://www.nrcs.usda.gov/sites/default/files/2024-07/Home_Drainage_Guide.v25.pdf)
+- [How To Extend a Downspout, This Old House](https://www.thisoldhouse.com/gutters/how-to-extend-a-downspout)
+
+## Recommended
+
+- [Mountain Home Drainage Planning](https://highlandernc.com/blog/designing-for-drainage-foundation-safety)
+- [Rain Chains vs Downspouts for Mountain Homes](https://highlandernc.com/blog/rain-chains-vs-downspouts)
+- [Under Deck Drainage for WNC Homes](https://highlandernc.com/blog/under-deck-drainage)
+- [Seamless Gutters & Gutter Guards in Western NC](https://highlandernc.com/roofing/gutters)`,
   },
   {
     slug: "solar-on-metal-roof",

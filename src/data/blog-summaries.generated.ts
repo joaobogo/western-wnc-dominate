@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "downspout-extensions-vs-drains",
+    "slug": "downspout-extensions-vs-drains",
+    "title": "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
+    "excerpt": "Downspout extensions, buried lines and French drains solve different problems. Here's how to pick the right one for a sloped Western NC lot.",
+    "category": "Roofing",
+    "date": "2026-12-09",
+    "readTime": "9 min"
+  },
+  {
     "id": "solar-on-metal-roof",
     "slug": "solar-on-metal-roof",
     "title": "Solar on a Metal Roof: What Works and What to Fix First",
@@ -110,14 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Outdoor Living",
     "date": "2026-11-30",
     "readTime": "9 min"
-  },
-  {
-    "id": "copper-roof-maintenance",
-    "slug": "copper-roof-maintenance",
-    "title": "Copper Roof Maintenance: Inspect, Clean Gently, Protect the Patina",
-    "excerpt": "How to maintain a copper roof in Western NC: what to inspect, why the patina should stay, how to clean it gently, and when a leak means calling a roofer.",
-    "category": "Maintenance",
-    "date": "2026-11-30",
-    "readTime": "10 min"
   }
 ];

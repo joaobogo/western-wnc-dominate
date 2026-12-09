@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "downspout-extensions-vs-drains",
+    "title": "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
+    "excerpt": "Downspout extensions, buried lines and French drains solve different problems. Here's how to pick the right one for a sloped Western NC lot.",
+    "category": "Roofing",
+    "date": "2026-12-09",
+    "town": ""
+  },
+  {
     "slug": "solar-on-metal-roof",
     "title": "Solar on a Metal Roof: What Works and What to Fix First",
     "excerpt": "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
