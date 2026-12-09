@@ -1,5 +1,5 @@
 import type { ConstructionPageContent } from "./types";
-import { constructionCrumb, financingFaq, permitFaq } from "./shared";
+import { constructionCrumb, financingFaq, permitFaq, plateauFaq } from "./shared";
 
 import heroImg from "@/assets/work/addition-franklin-exterior-windows.webp?w=1280&quality=70&format=webp";
 import heroAvif from "@/assets/work/addition-franklin-exterior-windows.webp?w=640;960;1280&format=avif&quality=45&as=srcset";
@@ -8,9 +8,9 @@ import heroWebp from "@/assets/work/addition-franklin-exterior-windows.webp?w=64
 /** /construction/additions (plan §4 row 2). Photos: the documented Franklin and Cullowhee additions. */
 export const additionsContent: ConstructionPageContent = {
   path: "/construction/additions",
-  title: "Home Additions in Franklin, NC | Highlander",
+  title: "Home Additions in Franklin & Highlands, NC | Highlander",
   description:
-    "Home additions in Franklin and Western NC, built to match the house and tied into the roof by our own roofers. Written scope before you commit.",
+    "Home additions in Franklin, Highlands, Cashiers and Western NC, built to match the house and tied into the roof by our own roofers. Written scope first.",
   serviceName: "addition",
   serviceKey: "addition",
   areaServed: ["Franklin", "Cullowhee"],
@@ -28,9 +28,9 @@ export const additionsContent: ConstructionPageContent = {
     },
   },
   quickAnswer: {
-    question: "Who builds home additions in Franklin, NC?",
+    question: "Who builds home additions in Franklin and Highlands, NC?",
     answer:
-      "Highlander Building Services is a licensed NC general contractor and roofer in Franklin. We build living room additions, laundry rooms and other added rooms across Western NC, matched to the existing house. Our own roofers tie the new roof into the old one, which is where most additions leak, and the scope is in writing first.",
+      "Highlander Building Services is a licensed NC general contractor and roofer in Franklin. We add living space across Western NC, from Franklin to the Highlands-Cashiers plateau: living room additions, laundry rooms and other added rooms, matched to the existing house. Our own roofers tie the new roof into the old one, which is where most additions leak, and the scope is in writing first.",
   },
   gallery: {
     heading: "Additions we have built",
@@ -53,7 +53,7 @@ export const additionsContent: ConstructionPageContent = {
     heading: "Most additions leak where the new roof meets the old",
     paragraphs: [
       "The joint between the new roof and the existing one takes the most water on a mountain home. We are a roofing company too, so that valley, the flashing and the drip edges are done by our own roofers under the same scope.",
-      "Most additions also need drawings first. Our design and planning service can produce them before you build.",
+      "Most additions also need drawings first. Our design and planning service can produce them, so the design, the permit, the build and the roof stay with one team from start to finish.",
     ],
     links: [
       { label: "Plan before you build: design & planning", href: "/construction/design" },
@@ -73,6 +73,7 @@ export const additionsContent: ConstructionPageContent = {
         "It depends on the size, the site, the roof tie-in and the finishes, so we don't quote one per-foot number. After the site visit you get a written scope with the price before you commit.",
     },
     permitFaq("additions"),
+    plateauFaq("additions"),
     {
       question: "How long does an addition take?",
       answer:
@@ -82,10 +83,6 @@ export const additionsContent: ConstructionPageContent = {
       question: "Will the addition match my house?",
       answer:
         "That is the goal. We match the roofline, siding, trim and window style, and where an exact material is no longer made we tell you the closest option before you approve the scope.",
-    },
-    {
-      question: "Do I need to move out during construction?",
-      answer: "Usually not. We plan dust barriers and access so you can keep living in the house, and tell you ahead of time if a day will be disruptive.",
     },
     financingFaq,
   ],

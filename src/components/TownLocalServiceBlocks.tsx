@@ -1,15 +1,11 @@
 import { Link } from "react-router-dom";
-import { possessive } from "@/lib/possessive";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Home, Wrench, Layers, CloudRain, Sun, Hammer, Compass, Trees, Mountain } from "lucide-react";
 import type { TownData } from "@/data/towns";
 import { isServiceTownIndexable, serviceTownHref } from "@/data/service-town-content";
 
-/** "Scaly Mountain mountain homes" reads badly — towns whose name already ends in Mountain get plain "homes". */
 /** Towns whose page carries a handyman section (John's 404 fix guide, HL-045). */
 const HANDYMAN_TOWNS = new Set(["waynesville-nc", "sylva-nc", "bryson-city-nc"]);
-
-const homesIn = (name: string) => (/mountain$/i.test(name.trim()) ? `${name} homes` : `${name} mountain homes`);
 
 interface Props {
   town: TownData;
@@ -31,26 +27,25 @@ type LinkBlock = {
  */
 const TownLocalServiceBlocks = ({ town }: Props) => {
   const t = town.name;
-  const county = town.county.replace(/ County$/, "");
 
   // Cards point at the town's own indexable sub-page when it has one (core
   // towns), otherwise at the division page — same rule as every link block.
   const roofingCore: LinkBlock[] = [
     {
-      title: `Roof repair in ${t}, NC`,
-      body: `Leak and flashing repairs in ${t} and across ${county} County — a repair when a repair is the right call.`,
+      title: `Roof repair`,
+      body: `Leak and flashing repairs, and a repair when a repair is the right call.`,
       href: serviceTownHref(town.slug, "roof-repair"),
       icon: Wrench,
     },
     {
-      title: `Roof replacement for ${homesIn(t)}`,
-      body: `Specified for the wind, ice, and moisture ${t} sees at ${town.elevation}.`,
+      title: `Roof replacement`,
+      body: `Specified for the wind, ice and moisture at ${town.elevation}.`,
       href: serviceTownHref(town.slug, "roof-replacement"),
       icon: Layers,
     },
     {
-      title: `Metal roofing in ${t}, NC`,
-      body: `Standing-seam systems sized for ${possessive(t)} elevation-driven wind and snow loading.`,
+      title: `Metal roofing`,
+      body: `Standing-seam systems sized for mountain wind and snow loads.`,
       href: serviceTownHref(town.slug, "metal-roofing"),
       icon: Home,
     },
@@ -58,14 +53,14 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
 
   const waterBlocks: LinkBlock[] = [
     {
-      title: `Gutter installation in ${t}, NC`,
-      body: `Gutters and downspouts sized for the rainfall ${t} homes actually get.`,
+      title: `Gutter installation`,
+      body: `Gutters and downspouts sized for the rainfall these homes actually get.`,
       href: serviceTownHref(town.slug, "gutters"),
       icon: CloudRain,
     },
     {
       title: `Skylights & daylighting`,
-      body: `Skylight replacement and re-flashing for ${t} homes.`,
+      body: `Skylight replacement and re-flashing, done with the roof.`,
       href: "/roofing/skylights",
       icon: Sun,
     },
@@ -73,20 +68,20 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
 
   const constructionBlocks: LinkBlock[] = [
     {
-      title: `Construction company in ${t}, NC`,
-      body: `Licensed NC General Contractor for additions and renovations in ${t}.`,
+      title: `Construction & renovations`,
+      body: `Licensed NC General Contractor for additions and renovations.`,
       href: "/construction",
       icon: Hammer,
     },
     {
-      title: `Design services for ${t} projects`,
-      body: `Floor plans and elevations drawn for ${t} lots at ${town.elevation}.`,
+      title: `Design services`,
+      body: `Floor plans and elevations drawn for sloped mountain lots.`,
       href: "/construction/design",
       icon: Compass,
     },
     {
-      title: `Outdoor living projects in ${t}`,
-      body: `Porches, decks, and outdoor rooms for ${homesIn(t)}.`,
+      title: `Outdoor living`,
+      body: `Porches, decks and outdoor rooms built for the weather here.`,
       href: "/construction/outdoor-living",
       icon: Trees,
     },
@@ -103,15 +98,15 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
               Roofing services in {t}, NC
             </h2>
             <p className="text-lg text-muted-foreground font-body leading-relaxed">
-              Every roofing service Highlander offers is available in {t} — the full list lives on the{" "}
+              Every roofing service Highlander offers is available here — the full list lives on the{" "}
               <Link to="/roofing" className="text-primary underline underline-offset-4 hover:no-underline">
                 roofing division page
               </Link>
-              ; below is what matters most for {county} County homes. Start with{" "}
-              <Link to={serviceTownHref(town.slug, "roof-replacement")} className="text-primary underline underline-offset-4 hover:no-underline">roof replacement in {t}</Link>,{" "}
-              <Link to={serviceTownHref(town.slug, "roof-repair")} className="text-primary underline underline-offset-4 hover:no-underline">roof repair in {t}</Link>,{" "}
-              <Link to={serviceTownHref(town.slug, "metal-roofing")} className="text-primary underline underline-offset-4 hover:no-underline">metal roofing in {t}</Link>, or{" "}
-              <Link to={serviceTownHref(town.slug, "storm-damage")} className="text-primary underline underline-offset-4 hover:no-underline">storm damage roofing in {t}</Link>.
+              ; below is what matters most for homes here. Start with{" "}
+              <Link to={serviceTownHref(town.slug, "roof-replacement")} className="text-primary underline underline-offset-4 hover:no-underline">roof replacement</Link>,{" "}
+              <Link to={serviceTownHref(town.slug, "roof-repair")} className="text-primary underline underline-offset-4 hover:no-underline">roof repair</Link>,{" "}
+              <Link to={serviceTownHref(town.slug, "metal-roofing")} className="text-primary underline underline-offset-4 hover:no-underline">metal roofing</Link>, or{" "}
+              <Link to={serviceTownHref(town.slug, "storm-damage")} className="text-primary underline underline-offset-4 hover:no-underline">storm damage repair</Link>.
               {isServiceTownIndexable(town.slug, "roofing") && (
                 <>
                   {" "}Or see everything on one page:{" "}
@@ -129,7 +124,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
               {["franklin-nc", "highlands-nc"].includes(town.slug) ? "Roof repair, shingle roof replacement & metal roofing" : "Roof repair, roof replacement & metal roofing"}
             </h3>
             <p className="text-muted-foreground font-body leading-relaxed">
-              The three calls we get most often from {t}.
+              The three calls we get most often.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -146,7 +141,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
               Gutters, skylights & exterior water management
             </h3>
             <p className="text-muted-foreground font-body leading-relaxed">
-              In {t}, most roof problems are water problems — we treat gutters, flashing, and skylights as one system{town.slug === "franklin-nc" ? ", which is why gutter cleaning is part of a maintenance visit" : ""}.
+              Up here, most roof problems are water problems — we treat gutters, flashing, and skylights as one system{town.slug === "franklin-nc" ? ", which is why gutter cleaning is part of a maintenance visit" : ""}.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
@@ -163,7 +158,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
               Construction, design services & outdoor living
             </h3>
             <p className="text-muted-foreground font-body leading-relaxed">
-              The same licensed team handles construction in {t} — see the{" "}
+              The same licensed team handles construction — see the{" "}
               <Link to="/construction" className="text-primary underline underline-offset-4 hover:no-underline">
                 construction division page
               </Link>{" "}
@@ -225,7 +220,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
             <div className="space-y-4 text-muted-foreground font-body leading-relaxed">
               {/* The town's exposure sentence is quoted once, in the hero (15 Sep 2026 SEO audit: no repeats). */}
               <p>
-                {t} sits at roughly {town.elevation} in {town.county}. {town.slug === "franklin-nc" ? "Steeper pitches" : "Pitch"}, exposure, site access and the county permitting office all change how a roof or an exterior project is detailed here, which is why {town.slug === "franklin-nc" ? `every new roof installed in ${t} is scoped` : `every ${t} scope is written`} after a site visit rather than from a template.
+                {t} sits at roughly {town.elevation} in {town.county}. {town.slug === "franklin-nc" ? "Steeper pitches" : "Pitch"}, exposure, site access and the county permitting office all change how a roof or an exterior project is detailed here, which is why {town.slug === "franklin-nc" ? "every new roof we install is scoped" : "every scope is written"} after a site visit rather than from a template.
               </p>
               <p>{town.constructionContext}</p>
             </div>
