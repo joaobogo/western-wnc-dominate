@@ -7,7 +7,7 @@ const suppliedLinks = {
     "https://apt.memberclicks.net/assets/Publications/Bulletin/2023/Practice%20Points%20No.%2025_APT53.04.pdf",
     "https://copper.org/wp-content/uploads/2026/04/A4050-Architectural-Handbook.pdf",
     "https://education.nachi.org/coursemedia/course-125/documents/Student-Material-Metal-Roof-InterNACHI.pdf",
-    "https://highlandernc.com/blog/copper-chimney-flashing_1",
+    "https://highlandernc.com/blog/copper-chimney-flashing" /* uploaded as _1; that URL now 301s here, so link the final URL (seo:check rule 7) */,
     "https://highlandernc.com/blog/copper-gutters-cost",
     "https://highlandernc.com/blog/copper-roof-cost",
     "https://highlandernc.com/blog/copper-roof-lifespan",
