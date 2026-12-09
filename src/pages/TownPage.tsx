@@ -193,7 +193,7 @@ const TownPage = () => {
 
               <PageContext
                 division="Roofing & Construction"
-                area={`${town.name}, ${town.state} · ${town.county}`}
+                area={town.county}
                 tone="dark"
               />
 
@@ -231,12 +231,12 @@ const TownPage = () => {
                 transition={{ duration: 0.4, delay: 0.15 }}
                 className="mb-6 md:mb-10 max-w-2xl line-clamp-3 md:line-clamp-none border-l-2 border-[hsl(var(--highland-gold))] pl-4 text-body-sm md:text-base text-white/90 font-body leading-relaxed drop-shadow-md"
               >
-                <span className="font-bold text-[hsl(var(--highland-gold-light))]">{isPrimaryTownPage ? "Local reality" : `${town.name} reality`}: </span>
+                <span className="font-bold text-[hsl(var(--highland-gold-light))]">Local reality: </span>
                 {town.climateExposure}
               </motion.p>
               
 
-              <CTAProofLine tone="dark" align="start" area={isPrimaryTownPage ? town.county : `${town.name} and ${town.county}`} base={showroom.location.locality} className="mt-4" />
+              <CTAProofLine tone="dark" align="start" area={town.county} base={showroom.location.locality} className="mt-4" />
 
               {/* T12: the price question is the one every town page gets asked. */}
               <p className="mt-4 text-body-sm font-body text-white/85">
@@ -299,9 +299,9 @@ const TownPage = () => {
         ) : (
         <AnswerBlock
           question={`Does Highlander do roofing and construction in ${town.name}, ${town.state}?`}
-          answer={`Yes. Highlander Building Services, Inc. serves ${town.name} and the rest of ${town.county} from our ${isPrimaryTownPage ? "" : `${showroom.location.locality} `}showroom at ${napLine(showroom.location)}. We handle ${isPrimaryTownPage ? "roof inspections, roof leaks and repairs, roof replacement, new metal roofs, gutters, and general contracting services" : "roof repair, roof replacement, metal roofing, gutters, and construction work"} built for ${town.name} conditions.`}
+          answer={`Yes. Highlander Building Services, Inc. serves ${town.name} and the rest of ${town.county} from our ${isPrimaryTownPage ? "" : `${showroom.location.locality} `}showroom at ${napLine(showroom.location)}. We handle ${isPrimaryTownPage ? "roof inspections, roof leaks and repairs, roof replacement, new metal roofs, gutters, and general contracting services" : "roof repair, roof replacement, metal roofing, gutters, and construction work"} built for mountain conditions.`}
           points={[
-            `Local crews serving ${town.name}, ${town.state}`,
+            `Local crews based in ${showroom.location.locality}`,
             `Call ${PHONE_PLAIN} to reach the team directly`,
             `${town.county} permitting and inspection experience`,
             `${isPrimaryTownPage ? "Free estimates" : "Estimates"} scoped in person, not over guesswork`,
@@ -330,7 +330,8 @@ const TownPage = () => {
 
         {/* Round 5: on the Franklin service page the drive-time tool and visit block
             belong to the showroom page (/locations/franklin-nc), not here. */}
-        {!isPrimaryTownPage && (
+        {/* 9 Dec 2026: a town with its own showroom (Sylva) doesn't need a drive-time tool to itself. */}
+        {!isPrimaryTownPage && showroom.location.locality.toLowerCase() !== town.name.toLowerCase() && (
           <Section density="compact" width="wide">
             <ShowroomCommute location={showroom.location} showroomSlug={showroom.slug} originHint={town.name} />
           </Section>
@@ -342,7 +343,7 @@ const TownPage = () => {
         {/* 2. LOCAL CONDITIONS — what is specific to this town */}
         {copy ? (
           <Section density="default" className="bg-secondary/40 border-y border-border/60" width="wide">
-            <span className="eyebrow mb-4 block">{town.name}, {town.county}</span>
+            <span className="eyebrow mb-4 block">Local conditions</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6 leading-tight">{copy.sectionHeading}</h2>
             {copy.sectionParagraphs.map((para) => (
               <p key={para.slice(0, 32)} className="max-w-3xl text-base md:text-lg text-muted-foreground leading-relaxed font-body mb-5 last:mb-0">
@@ -353,7 +354,7 @@ const TownPage = () => {
         ) : (
         <Section density="default" className="bg-secondary/40 border-y border-border/60" containerClassName="grid lg:grid-cols-2 gap-12 items-start">
           <ScrollReveal variant="fade">
-            <span className="eyebrow mb-4 block">{town.name}, {town.county}</span>
+            <span className="eyebrow mb-4 block">Local conditions</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6 leading-tight">
               What roofs face in <span className="text-primary italic">{town.name}</span>
             </h2>
@@ -488,8 +489,8 @@ const TownPage = () => {
 
         {!isPrimaryTownPage && (
           <LocalLinkWeb
-            heading={`Everything we cover in and around ${town.name}, NC`}
-            intro={`Local service pages, neighboring towns, ${town.county} coverage, and field guides written for ${town.name} conditions.`}
+            heading={`Everything we cover around ${town.name}`}
+            intro={`Local service pages, neighboring towns, ${town.county} coverage, and field guides written for mountain conditions.`}
             groups={getTownLinkWeb(town)}
           />
         )}

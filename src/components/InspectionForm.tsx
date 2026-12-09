@@ -257,7 +257,7 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
               )}
               <p className="text-white font-body text-base md:text-lg leading-relaxed mb-7">
                 {townName
-                  ? `Tell us how to reach you about your ${townName} property. We will discuss the project details and appropriate next step after your request is stored.`
+                  ? `Tell us how to reach you about your property. We will discuss the project details and appropriate next step after your request is stored.`
                   : "Roofing or construction, you do not need to diagnose the problem or finish a long intake first. Send your contact details and Highlander will discuss the project with you."}
               </p>
 

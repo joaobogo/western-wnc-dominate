@@ -66,7 +66,7 @@ const ShowroomCommute = ({
       </h2>
       <p className="mb-6 max-w-2xl font-body text-body-sm text-muted-foreground">
         {originHint
-          ? `Enter your ${originHint} street address or ZIP code and we will show the driving time and route from ${originHint} to `
+          ? "Enter your street address or ZIP code and we will show the driving time and route to "
           : "Enter your street address, town or ZIP code and we will show the driving time and route to "}
         {napLine(location)}.
       </p>

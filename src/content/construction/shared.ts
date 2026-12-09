@@ -19,6 +19,16 @@ export const areasFaq: Faq = {
   answer: "We work from our Franklin office and Sylva showroom across Western North Carolina, including Franklin, Highlands, Cashiers, Sylva and the towns around them.",
 };
 
+/**
+ * 9 Dec 2026 (NeuronWriter pass): additions, renovations and outdoor living rank
+ * for Highlands and Cashiers searches but never named the plateau. Facts only
+ * from the Highlands city page copy (town permit, club design review, photos).
+ */
+export const plateauFaq = (what: string): Faq => ({
+  question: "Do you work in Highlands and Cashiers?",
+  answer: `Yes. We build ${what} across the Highlands-Cashiers plateau from our Franklin office. Inside town limits the Town of Highlands handles the permit, and club communities like Wildcat Cliffs, Highlands Country Club and Cullasaja Club usually add their own design review, which we prepare for you. Many plateau homes are second homes, so we send photo updates at each stage.`,
+});
+
 export const awayFaq = (what: string): Faq => ({
   question: "Can you work while I'm out of town?",
   answer: `Yes. Tell us how to reach the property and how you want to hear about progress on your ${what}, and we can send photo updates while the work is underway.`,

@@ -1,4 +1,5 @@
 import { PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL } from "@/data/business";
+import { CTA } from "@/lib/cta-config";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { AREAS_ALSO_COVERED, mergedTarget, proseList } from "@/data/seo-consolidation";
@@ -139,7 +140,7 @@ const CountyPage = () => {
                 
                 <div className="flex flex-col sm:flex-row gap-5">
                   <Link to="/request-inspection" className="btn btn-primary btn-lg md:text-body-sm min-w-[320px]">
-                    Start a {county.name} Project <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+                    Start Your Project <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                   </Link>
                   <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark md:text-body-sm min-w-[240px]">
                     <Phone className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" /> {PHONE_DISPLAY}
@@ -186,13 +187,13 @@ const CountyPage = () => {
             <div className="grid lg:grid-cols-2 gap-20 items-center">
               <div>
                 <ScrollReveal variant="fade">
-                  <span className="eyebrow mb-4 block">{county.name} Intelligence</span>
+                  <span className="eyebrow mb-4 block">Local conditions</span>
                   <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-8 leading-tight text-balance">
                     Regional knowledge. <br />
                     <span className="italic text-primary">Master-class execution.</span>
                   </h2>
                   <p className="text-xl text-muted-foreground leading-relaxed mb-10 font-body">
-                    Highlander is more than a regional contractor. We are a specialized mountain defense team. In <span className="text-foreground font-bold">{county.name}</span>, we account for the specific atmospheric and structural realities that lowland builders miss.
+                    Highlander is more than a regional contractor. We are a specialized mountain defense team. Here, we account for the specific atmospheric and structural realities that lowland builders miss.
                   </p>
                   
                   <div className="space-y-8">
@@ -278,7 +279,7 @@ const CountyPage = () => {
                   <Home className="w-6 h-6 text-[hsl(var(--gold-ink))] mb-6" aria-hidden="true" />
                   <h3 className="text-2xl font-heading font-bold mb-4 uppercase tracking-tighter">Roofing</h3>
                   <p className="text-white/90 text-sm mb-8 font-body leading-relaxed">
-                    Specialized mountain systems designed for {county.name} weather. Shingle, metal, and premium Brava synthetic installations.
+                    Mountain roofing systems designed for this weather. Shingle, metal, and premium Brava synthetic installations.
                   </p>
                   <Link to="/roofing" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-all text-sm uppercase tracking-widest">
                     Roofing Solutions <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
@@ -291,7 +292,7 @@ const CountyPage = () => {
                   <Hammer className="w-6 h-6 text-primary mb-6" aria-hidden="true" />
                   <h3 className="text-2xl font-heading font-bold mb-4 uppercase tracking-tighter text-foreground">Construction</h3>
                   <p className="text-muted-foreground text-sm mb-8 font-body leading-relaxed">
-                    Expanding {county.name} homes with engineered additions, premium outdoor living, and structural modernization.
+                    Expanding mountain homes with engineered additions, premium outdoor living, and structural modernization.
                   </p>
                   <Link to="/construction" className="mt-auto inline-flex items-center gap-2 font-bold text-primary hover:gap-4 transition-all text-sm uppercase tracking-widest">
                     Construction Services <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
@@ -304,7 +305,7 @@ const CountyPage = () => {
                   <Compass className="w-6 h-6 text-[hsl(var(--gold-ink))] mb-6" aria-hidden="true" />
                   <h3 className="text-2xl font-heading font-bold mb-4 uppercase tracking-tighter text-foreground">Design Support</h3>
                   <p className="text-muted-foreground text-sm mb-8 font-body leading-relaxed">
-                    Pre-construction planning, layouts, and site-specific guidance to ensure your {county.name} project is built right from the start.
+                    Pre-construction planning, layouts, and site-specific guidance to ensure your project is built right from the start.
                   </p>
                   <Link to="/construction/design" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-all text-sm uppercase tracking-widest">
                     Planning Services <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
@@ -326,12 +327,12 @@ const CountyPage = () => {
                 </ScrollReveal>
                 <HeadingReveal delay={0.1}>
                   <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground leading-tight text-balance">
-                    Expertise in <span className="text-primary italic">{county.name}.</span>
+                    Field guides for <span className="text-primary italic">mountain homes.</span>
                   </h2>
                 </HeadingReveal>
                 <ScrollReveal variant="rise-subtle" delay={0.2}>
                   <p className="text-lg text-muted-foreground mt-4 font-body leading-relaxed">
-                    Explore our field guides on mountain roofing, construction, and local conditions specifically for {county.name} property owners.
+                    Explore our field guides on mountain roofing, construction, and local conditions in these mountains.
                   </p>
                 </ScrollReveal>
               </div>
@@ -446,11 +447,11 @@ const CountyPage = () => {
               Ready to Discuss Your <br className="hidden md:block" /> {county.name} Property?
             </h2>
             <p className="text-xl md:text-2xl text-white/85 max-w-2xl mx-auto mb-12 font-body leading-relaxed font-bold drop-shadow-sm">
-              From historic roof replacement to engineered home additions, we provide the highest standard of craftsmanship in {county.name}.
+              From historic roof replacement to engineered home additions, we build to the standard these mountains demand.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
               <Link to="/request-inspection" className="btn btn-primary btn-lg md:text-xl min-w-[320px]">
-                Start a {county.name} Assessment <ArrowRight className="w-6 h-6" aria-hidden="true" />
+                {CTA.mobileSticky} <ArrowRight className="w-6 h-6" aria-hidden="true" />
               </Link>
               <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark min-w-[240px]">
                 <Phone className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" /> {PHONE_DISPLAY}
@@ -461,7 +462,7 @@ const CountyPage = () => {
 
         <LocalLinkWeb
           heading={`Explore ${county.name} town by town`}
-          intro={`Town landing pages, local service pages, and field guides written for ${county.name} conditions.`}
+          intro={`Town landing pages, local service pages, and field guides written for mountain conditions.`}
           groups={getCountyLinkWeb(county.name, county.towns)}
         />
       </main>

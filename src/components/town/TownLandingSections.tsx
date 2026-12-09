@@ -71,8 +71,10 @@ export const TownEmergencyBand = ({ town }: { town: TownData }) => (
  * Round 5 (2 Dec 2026): the Franklin page repeated "Franklin" 103 times in about
  * 2,000 words. On it, the template's labels drop the town name; the page's own
  * copy still names Franklin where it reads naturally.
+ * 9 Dec 2026 (NeuronWriter pass, John): every town page now gets the lean labels.
+ * Highlands repeated "Highlands" 63 times (NeuronWriter: 3-6 for the SERP).
  */
-const isLean = (town: TownData) => town.slug === "franklin-nc";
+const isLean = (_town: TownData) => true;
 
 /**
  * Service cards. SEO handoff (30 Nov 2026), bug 6: every town showed the same
@@ -102,14 +104,14 @@ export const TownServicesGrid = ({ town, lines }: { town: TownData; lines?: Part
         </ScrollReveal>
         <HeadingReveal>
           <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground leading-tight mb-5">
-            Everything your <span className="italic text-primary">{town.name}</span> home needs, under one roof.
+            {isLean(town) ? <>Everything your home needs, under one roof.</> : <>Everything your <span className="italic text-primary">{town.name}</span> home needs, under one roof.</>}
           </h2>
         </HeadingReveal>
         <ScrollReveal variant="rise-subtle" delay={0.1}>
           <p className="text-lg text-muted-foreground font-body leading-relaxed">
             {town.slug === "franklin-nc"
               ? "Residential and commercial roofing, construction, and design — coordinated by a single local team so you don't manage three contractors."
-              : <>Roofing, construction, and design — coordinated by a single local team so {town.name} homeowners don't manage three contractors.</>}
+              : <>Roofing, construction, and design — coordinated by a single local team so you don't manage three contractors.</>}
           </p>
         </ScrollReveal>
       </div>
@@ -275,7 +277,8 @@ const TownFAQAnswerLinks = ({
   answer: string;
 }) => {
   const service = getFaqServiceLink(question, answer);
-  const county = getTownCountyLink(town);
+  // 9 Dec 2026: the county hub link used to repeat under every answer (5x "Macon
+  // County service hub"). The page links the county hub once in its own section.
 
   return (
     <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-body-xs">
@@ -288,17 +291,6 @@ const TownFAQAnswerLinks = ({
       >
         {isLean(town) ? service.label : `${service.label} in ${town.name}`}
       </Link>
-      {county && (
-        <>
-          <span aria-hidden="true" className="text-foreground/30">·</span>
-          <Link
-            to={county.href}
-            className="text-primary font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity"
-          >
-            {county.label} service hub
-          </Link>
-        </>
-      )}
     </p>
   );
 };
@@ -359,7 +351,7 @@ export const TownFAQ = ({
           </ScrollReveal>
           <HeadingReveal>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground leading-tight">
-              Answers for <span className="italic text-primary">{town.name}</span>{["franklin-nc", "highlands-nc", "cashiers-nc"].includes(town.slug) ? ", NC" : ""} homeowners.
+              Answers for <span className="italic text-primary">{town.name}</span> homeowners.
             </h2>
           </HeadingReveal>
         </div>
@@ -489,7 +481,7 @@ export const TownCTAStrip = ({ town }: { town: TownData }) => (
   <section className="bg-primary text-primary-foreground relative">
     <div className="container-tight px-6 py-5 md:py-6 flex flex-col md:flex-row items-center justify-between gap-4 relative z-10">
       <p className="text-body-xs font-body text-center md:text-left text-primary-foreground">
-        <span className="font-heading font-bold">Serving {town.name}, {town.state}</span>{" "}
+        <span className="font-heading font-bold">Highlander Building Services</span>{" "}
         · Roofing &amp; Construction · {LICENSE_NUMBER} · {REVIEW_STARS} Google ({REVIEW_AS_OF})
       </p>
       <div className="flex items-center gap-4">
