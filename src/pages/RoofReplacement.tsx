@@ -144,6 +144,12 @@ const faqs = [
   { q: "How do I know when it's time to replace rather than repair?", a: "Start with a roof inspection. If damage is isolated and your roof is under 15 years old, repair may be the right call. If you're seeing widespread shingle deterioration, recurring leaks, or your roof is 20+ years old, replacement is typically the better long-term investment. We'll assess honestly and explain both options." },
   { q: "Will insurance pay for a new roof after storm damage?", a: "Sometimes. If wind or hail has damaged the roof, a claim may cover some or all of the replacement, depending on your policy. We inspect the roof first, photograph the damage, including missing or creased shingles, lifted tabs and dented flashing, and give you documentation to share with your insurer." },
   { q: "Can I stay in my home during the replacement?", a: "Yes. While roof replacement involves significant noise, most homeowners stay in their homes throughout. We'll brief you on what to expect each day and take every precaution to minimize disruption to your household." },
+  // 11 Dec 2026 (NeuronWriter pass, "roof replacement western nc"). That analysis
+  // compares us with Asheville roofers, so only the terms that fit Highlander were
+  // used: what a replacement includes, the shingles we install and where we work.
+  { q: "What does a roof replacement include besides new shingles?", a: "A full replacement removes the old roof down to the deck, inspects and repairs damaged decking, then installs new underlayment, flashing and ventilation before the finish material goes on. Cleanup is done daily, and the written proposal lists every one of these items so nothing is left to assume." },
+  { q: "Which shingles does Highlander install?", a: "Our most-installed residential shingle is CertainTeed Landmark PRO, a dimensional asphalt shingle. We also install standing seam metal, Brava synthetic shake and slate, and cedar shake, and we recommend based on your elevation, wind exposure and style." },
+  { q: "Where do you replace roofs in Western North Carolina?", a: "We work from our Franklin office and Sylva showroom across Western North Carolina, including Franklin, Highlands, Cashiers, Sylva, Waynesville and the towns around them. Each town page covers local roof conditions and the showroom that serves it." },
 ];
 
 /* ═══════════════════════════════════════════

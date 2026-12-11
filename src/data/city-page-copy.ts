@@ -259,6 +259,8 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     sectionParagraphs: [
       `Sylva sits in the Tuckasegee River valley at ${town.elevation}. Valley fog and river humidity mean roofs stay damp longer, so the problems we see most are moss on north-facing slopes, rotted decking at the eaves, and flashing that has quietly let water in around chimneys and walls for years.`,
       "On older downtown homes we keep the outside looking like it always has and fix what you can't see: underlayment, flashing and ventilation. For rental owners, we scope the job in writing up front and schedule it so the house isn't sitting empty longer than it has to. Permits go through Jackson County Permitting & Code Enforcement, here in Sylva.",
+      // 11 Dec 2026 (NeuronWriter pass, "roofers sylva nc"): materials, metal and commercial, from the Sylva town data and the roof replacement page.
+      "For most Sylva homes, a dimensional asphalt shingle such as CertainTeed Landmark PRO is the practical choice, and algae-resistant shingle systems suit a valley where moss and damp are the main enemy. Metal roofing, including standing seam, is the longer-term option. We also handle commercial roof maintenance and replacement for downtown and Jackson County businesses.",
     ],
     proofHeading: "Recent work in Sylva",
     proof: [
@@ -289,6 +291,21 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
         question: "What roof problems are most common in Sylva?",
         answer: "River-valley humidity: moss on north slopes, rotted decking at the eaves, and old chimney flashing.",
         link: { href: "/roofing/roof-repair", label: "Roof repair" },
+      },
+      {
+        question: "Do you inspect Sylva roofs after a storm or hail?",
+        answer: "Yes. Wind and hail can damage shingles without leaving holes, so we inspect the roof, photograph what we find and give you documentation to share with your insurer.",
+        link: { href: "/roofing/storm-damage", label: "Storm damage" },
+      },
+      {
+        question: "Do you install metal roofing in Sylva?",
+        answer: "Yes. Metal roofing, including standing seam, is an option for Sylva homes, and we put the scope and price in writing before the work starts.",
+        link: { href: "/roofing/metal", label: "Metal roofing" },
+      },
+      {
+        question: "Do you work on commercial roofs in Sylva?",
+        answer: "Yes. We do commercial roof maintenance and replacement for downtown and Jackson County businesses.",
+        link: { href: "/roofing/commercial", label: "Commercial roofing" },
       },
     ],
   }),

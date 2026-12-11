@@ -67,6 +67,24 @@ export const renovationsContent: ConstructionPageContent = {
     ],
     links: [{ label: "Plan the layout first: design & planning", href: "/construction/design" }],
   },
+  // 11 Dec 2026 (NeuronWriter pass): the page named the plateau only in an FAQ and
+  // never described how a renovation runs. Facts only from this page, the shared
+  // FAQs, the kitchen/bath/basement pages and the town pages.
+  secondAngle: {
+    id: "how-a-renovation-runs",
+    eyebrow: "How it runs",
+    heading: "Home renovation in Highlands, Cashiers and Franklin, NC",
+    paragraphs: [
+      "We renovate homes in Highlands, NC and across the plateau in Cashiers, Lake Glenville and Lake Toxaway, as well as in the Franklin valley and in Sylva. Inside the Town of Highlands the town handles the permit, and club communities usually add their own design review, which we prepare for you.",
+      "Every renovation starts on site. The walk-through covers what stays, what changes and what the structure allows, and it is where we spot what a drawing can't show: older plumbing, wiring that has to move, framing that needs repair. The written scope follows, with the work, your selections and the price in writing before you commit.",
+      "The work itself goes in order: structural repairs first, then plumbing and electrical, then the finishes that make the rooms yours, from kitchen cabinets and counters to bathroom tile and vanities. If you are away for the season, we send photo updates as it moves along.",
+    ],
+    links: [
+      { label: "Kitchen remodeling", href: "/construction/kitchen-remodeling" },
+      { label: "Bathroom remodeling", href: "/construction/bathroom-remodeling" },
+      { label: "Basement finishing", href: "/construction/basements" },
+    ],
+  },
   cost: {
     heading: "What a renovation costs",
     ranges: [],
