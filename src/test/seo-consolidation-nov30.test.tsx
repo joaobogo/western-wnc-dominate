@@ -82,7 +82,8 @@ describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
         expect(first, f).toBeGreaterThanOrEqual(0);
         expect(rules[first].slice(1), f).toEqual([to, "301!"]);
         // Nothing before it could catch the same path (the www/http host rules are full URLs).
-        expect(rules.slice(0, first).some((r) => r[0] === f || (!r[0].startsWith("http") && r[0].includes("*")))).toBe(false);
+        // A query-conditioned rule ("/* _r=:r ...", 14 Dec 2026) only fires when that parameter is present.
+        expect(rules.slice(0, first).some((r) => r[0] === f || (!r[0].startsWith("http") && r[0].includes("*") && !/=/.test(r[1])))).toBe(false);
       }
     }
   });
