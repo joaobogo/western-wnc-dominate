@@ -494,7 +494,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "A practical fall and winter preparation checklist for Cashiers, NC mountain homes, including roofs, gutters, drainage, and exterior systems.",
     "category": "Maintenance",
     "date": "2026-07-24",
-    "town": "Cashiers"
+    "town": "Cashiers",
+    "canonicalTo": "/blog/winter-roof-preparation-highlands"
   },
   {
     "slug": "mountain-construction-project-cashiers-nc",
@@ -914,7 +915,7 @@ export const blogIndex: BlogIndexEntry[] = [
   {
     "slug": "winter-roof-preparation-highlands",
     "title": "Preparing a Mountain Home Roof for Winter",
-    "excerpt": "Mountain winters punish unprepared roofs. Here's how to winterize your Highlands home before the first freeze.",
+    "excerpt": "Mountain winters punish unprepared roofs. Here's how to get your roof, gutters, attic and exterior ready before the first hard freeze.",
     "category": "Maintenance",
     "date": "2025-11-12",
     "town": "Highlands"

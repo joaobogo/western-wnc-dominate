@@ -1,7 +1,7 @@
 import { PHONE_PLAIN } from "@/data/business";
 import { towns, townLocalRelevance, type TownData } from "./towns";
 import { serviceTownHref } from "./service-town-content";
-import { counties } from "./counties";
+import { linkableCounties } from "./counties";
 import type { BlogPost } from "./blogs";
 
 /**
@@ -44,7 +44,7 @@ const hoods = (t: TownData) => {
   return n[0] ?? `the ${t.county} communities around ${t.name}`;
 };
 
-const hasHub = (t: TownData) => counties.some((c) => c.slug === countySlug(t));
+const hasHub = (t: TownData) => linkableCounties.some((c) => c.slug === countySlug(t));
 
 const links = (t: TownData) => [
   { label: `Roofing in ${t.name}`, path: `${serviceTownHref(t.slug, "roofing")}` },

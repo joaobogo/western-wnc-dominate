@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import { towns } from "@/data/towns";
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import ProofKit from "@/components/conversion/ProofKit";
 import InspectionForm from "@/components/InspectionForm";
 import { CTA, CTA_SECONDARY } from "@/lib/cta-config";
@@ -34,7 +34,7 @@ const whyLocal = [
 const activeTowns = towns.filter((t) => t.indexable !== false);
 const primaryTowns = activeTowns.slice(0, 6);
 const secondaryTowns = activeTowns.slice(6);
-const activeCounties = counties.filter((c) => c.indexable !== false);
+const activeCounties = linkableCounties;
 
 const ServiceAreas = () => {
   return (

@@ -122,9 +122,10 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/maggie-valley-nc": "/service-areas/waynesville-nc",
   "/service-areas/tuckasegee-nc": "/service-areas/sylva-nc",
   "/service-areas/highlands": "/service-areas/highlands-nc",
-  "/service-areas/county/buncombe-county": "/service-areas/county/haywood-county",
-  "/service-areas/county/madison-county": "/service-areas/county/haywood-county",
-  "/service-areas/county/henderson-county": "/service-areas/county/haywood-county",
+  // 14 Dec 2026: these used to point at the Haywood hub, which is now noindex.
+  "/service-areas/county/buncombe-county": "/service-areas",
+  "/service-areas/county/madison-county": "/service-areas",
+  "/service-areas/county/henderson-county": "/service-areas",
   "/service-areas/county/swain-county": "/service-areas/county/jackson-county",
   "/service-areas/county/transylvania-county": "/service-areas/county/jackson-county",
   "/service-areas/county/cherokee-county": "/service-areas/county/macon-county",
@@ -170,7 +171,8 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/whittier-nc/storm-damage": "/service-areas/waynesville-nc",
   // SEO fix list, 14 Dec 2026 (John): the 16 city x service pages kept on 30 Nov are
   // retired too (79-86% the same text). Core towns go to their city page, outer
-  // towns to the matching service page. hendersonville-nc/roof-repair waits for John.
+  // towns to the matching service page. hendersonville-nc/roof-repair followed later
+  // the same day (John), to the main roof repair page.
   "/service-areas/franklin-nc/construction": "/service-areas/franklin-nc",
   "/service-areas/highlands-nc/construction": "/service-areas/highlands-nc",
   "/service-areas/highlands-nc/outdoor-living": "/service-areas/highlands-nc",
@@ -187,6 +189,7 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/murphy-nc/construction": "/construction",
   "/service-areas/hayesville-nc/construction": "/construction",
   "/service-areas/lake-toxaway-nc/construction": "/construction",
+  "/service-areas/hendersonville-nc/roof-repair": "/roofing/roof-repair",
 };
 
 /** Small towns folded into a main city page (their whole /service-areas/{slug} tree is redirected). */
@@ -262,12 +265,10 @@ export const proseList = (items: readonly string[]): string =>
  * (11 of them had no internal link and were noindex before round 2).
  */
 export const KEPT_PAGE_LINKS: Readonly<Record<string, readonly { href: string; label: string }[]>> = {
-  // 14 Dec 2026: the other 16 were retired (MERGE_MAP). This one stays until
-  // John confirms (he chose on 8 Dec to keep it while the core update settles).
-  "hendersonville-nc": [{ href: "/service-areas/hendersonville-nc/roof-repair", label: "Roof repair in Hendersonville" }],
+  // 14 Dec 2026: all 17 are retired (MERGE_MAP); none is linked any more.
 };
 
-/** Every kept city x service page (the 17), as paths. */
+/** Every kept city x service page, as paths (none since 14 Dec 2026). */
 export const KEPT_SERVICE_TOWN_PAGES: ReadonlySet<string> = new Set(
   Object.values(KEPT_PAGE_LINKS).flatMap((links) => links.map((l) => l.href)),
 );

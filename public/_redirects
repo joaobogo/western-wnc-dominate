@@ -239,6 +239,8 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /service-areas/hayesville-nc/construction/  /construction  301!
 /service-areas/lake-toxaway-nc/construction  /construction  301!
 /service-areas/lake-toxaway-nc/construction/  /construction  301!
+/service-areas/hendersonville-nc/roof-repair  /roofing/roof-repair  301!
+/service-areas/hendersonville-nc/roof-repair/  /roofing/roof-repair  301!
 /service-areas/hendersonville-nc/roofing/  /roofing  301!
 /service-areas/dillsboro-nc/roofing  /service-areas/dillsboro-nc  301!
 /service-areas/dillsboro-nc/roofing/  /service-areas/dillsboro-nc  301!
@@ -296,12 +298,12 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /service-areas/tuckasegee-nc/  /service-areas/sylva-nc  301!
 /service-areas/highlands  /service-areas/highlands-nc  301!
 /service-areas/highlands/  /service-areas/highlands-nc  301!
-/service-areas/county/buncombe-county  /service-areas/county/haywood-county  301!
-/service-areas/county/buncombe-county/  /service-areas/county/haywood-county  301!
-/service-areas/county/madison-county  /service-areas/county/haywood-county  301!
-/service-areas/county/madison-county/  /service-areas/county/haywood-county  301!
-/service-areas/county/henderson-county  /service-areas/county/haywood-county  301!
-/service-areas/county/henderson-county/  /service-areas/county/haywood-county  301!
+/service-areas/county/buncombe-county  /service-areas  301!
+/service-areas/county/buncombe-county/  /service-areas  301!
+/service-areas/county/madison-county  /service-areas  301!
+/service-areas/county/madison-county/  /service-areas  301!
+/service-areas/county/henderson-county  /service-areas  301!
+/service-areas/county/henderson-county/  /service-areas  301!
 /service-areas/county/swain-county  /service-areas/county/jackson-county  301!
 /service-areas/county/swain-county/  /service-areas/county/jackson-county  301!
 /service-areas/county/transylvania-county  /service-areas/county/jackson-county  301!
@@ -412,6 +414,8 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 # text with the Highlands one, which already covers every section. One post, one 301.
 /blog/mountain-construction-project-cashiers-nc  /blog/construction-project-highlands-nc  301!
 /blog/mountain-construction-project-cashiers-nc/  /blog/construction-project-highlands-nc  301!
+/blog/fall-winter-preparation-cashiers-nc  /blog/winter-roof-preparation-highlands  301!
+/blog/fall-winter-preparation-cashiers-nc/  /blog/winter-roof-preparation-highlands  301!
 # Outdoor kitchens page had no real project; merged into the outdoor living page (round 3).
 /construction/outdoor-living/outdoor-kitchens  /construction/outdoor-living#outdoor-kitchens  301!
 /construction/outdoor-living/outdoor-kitchens/  /construction/outdoor-living#outdoor-kitchens  301!

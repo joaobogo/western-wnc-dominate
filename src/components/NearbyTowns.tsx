@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import { MapPin, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { TOWN_ADJACENCY } from "@/data/town-neighbors";
@@ -18,7 +18,7 @@ interface NearbyTownsProps {
  * improve SEO crawl depth for all town pages.
  */
 const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) => {
-  const countyHub = counties.find((c) => c.name === currentTown.county);
+  const countyHub = linkableCounties.find((c) => c.name === currentTown.county);
   // Curated adjacency — real geographic neighbors, not just same-county.
   // Keeps nearby links natural (e.g. Highlands → Cashiers even though different counties).
   // Shared with every other nearby-town block (src/data/town-neighbors.ts).
