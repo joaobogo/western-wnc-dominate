@@ -23,7 +23,7 @@ for (const p of locs) {
   const ok = !/noindex/.test(robots) && canon === `https://highlandernc.com${p === "/" ? "/" : p}`;
   console.log(`${ok ? "ok  " : "FAIL"} 200 ${p} | robots=${robots.split(",")[0]} | canonical=${canon.replace("https://highlandernc.com", "") || "/"}`);
   if (!ok) fail++;
-  if (/\/service-areas\/[^/]+\/[^/]+$/.test(p) && p !== "/service-areas/hendersonville-nc/roof-repair" && !p.startsWith("/service-areas/county/")) bad(`city x service URL in sitemap: ${p}`);
+  if (/\/service-areas\/[^/]+\/[^/]+$/.test(p) && !p.startsWith("/service-areas/county/")) bad(`city x service URL in sitemap: ${p}`);
 }
 
 // 2. Retired city x service URLs: one 301 to the right target.
@@ -31,8 +31,8 @@ console.log("\n# Retired pages");
 const src = readFileSync("src/data/seo-consolidation.ts", "utf8");
 const dec14 = src.slice(src.indexOf("SEO fix list, 14 Dec 2026"));
 const retired = [...dec14.matchAll(/"(\/service-areas\/[^"]+)":\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]);
-if (retired.length !== 16) bad(`expected 16 retired, found ${retired.length}`);
-const extra = [["/finance", "/financing"], ["/hibu-video-splash", "/"], ["/blog/mountain-construction-project-cashiers-nc", "/blog/construction-project-highlands-nc"]];
+if (retired.length !== 17) bad(`expected 17 retired, found ${retired.length}`);
+const extra = [["/finance", "/financing"], ["/hibu-video-splash", "/"], ["/blog/mountain-construction-project-cashiers-nc", "/blog/construction-project-highlands-nc"], ["/blog/fall-winter-preparation-cashiers-nc", "/blog/winter-roof-preparation-highlands"]];
 for (const [from, to] of [...retired, ...extra]) {
   for (const u of [`https://highlandernc.com${from}`, `https://highlandernc.com${from.replace(/(\?|$)/, "/$1")}`]) {
     const r = resolveUrl(rules, u, { isLive });
@@ -42,10 +42,8 @@ for (const [from, to] of [...retired, ...extra]) {
     if (!ok) fail++;
   }
 }
-const held = resolveUrl(rules, "https://highlandernc.com/service-areas/hendersonville-nc/roof-repair", { isLive });
-console.log(`${held.hops.length === 0 && held.terminal === "live" ? "ok  " : "FAIL"} /service-areas/hendersonville-nc/roof-repair stays 200 (held for John)`);
 
-// 3. No page links to a city x service URL (other than the held one).
+// 3. No page links to a city x service URL.
 console.log("\n# Internal links to city x service URLs (all built pages)");
 const htmlFiles = [];
 const walk = (d) => { for (const n of readdirSync(d)) { const f = join(d, n); statSync(f).isDirectory() ? walk(f) : f.endsWith(".html") && htmlFiles.push(f); } };
@@ -60,11 +58,29 @@ for (const f of htmlFiles) {
   }
 }
 for (const [href, pages] of linkers) {
-  const okHeld = href === "/service-areas/hendersonville-nc/roof-repair";
-  console.log(`${okHeld ? "note" : "FAIL"} ${href} linked from ${pages.size} page(s): ${[...pages].slice(0, 6).join(", ")}${pages.size > 6 ? " …" : ""}`);
-  if (!okHeld) fail++;
+  console.log(`FAIL ${href} linked from ${pages.size} page(s): ${[...pages].slice(0, 6).join(", ")}${pages.size > 6 ? " …" : ""}`);
+  fail++;
 }
 if (!linkers.size) console.log("ok   none");
+
+// 3b. Haywood County hub (14 Dec 2026): kept, noindex,follow, out of the sitemap, not linked.
+console.log("\n# Haywood County hub");
+{
+  const hp = "/service-areas/county/haywood-county";
+  const f = fileFor(hp);
+  const html = f ? readFileSync(f, "utf8") : "";
+  const robots = (html.match(/<meta name="robots" content="([^"]*)"/) || [])[1] || "(none)";
+  const ok1 = !!f && /noindex/.test(robots) && /(^|,)\s*follow/.test(robots);
+  console.log(`${ok1 ? "ok  " : "FAIL"} ${hp} built, robots=${robots}`);
+  if (!ok1) fail++;
+  const inMap = locs.includes(hp);
+  console.log(`${inMap ? "FAIL" : "ok  "} not in sitemap.xml`);
+  if (inMap) fail++;
+  const from = htmlFiles.filter((h) => new RegExp(`href="(?:https://highlandernc\\.com)?${hp}/?["?#]`).test(readFileSync(h, "utf8")))
+    .map((h) => h.replace(/^dist\//, "/").replace(/\/?index\.html$|\.html$/, "") || "/").filter((pg) => pg !== hp);
+  console.log(`${from.length ? "FAIL" : "ok  "} linked from ${from.length} other page(s)${from.length ? ": " + from.slice(0, 8).join(", ") : ""}`);
+  if (from.length) fail++;
+}
 
 // 4. Footer: 4 towns + 2 showrooms + View All Service Areas, no Also Serving.
 console.log("\n# Footer");

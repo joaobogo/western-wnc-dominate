@@ -170,10 +170,11 @@ export const BLOG_QUICK_ANSWERS: Record<string, QuickAnswerContent> = {
     links: [{ label: "Storm damage repair", href: "/roofing/storm-damage" }, INSPECTION],
   },
   // Crawled, not indexed (guide §7): closed early at John's request, 3 Dec 2026.
-  "fall-winter-preparation-cashiers-nc": {
-    question: "How do you prepare a Cashiers home for fall and winter?",
+  // 14 Dec 2026: moved here when the Cashiers fall/winter post merged into it.
+  "winter-roof-preparation-highlands": {
+    question: "How do you prepare a mountain home for winter?",
     lede:
-      "Get the roof inspected and the gutters cleaned after the leaves drop and **before the first hard freeze**. At about 3,500 feet, Cashiers gets more ice, wind and freeze-thaw than the valley towns, so the jobs that matter most are clear drainage, sealed flashing, good attic ventilation and a plan for checks on a second home that sits empty.",
+      "Get the roof inspected and the gutters cleaned after the leaves drop and **before the first hard freeze**. At elevation a house gets more ice, wind and freeze-thaw than in the valley, so the jobs that matter most are clear drainage, sealed flashing, good attic ventilation and a plan for checks on a second home that sits empty.",
     facts: [
       "Late October through November is a typical window for fall prep",
       "Good attic ventilation is one of the strongest defenses against ice dams",

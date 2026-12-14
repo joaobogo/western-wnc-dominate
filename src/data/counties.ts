@@ -113,6 +113,10 @@ export const allCounties: CountyData[] = [
   },
   {
     slug: "haywood-county",
+    // 14 Dec 2026 (John): noindex,follow and out of the sitemap and internal
+    // links. The page stays, and can come back if Robert's job list shows real
+    // Haywood / Waynesville work.
+    indexable: false,
     name: "Haywood County",
     description: "Providing precision roofing modernization and structural home additions across Waynesville and Haywood County. We balance historic character with modern performance.",
     towns: ["Waynesville", "Maggie Valley", "Clyde", "Canton"],
@@ -284,6 +288,9 @@ export const allCounties: CountyData[] = [
  * were merged into them on 30 Nov 2026 (src/data/seo-consolidation.ts).
  */
 export const counties: CountyData[] = allCounties.filter((c) => !MERGED_COUNTY_SLUGS.has(c.slug));
+
+/** County hubs that may be linked from other pages (indexable ones only). */
+export const linkableCounties: CountyData[] = counties.filter((c) => c.indexable !== false);
 
 export const getCountyBySlug = (slug: string) => allCounties.find(c => c.slug === slug);
 

@@ -9,7 +9,6 @@
  */
 // SEO handoff, 30 Nov 2026: the other city x service pages were merged into
 // their city page (src/data/seo-consolidation.ts); these are the ones kept.
-// SEO fix list, 14 Dec 2026: the other 16 were retired (301 in seo-consolidation.ts).
-export const INDEXABLE_TOWN_SERVICES: Record<string, string[]> = {
-  "roof-repair": ["hendersonville-nc"],
-};
+// SEO fix list, 14 Dec 2026: all of them are retired (301 in seo-consolidation.ts),
+// the last one (hendersonville-nc/roof-repair) later that day.
+export const INDEXABLE_TOWN_SERVICES: Record<string, string[]> = {};

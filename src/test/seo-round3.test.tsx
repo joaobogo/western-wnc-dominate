@@ -52,11 +52,11 @@ describe("section 1: seven overlapping posts merged with 301s", () => {
     }
   });
 
-  it("the redirect sitemap holds 193 URLs (174 + 19 on 14 Dec 2026) and each one redirects in one hop to a live page", () => {
+  it("the redirect sitemap holds 195 URLs (174 + 21 on 14 Dec 2026) and each one redirects in one hop to a live page", () => {
     const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
     const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toHaveLength(193);
-    expect(new Set(locs).size).toBe(193);
+    expect(locs).toHaveLength(195);
+    expect(new Set(locs).size).toBe(195);
     for (const u of ["/construction/outdoor-living/outdoor-kitchens", "/construction/outdoor-kitchen", "/construction/fire-pit", "/outdoor-kitchens-and-grills", "/fire-pits-and-fireplaces"]) expect(locs).toContain(u);
     for (const from of Object.keys(MERGES)) expect(locs).toContain(from);
     for (const loc of locs) {
@@ -211,9 +211,9 @@ describe("round 4: every redirect-sitemap URL lands on an indexable sitemap page
       expect(to, loc).not.toMatch(/^\/service-areas\/(asheville|hendersonville)-nc$/);
     }
   });
-  it("Hendersonville roof repair stays a live, kept page (John's correction)", () => {
-    expect(applyRule(rules, "/service-areas/hendersonville-nc/roof-repair")).toBeNull();
-    expect(sitemapLocs.has("/service-areas/hendersonville-nc/roof-repair")).toBe(true);
+  it("14 Dec 2026: Hendersonville roof repair is retired to the main roof repair page", () => {
+    expect(applyRule(rules, "/service-areas/hendersonville-nc/roof-repair")?.to).toBe("/roofing/roof-repair");
+    expect(sitemapLocs.has("/service-areas/hendersonville-nc/roof-repair")).toBe(false);
   });
   it("no rule anywhere targets the two noindexed hubs", () => {
     for (const r of rules) expect(r.to.replace(/\/$/, ""), r.from).not.toMatch(/\/service-areas\/(asheville|hendersonville)-nc$/);

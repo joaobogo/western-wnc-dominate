@@ -40,7 +40,7 @@ import AttributedReviews from "@/components/trust/AttributedReviews";
 import LocalProjectProof from "@/components/trust/LocalProjectProof";
 import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import CityProofList from "@/components/town/CityProofList";
 import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
@@ -87,7 +87,7 @@ const TownPage = () => {
   // nc" — this page covers Franklin neighborhoods and links up to the homepage.
   const isPrimaryTownPage = town.slug === "franklin-nc";
   // County hub link (Asheville / Buncombe stays out of this pass).
-  const countyPage = counties.find((c) => c.towns.includes(town.name) && c.slug !== "buncombe-county");
+  const countyPage = linkableCounties.find((c) => c.towns.includes(town.name) && c.slug !== "buncombe-county");
 
   const leadParagraph = copy ? copy.intro : isPrimaryTownPage
     ? `Highlander Building Services is a ${town.name}, NC roofing contractor with its headquarters and showroom in town. This page covers the neighborhoods and roofing needs we serve from here, from residential to commercial roofing.`

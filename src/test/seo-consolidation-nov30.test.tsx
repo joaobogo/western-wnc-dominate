@@ -22,9 +22,8 @@ import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 // John's "Highlander SEO Recovery Handoff" (30 Nov 2026): cut the templated
 // city pages with 301s, fix the template bugs, rewrite the four main cities.
 
-// SEO fix list, 14 Dec 2026: 16 of the 17 kept pages were retired (301). Only
-// hendersonville-nc/roof-repair stays until John confirms.
-const KEPT = ["/service-areas/hendersonville-nc/roof-repair"];
+// SEO fix list, 14 Dec 2026: 16 of the 17 kept pages were retired (301), and
+// John retired the last one (hendersonville-nc/roof-repair) later that day.
 const RETIRED_DEC14: Record<string, string> = {
   "franklin-nc/construction": "/service-areas/franklin-nc", "highlands-nc/construction": "/service-areas/highlands-nc",
   "highlands-nc/outdoor-living": "/service-areas/highlands-nc", "sylva-nc/construction": "/service-areas/sylva-nc",
@@ -34,6 +33,7 @@ const RETIRED_DEC14: Record<string, string> = {
   "waynesville-nc/roofing": "/roofing", "murphy-nc/roof-repair": "/roofing/roof-repair",
   "lake-toxaway-nc/roof-repair": "/roofing/roof-repair", "murphy-nc/construction": "/construction",
   "hayesville-nc/construction": "/construction", "lake-toxaway-nc/construction": "/construction",
+  "hendersonville-nc/roof-repair": "/roofing/roof-repair",
 };
 
 const csv = readFileSync("scripts/fixtures/seo-consolidation-2026-11-30.csv", "utf8").trim().split("\n").slice(1);
@@ -53,16 +53,14 @@ describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
       if (round4.test(from) && to.startsWith("/service-areas/")) expect(MERGE_MAP[from], from).toBe(DIVISION_PAGE_FOR_SERVICE[from.split("/").pop()!]);
       else expect(MERGE_MAP[from], from).toBe(to);
     }
-    expect(Object.keys(MERGE_MAP)).toHaveLength(157 + 16);
+    expect(Object.keys(MERGE_MAP)).toHaveLength(157 + 17);
   });
 
-  it("14 Dec 2026: the 16 retired city x service pages 301 to the fix list's targets", () => {
+  it("14 Dec 2026: all 17 retired city x service pages 301 to the fix list's targets", () => {
     for (const [p, to] of Object.entries(RETIRED_DEC14)) expect(MERGE_MAP[`/service-areas/${p}`], p).toBe(to);
-    expect(isMergedPath("/service-areas/hendersonville-nc/roof-repair")).toBe(false);
   });
 
-  it("never touches the kept page, the main city pages or the three county hubs", () => {
-    for (const p of KEPT) expect(isMergedPath(p), p).toBe(false);
+  it("never touches the main city pages or the three county hubs", () => {
     for (const t of towns) expect(isMergedPath(`/service-areas/${t.slug}`), t.slug).toBe(false);
     for (const c of ["macon-county", "jackson-county", "haywood-county"]) expect(isMergedPath(`/service-areas/county/${c}`)).toBe(false);
   });
@@ -96,12 +94,11 @@ describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
     }
   });
 
-  it("merged pages leave the sitemap and the prerender list; kept pages stay built", () => {
+  it("merged pages leave the sitemap and the prerender list; city pages stay built", () => {
     for (const from of Object.keys(MERGE_MAP)) {
       expect(sitemap.includes(`<loc>https://highlandernc.com${from}</loc>`), from).toBe(false);
       expect(manifest.includes(from), from).toBe(false);
     }
-    for (const p of KEPT) expect(manifest.includes(p), p).toBe(true);
     for (const t of towns) expect(manifest.includes(`/service-areas/${t.slug}`), t.slug).toBe(true);
   });
 });
@@ -129,7 +126,7 @@ describe("links and lists follow the merge", () => {
     expect(internalHref("/roofing/metal")).toBe("/roofing/metal");
     expect(serviceTownHref("franklin-nc", "roof-repair")).toBe("/roofing/roof-repair");
     expect(serviceTownHref("highlands-nc", "construction")).toBe("/construction");
-    expect(serviceTownHref("hendersonville-nc", "roof-repair")).toBe("/service-areas/hendersonville-nc/roof-repair");
+    expect(serviceTownHref("hendersonville-nc", "roof-repair")).toBe("/roofing/roof-repair");
   });
 
   it("the parent page names the merged small towns in an Areas we cover line", () => {
@@ -215,15 +212,11 @@ describe("the four rewritten city pages (handoff section 4)", () => {
 });
 
 describe("round 2 handoff (30 Nov 2026, evening)", () => {
-  it("the kept page (14 Dec: only Hendersonville roof repair) is in sitemap.xml and linked from its city page", async () => {
+  it("14 Dec 2026: no city x service page is kept, listed in sitemap.xml or linked", async () => {
     const { KEPT_PAGE_LINKS, KEPT_SERVICE_TOWN_PAGES } = await import("@/data/seo-consolidation");
-    expect(KEPT_SERVICE_TOWN_PAGES.size).toBe(1);
-    for (const p of KEPT) {
-      expect(KEPT_SERVICE_TOWN_PAGES.has(p), p).toBe(true);
-      expect(sitemap.includes(`<loc>https://highlandernc.com${p}</loc>`), p).toBe(true);
-      const town = p.split("/")[2];
-      expect(KEPT_PAGE_LINKS[town]?.some((l) => l.href === p), p).toBe(true);
-    }
+    expect(KEPT_SERVICE_TOWN_PAGES.size).toBe(0);
+    expect(Object.keys(KEPT_PAGE_LINKS)).toHaveLength(0);
+    expect(sitemap).not.toMatch(/<loc>https:\/\/highlandernc\.com\/service-areas\/(?!county\/)[^/<]+\/[^/<]+<\/loc>/);
   });
 
   it("the temporary redirect sitemap lists the 118 handoff URLs, is not in robots.txt and no rule catches it", () => {
@@ -232,9 +225,9 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
     // Round 3 (30 Nov 2026) replaced the file with a 169-URL version: the 118
     // city URLs plus 51 redirected blog posts; 1 Dec 2026 added the 5 outdoor-
     // kitchen URLs from PR #61 (see seo-round3.test.tsx).
-    // 14 Dec 2026 added 19: the 16 retired city x service pages, one blog post,
+    // 14 Dec 2026 added 21: the 17 retired city x service pages, two blog posts,
     // /finance and /hibu-video-splash.
-    expect(locs).toHaveLength(193);
+    expect(locs).toHaveLength(195);
     const city = locs.filter((l) => l.startsWith("/service-areas/"));
     expect(new Set(city)).toEqual(new Set([...handoffMap.keys(), ...Object.keys(RETIRED_DEC14).map((p) => `/service-areas/${p}`)]));
     expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");

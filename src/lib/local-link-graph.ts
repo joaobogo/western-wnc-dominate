@@ -1,6 +1,6 @@
 import { PHONE_PLAIN } from "@/data/business";
 import { towns, type TownData } from "@/data/towns";
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import { linkableBlogPosts, type BlogPost } from "@/data/blogs";
 import { getServiceTownEntriesForTown, serviceTownHref } from "@/data/service-town-content";
 import { projectDetails, type ProjectDetail } from "@/data/projects";
@@ -95,7 +95,7 @@ export const relatedPostsRing = (post: BlogPost, limit: number): BlogPost[] => {
 
 const countyLink = (county: string): RelatedLinkItem | null => {
   const slug = countySlug(county);
-  const hub = counties.find((c) => c.slug === slug);
+  const hub = linkableCounties.find((c) => c.slug === slug);
   if (!hub) return null;
   return {
     label: `${county} Roofing & Construction Hub`,

@@ -1,13 +1,13 @@
 {
   "source": "scripts/generate-prerender-manifest.ts",
   "counts": {
-    "sitemap": 206,
+    "sitemap": 203,
     "coverageNoindex": 0,
-    "counties": 0,
+    "counties": 1,
     "noindexTowns": 2,
-    "noindexBlogPosts": 21,
+    "noindexBlogPosts": 22,
     "noindexFunnels": 18,
-    "total": 247
+    "total": 246
   },
   "routes": [
     "/",
@@ -79,8 +79,6 @@
     "/service-areas/cherokee-nc",
     "/service-areas/county/macon-county",
     "/service-areas/county/jackson-county",
-    "/service-areas/county/haywood-county",
-    "/service-areas/hendersonville-nc/roof-repair",
     "/projects/standing-seam-metal-dark-bronze-highlands",
     "/projects/certainteed-landmark-weathered-wood-waynesville",
     "/projects/cedar-shake-estate-highlands",
@@ -178,7 +176,6 @@
     "/blog/attic-ventilation-waynesville-nc-winter",
     "/blog/highlands-nc-storm-damage-july-28-2026",
     "/blog/roof-inspection-signs-sylva-nc",
-    "/blog/fall-winter-preparation-cashiers-nc",
     "/blog/property-access-terrain-mountain-construction-cashiers-nc",
     "/blog/common-roofing-problems-western-nc",
     "/blog/construction-project-highlands-nc",
@@ -216,6 +213,7 @@
     "/blog/roof-inspection-what-to-expect",
     "/blog/emergency-roof-repair-wnc",
     "/blog/winter-roof-preparation-highlands",
+    "/service-areas/county/haywood-county",
     "/service-areas/asheville-nc",
     "/service-areas/hendersonville-nc",
     "/blog/roof-inspection-after-storm",
@@ -228,6 +226,7 @@
     "/blog/roof-repair-vs-replacement-cashiers-nc",
     "/blog/metal-roofing-vs-shingles-cashiers-nc",
     "/blog/mountain-construction-project-cashiers-nc",
+    "/blog/fall-winter-preparation-cashiers-nc",
     "/blog/roof-repair-vs-replacement-franklin-nc",
     "/blog/how-to-choose-roofing-contractor-franklin-nc",
     "/blog/gutter-drainage-roof-problems-franklin-nc",
