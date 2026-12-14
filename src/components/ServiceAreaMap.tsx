@@ -17,7 +17,7 @@ const primaryAreas: Area[] = [
   { name: "Sylva", href: "/service-areas/sylva-nc", county: "Jackson County", hub: true },
 ];
 
-// Secondary — linked town pages
+// Outer towns — listed as plain text since the 14 Dec 2026 SEO fix list (no links)
 const secondaryAreas: Area[] = [
   { name: "Waynesville", href: "/service-areas/waynesville-nc", county: "Haywood County" },
   { name: "Hayesville", href: "/service-areas/hayesville-nc", county: "Clay County" },
@@ -25,7 +25,7 @@ const secondaryAreas: Area[] = [
   { name: "Bryson City", href: "/service-areas/bryson-city-nc", county: "Swain County" },
 ];
 
-// Nearby communities — served but no dedicated page (no broken links)
+// Nearby communities — plain text too
 const nearbyCommunities: Area[] = [
   { name: "Scaly Mountain", href: "/service-areas/scaly-mountain-nc", county: "Macon County" },
   { name: "Otto", href: "/service-areas/otto-nc", county: "Macon County" },
@@ -131,34 +131,7 @@ const ServiceAreaMap = ({ id }: { id?: string }) => {
         </div>
 
         {/* Secondary + Nearby chips */}
-        <div className="grid lg:grid-cols-2 gap-6">
-          {/* Secondary linked areas */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4 }}
-            className="bg-secondary/40 border border-border p-6"
-          >
-            <h3 className="text-caption font-body font-bold uppercase tracking-[0.18em] text-muted-foreground mb-4">
-              Also Serving
-            </h3>
-            <ul className="flex flex-wrap gap-2">
-              {secondaryAreas.map((area) => (
-                <li key={area.name}>
-                  <Link
-                    to={area.href!}
-                    className="btn btn-secondary btn-sm group"
-                  >
-                    <MapPin className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
-                    {area.name}, NC
-                    <ArrowRight className="w-4 h-4 opacity-0 -ml-1 group-hover:opacity-70 group-hover:ml-0 transition-all" aria-hidden="true" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
+        <div className="grid gap-6">
           {/* Nearby mountain communities (some unlinked) */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -171,26 +144,15 @@ const ServiceAreaMap = ({ id }: { id?: string }) => {
               Nearby Cities and Mountain Communities
             </h3>
             <ul className="flex flex-wrap gap-2">
-              {nearbyCommunities.map((area) =>
-                area.href ? (
-                  <li key={area.name}>
-                    <Link
-                      to={area.href}
-                      className="btn btn-secondary btn-sm group"
-                    >
-                      <MapPin className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
-                      {area.name}
-                    </Link>
-                  </li>
-                ) : (
-                  <li key={area.name}>
-                    <span className="inline-flex items-center gap-1.5 bg-card/60 border border-border/70 px-3.5 py-2 text-sm font-body font-semibold text-muted-foreground">
-                      <MapPin className="w-4 h-4 text-[hsl(var(--highland-gold)/0.7)]" aria-hidden="true" />
-                      {area.name}
-                    </span>
-                  </li>
-                ),
-              )}
+              {/* SEO fix list, 14 Dec 2026: outer towns as plain text, no links. */}
+              {[...secondaryAreas, ...nearbyCommunities].map((area) => (
+                <li key={area.name}>
+                  <span className="inline-flex items-center gap-1.5 bg-card/60 border border-border/70 px-3.5 py-2 text-sm font-body font-semibold text-muted-foreground">
+                    <MapPin className="w-4 h-4 text-[hsl(var(--highland-gold)/0.7)]" aria-hidden="true" />
+                    {area.name}
+                  </span>
+                </li>
+              ))}
             </ul>
             <p className="text-xs text-muted-foreground mt-4 font-body italic">
               Don't see your town? If it's within our Western NC footprint, we
