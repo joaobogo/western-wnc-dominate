@@ -26,13 +26,15 @@ describe("town × service link list", () => {
     expect(norm(INDEXABLE_TOWN_SERVICES)).toEqual(norm(expected));
   });
 
-  it("renders nothing for a service with no town pages (14 Dec 2026: metal roofing's were retired)", () => {
-    const { container } = render(
+  it("14 Dec 2026 fix list: renders only the one service-areas line, no town links", () => {
+    render(
       <MemoryRouter>
-        <TownServiceLinks service="metal-roofing" label="metal roofing" heading="Metal Roofing by Town." />
+        <TownServiceLinks service="roof-repair" label="roof repair" heading="Roof Repair by Town." />
       </MemoryRouter>,
     );
-    expect(container.querySelectorAll("a")).toHaveLength(0);
+    const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href"));
+    expect(hrefs).toEqual(["/service-areas"]);
+    expect(screen.getByText(/We work across Macon and Jackson County/)).toBeTruthy();
   });
 });
 
@@ -107,14 +109,13 @@ describe("top-20 pages (Nov 18 plan)", () => {
     }
   });
 
-  it("gutters links to town pages (there are no gutter town pages)", () => {
+  it("gutters no longer lists town pages (14 Dec 2026 fix list)", () => {
     render(
       <MemoryRouter>
         <TownServiceLinks service="gutters" label="roofing & gutters" heading="By town" townPages={["franklin-nc", "waynesville-nc"]} />
       </MemoryRouter>,
     );
-    const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href"));
-    expect(hrefs).toEqual(["/service-areas/franklin-nc", "/service-areas/waynesville-nc"]);
+    expect(screen.getAllByRole("link").map((a) => a.getAttribute("href"))).toEqual(["/service-areas"]);
   });
 
   it("homepage links to Franklin, roofing, repair, replacement, gutters and construction", async () => {

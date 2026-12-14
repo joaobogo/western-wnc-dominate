@@ -24,9 +24,8 @@ import { towns } from "@/data/towns";
 import { projectDetails } from "@/data/projects";
 import { getRelevantBlogsForTown } from "@/data/content-support";
 import logo from "@/assets/logo.svg";
+import ServiceAreasLine from "@/components/seo/ServiceAreasLine";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
-import LocalLinkWeb from "@/components/LocalLinkWeb";
-import { getCountyLinkWeb } from "@/lib/local-link-graph";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 
 const CountyPage = () => {
@@ -460,11 +459,8 @@ const CountyPage = () => {
           </div>
         </section>
 
-        <LocalLinkWeb
-          heading={`Explore ${county.name} town by town`}
-          intro={`Town landing pages, local service pages, and field guides written for mountain conditions.`}
-          groups={getCountyLinkWeb(county.name, county.towns)}
-        />
+        {/* SEO fix list, 14 Dec 2026: one line to the hub replaces the town-by-town link block. */}
+        <ServiceAreasLine />
       </main>
       <ConversionTrustBlock variant="band" />
       <Footer />
