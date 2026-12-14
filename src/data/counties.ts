@@ -63,6 +63,10 @@ export const allCounties: CountyData[] = [
       { q: "Is Highlander actually based in Macon County?", a: "Yes. Franklin is Highlander's home base and primary showroom. Scheduling depends on the project, weather, access, and current workload." },
       { q: "What roof repairs do you see most here?", a: "In the valley it is mostly wind damage: lifted shingle tabs on ridgelines, torn ridge caps and flashing pulled loose around chimneys. Older farmhouses often have two or three layers of shingles and plank decking that has to be checked before a tear-off." },
       { q: "Should I repair or replace my roof?", a: "If the damage is local and the decking is sound, repair it. If shingles have lost their seal across a whole slope, replace. Either way we document the roof for your insurer." },
+      // 11 Dec 2026 (NeuronWriter pass, "roofing macon county nc"): hail, leak points and the town list. Facts from the storm damage page and the place notes above.
+      { q: "How do I know if hail damaged my roof in Macon County?", a: "Hail doesn't always punch holes. More often it bruises shingles and breaks the granule surface, so they age faster, and that can be invisible from the ground. A roof inspection is the reliable way to find it, and we photograph what we find so you have documentation for your insurer." },
+      { q: "Where do roofs in Macon County usually start to leak?", a: "Leaks often start at the details rather than the open field of shingles: flashing around chimneys, valleys, ridge caps and lifted shingle tabs on older roofs. On Scaly Mountain and the Highlands plateau, ice loading and freeze-thaw also wear on underlayment and flashing." },
+      { q: "Which parts of Macon County do you roof?", a: "We roof across the county from our Franklin base: Franklin itself, Otto, Cowee, Iotla, Scaly Mountain and Highlands, plus homes along the Highlands road (US 64), which climbs from about 2,100 feet at Franklin to 4,118 feet at Highlands." },
     ]
   },
   {

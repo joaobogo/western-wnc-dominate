@@ -29,6 +29,12 @@ const faqs = [
   { q: "Will Brava be approved by my club community ARB?", a: "Most WNC club community ARBs approve Brava with documentation. We prepare and submit the package including profile and color samples." },
   { q: "What's the lead time on a Brava order?", a: "Brava is made-to-order in your specified color blend. We plan for several weeks of lead time and quote accordingly." },
   { q: "What warranty does Brava carry?", a: "Brava carries a manufacturer limited material warranty. We handle registration as part of the install." },
+  // 11 Dec 2026 (NeuronWriter pass, "brava synthetic shake roofing"): composite vs
+  // wood, the Lake Glenville job and the alternatives. Facts from this page, the
+  // Lake Glenville project photo and the roof replacement page.
+  { q: "What is Brava roofing made of?", a: "Brava is a composite roofing material molded to look like hand-split cedar shake or natural slate. Because it is a composite rather than wood or stone, it doesn't cup, split or grow moss the way real cedar can in the moisture and UV of the plateau." },
+  { q: "Has Highlander installed Brava near Lake Glenville?", a: "Yes. The roof in the photo at the top of this page is Brava cedar shake in the New Cedar color on a home near Lake Glenville, with a stone chimney and a brown metal valley. We also install it in Highlands and Cashiers." },
+  { q: "How does Brava compare to asphalt shingles or standing seam metal?", a: "Brava is chosen for the look of cedar shake or slate. Dimensional asphalt shingles, such as CertainTeed Landmark PRO, are our most-installed residential shingle, and standing seam metal is the premium long-term system. On site we walk through which suits your house, your elevation and your community's design review." },
 ];
 
 const SyntheticRoofing = () => {

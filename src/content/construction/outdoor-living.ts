@@ -52,6 +52,23 @@ export const outdoorLivingContent: ConstructionPageContent = {
       { title: "Covered patios", line: "Patio roofs and covers tied into the house.", href: "/construction/outdoor-living/patios", image: { src: patioImg, srcSet: patioSet, alt: "Covered patio with metal roof built by Highlander in Cashiers, NC" } },
     ],
   },
+  // 11 Dec 2026 (NeuronWriter pass, "deck builder highlands nc"): the page had no
+  // copy about decks themselves. Facts only from the Sylva rebuild project, the
+  // decks page and the existing decking FAQ.
+  angle: {
+    eyebrow: "Decks on mountain lots",
+    heading: "Deck builder for Highlands, Cashiers and the plateau",
+    paragraphs: [
+      "A deck in Highlands, NC has a harder job than one on flat ground: more rain, freeze-thaw cycles, snow and, on many lots, a slope. We build custom decks as new construction and rebuild tired ones, like the elevated deck in Sylva below, where the joists under the boards had deteriorated and were replaced before any new boards went down.",
+      "Decking and railings come down to how much upkeep you want. Composite decking such as Trex or TimberTech needs less maintenance, pressure-treated lumber is the traditional choice, and Ipe is a hardwood for a natural look. We talk through the trade-offs on site and build the footings, posts and framing to match.",
+      "Where a deck meets the house, the ledger is flashed by roofers, and any roof or screens over it are built and flashed by our own roofing crew, so nothing is handed off at the roofline.",
+    ],
+    links: [
+      { label: "Deck builders", href: "/construction/decks" },
+      { label: "Screened porches", href: "/construction/screened-porches" },
+      { label: "Covered patios", href: "/construction/outdoor-living/patios" },
+    ],
+  },
   featuredProjects: { heading: "A Sylva deck rebuild, start to finish", slugs: ["deck-railing-rebuild-sylva"] },
   // SEO round 3 (30 Nov 2026): /construction/outdoor-living/outdoor-kitchens had no
   // real project behind it, so per John's handoff it was merged here and 301s here.
