@@ -502,7 +502,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "How to plan a construction project on a Cashiers, NC mountain property — site, weather, permits, and choosing the right team.",
     "category": "Construction",
     "date": "2026-07-24",
-    "town": "Cashiers"
+    "town": "Cashiers",
+    "canonicalTo": "/blog/construction-project-highlands-nc"
   },
   {
     "slug": "metal-roofing-vs-shingles-cashiers-nc",

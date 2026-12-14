@@ -10339,6 +10339,11 @@ const BLOG_CONSOLIDATIONS: Record<string, { target: string; canonicalTo?: string
   "gutter-drainage-roof-problems-franklin-nc": { target: "/blog/gutter-installation-franklin-nc" },
   "roof-repair-vs-replacement-highlands-nc": { target: "/service-areas/highlands-nc" },
   "roofing-project-planning-highlands-nc": { target: "/blog/roof-replacement-timeline" },
+
+  // SEO fix list, 14 Dec 2026 (section 6): 61% the same text as the Highlands
+  // post, which already has every section. The other town-named posts share
+  // at most 16% with any post and stay.
+  "mountain-construction-project-cashiers-nc": { target: "/blog/construction-project-highlands-nc" },
 };
 
 for (const post of blogPosts) {

@@ -232,9 +232,11 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
     // Round 3 (30 Nov 2026) replaced the file with a 169-URL version: the 118
     // city URLs plus 51 redirected blog posts; 1 Dec 2026 added the 5 outdoor-
     // kitchen URLs from PR #61 (see seo-round3.test.tsx).
-    expect(locs).toHaveLength(174);
+    // 14 Dec 2026 added 19: the 16 retired city x service pages, one blog post,
+    // /finance and /hibu-video-splash.
+    expect(locs).toHaveLength(193);
     const city = locs.filter((l) => l.startsWith("/service-areas/"));
-    expect(new Set(city)).toEqual(new Set(handoffMap.keys()));
+    expect(new Set(city)).toEqual(new Set([...handoffMap.keys(), ...Object.keys(RETIRED_DEC14).map((p) => `/service-areas/${p}`)]));
     expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");
     expect(rules.some((r) => r[0] === "/sitemap-redirects.xml" || r[0] === "/sitemap-*")).toBe(false);
   });

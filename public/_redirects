@@ -408,6 +408,10 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/roof-repair-vs-replacement-highlands-nc/  /service-areas/highlands-nc  301!
 /blog/roofing-project-planning-highlands-nc  /blog/roof-replacement-timeline  301!
 /blog/roofing-project-planning-highlands-nc/  /blog/roof-replacement-timeline  301!
+# SEO fix list, 14 Dec 2026 (section 6): the Cashiers construction post shared 61% of its
+# text with the Highlands one, which already covers every section. One post, one 301.
+/blog/mountain-construction-project-cashiers-nc  /blog/construction-project-highlands-nc  301!
+/blog/mountain-construction-project-cashiers-nc/  /blog/construction-project-highlands-nc  301!
 # Outdoor kitchens page had no real project; merged into the outdoor living page (round 3).
 /construction/outdoor-living/outdoor-kitchens  /construction/outdoor-living#outdoor-kitchens  301!
 /construction/outdoor-living/outdoor-kitchens/  /construction/outdoor-living#outdoor-kitchens  301!
