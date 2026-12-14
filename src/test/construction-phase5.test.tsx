@@ -19,9 +19,10 @@ const routes = readFileSync("src/App.tsx", "utf8");
 const TOWN_NAME: Record<string, string> = { "franklin-nc": "Franklin", "highlands-nc": "Highlands", "cashiers-nc": "Cashiers", "sylva-nc": "Sylva" };
 
 describe("town construction pages", () => {
-  it("cover Franklin, Highlands and the Sylva page, each with its own route (Cashiers merged 30 Nov 2026)", () => {
+  it("cover Franklin, Highlands and Sylva; none has a route any more (Cashiers merged 30 Nov, the rest 14 Dec 2026)", () => {
     expect(TOWN_CONSTRUCTION.map((t) => t.townSlug)).toEqual(["franklin-nc", "highlands-nc", "sylva-nc"]);
-    for (const t of TOWN_CONSTRUCTION) expect(routes).toContain(`path="${t.path}" element={<TownConstruction slug="${t.townSlug}" />}`);
+    // SEO fix list, 14 Dec 2026: each path is a forced 301 to its city page, so no <Route> may claim it.
+    for (const t of TOWN_CONSTRUCTION) expect(routes).not.toContain(`path="${t.path}"`);
     // SEO handoff: /service-areas/cashiers-nc/construction is a 301 to the Cashiers page now.
     expect(routes).not.toContain('path="/service-areas/cashiers-nc/construction"');
   });
