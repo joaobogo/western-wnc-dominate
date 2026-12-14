@@ -25,6 +25,14 @@ http://highlandernc.com/*        https://highlandernc.com/:splat      301!
 http://www.highlandernc.com/*    https://highlandernc.com/:splat      301!
 https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 
+# SEO fix list, 14 Dec 2026 (section 5): redirect hygiene.
+# Any URL carrying the old "?_r=" cache-buster goes to the clean URL in one hop.
+/*                   _r=:r   /:splat      301!
+/finance             /financing           301!
+/finance/            /financing           301!
+/hibu-video-splash   /                    301!
+/hibu-video-splash/  /                    301!
+
 # ============================================================
 # SEO consolidation, 30 Nov 2026 (Nov 2026 core update recovery, John's handoff).
 # 118 rules from highlander-redirects.csv (each with its trailing-slash twin),

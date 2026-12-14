@@ -412,7 +412,8 @@ export const TownFAQ = ({
 export const TownEstimateCTA = ({ town }: { town: TownData }) => {
   const county = getTownCountyLink(town);
   // Town-mapped destination: the estimate form reads ?town= and pre-fills it.
-  const estimateHref = `/request-inspection?town=${town.slug}#request-inspection`;
+  // SEO fix list, 14 Dec 2026: no ?town= variants linked sitewide.
+  const estimateHref = "/request-inspection#request-inspection";
 
   return (
     <section

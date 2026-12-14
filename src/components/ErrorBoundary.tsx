@@ -26,11 +26,10 @@ function tryOneTimeHardReload(): boolean {
   } catch {
     return false; // sessionStorage unavailable (private mode)
   }
-  // Cache-busted hard reload so the browser refetches index.html and the new
-  // hashed chunk manifest instead of replaying the stale one.
-  const url = new URL(window.location.href);
-  url.searchParams.set("_r", Date.now().toString(36));
-  window.location.replace(url.toString());
+  // Hard reload so the browser revalidates the HTML and picks up the new hashed
+  // chunk manifest. (SEO fix list, 14 Dec 2026: no more "?_r=" cache-buster in
+  // the URL — those URLs were being crawled. Any that exist now 301 to the clean URL.)
+  window.location.reload();
   return true;
 }
 
