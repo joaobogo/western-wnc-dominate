@@ -260,7 +260,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       `Sylva sits in the Tuckasegee River valley at ${town.elevation}. Valley fog and river humidity mean roofs stay damp longer, so the problems we see most are moss on north-facing slopes, rotted decking at the eaves, and flashing that has quietly let water in around chimneys and walls for years.`,
       "On older downtown homes we keep the outside looking like it always has and fix what you can't see: underlayment, flashing and ventilation. For rental owners, we scope the job in writing up front and schedule it so the house isn't sitting empty longer than it has to. Permits go through Jackson County Permitting & Code Enforcement, here in Sylva.",
       // 11 Dec 2026 (NeuronWriter pass, "roofers sylva nc"): materials, metal and commercial, from the Sylva town data and the roof replacement page.
-      "For most Sylva homes, a dimensional asphalt shingle such as CertainTeed Landmark PRO is the practical choice, and algae-resistant shingle systems suit a valley where moss and damp are the main enemy. Metal roofing, including standing seam, is the longer-term option. We also handle commercial roof maintenance and replacement for downtown and Jackson County businesses.",
+      "For most Sylva homes, a dimensional asphalt shingle such as CertainTeed Landmark PRO is the practical choice, and algae-resistant shingle systems suit a valley where moss and damp are the main enemy. Metal roofing, including standing seam, is the longer-term option. We also handle commercial roof maintenance and replacement for Jackson County businesses.",
     ],
     proofHeading: "Recent work in Sylva",
     proof: [
@@ -304,7 +304,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       },
       {
         question: "Do you work on commercial roofs in Sylva?",
-        answer: "Yes. We do commercial roof maintenance and replacement for downtown and Jackson County businesses.",
+        answer: "Yes. We do commercial roof maintenance and replacement for Jackson County businesses.",
         link: { href: "/roofing/commercial", label: "Commercial roofing" },
       },
     ],

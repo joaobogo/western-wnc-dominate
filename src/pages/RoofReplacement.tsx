@@ -149,7 +149,7 @@ const faqs = [
   // used: what a replacement includes, the shingles we install and where we work.
   { q: "What does a roof replacement include besides new shingles?", a: "A full replacement removes the old roof down to the deck, inspects and repairs damaged decking, then installs new underlayment, flashing and ventilation before the finish material goes on. Cleanup is done daily, and the written proposal lists every one of these items so nothing is left to assume." },
   { q: "Which shingles does Highlander install?", a: "Our most-installed residential shingle is CertainTeed Landmark PRO, a dimensional asphalt shingle. We also install standing seam metal, Brava synthetic shake and slate, and cedar shake, and we recommend based on your elevation, wind exposure and style." },
-  { q: "Where do you replace roofs in Western North Carolina?", a: "We work from our Franklin office and Sylva showroom across Western North Carolina, including Franklin, Highlands, Cashiers, Sylva, Waynesville and the towns around them. Each town page covers local roof conditions and the showroom that serves it." },
+  { q: "Where do you replace roofs in Western North Carolina?", a: "We work from our Franklin office and Sylva showroom across Western North Carolina, including Franklin, Highlands, Cashiers, Sylva and the towns around them. Each town page covers local roof conditions and the showroom that serves it." },
 ];
 
 /* ═══════════════════════════════════════════
