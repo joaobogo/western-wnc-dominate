@@ -21,14 +21,15 @@ describe("December 2026 guide: Quick answer boxes", () => {
   const all = Object.entries(BLOG_QUICK_ANSWERS);
 
   it("covers the 10 blog question pages plus the extras, each live and indexable", () => {
-    // 10 question posts + the insurance extra + the Cashiers post (closed early, 3 Dec).
+    // 10 question posts + the insurance extra + the Cashiers post (closed early,
+    // 3 Dec), which moved to the main winter-prep post when it merged on 14 Dec.
     expect(all).toHaveLength(12);
     for (const [slug] of all) {
       const post = getBlogBySlug(slug);
       expect(post, slug).toBeTruthy();
       expect(post!.canonicalTo, slug).toBeFalsy();
       expect(post!.indexable, slug).not.toBe(false);
-      expect(post!.updated, slug).toBe(QA_UPDATED_DATE);
+      expect(post!.updated, slug).toBe(slug === "winter-roof-preparation-highlands" ? "2026-12-14" : QA_UPDATED_DATE);
       expect(sitemap, slug).toContain(`https://highlandernc.com/blog/${slug}<`);
     }
   });
@@ -121,7 +122,7 @@ describe("December 2026 guide: page fixes", () => {
 
   it("each page in the guide's summary has its visual (blistering: a pattern diagram until real photos)", () => {
     expect(Object.keys(BLOG_VISUALS).sort()).toEqual(
-      Object.keys(BLOG_QUICK_ANSWERS).filter((s) => s !== "fall-winter-preparation-cashiers-nc").sort(),
+      Object.keys(BLOG_QUICK_ANSWERS).filter((s) => s !== "winter-roof-preparation-highlands").sort(),
     );
     expect(readFileSync("src/pages/RoofingCostWNC.tsx", "utf8")).toContain("<CostRangesVisual />");
     const v = readFileSync("src/components/visuals/QuestionVisuals.tsx", "utf8");

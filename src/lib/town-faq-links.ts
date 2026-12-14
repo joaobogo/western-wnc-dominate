@@ -1,4 +1,4 @@
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import type { TownData } from "@/data/towns";
 
 export interface FaqLink {
@@ -73,7 +73,7 @@ export const getFaqServiceLink = (question: string, answer: string): FaqLink => 
 
 /** County hub page for the town this FAQ belongs to. */
 export const getTownCountyLink = (town: TownData): FaqLink | undefined => {
-  const county = counties.find((c) => c.name === town.county);
+  const county = linkableCounties.find((c) => c.name === town.county);
   if (!county) return undefined;
   return { label: county.name, href: `/service-areas/county/${county.slug}` };
 };

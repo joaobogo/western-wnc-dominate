@@ -336,7 +336,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "Who handles permits in Murphy?",
         answer: "Cherokee County inspections, in Murphy. Inside town limits the Town of Murphy is involved. We pull them.",
-        link: { href: "/service-areas/murphy-nc/roof-repair", label: "Roof repair in Murphy" },
+        link: { href: "/roofing/roof-repair", label: "Roof repair" },
       },
     ],
   }),

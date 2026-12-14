@@ -8393,15 +8393,24 @@ Don't pick materials based on looks alone. Let us help you select a palette that
   },
   {
     slug: "winter-roof-preparation-highlands",
-    title: "Preparing Your Highlands Home Roof for Winter",
-    excerpt: "Mountain winters punish unprepared roofs. Here's how to winterize your Highlands home before the first freeze.",
+    title: "Preparing a Mountain Home Roof for Winter",
+    excerpt: "Mountain winters punish unprepared roofs. Here's how to get your roof, gutters, attic and exterior ready before the first hard freeze.",
     category: "Maintenance",
     date: "2025-11-12",
-    image: "/media/d38f214a-winter-roof-preparation-highlands.webp", readTime: "5 min",
+    updated: "2026-12-14",
+    image: "/media/d38f214a-winter-roof-preparation-highlands.webp", readTime: "8 min",
     town: "Highlands",
-    metaTitle: "Winter Roof Preparation for Highlands, NC | Highlander Building Services",
+    metaTitle: "Winter Roof Preparation for Mountain Homes | Highlander Building Services",
     metaDescription: "Prepare your Highlands, NC roof for winter. Expert winterization tips for mountain homes from Highlander Building Services.",
     content: `[Highlands](/service-areas/highlands-nc) winters bring heavy snow, ice, freezing rain, and sustained low temperatures that test every roof. Preparation before the first freeze is critical.
+
+## Why Winter Is Harder on a Mountain Home
+
+At elevation a house sees more freeze-thaw cycles, more ice at the eaves and more sustained wind than a home in the valley. Water that sits in a clogged gutter or behind a lifted shingle freezes, expands and opens the gap a little wider each cycle. That is why most of this list is about keeping water moving and the roof edges sealed before the first hard freeze. Our [roof lifespan guide](/blog/roof-lifespan-mountain-home-wnc) explains how elevation shortens the life of every roofing material.
+
+## When to Do It
+
+After the leaves drop and before the first hard freeze. Late October through November is the usual window.
 
 ## Pre-Winter Checklist
 
@@ -8411,6 +8420,9 @@ Don't pick materials based on looks alone. Let us help you select a palette that
 - Verify ridge cap integrity
 - Check valley flashing for debris buildup
 - Assess chimney cap and crown condition
+- Confirm ice and water shield runs along the eaves on older roofs
+- Check sealant at chimneys and skylights, and look for cracked plumbing vent boots
+- Photograph the roof's current condition so you can compare it after winter
 
 ### Maintenance Tasks
 - Clean all gutters and downspouts thoroughly
@@ -8418,11 +8430,48 @@ Don't pick materials based on looks alone. Let us help you select a palette that
 - Trim overhanging branches (snow load + ice = branch falls)
 - Seal any visible gaps or cracks in flashing
 - Verify attic insulation depth (R-38 minimum recommended)
+- Fix any known repair items now, so they do not sit through freeze cycles
 
 ### Ventilation Check
 - Ensure soffit vents are clear and unblocked
 - Verify ridge vent is functional
 - Check bathroom and kitchen exhaust venting
+
+Good attic ventilation is one of the strongest defenses against ice dams. While you are in the attic, look for damp insulation or staining, and for daylight showing where there should be none.
+
+## Gutters and Drainage
+
+Gutters that overflow in winter freeze into heavy, damaging ice. On wooded lots, a full cleaning after leaf drop is not optional.
+
+- Confirm every downspout is attached and clear
+- Put downspout extensions or splash blocks in place
+- Look for erosion at the downspout outlets
+- Clear valleys and any other spots where debris collects
+
+## Chimney and Vents
+
+- Check chimney caps and screens
+- Make sure any wood stove or fireplace flue is ready for winter use
+- Look for animals or nests that need removing
+
+## Exterior and Grounds
+
+- Check siding, trim and fascia for damage or moisture
+- Check window and door frames, and replace cracked or missing exterior sealant
+- Remove dead trees within reach of the house
+- Clear leaves away from the foundation, and confirm the ground still slopes water away from the home
+- Store or cover outdoor furniture
+
+## Water and Plumbing
+
+Follow your plumber's advice. On a second home this often means draining exposed lines, winterizing outdoor spigots, setting the thermostat for a long absence and confirming freeze protection where it is needed.
+
+## If the House Sits Empty for the Winter
+
+- Arrange regular exterior checks with a trusted contact or local service
+- Ask for an inspection after any major storm
+- Keep dated photos from each check
+- Agree in advance who can approve an urgent repair
 
 ## Common Winter Roof Problems in Highlands
 
@@ -8431,9 +8480,32 @@ Don't pick materials based on looks alone. Let us help you select a palette that
 - **Snow load stress** on older structures
 - **Freeze-thaw cycling** that deteriorates sealants and flashing
 
+## What to Watch for Once Winter Arrives
+
+In winter, watch rather than work:
+
+- Ice building up at the eaves, especially on north-facing slopes
+- Icicles that keep coming back in the same spot
+- New ceiling stains after a snow
+- Any change in attic moisture where you can see it
+
+Do not climb on the roof to remove snow or ice.
+
 ## Schedule Pre-Winter Inspection
 
-Don't wait for the first storm. Call ${PHONE_DISPLAY} to schedule a pre-winter roof assessment for your Highlands home.`,
+Don't wait for the first storm. Call ${PHONE_DISPLAY} or [request an inspection](/request-inspection) to schedule a pre-winter roof assessment for your Highlands home. We also handle [roof repair](/roofing/roof-repair) and [seamless gutters](/roofing/gutters).`,
+    faqs: [
+      { question: "When should I get my roof ready for winter?", answer: "After the leaves drop and before the first hard freeze. Late October through November is the usual window in the mountains." },
+      { question: "How important is a fall roof inspection?", answer: "Very. Small problems that are cheap to fix in the fall can become expensive after a winter of freeze-thaw cycles." },
+      { question: "Should I shut off the water in a second home for the winter?", answer: "Follow your plumber's advice. Many second-home owners drain exposed lines and winterize outdoor spigots, fully or partly, depending on how the house is used." },
+      { question: "Is snow load a concern on a mountain roof?", answer: "A properly built roof usually handles it, but snow lingers on north-facing slopes and drifts against dormers. Good drainage and ventilation help." },
+      { question: "Can Highlander check on my home during the winter?", answer: "Yes. We do winter exterior checks and post-storm inspections for second-home owners." },
+    ],
+    relatedServices: [
+      { label: "Request an Inspection", path: "/request-inspection" },
+      { label: "Roof Repair", path: "/roofing/roof-repair" },
+      { label: "Seamless Gutters", path: "/roofing/gutters" },
+    ],
   },
   // ── Construction Insights ──
   // ── Project Spotlights ──
@@ -9007,14 +9079,14 @@ Learn more about [seamless gutter installation](/roofing/gutters) and [roof repa
   },
   {
     slug: "seamless-gutters-highlands-nc",
-    title: "Seamless Gutters in Highlands, NC: Protecting Mountain Homes From Heavy Rain",
+    title: "Seamless Gutters: Protecting Mountain Homes From Heavy Rain",
     excerpt: "How seamless aluminum gutters protect Highlands, NC mountain homes from the region's heavy annual rainfall and heavy tree cover.",
     category: "Maintenance",
     date: "2026-07-09",
     image: "/media/wnc-copper-gutters.jpg",
     readTime: "6 min",
     town: "Highlands",
-    metaTitle: "Seamless Gutters in Highlands, NC | Highlander Building Services",
+    metaTitle: "Seamless Gutters for Mountain Homes | Highlander Building Services",
     metaDescription: "Seamless gutters for Highlands, NC mountain homes — why they matter, how they're sized, and what to expect from installation.",
     content: `Highlands catches an outsized share of Southeast rainfall. A gutter system that moves that water quickly, cleanly, and away from the foundation is one of the highest-ROI details on a mountain home.
 
@@ -9047,14 +9119,14 @@ Learn more about our [seamless gutter installation](/roofing/gutters), [our roof
   },
   {
     slug: "gutter-replacement-cashiers-nc",
-    title: "Gutter Replacement in Cashiers, NC: Signs It Is Time to Upgrade",
+    title: "Gutter Replacement: Signs It Is Time to Upgrade",
     excerpt: "How to tell when Cashiers, NC gutters are past repair — and what a proper replacement should include.",
     category: "Maintenance",
     date: "2026-07-09",
     image: "/media/wnc-copper-gutters.jpg",
     readTime: "6 min",
     town: "Cashiers",
-    metaTitle: "Gutter Replacement in Cashiers, NC | Highlander",
+    metaTitle: "Gutter Replacement Signs | Highlander",
     metaDescription: "Cashiers, NC gutter replacement — the signs your system is past repair and what to expect from a proper seamless installation.",
     content: `Old gutters fail slowly, then all at once. Here's how Cashiers homeowners can tell when it's time to plan a replacement rather than another patch.
 
@@ -9212,14 +9284,14 @@ const batch4And5Posts: BlogPost[] = [
   // ── Batch 4: Construction, Design, Outdoor Living ─────────────────────────
   {
     slug: "construction-services-franklin-nc",
-    title: "Construction Services in Franklin, NC: What to Know Before Starting a Project",
+    title: "Construction Services: What to Know Before Starting a Project",
     excerpt: "A practical guide to planning a construction project in Franklin, NC — from first idea to Design & Consultation Agreement.",
     category: "Construction",
     date: "2026-07-15",
     image: "/media/wnc-winter-ice-dam.jpg",
     readTime: "7 min",
     town: "Franklin",
-    metaTitle: "Construction in Franklin, NC: Before You Start | Highlander",
+    metaTitle: "Construction Projects: Before You Start | Highlander",
     metaDescription: "Planning an addition, porch, or remodel in Franklin, NC? Here's how Highlander's design team and construction division approach mountain projects.",
     content: `Franklin homeowners planning an addition, porch, or larger remodel often start with a sketch, a Pinterest board, or a vague sense that "we need more space." Highlander's construction division works with Macon County homeowners at exactly that stage — before drawings exist — to help shape a workable project.
 
@@ -9288,14 +9360,14 @@ Our in-house design team — led by our Design Lead — produces the drawings. Y
   },
   {
     slug: "outdoor-living-cashiers-nc-mountain-homes",
-    title: "Outdoor Living in Cashiers, NC: Planning Spaces for Mountain Homes",
+    title: "Outdoor Living: Planning Spaces for Mountain Homes",
     excerpt: "How to plan porches, patios, and outdoor living spaces for Cashiers, NC mountain homes — with view, weather, and daily use in mind.",
     category: "Outdoor Living",
     date: "2026-07-15",
     image: "/media/5d4806f2-outdoor-living-cashiers.webp",
     readTime: "7 min",
     town: "Cashiers",
-    metaTitle: "Outdoor Living in Cashiers, NC | Highlander",
+    metaTitle: "Outdoor Living for Mountain Homes | Highlander",
     metaDescription: "Planning porches, patios, and outdoor living for Cashiers, NC mountain homes. Highlander's design team plans around view, weather, and use.",
     content: `Outdoor living in Cashiers is less about square footage and more about how the space is used across the seasons. A well-planned porch or patio changes how the home lives.
 
@@ -9321,14 +9393,14 @@ How the new space connects to the kitchen, living, or primary suite matters more
   // ── Batch 5: Local Service Area + Seasonal SEO ────────────────────────────
   {
     slug: "roofing-company-highlands-nc-local-factors",
-    title: "Roofing Company in Highlands, NC: Local Factors That Matter",
+    title: "Choosing a Mountain Roofing Company: Local Factors That Matter",
     excerpt: "What sets a real Highlands, NC roofing company apart — elevation experience, access, and mountain-climate detail.",
     category: "Local",
     date: "2026-07-20",
     image: "/media/0daf5abd-roofing-company-highlands-nc-local-factors.webp",
     readTime: "7 min",
     town: "Highlands",
-    metaTitle: "Roofing Company in Highlands, NC | Highlander",
+    metaTitle: "Choosing a Mountain Roofing Company | Highlander",
     metaDescription: "Choosing a roofing company in Highlands, NC? Elevation, access, and detailing matter. Here's what to look for before you hire.",
     content: `Highlands roofing is not the same job as roofing in Asheville or Charlotte. Elevation, access, and detailing all change what "good" looks like.
 
@@ -10339,6 +10411,13 @@ const BLOG_CONSOLIDATIONS: Record<string, { target: string; canonicalTo?: string
   "gutter-drainage-roof-problems-franklin-nc": { target: "/blog/gutter-installation-franklin-nc" },
   "roof-repair-vs-replacement-highlands-nc": { target: "/service-areas/highlands-nc" },
   "roofing-project-planning-highlands-nc": { target: "/blog/roof-replacement-timeline" },
+
+  // SEO fix list, 14 Dec 2026 (section 6): 61% the same text as the Highlands
+  // post, which already has every section. The other town-named posts share
+  // at most 16% with any post and stay.
+  "mountain-construction-project-cashiers-nc": { target: "/blog/construction-project-highlands-nc" },
+  // 14 Dec 2026 (John): merged into the main winter-prep post.
+  "fall-winter-preparation-cashiers-nc": { target: "/blog/winter-roof-preparation-highlands" },
 };
 
 for (const post of blogPosts) {

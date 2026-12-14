@@ -5,7 +5,8 @@ import { ScrollReveal } from "@/components/motion";
 import { FRANKLIN, SYLVA } from "@/data/business";
 
 /**
- * Homepage body links into the six priority local markets and the two
+ * Homepage body links into the four core markets (SEO fix list, 14 Dec 2026:
+ * outer towns such as Waynesville and Bryson City are no longer linked here) and the two
  * physical showrooms. Anchors are descriptive ("roofing contractor in
  * Highlands, NC") so the target page's intent is obvious to a reader and
  * to a crawler — no "learn more" links.
@@ -31,16 +32,6 @@ const townLinks: { anchor: string; to: string; note: string }[] = [
     to: "/service-areas/franklin-nc",
     note: "Cartoogechaye, Iotla, Holly Springs and the rest of our home market.",
   },
-  {
-    anchor: "roofing contractor in Waynesville, NC",
-    to: "/service-areas/waynesville-nc",
-    note: "Haywood County freeze-thaw cycles, historic districts, hillside builds.",
-  },
-  {
-    anchor: "roofer in Bryson City, NC",
-    to: "/service-areas/bryson-city-nc",
-    note: "Cabins and short-term rentals scheduled around the booking calendar.",
-  },
 ];
 
 const PriorityLocalLinks = () => (
@@ -56,7 +47,7 @@ const PriorityLocalLinks = () => (
       </p>
     </ScrollReveal>
 
-    <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid gap-4 md:grid-cols-2">
       {townLinks.map((t) => (
         <li key={t.to}>
           <Link

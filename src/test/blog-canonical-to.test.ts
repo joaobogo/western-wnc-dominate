@@ -29,6 +29,9 @@ describe("blog consolidation (canonicalTo)", () => {
     "gutter-drainage-roof-problems-franklin-nc",
     "roof-repair-vs-replacement-highlands-nc",
     "roofing-project-planning-highlands-nc",
+    // SEO fix list, 14 Dec 2026: 61% the same text as construction-project-highlands-nc.
+    "mountain-construction-project-cashiers-nc",
+    "fall-winter-preparation-cashiers-nc",
   ];
 
   it("only the owner-confirmed clusters are folded", () => {

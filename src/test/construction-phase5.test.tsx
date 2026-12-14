@@ -1,3 +1,4 @@
+import { mergedTarget } from "@/data/seo-consolidation";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { cleanup, render } from "@testing-library/react";
@@ -18,16 +19,20 @@ const routes = readFileSync("src/App.tsx", "utf8");
 const TOWN_NAME: Record<string, string> = { "franklin-nc": "Franklin", "highlands-nc": "Highlands", "cashiers-nc": "Cashiers", "sylva-nc": "Sylva" };
 
 describe("town construction pages", () => {
-  it("cover Franklin, Highlands and the Sylva page, each with its own route (Cashiers merged 30 Nov 2026)", () => {
+  it("cover Franklin, Highlands and Sylva; none has a route any more (Cashiers merged 30 Nov, the rest 14 Dec 2026)", () => {
     expect(TOWN_CONSTRUCTION.map((t) => t.townSlug)).toEqual(["franklin-nc", "highlands-nc", "sylva-nc"]);
-    for (const t of TOWN_CONSTRUCTION) expect(routes).toContain(`path="${t.path}" element={<TownConstruction slug="${t.townSlug}" />}`);
+    // SEO fix list, 14 Dec 2026: each path is a forced 301 to its city page, so no <Route> may claim it.
+    for (const t of TOWN_CONSTRUCTION) expect(routes).not.toContain(`path="${t.path}"`);
     // SEO handoff: /service-areas/cashiers-nc/construction is a 301 to the Cashiers page now.
     expect(routes).not.toContain('path="/service-areas/cashiers-nc/construction"');
   });
 
-  it("Sylva construction is indexable and listed for the town links", () => {
-    expect(indexableServiceTownPairs()).toContainEqual({ townSlug: "sylva-nc", serviceSlug: "construction" });
-    expect(INDEXABLE_TOWN_SERVICES.construction).toContain("sylva-nc");
+  it("14 Dec 2026: the town construction pages are retired (301 to the city page), not indexable or linked", () => {
+    for (const t of ["franklin-nc", "highlands-nc", "sylva-nc"]) {
+      expect(indexableServiceTownPairs(), t).not.toContainEqual({ townSlug: t, serviceSlug: "construction" });
+      expect(mergedTarget(`/service-areas/${t}/construction`), t).toBe(`/service-areas/${t}`);
+    }
+    expect(INDEXABLE_TOWN_SERVICES.construction).toBeUndefined();
   });
 
   it("titles and metas are unique, within limits, and don't collide with the hub", () => {

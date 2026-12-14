@@ -10,7 +10,6 @@ import logo from "@/assets/logo.svg";
 import SocialLinks from "@/components/SocialLinks";
 import LeaveReviewLink from "@/components/trust/LeaveReviewLink";
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import { towns } from "@/data/towns";
 import { openConsentPreferences } from "@/lib/consent";
 import { SNAPSHOT_DAY } from "@/data/google-reviews-snapshot";
 
@@ -83,17 +82,6 @@ const tier1Areas = [
   { label: "Franklin Showroom", href: "/locations/franklin-nc" },
   { label: "Sylva Showroom", href: "/locations/sylva-nc" },
 ];
-
-// Tier 2 — every remaining town page (all indexable), generated from the town
-// data so the footer link map stays complete for crawlers as new markets are
-// added. County hubs and noindex service×town pages are never linked here.
-const tier1Slugs = new Set(tier1Areas.map((a) => a.href));
-const tier2Areas = towns
-  // Non-indexable towns (H3) are not linked from the sitewide footer.
-  .filter((t) => t.indexable !== false)
-  .map((t) => ({ label: t.name, href: `/service-areas/${t.slug}` }))
-  .filter((t) => !tier1Slugs.has(t.href))
-  .sort((a, b) => a.label.localeCompare(b.label));
 
 const FooterLink = React.forwardRef<
   HTMLAnchorElement,
@@ -334,17 +322,7 @@ const Footer = ({ onEstimateClick }: FooterProps = {}) => {
             <FooterGroup title="Primary Markets" label="Primary markets">
               {tier1Areas.map((l) => <FooterLink key={l.href} to={l.href}>{l.label}</FooterLink>)}
             </FooterGroup>
-            <FooterGroup title="Also Serving" label="Additional service areas" className="md:mt-8" navClassName="flex-wrap gap-x-3 gap-y-1">
-              {tier2Areas.map((l) => (
-                <Link
-                  key={l.href}
-                  to={l.href}
-                  className="text-body-xs font-body text-muted-foreground hover:text-primary transition-colors py-2.5 md:py-1"
-                >
-                  {l.label}
-                </Link>
-              ))}
-            </FooterGroup>
+            {/* SEO fix list, 14 Dec 2026 (HL-103): the "Also Serving" block of 13 town links is gone. */}
             <Link
               to="/service-areas"
               className="mt-5 min-h-[44px] text-body-xs font-body font-semibold text-primary hover:text-primary/80 transition-colors inline-flex items-center gap-1.5"

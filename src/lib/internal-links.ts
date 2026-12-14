@@ -5,7 +5,7 @@ import { blogIndex } from "@/data/blog-index.generated";
 
 // Folded posts (canonicalTo set, P3.5) never appear in link blocks.
 const blogPosts = blogIndex.filter((p) => !p.canonicalTo);
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import { towns } from "@/data/towns";
 import type { RelatedLinkItem } from "@/components/RelatedLinks";
 
@@ -17,7 +17,7 @@ export const countySlug = (county: string) =>
 export const getCountyHubLink = (county?: string): RelatedLinkItem | null => {
   if (!county) return null;
   const slug = countySlug(county);
-  const hub = counties.find((c) => c.slug === slug);
+  const hub = linkableCounties.find((c) => c.slug === slug);
   if (!hub) return null;
   return {
     label: `${county} Roofing & Construction Hub`,

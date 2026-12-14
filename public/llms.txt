@@ -122,43 +122,25 @@ Founded: 2017
 ### Service areas
 
 - https://highlandernc.com/service-areas
-- https://highlandernc.com/service-areas/asheville-nc/metal-roofing
 - https://highlandernc.com/service-areas/brevard-nc
-- https://highlandernc.com/service-areas/brevard-nc/roof-replacement
 - https://highlandernc.com/service-areas/bryson-city-nc
-- https://highlandernc.com/service-areas/bryson-city-nc/metal-roofing
 - https://highlandernc.com/service-areas/cashiers-nc
 - https://highlandernc.com/service-areas/cherokee-nc
-- https://highlandernc.com/service-areas/cherokee-nc/metal-roofing
-- https://highlandernc.com/service-areas/county/haywood-county
 - https://highlandernc.com/service-areas/county/jackson-county
 - https://highlandernc.com/service-areas/county/macon-county
 - https://highlandernc.com/service-areas/cullowhee-nc
 - https://highlandernc.com/service-areas/dillsboro-nc
 - https://highlandernc.com/service-areas/franklin-nc
-- https://highlandernc.com/service-areas/franklin-nc/construction
 - https://highlandernc.com/service-areas/hayesville-nc
-- https://highlandernc.com/service-areas/hayesville-nc/construction
-- https://highlandernc.com/service-areas/hendersonville-nc/metal-roofing
-- https://highlandernc.com/service-areas/hendersonville-nc/roof-repair
 - https://highlandernc.com/service-areas/highlands-nc
-- https://highlandernc.com/service-areas/highlands-nc/construction
-- https://highlandernc.com/service-areas/highlands-nc/outdoor-living
 - https://highlandernc.com/service-areas/lake-glenville-nc
 - https://highlandernc.com/service-areas/lake-toxaway-nc
-- https://highlandernc.com/service-areas/lake-toxaway-nc/construction
-- https://highlandernc.com/service-areas/lake-toxaway-nc/roof-repair
 - https://highlandernc.com/service-areas/murphy-nc
-- https://highlandernc.com/service-areas/murphy-nc/construction
-- https://highlandernc.com/service-areas/murphy-nc/roof-repair
 - https://highlandernc.com/service-areas/otto-nc
 - https://highlandernc.com/service-areas/sapphire-nc
 - https://highlandernc.com/service-areas/scaly-mountain-nc
 - https://highlandernc.com/service-areas/sylva-nc
-- https://highlandernc.com/service-areas/sylva-nc/construction
-- https://highlandernc.com/service-areas/sylva-nc/metal-roofing
 - https://highlandernc.com/service-areas/waynesville-nc
-- https://highlandernc.com/service-areas/waynesville-nc/roofing
 
 ### Project case studies
 
@@ -210,7 +192,6 @@ Founded: 2017
 - https://highlandernc.com/blog/emergency-roof-repair-wnc
 - https://highlandernc.com/blog/energy-efficient-roofing
 - https://highlandernc.com/blog/exterior-maintenance-checklist-highlands-nc
-- https://highlandernc.com/blog/fall-winter-preparation-cashiers-nc
 - https://highlandernc.com/blog/fascia-and-soffit-repair
 - https://highlandernc.com/blog/floor-plan-modernization-older-homes
 - https://highlandernc.com/blog/gutter-guards-worth-it-western-nc
@@ -242,7 +223,6 @@ Founded: 2017
 - https://highlandernc.com/blog/metal-vs-shingle-roof-western-nc
 - https://highlandernc.com/blog/modern-mountain-design-trends-2026
 - https://highlandernc.com/blog/moss-on-roof-removal
-- https://highlandernc.com/blog/mountain-construction-project-cashiers-nc
 - https://highlandernc.com/blog/mountain-roof-ventilation-science
 - https://highlandernc.com/blog/outdoor-fireplace-on-deck
 - https://highlandernc.com/blog/outdoor-living-cashiers-nc-mountain-homes

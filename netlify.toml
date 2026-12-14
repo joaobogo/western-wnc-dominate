@@ -28,3 +28,9 @@
 # and unknown URLs fall through to dist/404.html with a real 404 status.
 # Scoped SPA rewrites for app-only paths live in public/_redirects, below the
 # 301! rules. Keep the two files in sync.
+
+# SEO fix list, 14 Dec 2026: strip the old "?_r=" cache-buster with one 301.
+# (A _redirects query rule kept the parameter on the target and looped.)
+[[edge_functions]]
+  function = "strip-r-param"
+  path = "/*"

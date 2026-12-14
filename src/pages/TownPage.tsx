@@ -22,7 +22,6 @@ import InspectionForm from "@/components/InspectionForm";
 import TownLocalServiceBlocks from "@/components/TownLocalServiceBlocks";
 import TartanBackground from "@/components/TartanBackground";
 import TownProofBlock from "@/components/TownProofBlock";
-import NearbyTowns from "@/components/NearbyTowns";
 import {
   TownEmergencyBand,
   TownServicesGrid,
@@ -35,14 +34,13 @@ import { getTownProofContent } from "@/data/town-proof";
 import { getTownFAQs } from "@/data/town-faqs-generated";
 import { getCityPageCopy } from "@/data/city-page-copy";
 import { AUTHORED_TOWN_FAQS } from "@/data/town-faqs-authored";
+import ServiceAreasLine from "@/components/seo/ServiceAreasLine";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import LocalProjectProof from "@/components/trust/LocalProjectProof";
-import LocalLinkWeb from "@/components/LocalLinkWeb";
-import { getTownLinkWeb } from "@/lib/local-link-graph";
 import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
-import { counties } from "@/data/counties";
+import { linkableCounties } from "@/data/counties";
 import CityProofList from "@/components/town/CityProofList";
 import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
@@ -89,7 +87,7 @@ const TownPage = () => {
   // nc" — this page covers Franklin neighborhoods and links up to the homepage.
   const isPrimaryTownPage = town.slug === "franklin-nc";
   // County hub link (Asheville / Buncombe stays out of this pass).
-  const countyPage = counties.find((c) => c.towns.includes(town.name) && c.slug !== "buncombe-county");
+  const countyPage = linkableCounties.find((c) => c.towns.includes(town.name) && c.slug !== "buncombe-county");
 
   const leadParagraph = copy ? copy.intro : isPrimaryTownPage
     ? `Highlander Building Services is a ${town.name}, NC roofing contractor with its headquarters and showroom in town. This page covers the neighborhoods and roofing needs we serve from here, from residential to commercial roofing.`
@@ -484,16 +482,8 @@ const TownPage = () => {
         {/* 6. TOWN-SPECIFIC FAQ */}
         <TownFAQ town={town} faqs={townFaqs} />
 
-        {/* 7. NEARBY COVERAGE */}
-        <NearbyTowns currentTown={town} />
-
-        {!isPrimaryTownPage && (
-          <LocalLinkWeb
-            heading={`Everything we cover around ${town.name}`}
-            intro={`Local service pages, neighboring towns, ${town.county} coverage, and field guides written for mountain conditions.`}
-            groups={getTownLinkWeb(town)}
-          />
-        )}
+        {/* 7. SEO fix list, 14 Dec 2026: one line to the hub replaces the nearby-town and local link blocks. */}
+        <ServiceAreasLine />
 
         {/* 8. PHYSICAL SHOWROOM IN THIS TOWN */}
         {!isPrimaryTownPage && showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (

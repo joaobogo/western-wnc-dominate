@@ -122,9 +122,10 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/maggie-valley-nc": "/service-areas/waynesville-nc",
   "/service-areas/tuckasegee-nc": "/service-areas/sylva-nc",
   "/service-areas/highlands": "/service-areas/highlands-nc",
-  "/service-areas/county/buncombe-county": "/service-areas/county/haywood-county",
-  "/service-areas/county/madison-county": "/service-areas/county/haywood-county",
-  "/service-areas/county/henderson-county": "/service-areas/county/haywood-county",
+  // 14 Dec 2026: these used to point at the Haywood hub, which is now noindex.
+  "/service-areas/county/buncombe-county": "/service-areas",
+  "/service-areas/county/madison-county": "/service-areas",
+  "/service-areas/county/henderson-county": "/service-areas",
   "/service-areas/county/swain-county": "/service-areas/county/jackson-county",
   "/service-areas/county/transylvania-county": "/service-areas/county/jackson-county",
   "/service-areas/county/cherokee-county": "/service-areas/county/macon-county",
@@ -168,6 +169,27 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/whittier-nc/roof-replacement": "/service-areas/waynesville-nc",
   "/service-areas/whittier-nc/roofing": "/service-areas/waynesville-nc",
   "/service-areas/whittier-nc/storm-damage": "/service-areas/waynesville-nc",
+  // SEO fix list, 14 Dec 2026 (John): the 16 city x service pages kept on 30 Nov are
+  // retired too (79-86% the same text). Core towns go to their city page, outer
+  // towns to the matching service page. hendersonville-nc/roof-repair followed later
+  // the same day (John), to the main roof repair page.
+  "/service-areas/franklin-nc/construction": "/service-areas/franklin-nc",
+  "/service-areas/highlands-nc/construction": "/service-areas/highlands-nc",
+  "/service-areas/highlands-nc/outdoor-living": "/service-areas/highlands-nc",
+  "/service-areas/sylva-nc/construction": "/service-areas/sylva-nc",
+  "/service-areas/sylva-nc/metal-roofing": "/service-areas/sylva-nc",
+  "/service-areas/asheville-nc/metal-roofing": "/roofing/metal",
+  "/service-areas/hendersonville-nc/metal-roofing": "/roofing/metal",
+  "/service-areas/bryson-city-nc/metal-roofing": "/roofing/metal",
+  "/service-areas/cherokee-nc/metal-roofing": "/roofing/metal",
+  "/service-areas/brevard-nc/roof-replacement": "/roofing/roof-replacement",
+  "/service-areas/waynesville-nc/roofing": "/roofing",
+  "/service-areas/murphy-nc/roof-repair": "/roofing/roof-repair",
+  "/service-areas/lake-toxaway-nc/roof-repair": "/roofing/roof-repair",
+  "/service-areas/murphy-nc/construction": "/construction",
+  "/service-areas/hayesville-nc/construction": "/construction",
+  "/service-areas/lake-toxaway-nc/construction": "/construction",
+  "/service-areas/hendersonville-nc/roof-repair": "/roofing/roof-repair",
 };
 
 /** Small towns folded into a main city page (their whole /service-areas/{slug} tree is redirected). */
@@ -243,36 +265,10 @@ export const proseList = (items: readonly string[]): string =>
  * (11 of them had no internal link and were noindex before round 2).
  */
 export const KEPT_PAGE_LINKS: Readonly<Record<string, readonly { href: string; label: string }[]>> = {
-  "hendersonville-nc": [
-    { href: "/service-areas/hendersonville-nc/roof-repair", label: "Roof repair in Hendersonville" },
-    { href: "/service-areas/hendersonville-nc/metal-roofing", label: "Metal roofing in Hendersonville" },
-  ],
-  "asheville-nc": [{ href: "/service-areas/asheville-nc/metal-roofing", label: "Metal roofing in Asheville" }],
-  "murphy-nc": [
-    { href: "/service-areas/murphy-nc/construction", label: "Home additions & construction in Murphy" },
-    { href: "/service-areas/murphy-nc/roof-repair", label: "Roof repair in Murphy" },
-  ],
-  "brevard-nc": [{ href: "/service-areas/brevard-nc/roof-replacement", label: "Roof replacement in Brevard" }],
-  "lake-toxaway-nc": [
-    { href: "/service-areas/lake-toxaway-nc/roof-repair", label: "Roof repair at Lake Toxaway" },
-    { href: "/service-areas/lake-toxaway-nc/construction", label: "Additions & outdoor living at Lake Toxaway" },
-  ],
-  "bryson-city-nc": [{ href: "/service-areas/bryson-city-nc/metal-roofing", label: "Metal roofing in Bryson City" }],
-  "hayesville-nc": [{ href: "/service-areas/hayesville-nc/construction", label: "Lakefront decks & additions in Hayesville" }],
-  "cherokee-nc": [{ href: "/service-areas/cherokee-nc/metal-roofing", label: "Metal roofing in Cherokee" }],
-  "sylva-nc": [
-    { href: "/service-areas/sylva-nc/construction", label: "Porches, additions & renovations in Sylva" },
-    { href: "/service-areas/sylva-nc/metal-roofing", label: "Metal roofing in Sylva" },
-  ],
-  "franklin-nc": [{ href: "/service-areas/franklin-nc/construction", label: "Additions & construction in Franklin" }],
-  "highlands-nc": [
-    { href: "/service-areas/highlands-nc/construction", label: "Renovations, porches & additions in Highlands" },
-    { href: "/service-areas/highlands-nc/outdoor-living", label: "Outdoor living in Highlands" },
-  ],
-  "waynesville-nc": [{ href: "/service-areas/waynesville-nc/roofing", label: "Roofing in Waynesville" }],
+  // 14 Dec 2026: all 17 are retired (MERGE_MAP); none is linked any more.
 };
 
-/** Every kept city x service page (the 17), as paths. */
+/** Every kept city x service page, as paths (none since 14 Dec 2026). */
 export const KEPT_SERVICE_TOWN_PAGES: ReadonlySet<string> = new Set(
   Object.values(KEPT_PAGE_LINKS).flatMap((links) => links.map((l) => l.href)),
 );
