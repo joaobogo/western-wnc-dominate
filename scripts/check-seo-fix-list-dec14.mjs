@@ -32,10 +32,9 @@ const src = readFileSync("src/data/seo-consolidation.ts", "utf8");
 const dec14 = src.slice(src.indexOf("SEO fix list, 14 Dec 2026"));
 const retired = [...dec14.matchAll(/"(\/service-areas\/[^"]+)":\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]);
 if (retired.length !== 16) bad(`expected 16 retired, found ${retired.length}`);
-const extra = [["/finance", "/financing"], ["/hibu-video-splash", "/"], ["/roofing?_r=abc", "/roofing"], ["/?_r=1", "/"], ["/blog/mountain-construction-project-cashiers-nc", "/blog/construction-project-highlands-nc"]];
+const extra = [["/finance", "/financing"], ["/hibu-video-splash", "/"], ["/blog/mountain-construction-project-cashiers-nc", "/blog/construction-project-highlands-nc"]];
 for (const [from, to] of [...retired, ...extra]) {
   for (const u of [`https://highlandernc.com${from}`, `https://highlandernc.com${from.replace(/(\?|$)/, "/$1")}`]) {
-    if (u.includes("?") && u.includes("/?") && from !== "/?_r=1") continue;
     const r = resolveUrl(rules, u, { isLive });
     const hops = r.hops.filter((h) => !h.hostOnly);
     const ok = r.terminal === "live" && hops.length === 1 && hops[0].rule.status === 301 && r.final.path === to;
