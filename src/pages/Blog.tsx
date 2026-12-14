@@ -1,6 +1,6 @@
 import { useState, useMemo } from "react";
 import { mediaSrcSet, mediaWebp } from "@/lib/media-srcset";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowRight, Clock, Search, BookOpen, Zap, Mountain,
@@ -72,7 +72,12 @@ const getSeasonalContext = () => {
 
 const Blog = () => {
   const [activeCategory, setActiveCategory] = useState("All");
-  const [searchQuery, setSearchQuery] = useState("");
+  // SEO fix list, 14 Dec 2026: /blog?q= (the WebSite SearchAction target) is a
+  // search-results view. It prefills the search box and is noindexed; robots.txt
+  // also disallows it.
+  const [searchParams] = useSearchParams();
+  const urlQuery = searchParams.get("q");
+  const [searchQuery, setSearchQuery] = useState(urlQuery ?? "");
   const [sortOrder, setSortOrder] = useState<"newest" | "oldest">("newest");
   /* Mobile audit F6: rendering every post made this page 145 screens tall on a
      375px screen. Show a page at a time; "Load more" keeps every post reachable
@@ -111,6 +116,7 @@ const Blog = () => {
         title="Roofing & Construction Blog | Western NC Guides"
         description="Roofing and construction guidance for Western North Carolina: material comparisons, storm damage guides, maintenance tips, and local cost insight."
         path="/blog"
+        noindex={urlQuery !== null ? "follow" : false}
         jsonLd={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Blog", url: "/blog" }])}
       />
       <Header />

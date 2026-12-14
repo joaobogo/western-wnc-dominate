@@ -20,6 +20,7 @@ import { getTownBySlug } from "@/data/towns";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import FastLeadForm from "@/components/FastLeadForm";
 import FinancingTeaser from "@/components/conversion/FinancingTeaser";
+import ServiceAreasLine from "@/components/seo/ServiceAreasLine";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import ServiceInternalLinks from "@/components/ServiceInternalLinks";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
@@ -294,6 +295,7 @@ const MetalRoofing = () => {
               </section>
             )}
             <ServiceInternalLinks title="Metal Roofing" slug="metal-roofing" />
+            <ServiceAreasLine />
           </>
         }
         cta={<>

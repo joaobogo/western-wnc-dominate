@@ -52,11 +52,11 @@ describe("section 1: seven overlapping posts merged with 301s", () => {
     }
   });
 
-  it("the redirect sitemap holds 174 URLs and each one redirects in one hop to a live page", () => {
+  it("the redirect sitemap holds 193 URLs (174 + 19 on 14 Dec 2026) and each one redirects in one hop to a live page", () => {
     const xml = readFileSync("public/sitemap-redirects.xml", "utf8");
     const locs = [...xml.matchAll(/<loc>https:\/\/highlandernc\.com([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toHaveLength(174);
-    expect(new Set(locs).size).toBe(174);
+    expect(locs).toHaveLength(193);
+    expect(new Set(locs).size).toBe(193);
     for (const u of ["/construction/outdoor-living/outdoor-kitchens", "/construction/outdoor-kitchen", "/construction/fire-pit", "/outdoor-kitchens-and-grills", "/fire-pits-and-fireplaces"]) expect(locs).toContain(u);
     for (const from of Object.keys(MERGES)) expect(locs).toContain(from);
     for (const loc of locs) {

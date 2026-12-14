@@ -74,12 +74,9 @@ describe("404 fix guide pages", () => {
     expect(mergedTarget("/service-areas/highlands-nc/gutters")).toBe("/service-areas/highlands-nc");
     expect(mergedTarget("/service-areas/cashiers-nc/gutters")).toBe("/service-areas/cashiers-nc");
     expect(mergedTarget("/service-areas/waynesville-nc/roof-repair")).toBe("/service-areas/waynesville-nc");
-    for (const [town, service] of [
-      ["waynesville-nc", "roofing"],
-    ]) {
-      expect(isServiceTownIndexable(town, service), `${town}/${service}`).toBe(true);
-      expect(getServiceTownEntry(town, service)!.faqs.length).toBeGreaterThanOrEqual(4);
-    }
+    // 14 Dec 2026 fix list: waynesville-nc/roofing was retired too (301 to /roofing).
+    expect(mergedTarget("/service-areas/waynesville-nc/roofing")).toBe("/roofing");
+    expect(isServiceTownIndexable("waynesville-nc", "roofing")).toBe(false);
   });
 
   it("forms open with the right service on the new pages", () => {

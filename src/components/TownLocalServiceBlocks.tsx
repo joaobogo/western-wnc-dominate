@@ -110,7 +110,7 @@ const TownLocalServiceBlocks = ({ town }: Props) => {
               {isServiceTownIndexable(town.slug, "roofing") && (
                 <>
                   {" "}Or see everything on one page:{" "}
-                  <Link to={`/service-areas/${town.slug}/roofing`} className="text-primary underline underline-offset-4 hover:no-underline">roofing in {t}, NC</Link>.
+                  <Link to={serviceTownHref(town.slug, "roofing")} className="text-primary underline underline-offset-4 hover:no-underline">roofing in {t}, NC</Link>.
                 </>
               )}
             </p>

@@ -502,7 +502,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "How to plan a construction project on a Cashiers, NC mountain property — site, weather, permits, and choosing the right team.",
     "category": "Construction",
     "date": "2026-07-24",
-    "town": "Cashiers"
+    "town": "Cashiers",
+    "canonicalTo": "/blog/construction-project-highlands-nc"
   },
   {
     "slug": "metal-roofing-vs-shingles-cashiers-nc",
@@ -628,7 +629,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "roofing-company-highlands-nc-local-factors",
-    "title": "Roofing Company in Highlands, NC: Local Factors That Matter",
+    "title": "Choosing a Mountain Roofing Company: Local Factors That Matter",
     "excerpt": "What sets a real Highlands, NC roofing company apart — elevation experience, access, and mountain-climate detail.",
     "category": "Local",
     "date": "2026-07-20",
@@ -636,7 +637,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "outdoor-living-cashiers-nc-mountain-homes",
-    "title": "Outdoor Living in Cashiers, NC: Planning Spaces for Mountain Homes",
+    "title": "Outdoor Living: Planning Spaces for Mountain Homes",
     "excerpt": "How to plan porches, patios, and outdoor living spaces for Cashiers, NC mountain homes — with view, weather, and daily use in mind.",
     "category": "Outdoor Living",
     "date": "2026-07-15",
@@ -652,7 +653,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "construction-services-franklin-nc",
-    "title": "Construction Services in Franklin, NC: What to Know Before Starting a Project",
+    "title": "Construction Services: What to Know Before Starting a Project",
     "excerpt": "A practical guide to planning a construction project in Franklin, NC — from first idea to Design & Consultation Agreement.",
     "category": "Construction",
     "date": "2026-07-15",
@@ -684,7 +685,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "gutter-replacement-cashiers-nc",
-    "title": "Gutter Replacement in Cashiers, NC: Signs It Is Time to Upgrade",
+    "title": "Gutter Replacement: Signs It Is Time to Upgrade",
     "excerpt": "How to tell when Cashiers, NC gutters are past repair — and what a proper replacement should include.",
     "category": "Maintenance",
     "date": "2026-07-09",
@@ -692,7 +693,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "seamless-gutters-highlands-nc",
-    "title": "Seamless Gutters in Highlands, NC: Protecting Mountain Homes From Heavy Rain",
+    "title": "Seamless Gutters: Protecting Mountain Homes From Heavy Rain",
     "excerpt": "How seamless aluminum gutters protect Highlands, NC mountain homes from the region's heavy annual rainfall and heavy tree cover.",
     "category": "Maintenance",
     "date": "2026-07-09",
@@ -912,7 +913,7 @@ export const blogIndex: BlogIndexEntry[] = [
   },
   {
     "slug": "winter-roof-preparation-highlands",
-    "title": "Preparing Your Highlands Home Roof for Winter",
+    "title": "Preparing a Mountain Home Roof for Winter",
     "excerpt": "Mountain winters punish unprepared roofs. Here's how to winterize your Highlands home before the first freeze.",
     "category": "Maintenance",
     "date": "2025-11-12",

@@ -17,7 +17,6 @@ import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import PageContext from "@/components/PageContext";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
-import NearbyTowns from "@/components/NearbyTowns";
 import { getTownBySlug, towns } from "@/data/towns";
 import {
   getServiceTownEntry,
@@ -27,11 +26,10 @@ import {
 } from "@/data/service-town-content";
 import { linkableBlogPosts } from "@/data/blogs";
 import { getServiceParentPath } from "@/data/service-town-generated";
-import LocalLinkWeb from "@/components/LocalLinkWeb";
 import CallFirstCTA from "@/components/CallFirstCTA";
 import { isUrgentIntentPath } from "@/lib/urgent-intent";
-import { getServiceTownLinkWeb } from "@/lib/local-link-graph";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import ServiceAreasLine from "@/components/seo/ServiceAreasLine";
 import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 import AttributedReviews from "@/components/trust/AttributedReviews";
 import LocalProjectProof from "@/components/trust/LocalProjectProof";
@@ -464,12 +462,8 @@ const ServiceTownPage = ({
         )}
 
         {/* 8. Internal Linking Engine - Nearby Areas */}
-        <NearbyTowns currentTown={town} omitCoverageExtension={entry.copy?.omitCoverageExtension} />
-        <LocalLinkWeb
-          heading={`${entry.serviceLabel} and more across ${town.county}`}
-          intro={entry.copy?.relatedIntro ?? `Related ${town.name} services, the same work in neighboring towns, and local guides for ${town.name} homeowners.`}
-          groups={getServiceTownLinkWeb(town, serviceSlug, entry.serviceLabel, resolvedCanonical)}
-        />
+        {/* SEO fix list, 14 Dec 2026: one line to the hub replaces the nearby-town and local link blocks. */}
+        <ServiceAreasLine />
         <RelatedLinks
           eyebrow="Keep Exploring"
           heading={`More for ${town.name} homeowners`}

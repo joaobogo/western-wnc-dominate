@@ -34,6 +34,19 @@ export function normalizePath(p) {
   return path || "/";
 }
 
+/** "?a=1&b=2" (anywhere in the string, before any "#") → { a: "1", b: "2" }. */
+function parseQuery(s) {
+  const q = String(s).split("#")[0].split("?")[1];
+  const out = {};
+  if (!q) return out;
+  for (const pair of q.split("&")) {
+    if (!pair) continue;
+    const [k, v = ""] = pair.split("=");
+    out[decodeURIComponent(k)] = decodeURIComponent(v);
+  }
+  return out;
+}
+
 /** Absolute URL or bare path → { scheme, host, path }. */
 export function parseRequest(input) {
   const m = String(input).trim().match(/^(https?):\/\/([^/?#]+)(.*)$/i);
@@ -42,9 +55,10 @@ export function parseRequest(input) {
       scheme: m[1].toLowerCase(),
       host: m[2].toLowerCase().replace(/:(80|443)$/, ""),
       path: normalizePath(m[3] || "/"),
+      query: parseQuery(m[3] || ""),
     };
   }
-  return { scheme: "https", host: CANONICAL_HOST, path: normalizePath(input) };
+  return { scheme: "https", host: CANONICAL_HOST, path: normalizePath(input), query: parseQuery(String(input)) };
 }
 
 // ----------------------------------------------------------------- rules
@@ -96,8 +110,22 @@ export function parseRedirectRules(text) {
         rules.push({ from: line, to: "", status: 0, force: false, line: i + 1, malformed: true, match: () => null });
         return;
       }
-      const [from, to] = parts;
-      const statusRaw = parts[2] && /^\d{3}!?$/.test(parts[2]) ? parts[2] : "301";
+      // Netlify query conditions sit between `from` and `to`: "/* _r=:r /:splat 301!".
+      // A rule with conditions only fires when every named parameter is present.
+      const query = {};
+      let at = 1;
+      while (parts[at] && /^[^/:][^=\s]*=/.test(parts[at]) && !/^https?:/i.test(parts[at])) {
+        const [k, v] = parts[at].split("=");
+        query[k] = v;
+        at++;
+      }
+      const from = parts[0];
+      const to = parts[at];
+      if (!to) {
+        rules.push({ from: line, to: "", status: 0, force: false, line: i + 1, malformed: true, match: () => null });
+        return;
+      }
+      const statusRaw = parts[at + 1] && /^\d{3}!?$/.test(parts[at + 1]) ? parts[at + 1] : "301";
       let scheme = null;
       let host = null;
       let pattern = from;
@@ -115,6 +143,7 @@ export function parseRedirectRules(text) {
         line: i + 1,
         scheme,
         host,
+        query,
         match: compilePattern(pattern),
       });
     });
@@ -147,8 +176,17 @@ export function applyRule(rules, input) {
     if (r.host) {
       if (!req.host || r.host !== req.host || r.scheme !== req.scheme) continue;
     }
+    const qKeys = Object.keys(r.query || {});
+    if (qKeys.length && !qKeys.every((k) => req.query && k in req.query)) continue;
     const m = r.match(req.path);
-    if (m) return { rule: r, to: expandDestination(r.to, m.params, m.splat) };
+    if (m) {
+      const qParams = {};
+      for (const k of qKeys) {
+        const v = r.query[k];
+        if (v.startsWith(":")) qParams[v.slice(1)] = req.query[k];
+      }
+      return { rule: r, to: expandDestination(r.to, { ...m.params, ...qParams }, m.splat) };
+    }
   }
   return null;
 }
@@ -169,13 +207,15 @@ export function applyRule(rules, input) {
  * matchedRule = the first PATH rule that fired (host-canonicalisation rules
  * are skipped), falling back to terminalRule.
  */
+const qs = (r) => { const k = Object.keys(r.query || {}).sort(); return k.length ? `?${k.map((x) => `${x}=${r.query[x]}`).join("&")}` : ""; };
+
 export function resolveUrl(rules, input, opts = {}) {
   const isLive = opts.isLive || (() => false);
   const maxHops = opts.maxHops || 8;
   const start = parseRequest(input);
   let cur = start;
   const hops = [];
-  const seen = new Set([`${cur.scheme}://${cur.host}${cur.path}`]);
+  const seen = new Set([`${cur.scheme}://${cur.host}${cur.path}${qs(cur)}`]);
   let terminal = "404";
   let terminalRule = null;
 
@@ -205,7 +245,7 @@ export function resolveUrl(rules, input, opts = {}) {
       : { scheme: cur.scheme, host: cur.host, path: normalizePath(hit.to) };
     const hostOnly = next.path === cur.path && (next.host !== cur.host || next.scheme !== cur.scheme);
     hops.push({ from: cur, to: next, rule: hit.rule, hostOnly });
-    const key = `${next.scheme}://${next.host}${next.path}`;
+    const key = `${next.scheme}://${next.host}${next.path}${qs(next)}`;
     if (seen.has(key)) {
       terminal = "loop";
       cur = next;
