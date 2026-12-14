@@ -1,3 +1,4 @@
+import { mergedTarget } from "@/data/seo-consolidation";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { cleanup, render } from "@testing-library/react";
@@ -25,9 +26,12 @@ describe("town construction pages", () => {
     expect(routes).not.toContain('path="/service-areas/cashiers-nc/construction"');
   });
 
-  it("Sylva construction is indexable and listed for the town links", () => {
-    expect(indexableServiceTownPairs()).toContainEqual({ townSlug: "sylva-nc", serviceSlug: "construction" });
-    expect(INDEXABLE_TOWN_SERVICES.construction).toContain("sylva-nc");
+  it("14 Dec 2026: the town construction pages are retired (301 to the city page), not indexable or linked", () => {
+    for (const t of ["franklin-nc", "highlands-nc", "sylva-nc"]) {
+      expect(indexableServiceTownPairs(), t).not.toContainEqual({ townSlug: t, serviceSlug: "construction" });
+      expect(mergedTarget(`/service-areas/${t}/construction`), t).toBe(`/service-areas/${t}`);
+    }
+    expect(INDEXABLE_TOWN_SERVICES.construction).toBeUndefined();
   });
 
   it("titles and metas are unique, within limits, and don't collide with the hub", () => {

@@ -22,13 +22,19 @@ import ConversionTrustBlock from "@/components/trust/ConversionTrustBlock";
 // John's "Highlander SEO Recovery Handoff" (30 Nov 2026): cut the templated
 // city pages with 301s, fix the template bugs, rewrite the four main cities.
 
-const KEPT = [
-  "hendersonville-nc/roof-repair", "asheville-nc/metal-roofing", "franklin-nc/construction", "murphy-nc/construction",
-  "hendersonville-nc/metal-roofing", "brevard-nc/roof-replacement", "waynesville-nc/roofing", "murphy-nc/roof-repair",
-  "lake-toxaway-nc/roof-repair", "sylva-nc/construction", "highlands-nc/construction", "lake-toxaway-nc/construction",
-  "sylva-nc/metal-roofing", "bryson-city-nc/metal-roofing", "hayesville-nc/construction", "highlands-nc/outdoor-living",
-  "cherokee-nc/metal-roofing",
-].map((p) => `/service-areas/${p}`);
+// SEO fix list, 14 Dec 2026: 16 of the 17 kept pages were retired (301). Only
+// hendersonville-nc/roof-repair stays until John confirms.
+const KEPT = ["/service-areas/hendersonville-nc/roof-repair"];
+const RETIRED_DEC14: Record<string, string> = {
+  "franklin-nc/construction": "/service-areas/franklin-nc", "highlands-nc/construction": "/service-areas/highlands-nc",
+  "highlands-nc/outdoor-living": "/service-areas/highlands-nc", "sylva-nc/construction": "/service-areas/sylva-nc",
+  "sylva-nc/metal-roofing": "/service-areas/sylva-nc", "asheville-nc/metal-roofing": "/roofing/metal",
+  "hendersonville-nc/metal-roofing": "/roofing/metal", "bryson-city-nc/metal-roofing": "/roofing/metal",
+  "cherokee-nc/metal-roofing": "/roofing/metal", "brevard-nc/roof-replacement": "/roofing/roof-replacement",
+  "waynesville-nc/roofing": "/roofing", "murphy-nc/roof-repair": "/roofing/roof-repair",
+  "lake-toxaway-nc/roof-repair": "/roofing/roof-repair", "murphy-nc/construction": "/construction",
+  "hayesville-nc/construction": "/construction", "lake-toxaway-nc/construction": "/construction",
+};
 
 const csv = readFileSync("scripts/fixtures/seo-consolidation-2026-11-30.csv", "utf8").trim().split("\n").slice(1);
 const handoffMap = new Map(csv.map((l) => l.split(",").slice(0, 2) as [string, string]));
@@ -47,10 +53,15 @@ describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
       if (round4.test(from) && to.startsWith("/service-areas/")) expect(MERGE_MAP[from], from).toBe(DIVISION_PAGE_FOR_SERVICE[from.split("/").pop()!]);
       else expect(MERGE_MAP[from], from).toBe(to);
     }
-    expect(Object.keys(MERGE_MAP)).toHaveLength(157);
+    expect(Object.keys(MERGE_MAP)).toHaveLength(157 + 16);
   });
 
-  it("never touches the 17 kept pages, the main city pages or the three county hubs", () => {
+  it("14 Dec 2026: the 16 retired city x service pages 301 to the fix list's targets", () => {
+    for (const [p, to] of Object.entries(RETIRED_DEC14)) expect(MERGE_MAP[`/service-areas/${p}`], p).toBe(to);
+    expect(isMergedPath("/service-areas/hendersonville-nc/roof-repair")).toBe(false);
+  });
+
+  it("never touches the kept page, the main city pages or the three county hubs", () => {
     for (const p of KEPT) expect(isMergedPath(p), p).toBe(false);
     for (const t of towns) expect(isMergedPath(`/service-areas/${t.slug}`), t.slug).toBe(false);
     for (const c of ["macon-county", "jackson-county", "haywood-county"]) expect(isMergedPath(`/service-areas/county/${c}`)).toBe(false);
@@ -116,7 +127,8 @@ describe("links and lists follow the merge", () => {
     expect(internalHref("/service-areas/county/swain-county")).toBe("/service-areas/county/jackson-county");
     expect(internalHref("/roofing/metal")).toBe("/roofing/metal");
     expect(serviceTownHref("franklin-nc", "roof-repair")).toBe("/roofing/roof-repair");
-    expect(serviceTownHref("highlands-nc", "construction")).toBe("/service-areas/highlands-nc/construction");
+    expect(serviceTownHref("highlands-nc", "construction")).toBe("/construction");
+    expect(serviceTownHref("hendersonville-nc", "roof-repair")).toBe("/service-areas/hendersonville-nc/roof-repair");
   });
 
   it("the parent page names the merged small towns in an Areas we cover line", () => {
@@ -202,9 +214,9 @@ describe("the four rewritten city pages (handoff section 4)", () => {
 });
 
 describe("round 2 handoff (30 Nov 2026, evening)", () => {
-  it("all 17 kept pages are in sitemap.xml and linked from their city page", async () => {
+  it("the kept page (14 Dec: only Hendersonville roof repair) is in sitemap.xml and linked from its city page", async () => {
     const { KEPT_PAGE_LINKS, KEPT_SERVICE_TOWN_PAGES } = await import("@/data/seo-consolidation");
-    expect(KEPT_SERVICE_TOWN_PAGES.size).toBe(17);
+    expect(KEPT_SERVICE_TOWN_PAGES.size).toBe(1);
     for (const p of KEPT) {
       expect(KEPT_SERVICE_TOWN_PAGES.has(p), p).toBe(true);
       expect(sitemap.includes(`<loc>https://highlandernc.com${p}</loc>`), p).toBe(true);

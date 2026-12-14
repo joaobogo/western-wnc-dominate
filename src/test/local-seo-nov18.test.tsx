@@ -26,14 +26,13 @@ describe("town × service link list", () => {
     expect(norm(INDEXABLE_TOWN_SERVICES)).toEqual(norm(expected));
   });
 
-  it("renders one link per indexable town", () => {
-    render(
+  it("renders nothing for a service with no town pages (14 Dec 2026: metal roofing's were retired)", () => {
+    const { container } = render(
       <MemoryRouter>
         <TownServiceLinks service="metal-roofing" label="metal roofing" heading="Metal Roofing by Town." />
       </MemoryRouter>,
     );
-    const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href"));
-    expect(hrefs).toEqual(INDEXABLE_TOWN_SERVICES["metal-roofing"].map((t) => `/service-areas/${t}/metal-roofing`));
+    expect(container.querySelectorAll("a")).toHaveLength(0);
   });
 });
 
