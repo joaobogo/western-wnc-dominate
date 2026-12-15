@@ -171,6 +171,7 @@ If you are ready to move from ideas to a scope, we handle additions, kitchen and
     excerpt: "Step, counter, kickout, valley, drip edge, pipe, chimney and skylight flashing explained: where each goes, what it is made of, and what code expects on a home.",
     category: "Materials",
     date: "2026-11-04",
+    updated: "2026-12-15",
     town: "Franklin",
     readTime: "11 min",
     image: roofFlashingTypesHero,
@@ -178,6 +179,7 @@ If you are ready to move from ideas to a scope, we handle additions, kitchen and
     metaTitle: "Roof Flashing Types: What Each Does & Where | Highlander",
     metaDescription: "Step, counter, kickout, valley, drip edge, pipe and skylight flashing explained: where each goes, what it's made of, and what code expects on a home.",
     faqs: [
+      { question: "What flashing is used where a roof meets siding?", answer: "Step flashing runs up the roof-to-wall joint, counter flashing covers the top of it, and a kickout at the lower end turns the water into the gutter instead of letting it run behind the siding. A missing kickout is one of the common causes of hidden wall rot." },
       { question: "What is the difference between step flashing and counter flashing?", answer: "Step flashing is a series of small bent pieces woven into shingle courses where a roof meets a wall. Counter flashing is a separate piece set into or over the wall that laps down over the top of the step or base flashing. Step flashing sheds water onto the roof, and counter flashing covers the top edge so water cannot get behind it." },
       { question: "What are the most common types of roof flashing?", answer: "The most common are step flashing, counter flashing, base flashing, kickout flashing, valley flashing, drip edge, pipe boots, chimney flashing and skylight flashing. Which ones your roof needs depends on its shape. A simple gable roof may only need drip edge and pipe flashing, while a roof with dormers, valleys and a chimney needs most of them." },
       { question: "What material is best for roof flashing?", answer: "It depends on the roof. Galvanized steel and aluminum are common, and copper suits premium roofs. The key is compatibility: flashing metal should not react with the roofing, fasteners or masonry it touches. The 2018 IRC sets a minimum for metal flashing: corrosion-resistant and at least 0.019 inches thick." },

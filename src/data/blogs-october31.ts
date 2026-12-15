@@ -166,7 +166,7 @@ If a storm has already left your roof damaged, our [storm damage roof repair ser
     readTime: "11 min",
     image: pineNeedlesRoofHero,
     imageAlt: "Generated illustration of pine needles collected in a dimensional shingle roof valley and gutter beneath tall pines in the Blue Ridge Mountains",
-    metaTitle: "Pine Needles on Your Roof: What to Do | Highlander",
+    metaTitle: "How to Get Pine Needles Off a Roof Safely | Highlander",
     metaDescription: "Pine needles on your roof can trap moisture and clog valleys and gutters. Learn how to clear them safely, what to inspect afterward and when to call a pro.",
     faqs: [
       { question: "How do I remove pine needles from my roof?", answer: "Use an extendable roof rake with a non-metal head or a soft brush from the ground, and pull needles gently down the slope. A low-power blower on a dry day also works. Skip pressure washing, which can lift shingles and force water under them." },

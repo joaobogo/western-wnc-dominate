@@ -3983,7 +3983,7 @@ Highlander Building Services, Inc. can discuss your [storm damage concerns](/roo
     image: stormUploadImage2,
     imageAlt: "Generated illustration of a homeowner photographing roof damage safely from a driveway",
     readTime: "7 min",
-    metaTitle: "Storm Damage Roof Inspection in NC | Highlander",
+    metaTitle: "Storm Damage Roof Inspection in Western NC | Highlander",
     metaDescription: "Document roof storm damage safely from the ground, organize dated photos and prepare questions for a professional inspection and your insurer.",
     faqs: [{"question": "Should I climb onto the roof to document damage?", "answer": "No. Take photos from safe ground-level positions and leave roof access, close-up measurements and temporary tarping to qualified professionals."}, {"question": "Does a storm inspection guarantee insurance coverage?", "answer": "No. Your policy, endorsements, exclusions, deductible and the assessed cause determine coverage. Notify your insurer promptly and request its requirements in writing."}, {"question": "What records should I keep?", "answer": "Keep original dated photos, storm dates, maintenance records, mitigation receipts, contractor reports and notes of insurer conversations. Back up originals separately from annotated copies."}, {"question": "Does storm damage always mean a full replacement?", "answer": "No. Repairability depends on the extent of damage, remaining roof condition, deck and flashing integrity, product availability and applicable installation requirements."}],
     relatedServices: [{"label": "Storm Damage", "path": "/roofing/storm-damage"}, {"label": "Roof Repair", "path": "/roofing/roof-repair"}, {"label": "Franklin Service Area", "path": "/service-areas/franklin-nc"}],

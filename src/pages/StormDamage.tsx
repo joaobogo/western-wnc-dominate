@@ -112,6 +112,11 @@ const insurancePoints = [
 ];
 
 const faqs = [
+  // 15 Dec 2026 (GSC: this page drew storm searches from Denver, Mooresville and Shelby NC
+  // while "storm damage roof repair macon nc" sat at 18). Local facts only: the Franklin
+  // office, the Sylva showroom and the four-step assessment described on this page.
+  { q: "Do you repair storm-damaged roofs in Macon and Jackson County?", a: "Yes. From our Franklin office and Sylva showroom we inspect and repair storm-damaged roofs in Franklin, Highlands, Cashiers, Sylva and the towns around them, across Macon and Jackson County." },
+  { q: "What does a storm damage roof inspection include?", a: "We inspect every slope, penetration, flashing point, ridge and valley, photograph each finding, and give you a written damage report that lists pre-existing wear separately, with an honest recommendation on repair or replacement." },
   { q: "Will you help with my insurance claim?", a: "We provide thorough documentation — photographs, written damage reports, and material/labor scopes — that supports your claim. We'll meet with your insurance adjuster on-site and provide supplemental documentation if the initial assessment misses covered damage. We do not file claims on your behalf or act as public adjusters." },
   { q: "Should I get a tarp on my roof right away?", a: "Temporary weather protection can help limit additional water entry, but it should only be installed when conditions are safe. Call Highlander during office hours to discuss the situation, and do not climb onto a wet or damaged roof yourself." },
   { q: "Can hail damage be invisible from the ground?", a: "Absolutely. Hail bruising — where the impact breaks the granule bond without visibly dislodging granules — is extremely common and virtually invisible from ground level. It accelerates aging and voids certain warranty protections. A professional roof inspection is the only reliable way to identify it." },
@@ -126,8 +131,8 @@ const StormDamage = () => {
   return (
     <>
       <SEOHead
-        title="Storm Damage Roof Repair in Western NC | Highlander"
-        description="Storm damage roof assessment and repair in Western North Carolina, with contractor documentation and clear repair or replacement guidance."
+        title="Storm Damage Roof Repair: Highlands to Sylva | Highlander"
+        description="Storm damage roof inspection and repair for Franklin, Highlands, Cashiers and Sylva homes, with photos and a written report you can share with your insurer."
         path="/roofing/storm-damage"
         jsonLd={[
           serviceSchema({ name: "Storm Damage Roofing", description: "Storm damage assessment and repair guidance across Western North Carolina.", url: "/roofing/storm-damage" }),
@@ -165,7 +170,7 @@ const StormDamage = () => {
 
               <div className="overflow-hidden mb-2">
                 <motion.h1 initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.4, delay: 0.3, ease: [0.22, 1, 0.36, 1] }} className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-primary-foreground leading-[1.05] tracking-tight">
-                  Storm Damage Roof Repair in Western NC
+                  Storm Damage Roof Repair, Franklin to Highlands and Sylva
                 </motion.h1>
               </div>
               <div className="overflow-hidden mb-8">

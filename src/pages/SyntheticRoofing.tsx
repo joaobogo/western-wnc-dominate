@@ -176,6 +176,13 @@ const SyntheticRoofing = () => {
               slugs={["brava-synthetic-shake-glenville"]}
               heading="A Recent Brava Re-Roof Near Cashiers: Lake Glenville."
             />
+            <p className="container-tight text-center text-sm md:text-base -mt-4 mb-10">
+              Roofing near the lake?{" "}
+              <Link to="/service-areas/lake-glenville-nc" className="font-semibold text-primary hover:underline">
+                See our Glenville roofing page
+              </Link>
+              .
+            </p>
             <ProofKit topic="roofing" photos />
 
             <InspectionForm />
