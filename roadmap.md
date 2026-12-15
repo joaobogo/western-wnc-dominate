@@ -1,3 +1,9 @@
+# December 15 approved article release
+- [x] Merge PR #77 after its supported-runner production and SEO checks passed.
+- [x] Prepare four unique owner-approved slugs, covers under 200 KB, all supplied destinations, and regression tests on a separate article branch.
+- [ ] Pass article release QA, merge the PR, and verify Netlify serves all four pages and sitemap entries.
+- [ ] Resubmit the live sitemap and inspect each URL in Search Console; indexing requests require Search Console’s own URL Inspection screen.
+
 # December 3 uploaded blog
 - [x] Add snow-guards-metal-roof once with the exact uploaded filename slug, a matching optimized cover, FAQs and preserved article links; regenerate sitemap/search files.
 - [x] Verify links and image tests: all 906 tests passed initially and five focused tests passed after repository updates; seven external sources opened, three block automated access (403), and their supplied addresses remain intact. Automatic build passed.
