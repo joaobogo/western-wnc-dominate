@@ -520,7 +520,7 @@ If you are planning soffit, fascia or trim work, we handle it as part of our [ex
     readTime: "10 min",
     image: metalRoofColorsHero,
     imageAlt: "Generated illustration of a timber mountain home with a forest green standing seam metal roof at dusk, with metal color sample chips on the porch rail",
-    metaTitle: "Metal Roof Colors for Mountain Homes | Highlander",
+    metaTitle: "Standing Seam Metal Roof Colors: Mountain Homes | Highlander",
     metaDescription: "How to choose a metal roof color for a Western NC mountain home: the palettes that work, PVDF vs SMP finishes, energy facts, and how to test samples the right way.",
     faqs: [
       { question: "What is the best color for a metal roof?", answer: "There is no single best color. The right choice balances your home's style with its surroundings. On wooded mountain lots, forest green, dark brown, and slate gray are common because they blend with the landscape. Modern homes often suit matte black or charcoal." },

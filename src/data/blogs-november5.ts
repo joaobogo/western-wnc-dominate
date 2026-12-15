@@ -608,7 +608,7 @@ If you are planning ahead for a replacement, we also install synthetic slate and
   },
   {
     slug: "gutter-hanger-types",
-    title: "Gutter Hanger Types: How Each Style Attaches and Where It Fits",
+    title: "Gutter Hanger and Bracket Types: How Each Attaches and Where It Fits",
     excerpt: "Spike and ferrule, bracket, strap and hidden gutter hangers compared: how each attaches, where it fits, and the spacing that keeps gutters straight through mountain rain, ice and snow.",
     category: "Gutters",
     date: "2026-11-09",
@@ -616,10 +616,10 @@ If you are planning ahead for a replacement, we also install synthetic slate and
     readTime: "10 min",
     image: gutterHangerTypesHero,
     imageAlt: "Generated illustration of a seamless aluminum K-style gutter with hidden hangers on a wood fascia below dimensional shingles, with Blue Ridge ridgelines behind",
-    metaTitle: "Gutter Hanger Types: Styles & Spacing | Highlander",
+    metaTitle: "Gutter Hanger & Bracket Types, Spacing | Highlander",
     metaDescription: "Compare spike and ferrule, bracket, strap and hidden gutter hangers, and learn the usual spacing for each, so your gutters stay put through rain, ice and wind.",
     faqs: [
-      { question: "What are the main types of gutter hangers?", answer: "The four common types are spike and ferrule, bracket, strap, and hidden hangers. Spikes and brackets fasten to the fascia or rafter ends, straps are nailed to the roof sheathing, and hidden hangers clip inside the gutter and screw to the fascia. The right choice depends on your gutter profile and what you have behind the fascia." },
+      { question: "What are the main types of gutter hangers and brackets?", answer: "The four common types are spike and ferrule, bracket, strap, and hidden hangers. Spikes and brackets fasten to the fascia or rafter ends, straps are nailed to the roof sheathing, and hidden hangers clip inside the gutter and screw to the fascia. The right choice depends on your gutter profile and what you have behind the fascia." },
       { question: "How far apart should gutter hangers be?", answer: "A common guideline is one hanger every 24 inches. For areas with heavy ice and snow, the same installation guide calls for every 18 inches. Always follow the hanger manufacturer\u2019s instructions for the specific product and its support limits." },
       { question: "What is the best gutter hanger?", answer: "There is no single best hanger, only the right match for your gutter profile, material, fascia and appearance. Hidden hangers suit K-style aluminum with a clean front, brackets suit sound fascia, and straps suit homes with no fascia board. A good installer picks by the building, not by habit." },
       { question: "Should gutters be nailed or screwed?", answer: "What matters most is that the fastener reaches solid framing, such as a rafter tail, or the roof sheathing. Screws resist pulling out better than smooth nails, which is why many modern hangers are screw-based. Spike and ferrule systems depend on a nail finding solid wood." },

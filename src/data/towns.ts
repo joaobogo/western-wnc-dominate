@@ -35,6 +35,8 @@ export interface TownData {
   notableNeighborhoods: string[];
   marketAuthorityAngle: string;
   heroImage: string;
+  /** Optional alt text when the hero is a real Highlander job photo. */
+  heroAlt?: string;
 }
 
 /**
@@ -464,7 +466,8 @@ export const allTowns: TownData[] = [
     styleTendency: "Elevated rustic and timber-frame lake homes with metal or synthetic shake roofs and heavy stone accents.",
     notableNeighborhoods: ["Trillium", "Norton", "Pines at Lake Glenville", "Highway 107 corridor"],
     marketAuthorityAngle: "At 3,500 feet on the highest major lake east of the Mississippi, roofing and gutter design are moisture-management problems first. We build every Lake Glenville project accordingly.",
-    heroImage: "/media/highlander-roof-charcoal-mountains.jpg"
+    heroImage: "/media/highlander-brava-glenville-aerial.jpg",
+    heroAlt: "Aerial view of the Brava synthetic cedar shake re-roof Highlander installed in Glenville's Stillpoint community"
   },
   {
     slug: "lake-toxaway-nc",

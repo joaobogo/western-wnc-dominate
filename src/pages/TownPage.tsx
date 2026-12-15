@@ -134,7 +134,7 @@ const TownPage = () => {
               src={mediaWebp(town.heroImage)}
               srcSet={mediaSrcSet(town.heroImage)}
               sizes={HERO_SIZES}
-              alt={`Mountain home in Western North Carolina — Highlander Building Services service area: ${town.name}, ${town.state}`}
+              alt={town.heroAlt ?? `Mountain home in Western North Carolina — Highlander Building Services service area: ${town.name}, ${town.state}`}
               className="w-full h-full object-cover"
             />
             <div aria-hidden="true" className="absolute inset-0 bg-[color:var(--scrim-flat)] md:bg-none md:bg-scrim-side" />
