@@ -390,7 +390,7 @@ If you’re planning copper gutters, or a roof replacement where the gutters sho
 
 ## Sources
 
-- [Copper in Design Design Handbook, Copper Development Association (2024)](https://copper.org/wp-content/uploads/2026/04/A4050-A\u0072chitectural-Handbook_print.pdf)
+- [Copper Design Handbook, Copper Development Association (2024)](https://copper.org/wp-content/uploads/2026/04/A4050-A\u0072chitectural-Handbook_print.pdf)
 - [Copper roof guidance, Insurance Institute for Business & Home Safety](https://ibhs.org/guidance/ricowi-roof-guide-copper/)
 - [Green Patina Finishes, Copper Development Association](https://copper.org/resource-library/green-patina-finishes/)
 
