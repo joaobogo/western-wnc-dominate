@@ -316,3 +316,12 @@ John (Nov 17): keep both branch changes: the shared honeypot on every form, and 
 - **Phase 5 (#55):** Franklin, Highlands, Cashiers construction town pages on the template; new Sylva construction page (indexable); roof + addition line on `/roofing`, `/roofing/roof-replacement`, `/roofing/residential`, `/roofing/skylights`; construction blog posts open with a link to their service page; footer, menu, `/services` and sitemap list every new page.
 - **Rules kept:** no prices until Luke approves (cost sections hidden); no "free" visit until confirmed (`FIRST_VISIT_FREE`); generated kitchen/bath/renovation/basement images always labelled "Design example"; construction reviews never padded with roofing reviews; no existing URL broken.
 - **To verify after release:** `site_health_checks.build_commit` = the #55 merge commit; `/construction/decks`, `/construction/screened-porches`, `/construction/basements`, `/construction/roof-and-addition` and `/service-areas/sylva-nc/construction` return 200; `/screened-porches` returns 301 to `/construction/screened-porches`.
+
+
+## Four approved article guides — December 15, 2026 (PR #78)
+- Approved by John in chat, with exact unsuffixed URLs: `/blog/ridge-cap-options`, `/blog/copper-gutters-patina`, `/blog/deck-railing-code-nc`, `/blog/written-roofing-estimate`.
+- Pre-release live rollback point: commit `272866729c2e872e668d35cea96dcbc9100170d4`, Netlify deploy `6b219077fb919ddc67c27dde` (read from the live build-info response before release).
+- Four distinct generated illustrative covers, 1440×960 WebP under 200 KB each, bundled in `src/assets/blog/`; none is represented as a Highlander project photo.
+- Every supplied non-anchor destination retained; all Highlander destinations resolve live with no redirect hops. Twelve external destinations deny automated access and two time out; original addresses remain unchanged.
+- Verification: 951 regression tests passed; all four pages and actual clickable destinations verified at 1280px, plus page layout at 390px, 768px and 1920px; source-title repeated word corrected and exact rendered-copy lint passed.
+- Release remains conditional on the corrected head passing strict production/SEO checks and Netlify deployment; Search Console submission follows live URL and sitemap verification.

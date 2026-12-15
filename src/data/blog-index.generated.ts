@@ -14,6 +14,38 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "written-roofing-estimate",
+    "title": "What a Written Roofing Estimate Should Include",
+    "excerpt": "Learn what a written roofing estimate should include: measured squares, materials, decking rates, exclusions and clear payment terms for Western NC homes.",
+    "category": "Roofing",
+    "date": "2026-12-15",
+    "town": "Franklin"
+  },
+  {
+    "slug": "deck-railing-code-nc",
+    "title": "Deck Railing Code in North Carolina: Heights, Spacing and Permits",
+    "excerpt": "Review North Carolina deck guard heights, opening limits, stair handrails and permits, with mountain-home details to confirm with your local inspections office.",
+    "category": "Construction",
+    "date": "2026-12-15",
+    "town": "Franklin"
+  },
+  {
+    "slug": "copper-gutters-patina",
+    "title": "Copper Gutters Patina: How They Age in Western NC",
+    "excerpt": "Learn how copper gutters turn brown and green in Western NC, what affects the patina, and how to maintain drainage without damaging the protective finish.",
+    "category": "Roofing",
+    "date": "2026-12-15",
+    "town": "Franklin"
+  },
+  {
+    "slug": "ridge-cap-options",
+    "title": "Ridge Cap Options for Shingle and Metal Roofs",
+    "excerpt": "Compare shingle and metal ridge caps, closures and ventilation details for Western NC mountain homes. Learn what your written roofing scope should include.",
+    "category": "Materials",
+    "date": "2026-12-15",
+    "town": "Franklin"
+  },
+  {
     "slug": "downspout-extensions-vs-drains",
     "title": "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
     "excerpt": "Downspout extensions, buried lines and French drains solve different problems. Here's how to pick the right one for a sloped Western NC lot.",

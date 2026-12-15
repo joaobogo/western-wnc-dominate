@@ -13,6 +13,42 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "written-roofing-estimate",
+    "slug": "written-roofing-estimate",
+    "title": "What a Written Roofing Estimate Should Include",
+    "excerpt": "Learn what a written roofing estimate should include: measured squares, materials, decking rates, exclusions and clear payment terms for Western NC homes.",
+    "category": "Roofing",
+    "date": "2026-12-15",
+    "readTime": "11 min"
+  },
+  {
+    "id": "deck-railing-code-nc",
+    "slug": "deck-railing-code-nc",
+    "title": "Deck Railing Code in North Carolina: Heights, Spacing and Permits",
+    "excerpt": "Review North Carolina deck guard heights, opening limits, stair handrails and permits, with mountain-home details to confirm with your local inspections office.",
+    "category": "Construction",
+    "date": "2026-12-15",
+    "readTime": "11 min"
+  },
+  {
+    "id": "copper-gutters-patina",
+    "slug": "copper-gutters-patina",
+    "title": "Copper Gutters Patina: How They Age in Western NC",
+    "excerpt": "Learn how copper gutters turn brown and green in Western NC, what affects the patina, and how to maintain drainage without damaging the protective finish.",
+    "category": "Roofing",
+    "date": "2026-12-15",
+    "readTime": "10 min"
+  },
+  {
+    "id": "ridge-cap-options",
+    "slug": "ridge-cap-options",
+    "title": "Ridge Cap Options for Shingle and Metal Roofs",
+    "excerpt": "Compare shingle and metal ridge caps, closures and ventilation details for Western NC mountain homes. Learn what your written roofing scope should include.",
+    "category": "Materials",
+    "date": "2026-12-15",
+    "readTime": "11 min"
+  },
+  {
     "id": "downspout-extensions-vs-drains",
     "slug": "downspout-extensions-vs-drains",
     "title": "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
@@ -83,41 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Roofing",
     "date": "2026-12-02",
     "readTime": "12 min"
-  },
-  {
-    "id": "unvented-roof-assembly",
-    "slug": "unvented-roof-assembly",
-    "title": "Unvented Roof Assemblies: How Hot Roofs Work in Western NC",
-    "excerpt": "How an unvented (hot) roof assembly works, which insulation layers code requires, and what Western NC mountain homes need to keep roof sheathing dry.",
-    "category": "Roofing",
-    "date": "2026-12-02",
-    "readTime": "12 min"
-  },
-  {
-    "id": "gutter-slope-problems",
-    "slug": "gutter-slope-problems",
-    "title": "Gutter Slope Problems: Signs, Correct Pitch and Fixes",
-    "excerpt": "Water standing in your gutters or spilling over a clean run? Learn how to spot gutter slope problems, what pitch is right and when a full re-hang is the fix.",
-    "category": "Gutters",
-    "date": "2026-11-30",
-    "readTime": "10 min"
-  },
-  {
-    "id": "cathedral-ceiling-insulation",
-    "slug": "cathedral-ceiling-insulation",
-    "title": "Cathedral Ceiling Insulation: R-Values, Venting and Assemblies for Western NC",
-    "excerpt": "How to insulate a cathedral ceiling in Western North Carolina: code R-values, vented vs. unvented assemblies, air gaps, and why a re-roof is the best time.",
-    "category": "Construction",
-    "date": "2026-11-30",
-    "readTime": "11 min"
-  },
-  {
-    "id": "timber-frame-porch",
-    "slug": "timber-frame-porch",
-    "title": "Timber Frame Porch: Design, Cost and Mountain Building Tips",
-    "excerpt": "Planning a timber frame porch in Western NC? See how the frame goes together, what it costs, and what snow, wind and slopes demand before you build.",
-    "category": "Outdoor Living",
-    "date": "2026-11-30",
-    "readTime": "9 min"
   }
 ];
