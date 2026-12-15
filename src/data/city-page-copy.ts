@@ -430,6 +430,8 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       `Lake Glenville sits at about ${town.elevation}, the highest major lake east of the Mississippi, and gets 70+ inches of rain a year with persistent fog. Pine cover holds needles and moisture against the roof, which is what wore out the wood shake on our Stillpoint job.`,
       "Most lake homes here get standing seam metal or Brava synthetic shake, with ice-and-water shield, high-temperature underlayment and oversized gutters and downspouts sized for plateau rainfall and ice loading.",
       "We work all around the lake and along the Highway 107 corridor, including Trillium, Norton and the Pines at Lake Glenville. Owners here plan around the summer season, so we schedule early and stage materials to protect docks, landscaping and steep drives.",
+      // 15 Dec 2026 (NeuronWriter "roofing company lake glenville nc", 62): the page never said roofing contractor, shingles, roof inspection or new roof. Facts from services.ts and the Sylva copy.
+      "As a roofing contractor for the lake, we also inspect roofs, repair leaks and storm damage, and put on new roofs in dimensional asphalt shingles such as CertainTeed Landmark PRO, our most-installed residential shingle. From tear-off to final inspection, we manage every detail with CertainTeed-certified craftsmanship.",
     ],
     proofHeading: "Recent work at Lake Glenville",
     proof: [
@@ -442,7 +444,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     faqs: [
       {
         question: "Do you serve both Lake Glenville and Glenville, NC?",
-        answer: "Yes. Lake Glenville and Glenville refer to the same community. Our Jackson County work covers the whole Lake Glenville and Highway 107 corridor.",
+        answer: "Yes. Lake Glenville and Glenville refer to the same community, and we cover the whole lake and the Highway 107 corridor.",
       },
       {
         question: "What roof do you recommend for a Lake Glenville home?",
