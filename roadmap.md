@@ -1,8 +1,10 @@
 # December 15 approved article release
 - [x] Merge PR #77 after its supported-runner production and SEO checks passed.
 - [x] Prepare four unique owner-approved slugs, covers under 200 KB, all supplied destinations, and regression tests on a separate article branch.
-- [ ] Pass article release QA, merge the PR, and verify Netlify serves all four pages and sitemap entries.
-- [ ] Resubmit the live sitemap and inspect each URL in Search Console; indexing requests require Search Console’s own URL Inspection screen.
+- [x] Pass article release QA, merge PR #78, and verify Netlify serves all four pages with 200 responses, correct covers, canonical URLs, clickable destinations, and unique sitemap entries.
+- [x] Resubmit the live 207-page sitemap; Google downloaded it with zero errors or warnings. Inspect all four URLs: Google currently reports each as unknown.
+- [ ] Request indexing for each URL in Search Console’s own URL Inspection screen; the connected API cannot perform indexing requests.
+- [ ] Separate performance follow-up: the optional simulated-mobile audit exceeds loading budgets, with approximately 952 KB of third-party scripts before interaction. Tracking and shared page behavior were left unchanged in this article-only release.
 
 # December 3 uploaded blog
 - [x] Add snow-guards-metal-roof once with the exact uploaded filename slug, a matching optimized cover, FAQs and preserved article links; regenerate sitemap/search files.
