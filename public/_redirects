@@ -1435,6 +1435,16 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 # falls through to dist/404.html with a real 404 status.
 # ============================================================
 /consultation            /request-inspection 301!
+# 16 Dec 2026: blog slugs without underscores (Google recommends hyphens); old _N URLs 301 to the clean ones
+/blog/deck-waterproofing-membrane_3  /blog/deck-waterproofing-membrane  301!
+/blog/deck-waterproofing-membrane_3/  /blog/deck-waterproofing-membrane  301!
+/blog/skylight-replacement-cost_1  /blog/skylight-replacement-cost  301!
+/blog/skylight-replacement-cost_1/  /blog/skylight-replacement-cost  301!
+/blog/wind-driven-rain-leak_2  /blog/wind-driven-rain-leak  301!
+/blog/wind-driven-rain-leak_2/  /blog/wind-driven-rain-leak  301!
+/blog/storm-damage-roof-inspection_1  /blog/storm-damage-roof-inspection  301!
+/blog/storm-damage-roof-inspection_1/  /blog/storm-damage-roof-inspection  301!
+
 /admin/*                  /index.html   200
 /.lovable/*               /index.html   200
 /front-desk               /index.html   200
@@ -1445,13 +1455,3 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 # Per-route OG cards live at /og/<slug>.png (generated at build). Any route
 # without a generated card falls back to the sitewide social image.
 /og/*                    /og-image.jpg 200
-
-# 16 Dec 2026: blog slugs without underscores (Google recommends hyphens); old _N URLs 301 to the clean ones
-/blog/deck-waterproofing-membrane_3  /blog/deck-waterproofing-membrane  301!
-/blog/deck-waterproofing-membrane_3/  /blog/deck-waterproofing-membrane  301!
-/blog/skylight-replacement-cost_1  /blog/skylight-replacement-cost  301!
-/blog/skylight-replacement-cost_1/  /blog/skylight-replacement-cost  301!
-/blog/wind-driven-rain-leak_2  /blog/wind-driven-rain-leak  301!
-/blog/wind-driven-rain-leak_2/  /blog/wind-driven-rain-leak  301!
-/blog/storm-damage-roof-inspection_1  /blog/storm-damage-roof-inspection  301!
-/blog/storm-damage-roof-inspection_1/  /blog/storm-damage-roof-inspection  301!
