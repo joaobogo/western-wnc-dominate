@@ -928,7 +928,7 @@ A deck fails from the top down and the bottom up. Water gets in at the house con
 
 - [Deck ledger flashing in Western NC](/blog/deck-ledger-flashing) explains how to keep water out of the connection to your house.
 - [Decks and porches for mountain weather](/construction/outdoor-living) covers design choices for elevation and exposure.
-- [Deck waterproofing membrane types and costs](/blog/deck-waterproofing-membrane_3) is useful if you want a dry space below the deck.
+- [Deck waterproofing membrane types and costs](/blog/deck-waterproofing-membrane) is useful if you want a dry space below the deck.
 - For a look at a finished job, see our [deck and railing rebuild in Sylva](/projects/deck-railing-rebuild-sylva).
 
 ## Planning a deck in Western NC?
@@ -1816,7 +1816,7 @@ The order matters, because it protects your claim and removes the urgency that s
 4. **Protect the home from further damage.** Reasonable costs to prevent further damage, such as tarping, [may be reimbursable](https://www.ncdoi.gov/news/press-releases/2024/08/09/commissioner-causey-advises-consumers-protect-themselves-post-debby), so save every receipt.
 5. **Ask before you throw anything away.** NCDOI says to check with your insurer before disposing of damaged materials or belongings, and to ask what living expenses may be covered if the home is uninhabitable.
 
-If you need help knowing what to look for on your own roof, our [storm damage checklist for Western NC](/blog/storm-damage-checklist-western-nc) walks through the common signs, and our page on [storm damage roof inspection](/blog/storm-damage-roof-inspection_1) explains how an inspection works.
+If you need help knowing what to look for on your own roof, our [storm damage checklist for Western NC](/blog/storm-damage-checklist-western-nc) walks through the common signs, and our page on [storm damage roof inspection](/blog/storm-damage-roof-inspection) explains how an inspection works.
 
 ## How to vet any roofer before you sign
 
@@ -1993,7 +1993,7 @@ Bring in a roofer promptly when you see:
 - Water staining on a ceiling or in the attic under a copper section
 - Water that pools instead of draining
 
-After a major storm, document what you see with photos before anything is moved, and read our guide to [storm damage roof inspection in NC](/blog/storm-damage-roof-inspection_1) so you know what a thorough inspection covers. If an insurance claim may be involved, that record helps.
+After a major storm, document what you see with photos before anything is moved, and read our guide to [storm damage roof inspection in NC](/blog/storm-damage-roof-inspection) so you know what a thorough inspection covers. If an insurance claim may be involved, that record helps.
 
 ## Repair or replace an aging copper roof
 

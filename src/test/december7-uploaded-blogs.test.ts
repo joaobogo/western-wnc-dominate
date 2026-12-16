@@ -38,7 +38,7 @@ const suppliedLinks = {
     "https://highlandernc.com/blog/ridge-vent-vs-box-vent",
     "https://highlandernc.com/blog/roof-ventilation-requirements",
     "https://highlandernc.com/blog/understanding-roof-ventilation-mountain-homes",
-    "https://highlandernc.com/blog/wind-driven-rain-leak_2",
+    "https://highlandernc.com/blog/wind-driven-rain-leak",
     "https://highlandernc.com/exterior-improvements",
     "https://highlandernc.com/roofing",
     "https://highlandernc.com/roofing/roof-replacement",

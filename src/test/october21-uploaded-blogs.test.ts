@@ -35,11 +35,11 @@ describe("October 21 uploaded articles", () => {
     const r = readFileSync("public/_redirects", "utf8");
     for (const [from, to] of [
       ["shingle-blistering_1", "shingle-blistering"],
-      ["skylight-replacement-cost", "skylight-replacement-cost_1"],
-      ["skylight-replacement-cost_1-2", "skylight-replacement-cost_1"],
-      ["storm-damage-roof-inspection", "storm-damage-roof-inspection_1"],
-      ["storm-damage-roof-inspection_1-2", "storm-damage-roof-inspection_1"],
-      ["wind-driven-rain-leak_1", "wind-driven-rain-leak_2"],
+      ["skylight-replacement-cost_1", "skylight-replacement-cost"],
+      ["skylight-replacement-cost_1-2", "skylight-replacement-cost"],
+      ["storm-damage-roof-inspection_1", "storm-damage-roof-inspection"],
+      ["storm-damage-roof-inspection_1-2", "storm-damage-roof-inspection"],
+      ["wind-driven-rain-leak_1", "wind-driven-rain-leak"],
     ]) {
       expect(getBlogBySlug(from)).toBeUndefined();
       expect(r).toMatch(new RegExp(`/blog/${from}\\s+/blog/${to}\\s+301!`));

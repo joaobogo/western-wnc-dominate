@@ -28,7 +28,7 @@ import helicalPiersHero from "@/assets/blog/helical-piers-vs-concrete-piers-hero
 import energyEfficientRoofingHero from "@/assets/blog/energy-efficient-roofing-hero.jpg";
 import ridgeVentHero from "@/assets/blog/ridge-vent-vs-box-vent-hero.jpg";
 import pergolaPatioHero from "@/assets/blog/pergola-vs-covered-patio-hero.jpg";
-import october12Image0 from "@/assets/blog/skylight-replacement-cost_1-hero.jpg";
+import october12Image0 from "@/assets/blog/skylight-replacement-cost-hero.jpg";
 import october12Image1 from "@/assets/blog/drip-edge-vs-gutter-apron-hero.jpg";
 import october12Image2 from "@/assets/blog/copper-gutters-cost-hero.jpg";
 import october12Image3 from "@/assets/blog/5-inch-vs-6-inch-gutters-hero.jpg";
@@ -62,8 +62,8 @@ import octoberBlogImage4 from "@/assets/blog/architectural-vs-3-tab-hero.jpg";
 import octoberBlogImage5 from "@/assets/blog/roof-replacement-tax-deductible_1-hero.jpg";
 
 import stormUploadImage0 from "@/assets/blog/wind-damaged-shingles-hero.jpg";
-import stormUploadImage1 from "@/assets/blog/wind-driven-rain-leak_2-hero.jpg";
-import stormUploadImage2 from "@/assets/blog/storm-damage-roof-inspection_1-hero.jpg";
+import stormUploadImage1 from "@/assets/blog/wind-driven-rain-leak-hero.jpg";
+import stormUploadImage2 from "@/assets/blog/storm-damage-roof-inspection-hero.jpg";
 
 const roofRepairStock = "/media/wnc-town-overlook.jpg";
 const metalBenefitsStock = "/media/wnc-town-overlook.jpg";
@@ -1136,7 +1136,7 @@ If the leak showed up after a storm, a systematic check gives your roofer a head
 
 If you use a ladder at all, Manufacturer guidance says to do so only if you are comfortable and to use fall protection. On a steep, wet mountain roof, staying on the ground is the better call.
 
-Dry wet interior areas with fans and remove standing water carefully, per [the manufacturer’s storm guide](https://www.gaf.com/en-us/plan-design/homeowner-education/storm-damage). Wet insulation and drywall that stay damp invite mold, so move quickly. For a local version of this walk-around, see our [storm damage roof checklist for Western NC](https://highlandernc.com/blog/storm-damage-checklist-western-nc) and our guide to a [storm damage roof inspection](https://highlandernc.com/blog/storm-damage-roof-inspection_1).
+Dry wet interior areas with fans and remove standing water carefully, per [the manufacturer’s storm guide](https://www.gaf.com/en-us/plan-design/homeowner-education/storm-damage). Wet insulation and drywall that stay damp invite mold, so move quickly. For a local version of this walk-around, see our [storm damage roof checklist for Western NC](https://highlandernc.com/blog/storm-damage-checklist-western-nc) and our guide to a [storm damage roof inspection](https://highlandernc.com/blog/storm-damage-roof-inspection).
 
 ## Repair or replace: how the decision gets made
 
@@ -1202,7 +1202,7 @@ Do both quickly, starting with photos and stopping further damage. Call a roofer
 
 ## Recommended
 
-- [Wind-Driven Rain Leaks in Western NC](https://highlandernc.com/blog/wind-driven-rain-leak_2)
+- [Wind-Driven Rain Leaks in Western NC](https://highlandernc.com/blog/wind-driven-rain-leak)
 - [Common Roof Leak Locations in Highlands, NC Homes](https://highlandernc.com/service-areas/highlands-nc/roof-repair)
 - [Water Coming Through Ceiling? What to Do](https://highlandernc.com/roofing/roof-repair)
 - [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
@@ -1641,7 +1641,7 @@ If a house has only gable vents, they do work, and inspectors note they’re mos
 
 In windy country the exhaust side needs attention too. Building scientists at PNNL and IBHS point out that upper vents sit in negative pressure during wind events, and good ones have built-in baffles or lips so they keep pulling air regardless of wind direction. This is why ridge vents outperform simple button vents. If you want to understand how wind loads act on roof components, this [wind pressure on buildings](https://blog.shearwisepro.com/blog/what-is-wind-pressure-on-buildings) guide explains the engineering. For the choice between a continuous ridge vent and individual box vents, see our comparison of [ridge vent vs. box vent in Western NC](https://highlandernc.com/blog/ridge-vent-vs-box-vent).
 
-The rain side matters here. An ASHI inspector observes that ridge vents without full-length baffles let rain and snow blow into attics, and that a ridge vent without equal or greater soffit intake can pull air, rain and snow down through the ridge. Our post on [wind-driven rain leaks in Western NC](https://highlandernc.com/blog/wind-driven-rain-leak_2) shows how that looks on mountain roofs.
+The rain side matters here. An ASHI inspector observes that ridge vents without full-length baffles let rain and snow blow into attics, and that a ridge vent without equal or greater soffit intake can pull air, rain and snow down through the ridge. Our post on [wind-driven rain leaks in Western NC](https://highlandernc.com/blog/wind-driven-rain-leak) shows how that looks on mountain roofs.
 
 ## When adding soffit vents makes sense
 
@@ -3222,7 +3222,7 @@ You should schedule a professional look rather than waiting when:
 - Granules are collecting in your gutters.
 - You are buying or selling the home.
 
-We have written about what to look for after weather events in [wind-damaged shingles in Western NC](https://highlandernc.com/blog/wind-damaged-shingles) and about the right timing in our [storm damage roof inspection guide](https://highlandernc.com/blog/storm-damage-roof-inspection_1). If you are in [Sylva](/service-areas/sylva-nc) or nearby, [signs your home needs a roof inspection](https://highlandernc.com/blog/roof-inspection-signs-sylva-nc) lists what to watch for.
+We have written about what to look for after weather events in [wind-damaged shingles in Western NC](https://highlandernc.com/blog/wind-damaged-shingles) and about the right timing in our [storm damage roof inspection guide](https://highlandernc.com/blog/storm-damage-roof-inspection). If you are in [Sylva](/service-areas/sylva-nc) or nearby, [signs your home needs a roof inspection](https://highlandernc.com/blog/roof-inspection-signs-sylva-nc) lists what to watch for.
 
 ## How to tell a repair from a replacement
 
@@ -3963,7 +3963,7 @@ The foundation plan affects cost and timeline. Before you commit, read our guide
     "content": "An open pergola suits a mountain yard where partial shade and an open view matter more than rain protection. A covered patio adds a solid roof for more shelter, but its framing, foundations and connection to the house need careful planning. Neither option is automatically an all-season space: wind-driven rain, low-angle sun and cold weather still reach open sides.\n\n## Pergola vs. covered patio: the short answer\n\n- Choose an open pergola for filtered shade, garden seating and an outdoor area that stays visually open.\n- Choose a covered patio when overhead rain protection is a priority for dining or seating.\n- Compare louvered systems by the manufacturer's drainage details, load ratings and operating instructions, not just how they look when closed.\n- Check permits, footings, wind and snow loads for either structure. An open roof does not automatically mean a permit exemption.\n- For an attached patio cover, include the structural connection, flashing and roof drainage in the written scope.\n\n## What is the difference between a pergola and a covered patio?\n\nA pergola is a framework of posts, beams and open rafters or slats. It can be freestanding or attached to the house. Its openings filter sunlight rather than creating a continuous weather barrier.\n\nA covered patio is a paved outdoor area sheltered by a solid roof. The roof may connect to the house or stand independently. A covered deck uses a similar roof concept over a raised deck, but its floor framing and supports introduce a different structural scope.\n\nLouvered pergolas sit between these options. Adjustable slats change shade and airflow; some systems manage rain through integrated gutters. Their performance depends on the specific product, installation and weather conditions. Adding panels or louvers to an existing pergola changes loads and drainage and requires a review of the original structure.\n\n## How do shade, weather protection and airflow compare?\n\n| Factor | Open pergola | Covered patio |\n| --- | --- | --- |\n| Shade | Partial and shifting; depends on slat spacing and sun angle | More consistent overhead shade; low sun can enter the sides |\n| Rain | No dependable rain protection without a suitable cover | Overhead shelter; wind-driven rain can still enter |\n| Airflow | Open framework allows air movement | Depends on roof height, open sides and surrounding buildings |\n| Upkeep | Inspect posts, connections and finishes | Inspect roofing, flashing, gutters and structural connections |\n| House connection | May be freestanding or attached | Attached versions need coordinated structural and water-management details |\n\nA solid roof does not guarantee a cooler space, and an open pergola does not guarantee a breeze. Tree cover, roof height, orientation and the surrounding terrain affect comfort. Screens, shade cloth and fans can change how the space feels, but they also add scope and may change loads or electrical requirements.\n\n## What affects pergola and covered patio costs?\n\nThere is no reliable local price without a site review and a defined scope. A small kit pergola and a custom patio roof are not equivalent projects. A motorized pergola with screens, drainage and electrical work may cost more than a simpler fixed structure.\n\nAsk each estimate to separate:\n\n1. Site access, grading and drainage work.\n2. Footings, posts, anchors and any existing slab or deck evaluation.\n3. Framing, roof or slat materials, and finishes.\n4. House connections, flashing, gutters and downspouts where applicable.\n5. Permit fees and engineering when required.\n6. Electrical work, lighting, fans, controls and screens.\n7. Cleanup, exclusions and any written material or workmanship warranty terms.\n\nMountain access, sloped ground and concealed damage at a house connection can change the scope. Compare estimates for the same size, materials and structural requirements rather than choosing by the lowest total alone. Do not assume a powered shading system will produce a specific energy saving or property-value increase.\n\n## How do orientation and mountain weather change the choice?\n\nObserve the yard at the times you expect to use it. Afternoon sunlight can enter below both a pergola and a solid roof. Slat direction, spacing and angle should be evaluated against the actual sun path; a single compass-direction rule will not suit every slope or house.\n\nWestern North Carolina sites vary by elevation, exposure and shelter from surrounding terrain. Wind uplift, snow accumulation and runoff from an upper house roof all need consideration. Open pergolas still carry wind and snow loads, while closed louvers or added covers can increase the demands on their supports.\n\nA patio roof below a steep house roof may receive sliding snow or concentrated runoff. Include that relationship in the design review. Do not assume metal roofing alone makes a structure suitable for a particular snow or wind load.\n\n## Which materials and upgrades should you compare?\n\nWood pergolas offer a natural appearance but require inspections and finish maintenance appropriate to the material and exposure. Pressure-treated lumber, cedar and other materials have different fastening, treatment and care requirements. No wood species eliminates the need to manage moisture at connections.\n\nAluminum systems avoid many wood-finishing tasks, but moving louvers, motors, seals and gutters still need the manufacturer's maintenance. Check corrosion resistance, compatible fasteners and the availability of replacement parts.\n\nFor a covered patio, compare dimensional shingles, metal panels or other specified roofing as part of the complete assembly. Roof pitch, underlayment, flashing, fasteners and drainage must suit the selected product. Translucent panels can admit light, but require their own load, fastening and weathering review.\n\nAdding a retractable cover, screens or roofing later is not simply a cosmetic upgrade. Have a qualified professional confirm whether the existing posts, beams, anchors and foundations can support the altered structure.\n\n## What should you check at a roof tie-in?\n\nAn attached patio cover needs both a sound load path and a continuous water-management plan. Fastening to trim, fascia or an unverified surface is not a substitute for a designed structural connection.\n\nHave the contractor identify:\n\n- Where loads transfer into the house or independent supports.\n- Whether the existing wall, roof framing or deck needs repair or reinforcement.\n- How flashing integrates with roofing and wall drainage layers.\n- Whether a new valley, roof-to-wall joint or low-slope transition is created.\n- Where gutters and downspouts will discharge without wetting foundations or walking surfaces.\n- Who obtains permits and any required engineering or inspections.\n\nFor background on a separate but related water-entry point, see our [deck ledger flashing guide](/blog/deck-ledger-flashing). A patio roof connection needs its own project-specific details rather than a copied deck detail.\n\n## Can an existing patio slab support a pergola?\n\nDo not assume an existing slab is a structural footing. Its thickness, reinforcement, edge distances, soil support and condition may be unknown. Anchors must be suitable for the actual material and loads, and separate footings may be needed.\n\nA raised deck needs a similar review of its posts, beams, footings and connections before adding a pergola or patio cover. Avoid drilling or loading an existing surface until the support plan has been confirmed.\n\n## How to choose the right scope for your yard\n\nStart with the area you use most: dining near the kitchen, a garden seating spot or a gathering space farther from the house. Then decide how much overhead shelter you need and how much daylight you want to retain indoors.\n\nA hybrid layout can provide a solid roof over dining and open rafters over a separate seating area. It still needs coordinated drainage and structural planning. Freestanding construction can avoid some house tie-ins, but it does not remove foundation, permit or load requirements.\n\nReview our [outdoor living services](/construction/outdoor-living) and [patio options](/construction/outdoor-living/patios), or see our [Franklin service area](/service-areas/franklin-nc). Request a [written project estimate](/contact) from Highlander Building Services, Inc. with the proposed dimensions, intended use and any photos of the existing slab, deck or roof connection. A site assessment can establish the scope before construction is scheduled.\n\n**Related reading:** [outdoor living design](https://sgclandscape.com/design-build/outdoor-living)"
 },
   {
-      slug: "skylight-replacement-cost_1",
+      slug: "skylight-replacement-cost",
       title: "Skylight Replacement Costs in Western NC: 2026 Guide",
       excerpt: "Compare skylight types, flashing repairs and mountain-roof cost factors. Learn why the expired federal credit does not apply to new 2026 installations.",
       category: "Cost",
@@ -4422,7 +4422,7 @@ Highlander Building Services, Inc. can discuss your [storm damage concerns](/roo
 `,
   },
   {
-    slug: "wind-driven-rain-leak_2",
+    slug: "wind-driven-rain-leak",
     title: "Wind-Driven Rain Leaks: Diagnosis and Repairs for Mountain Homes",
     excerpt: "Learn why mountain homes leak during windy rain, what to document safely and how flashing, windows and roof details affect repairs.",
     category: "Maintenance",
@@ -4549,7 +4549,7 @@ Highlander Building Services, Inc. can discuss your [storm damage concerns](/roo
 `,
   },
   {
-    slug: "storm-damage-roof-inspection_1",
+    slug: "storm-damage-roof-inspection",
     title: "Storm Damage Roof Inspection: A Homeowner Photo Checklist",
     excerpt: "Document roof storm damage safely from the ground, organize dated photos and prepare questions for a professional inspection and your insurer.",
     category: "Storm",
@@ -4770,7 +4770,7 @@ Gutters clogged with leaves and debris also add stress during heavy rain, so cle
 
 ## Highlander's Take on Tree-Strike Repairs
 
-Mountain tree strikes combine roofing damage, difficult access and potential structural loads. A written assessment should separate temporary protection, safe tree removal and permanent repair. Review our [post-storm inspection guide](/blog/storm-damage-roof-inspection_1) for documentation priorities.
+Mountain tree strikes combine roofing damage, difficult access and potential structural loads. A written assessment should separate temporary protection, safe tree removal and permanent repair. Review our [post-storm inspection guide](/blog/storm-damage-roof-inspection) for documentation priorities.
 
 ## How Highlander Can Help After a Tree Strikes Your Roof
 
@@ -10981,7 +10981,7 @@ const BLOG_CONSOLIDATIONS: Record<string, { target: string; canonicalTo?: string
   "metal-roofing-cost-wnc": { target: "/roofing/metal/cost" },
   "how-much-does-roof-cost-highlands-nc": { target: "/roofing-cost-western-nc" },
   "roof-lifespan-western-nc-by-material": { target: "/blog/roof-lifespan-mountain-home-wnc" },
-  "roof-inspection-after-storm": { target: "/blog/storm-damage-roof-inspection_1" },
+  "roof-inspection-after-storm": { target: "/blog/storm-damage-roof-inspection" },
   "gutter-drainage-roof-problems-franklin-nc": { target: "/blog/gutter-installation-franklin-nc" },
   "roof-repair-vs-replacement-highlands-nc": { target: "/service-areas/highlands-nc" },
   "roofing-project-planning-highlands-nc": { target: "/blog/roof-replacement-timeline" },

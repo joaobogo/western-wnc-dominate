@@ -11,8 +11,8 @@ const uploadedFiles = [
   "architectural-vs-3-tab.html",
   "roof-replacement-tax-deductible_1.html",
   "wind-damaged-shingles.html",
-  "wind-driven-rain-leak_2.html",
-  "storm-damage-roof-inspection_1.html",
+  "wind-driven-rain-leak.html",
+  "storm-damage-roof-inspection.html",
 ];
 
 describe("October 8 uploaded articles", () => {
@@ -70,7 +70,7 @@ describe("October 8 uploaded articles", () => {
     });
   }
 
-  for (const slug of ["wind-damaged-shingles", "wind-driven-rain-leak_2", "storm-damage-roof-inspection_1"]) {
+  for (const slug of ["wind-damaged-shingles", "wind-driven-rain-leak", "storm-damage-roof-inspection"]) {
     it(`avoids unsafe roof access and insurance promises in ${slug}`, () => {
       const post = getBlogBySlug(slug);
       expect(post?.content).not.toMatch(/\bGAF\b|moves? a claim from disputed to approved|go onto the roof|touch wet switches/i);

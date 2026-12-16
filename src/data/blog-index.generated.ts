@@ -270,7 +270,7 @@ export const blogIndex: BlogIndexEntry[] = [
     "town": "Franklin"
   },
   {
-    "slug": "skylight-replacement-cost_1",
+    "slug": "skylight-replacement-cost",
     "title": "Skylight Replacement Costs in Western NC: 2026 Guide",
     "excerpt": "Compare skylight types, flashing repairs and mountain-roof cost factors. Learn why the expired federal credit does not apply to new 2026 installations.",
     "category": "Cost",
@@ -326,7 +326,7 @@ export const blogIndex: BlogIndexEntry[] = [
     "town": ""
   },
   {
-    "slug": "storm-damage-roof-inspection_1",
+    "slug": "storm-damage-roof-inspection",
     "title": "Storm Damage Roof Inspection: A Homeowner Photo Checklist",
     "excerpt": "Document roof storm damage safely from the ground, organize dated photos and prepare questions for a professional inspection and your insurer.",
     "category": "Storm",
@@ -334,7 +334,7 @@ export const blogIndex: BlogIndexEntry[] = [
     "town": ""
   },
   {
-    "slug": "wind-driven-rain-leak_2",
+    "slug": "wind-driven-rain-leak",
     "title": "Wind-Driven Rain Leaks: Diagnosis and Repairs for Mountain Homes",
     "excerpt": "Learn why mountain homes leak during windy rain, what to document safely and how flashing, windows and roof details affect repairs.",
     "category": "Maintenance",
@@ -444,7 +444,7 @@ export const blogIndex: BlogIndexEntry[] = [
     "category": "Inspections",
     "date": "2026-09-14",
     "town": "Franklin",
-    "canonicalTo": "/blog/storm-damage-roof-inspection_1"
+    "canonicalTo": "/blog/storm-damage-roof-inspection"
   },
   {
     "slug": "gutter-size-western-nc-mountain-homes",

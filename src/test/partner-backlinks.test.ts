@@ -38,11 +38,11 @@ const REQUIRED: Record<string, string[]> = {
   "screened-porch-vs-sunroom": ["viewluxwindows.com", "capitalprolighting.com"],
   "shingle-blistering": ["smartroofingpros.com"],
   "skylight-leak-repair": ["tampakitchenandbath.com"],
-  "storm-damage-roof-inspection_1": ["sabatalocontracting.com"],
+  "storm-damage-roof-inspection": ["sabatalocontracting.com"],
   "tree-on-roof": ["villageprecisionpros.com", "betterqualitybuilders.com"],
   "under-deck-drainage": ["modernfence.com"],
   "wind-damaged-shingles": ["exteriorgenie.com"],
-  "wind-driven-rain-leak_2": ["star-ws.com", "ufiredoors.com"],
+  "wind-driven-rain-leak": ["star-ws.com", "ufiredoors.com"],
 };
 
 describe("partner backlinks", () => {

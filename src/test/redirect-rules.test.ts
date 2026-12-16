@@ -179,8 +179,8 @@ describe("repo integration", () => {
       ["/blog/chimney-flashing-repair-western-nc", "/blog/chimney-flashing-repair"],
       ["/blog/standing-seam-vs-exposed-fastener-metal-roof-wnc", "/blog/standing-seam-vs-exposed-fastener"],
       ["/blog/half-round-vs-k-style-gutters-western-nc", "/blog/half-round-vs-k-style-gutters"],
-      // roof-inspection-after-storm itself merged into storm-damage-roof-inspection_1 (SEO round 3, 30 Nov 2026); one hop, straight to the survivor.
-      ["/blog/roof-inspection-after-storm-western-nc", "/blog/storm-damage-roof-inspection_1"],
+      // roof-inspection-after-storm itself merged into storm-damage-roof-inspection (SEO round 3, 30 Nov 2026); one hop, straight to the survivor.
+      ["/blog/roof-inspection-after-storm-western-nc", "/blog/storm-damage-roof-inspection"],
       ["/blog/roof-valley-leak-western-nc", "/blog/roof-valley-leak"],
       ["/blog/skylight-leak-repair-western-nc", "/blog/skylight-leak-repair"],
       ["/blog/hail-damage-roof-western-nc", "/blog/hail-damage-roof"],

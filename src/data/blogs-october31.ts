@@ -1,7 +1,7 @@
 import type { BlogPost } from "./blogs";
 import lightningMetalRoofsHero from "@/assets/blog/lightning-and-metal-roofs-hero.jpg";
 import pineNeedlesRoofHero from "@/assets/blog/pine-needles-on-roof-hero.jpg";
-import deckWaterproofingMembraneHero from "@/assets/blog/deck-waterproofing-membrane_3-hero.jpg";
+import deckWaterproofingMembraneHero from "@/assets/blog/deck-waterproofing-membrane-hero.jpg";
 
 /** Articles uploaded 31 Oct 2026. Slugs are the uploaded filenames without `.html`. */
 export const october31Posts: BlogPost[] = [
@@ -350,7 +350,7 @@ If your roof is overdue for a bigger decision, a metal roof sheds needles and we
 `,
   },
   {
-    slug: "deck-waterproofing-membrane_3",
+    slug: "deck-waterproofing-membrane",
     title: "Deck Waterproofing Membrane: Types, Costs and Installation",
     excerpt: "A deck membrane only works on a solid, sloped, fully flashed deck. Compare vinyl, liquid and sheet systems, the slope and ledger details that prevent leaks, typical costs and when to call a pro.",
     category: "Outdoor Living",

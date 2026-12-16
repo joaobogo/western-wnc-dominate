@@ -11,7 +11,7 @@ const suppliedLinks = {
     "https://highlandernc.com/blog/roof-leak-repair-western-nc",
     "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc",
     "https://highlandernc.com/blog/shingle-blistering",
-    "https://highlandernc.com/blog/storm-damage-roof-inspection_1",
+    "https://highlandernc.com/blog/storm-damage-roof-inspection",
     "https://highlandernc.com/blog/wind-damaged-shingles",
     "https://highlandernc.com/roofing",
     "https://highlandernc.com/roofing/roof-repair",

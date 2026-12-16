@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { readFileSync, statSync } from "node:fs";
 import { blogPosts, getBlogBySlug, isLinkableBlogPost } from "@/data/blogs";
 
-const slugs = ["skylight-replacement-cost_1", "drip-edge-vs-gutter-apron", "copper-gutters-cost", "5-inch-vs-6-inch-gutters", "metal-roof-noise"];
+const slugs = ["skylight-replacement-cost", "drip-edge-vs-gutter-apron", "copper-gutters-cost", "5-inch-vs-6-inch-gutters", "metal-roof-noise"];
 
 describe("October 12 uploaded articles", () => {
   for (const slug of slugs) {
@@ -33,7 +33,7 @@ describe("October 12 uploaded articles", () => {
     expect(readFileSync("public/_redirects", "utf8")).toMatch(/\/blog\/drip-edge-vs-gutter-apron_1\s+\/blog\/drip-edge-vs-gutter-apron\s+301!/);
   });
   it("does not advertise expired tax credits or guaranteed noise reductions", () => {
-    expect(getBlogBySlug("skylight-replacement-cost_1")?.content).toContain("unavailable for property placed in service after December 31, 2025");
+    expect(getBlogBySlug("skylight-replacement-cost")?.content).toContain("unavailable for property placed in service after December 31, 2025");
     expect(getBlogBySlug("metal-roof-noise")?.content).not.toMatch(/61 dBA|52 dBA|46 dBA|fixed every few inches/);
     expect(getBlogBySlug("5-inch-vs-6-inch-gutters")?.content).not.toMatch(/1\.2 gallons|2 gallons|15% to 25%/);
   });

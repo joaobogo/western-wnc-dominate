@@ -402,8 +402,8 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/how-much-does-roof-cost-highlands-nc/  /roofing-cost-western-nc  301!
 /blog/roof-lifespan-western-nc-by-material  /blog/roof-lifespan-mountain-home-wnc  301!
 /blog/roof-lifespan-western-nc-by-material/  /blog/roof-lifespan-mountain-home-wnc  301!
-/blog/roof-inspection-after-storm  /blog/storm-damage-roof-inspection_1  301!
-/blog/roof-inspection-after-storm/  /blog/storm-damage-roof-inspection_1  301!
+/blog/roof-inspection-after-storm  /blog/storm-damage-roof-inspection  301!
+/blog/roof-inspection-after-storm/  /blog/storm-damage-roof-inspection  301!
 /blog/gutter-drainage-roof-problems-franklin-nc  /blog/gutter-installation-franklin-nc  301!
 /blog/gutter-drainage-roof-problems-franklin-nc/  /blog/gutter-installation-franklin-nc  301!
 /blog/roof-repair-vs-replacement-highlands-nc  /service-areas/highlands-nc  301!
@@ -435,13 +435,10 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 # Corrected 2026 blog slugs. Preserve links shared before the uploaded filenames
 # were adopted as the canonical URL source.
 /blog/drip-edge-vs-gutter-apron_1                         /blog/drip-edge-vs-gutter-apron                 301!
-/blog/wind-driven-rain-leak                              /blog/wind-driven-rain-leak_2                   301!
-/blog/wind-driven-rain-leak_1                            /blog/wind-driven-rain-leak_2                   301!
+/blog/wind-driven-rain-leak_1                            /blog/wind-driven-rain-leak                   301!
 /blog/shingle-blistering_1                               /blog/shingle-blistering                        301!
-/blog/skylight-replacement-cost                          /blog/skylight-replacement-cost_1               301!
-/blog/skylight-replacement-cost_1-2                      /blog/skylight-replacement-cost_1               301!
-/blog/storm-damage-roof-inspection                       /blog/storm-damage-roof-inspection_1            301!
-/blog/storm-damage-roof-inspection_1-2                   /blog/storm-damage-roof-inspection_1            301!
+/blog/skylight-replacement-cost_1-2                    /blog/skylight-replacement-cost               301!
+/blog/storm-damage-roof-inspection_1-2                 /blog/storm-damage-roof-inspection            301!
 /blog/tree-on-roof_2                                    /blog/tree-on-roof                             301!
 /blog/roof-replacement-tax-deductible_1                  /blog/roof-replacement-tax-deductible           301!
 /blog/roof-underlayment-types_1                          /blog/roof-underlayment-types                   301!
@@ -462,7 +459,7 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/chimney-flashing-repair-western-nc                   /blog/chimney-flashing-repair                   301!
 /blog/standing-seam-vs-exposed-fastener-metal-roof-wnc     /blog/standing-seam-vs-exposed-fastener         301!
 /blog/half-round-vs-k-style-gutters-western-nc             /blog/half-round-vs-k-style-gutters             301!
-/blog/roof-inspection-after-storm-western-nc               /blog/storm-damage-roof-inspection_1               301!
+/blog/roof-inspection-after-storm-western-nc               /blog/storm-damage-roof-inspection               301!
 /blog/roof-valley-leak-western-nc                          /blog/roof-valley-leak                          301!
 /blog/skylight-leak-repair-western-nc                      /blog/skylight-leak-repair                      301!
 /blog/hail-damage-roof-western-nc                          /blog/hail-damage-roof                          301!
@@ -1449,3 +1446,12 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 # without a generated card falls back to the sitewide social image.
 /og/*                    /og-image.jpg 200
 
+# 16 Dec 2026: blog slugs without underscores (Google recommends hyphens); old _N URLs 301 to the clean ones
+/blog/deck-waterproofing-membrane_3  /blog/deck-waterproofing-membrane  301!
+/blog/deck-waterproofing-membrane_3/  /blog/deck-waterproofing-membrane  301!
+/blog/skylight-replacement-cost_1  /blog/skylight-replacement-cost  301!
+/blog/skylight-replacement-cost_1/  /blog/skylight-replacement-cost  301!
+/blog/wind-driven-rain-leak_2  /blog/wind-driven-rain-leak  301!
+/blog/wind-driven-rain-leak_2/  /blog/wind-driven-rain-leak  301!
+/blog/storm-damage-roof-inspection_1  /blog/storm-damage-roof-inspection  301!
+/blog/storm-damage-roof-inspection_1/  /blog/storm-damage-roof-inspection  301!

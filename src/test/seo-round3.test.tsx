@@ -12,7 +12,7 @@ const MERGES: Record<string, string> = {
   "/blog/metal-roofing-cost-wnc": "/roofing/metal/cost",
   "/blog/how-much-does-roof-cost-highlands-nc": "/roofing-cost-western-nc",
   "/blog/roof-lifespan-western-nc-by-material": "/blog/roof-lifespan-mountain-home-wnc",
-  "/blog/roof-inspection-after-storm": "/blog/storm-damage-roof-inspection_1",
+  "/blog/roof-inspection-after-storm": "/blog/storm-damage-roof-inspection",
   "/blog/gutter-drainage-roof-problems-franklin-nc": "/blog/gutter-installation-franklin-nc",
   "/blog/roof-repair-vs-replacement-highlands-nc": "/service-areas/highlands-nc",
   "/blog/roofing-project-planning-highlands-nc": "/blog/roof-replacement-timeline",
@@ -73,7 +73,7 @@ describe("section 1: seven overlapping posts merged with 301s", () => {
     expect(life.content).toMatch(/\| Natural slate \| 75–150 years \| 75\+ years \|/);
     expect(life.title).toBe("How Long Do Roofs Last in NC? Real Lifespans for Mountain Homes (2026)");
     expect(blogPosts.find((p) => p.slug === "gutter-installation-franklin-nc")!.content).toContain("Downspouts dumping at the foundation");
-    expect(blogPosts.find((p) => p.slug === "storm-damage-roof-inspection_1")!.content).toContain("Your first 48 to 72 hours");
+    expect(blogPosts.find((p) => p.slug === "storm-damage-roof-inspection")!.content).toContain("Your first 48 to 72 hours");
   });
 });
 

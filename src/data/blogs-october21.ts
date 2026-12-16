@@ -106,7 +106,7 @@ Homes in Franklin, Highlands, Cashiers and Sylva sit in elevated, often exposed 
 
 Two habits save headaches. First, pull a permit for any reroof and keep the approved plans and inspection sign-offs, since they double as documentation for your insurer. Second, treat code as a minimum. FEMA guidance recommends higher-rated materials, opening protection and continuous load path improvements where exposure is high.
 
-Elevation adds moisture to the picture. Wind-driven rain pushes water under laps and around flashing, which is why sealed decks and well-integrated flashing earn their keep here. Our [high-elevation materials guide](/blog/choosing-materials-for-high-elevation) compares how coverings handle these conditions, and [wind-driven rain leaks](/blog/wind-driven-rain-leak_2) explains where water typically gets in.
+Elevation adds moisture to the picture. Wind-driven rain pushes water under laps and around flashing, which is why sealed decks and well-integrated flashing earn their keep here. Our [high-elevation materials guide](/blog/choosing-materials-for-high-elevation) compares how coverings handle these conditions, and [wind-driven rain leaks](/blog/wind-driven-rain-leak) explains where water typically gets in.
 
 ## Why We Prioritize Sealed Decks and Engineered Connectors
 
@@ -348,7 +348,7 @@ A small patch of one or two sheets around a leak costs far less than a full rede
 
 Because nobody knows the full extent until tear-off, most contractors price decking as an allowance: a per-sheet rate in the estimate, with a change order only if actual damage exceeds it. Get that structure in writing before signing. A verbal promise to "handle whatever we find" is how homeowners end up with surprise invoices. Our guide to [roof replacement cost factors in Western NC](/roofing-cost-western-nc) covers what else moves the number.
 
-Insurance depends on your policy. Policies often cover decking damaged by a sudden covered event, such as wind-driven rain through [storm damage](/roofing/storm-damage) or a tree limb puncture, and usually exclude rot from long-term wear or ventilation problems. If you file a claim, keep dated photos, receipts for temporary repairs and your contractor's written assessment of the cause. If storm damage is the trigger, see our [storm damage roof inspection guide](/blog/storm-damage-roof-inspection_1).
+Insurance depends on your policy. Policies often cover decking damaged by a sudden covered event, such as wind-driven rain through [storm damage](/roofing/storm-damage) or a tree limb puncture, and usually exclude rot from long-term wear or ventilation problems. If you file a claim, keep dated photos, receipts for temporary repairs and your contractor's written assessment of the cause. If storm damage is the trigger, see our [storm damage roof inspection guide](/blog/storm-damage-roof-inspection).
 
 ## Preventing Future Decking Damage
 
