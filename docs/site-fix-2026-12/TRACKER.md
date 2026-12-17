@@ -414,11 +414,12 @@ The URL existed until 30 Nov, when it was 301ed to the Jackson hub; that 301 is 
 - [x] Rewrite `/roofing/commercial` to confirmed list (URL kept): TPO/EPDM on low slope, standing seam, Landmark Pro, Brava, VELUX, 6" gutters; coatings and modified bitumen removed (page, `services.ts`, cost block); unverifiable claims removed ("15+ years commercial experience" contradicted the 2017 founding; "several WNC property management groups"; "40+/50+ year"; "5–10 working days"; "Energy Star"). Maintenance "programs/contracts" reworded to scheduled roof checks. Closing buttons now the standard Call + Get My Written Estimate. Title `Commercial Roofing in WNC: TPO, EPDM & Metal | Highlander`.
 - [x] Rewrite `/roofing/specialty` to confirmed list (URL kept): Brava shake and slate, standing seam, Landmark Pro, VELUX, low-slope membranes; copper, zinc, wood shake, stone slate and tile removed (page, subtopics); hero and mosaic photos swapped from cedar to Brava/metal; project proof now the Brava Glenville and standing seam Highlands jobs; FAQ "Do you install wood shake or stone slate? No." Copper guide link (`guide-links.ts`) and cedar/copper links in `ServiceInternalLinks` replaced. Title `Specialty Roofing in WNC: Brava & Standing Seam | Highlander`.
 
-### HL-19 · Project pages local proof (P2), each `/projects/*` (6 pages)
-- [ ] Town, exact product, scope, timeline on each
-- [ ] 6–10 photos following G7 (real photos needed from Highlander)
-- [ ] Customer quote only if real
-- [ ] Links to matching service and town pages
+### HL-19 · Project pages local proof (P2), each `/projects/*` (6 pages) (see commit "HL-19")
+Build check (17 Dec): every page already shows town, product, scope and duration and links its town page; 509–820 words, 4–9 images. Nothing invented was added: the missing photos, quotes and extra job facts have to come from Highlander.
+- [x] Town, exact product, scope, timeline on each (already in `src/data/projects.ts`)
+- [?] 6–10 photos following G7: **John: send 6–10 real photos per job** (only the Brava Glenville job has enough today)
+- [?] Customer quote only if real: none of the 116 Google reviews can be matched to one of these six jobs. **John: tell us which review (if any) belongs to which job.**
+- [x] Links to matching service and town pages: all six link their town page; the Sylva deck job now also links `/construction/decks`, and the cedar job's service tag now points to Brava (`src/lib/project-service-tags.ts`)
 
 ### HL-20 · Schema touch-ups (P2)
 - [x] ~~Asheville in `areaServed`~~ cancelled (B1)

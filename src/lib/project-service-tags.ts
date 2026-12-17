@@ -12,6 +12,8 @@ export function getProjectServiceTags(type: string, category: "roofing" | "const
 
   if (category === "construction") {
     if (t.includes("addition")) tags.push({ label: "Home Additions", path: "/construction/additions" });
+    // Site Fix Spec 17 Dec 2026 (HL-19): deck projects link the deck page itself.
+    if (t.includes("deck")) tags.push({ label: "Deck Building", path: "/construction/decks" });
     if (t.includes("outdoor") || t.includes("deck") || t.includes("porch"))
       tags.push({ label: "Outdoor Living", path: "/construction/outdoor-living" });
     if (t.includes("renov") || t.includes("remodel")) tags.push({ label: "Renovations", path: "/construction/renovations" });
@@ -23,7 +25,8 @@ export function getProjectServiceTags(type: string, category: "roofing" | "const
   if (t.includes("synthetic") || t.includes("brava")) tags.push({ label: "Brava Synthetic Roofing", path: "/roofing/brava-synthetic" });
   if (t.includes("metal")) tags.push({ label: "Metal Roofing", path: "/roofing/metal" });
   if (t.includes("asphalt") || t.includes("shingle")) tags.push({ label: "Shingle Roofing", path: "/roofing/residential" });
-  if (t.includes("cedar")) tags.push({ label: "Cedar & Specialty Roofing", path: "/roofing/residential" });
+  // HL-18/19: real cedar is not offered for new work; new shake roofs are Brava.
+  if (t.includes("cedar")) tags.push({ label: "Brava Synthetic Shake", path: "/roofing/brava-synthetic" });
   if (t.includes("commercial")) tags.push({ label: "Commercial Roofing", path: "/roofing/commercial" });
   if (t.includes("gutter")) tags.push({ label: "Gutters", path: "/roofing/gutters" });
   if (t.includes("repair") || t.includes("storm")) tags.push({ label: "Roof Repair", path: "/roofing/roof-repair" });
