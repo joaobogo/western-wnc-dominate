@@ -292,6 +292,12 @@ const MetalRoofing = () => {
             )}
             <ServiceInternalLinks title="Metal Roofing" slug="metal-roofing" />
             <ServiceAreasLine />
+            {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+            <p className="container-rhythm max-w-7xl pb-8 font-body text-body text-foreground">
+              Standing seam is a common choice up on the plateau and in Haywood County: see{" "}
+              <Link to="/service-areas/highlands-nc" className="text-primary underline underline-offset-4">Highlands roofing</Link> and{" "}
+              <Link to="/service-areas/waynesville-nc" className="text-primary underline underline-offset-4">Waynesville metal roofing</Link>.
+            </p>
           </>
         }
         cta={<>

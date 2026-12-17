@@ -25,6 +25,7 @@ import trimSet from "@/assets/work/addition-cullowhee-roofline.webp?w=480;800&fo
 
 import HeroActions from "@/components/hero/HeroActions";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 const PATH = "/construction/handyman";
 const TITLE = "Handyman & Small Home Repairs";
 
@@ -330,6 +331,15 @@ const Handyman = () => {
             </a>
           </div>
         </section>
+        <section className="py-12 bg-background">
+          <div className="container-tight max-w-3xl">
+            <p className="font-body text-base text-muted-foreground leading-relaxed">
+              Managing rentals, a vacation home or an HOA? See{" "}
+              <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">roofing and building services for property managers</Link>.
+            </p>
+          </div>
+        </section>
+        <OtherConstructionServices current="/construction/handyman" />
       </main>
       <Footer />
       <StickyMobileCTA />

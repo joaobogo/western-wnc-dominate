@@ -16,6 +16,7 @@ import FaqAccordion from "./FaqAccordion";
 import FinalCtaBand from "./FinalCtaBand";
 
 import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 interface Props {
   c: ConstructionPageContent;
   /** schema.org serviceType, e.g. "Home Addition". */
@@ -65,6 +66,7 @@ const ConstructionServicePage = ({ c, serviceType, form, featured, after }: Prop
     <FaqAccordion faqs={c.faqs} />
     <FinalCtaBand service={c.serviceName}>{form}</FinalCtaBand>
     <RelatedLinks eyebrow="Also from Highlander" heading="Related services" links={c.related} columns={3} />
+    <OtherConstructionServices current={c.path} />
     {after}
   </ConstructionPageShell>
 );

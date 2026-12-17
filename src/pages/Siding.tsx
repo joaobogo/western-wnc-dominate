@@ -27,6 +27,7 @@ import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 import HeroActions from "@/components/hero/HeroActions";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 const Siding = () => {
   const faqs = [
     { q: "What siding material holds up best in Western North Carolina?", a: "Fiber cement (James Hardie) is our most recommended siding for WNC — it handles moisture, temperature swings, and UV exposure better than most alternatives. Cedar and premium composite trim are also strong choices depending on your home and budget." },
@@ -201,6 +202,7 @@ const Siding = () => {
         {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
         <InspectionForm />
         <ServiceInternalLinks title="Siding & Exterior" slug="siding" intent="consultation" />
+        <OtherConstructionServices current="/construction/siding" />
       </main>
       <CostContextBlock serviceLabel="siding" variant="exterior" />
       <NextStepLine context="siding" />

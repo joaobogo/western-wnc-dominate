@@ -92,6 +92,8 @@ const materialsComparison = [
   },
   {
     name: "Standing Seam Metal",
+    href: "/roofing/metal",
+    linkLabel: "Standing seam metal roofing",
     brand: "Custom-fabricated panels",
     warranty: "Manufacturer paint warranty options",
     lifespan: "Premium long-term system",
@@ -102,6 +104,8 @@ const materialsComparison = [
   },
   {
     name: "Brava Synthetic Shake (cedar look)",
+    href: "/roofing/brava-synthetic",
+    linkLabel: "Brava synthetic shake and slate",
     brand: "Brava composite shake or slate",
     warranty: "Manufacturer warranty options",
     lifespan: "Holds its profile far longer than cedar",
@@ -505,6 +509,11 @@ const ResidentialRoofing = () => {
                                         </li>
                                       ))}
                                     </ul>
+                                    {"href" in mat && mat.href && (
+                                      <Link to={mat.href} className="mt-4 inline-flex font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4">
+                                        {mat.linkLabel}
+                                      </Link>
+                                    )}
                                   </div>
                                 </div>
                               </motion.div>
@@ -519,7 +528,7 @@ const ResidentialRoofing = () => {
                         <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
                           <div>
                             <h3 className="font-heading font-bold text-xl md:text-2xl mb-1.5 text-primary-foreground">Need guidance on materials or timing?</h3>
-                            <p className="text-primary-foreground text-base font-body font-medium">We'll assess your roof honestly and recommend based on what it actually needs.</p>
+                            <p className="text-primary-foreground text-base font-body font-medium">We'll assess your roof honestly and recommend based on what it actually needs. Paying over time? See our <Link to="/financing" className="underline underline-offset-4">financing options</Link>.</p>
                           </div>
                           <div className="flex w-full min-w-0 flex-wrap justify-center gap-3 lg:w-auto lg:justify-end lg:flex-shrink-0">
                             <Link to="/request-inspection" className="btn btn-primary btn-md group relative">

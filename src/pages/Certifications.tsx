@@ -430,6 +430,12 @@ const Certifications = () => {
 
         {/* ── CLOSING CTA ── */}
         <VendorPartners />
+        {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+        <p className="container-tight py-6 font-body text-body text-foreground">
+          The people behind these credentials: read <Link to="/about" className="font-semibold text-primary underline underline-offset-4">about Highlander</Link>, how we support{" "}
+          <Link to="/community" className="font-semibold text-primary underline underline-offset-4">our community</Link>, and{" "}
+          <Link to="/careers" className="font-semibold text-primary underline underline-offset-4">careers on our crews</Link>.
+        </p>
 
         <ReassuranceBlock
           headline={"Credentials That Translate\nInto Better Outcomes."}

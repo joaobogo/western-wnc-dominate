@@ -23,6 +23,7 @@ import { getOutdoorSubPage } from "@/data/outdoor-living-subpages";
 import HeroActions from "@/components/hero/HeroActions";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import { shortLead } from "@/lib/short-lead";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 /**
  * One template for the three outdoor-living sub-pages
  * (src/data/outdoor-living-subpages.ts). Structure mirrors the roofing
@@ -186,6 +187,7 @@ const OutdoorLivingSubPage = ({ slug }: { slug: string }) => {
             {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
             <InspectionForm />
             <CTABlock />
+            <OtherConstructionServices current={page.path} />
           </>
         }
       />

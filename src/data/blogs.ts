@@ -5546,7 +5546,7 @@ Quality installation shows up in the details most homeowners never see once the 
 Specialty hardware, steep pitches, and limited access at elevation all add time and cost to a job. Treat a contractor who skips a written scope of flashing and underlayment details, or who cannot explain the fastening schedule, as a red flag worth walking away from. If a storm has already done damage, our [storm damage roofing service](/roofing/storm-damage) covers assessment and documentation.
 
 ## Highlander Building Services: Mountain Roofing Experience
-We focus on mountain homes across Western North Carolina, with regional guidance on [elevation specific material choices](/blog/choosing-materials-for-high-elevation) for places like Sapphire and Scaly Mountain. Our core work spans standing seam metal, synthetic slate, full roof replacement, and snow retention planning. When comparing bids, run each contractor through the installation checklist above before signing.
+We focus on mountain homes across Western North Carolina, with regional guidance on [elevation specific material choices](/blog/choosing-materials-for-high-elevation) for places like Sapphire and [Scaly Mountain](/service-areas/scaly-mountain-nc). Our core work spans standing seam metal, synthetic slate, full roof replacement, and snow retention planning. When comparing bids, run each contractor through the installation checklist above before signing.
 
 ## What Actually Matters When You Specify a Mountain Roof
 The conventional advice on mountain roofing leans too hard on material brand names and not hard enough on the assembly underneath the cladding. A premium standing seam panel installed over an unvented roof deck with no moisture plan will fail from the inside before the metal ever shows wear. The building science on this is not ambiguous: unvented assemblies in cold climates carry real condensation risk unless airtightness and interior humidity are controlled.
@@ -6696,7 +6696,7 @@ Timing shapes how smoothly a claim moves. A roof checked within 48 to 72 hours a
 
 ## Highlander’s Approach to Storm Damage Inspections
 
-Highlander Building Services, Inc. works on roofs across Western North Carolina’s steep terrain and hard mountain weather, from Bryson City to Highlands. A proper contractor report should include dated photos, a written scope of the damage, a recommended remedy, and a cost range, not a vague verbal estimate scribbled on a business card.
+Highlander Building Services, Inc. works on roofs across Western North Carolina’s steep terrain and hard mountain weather, from [Bryson City](/service-areas/bryson-city-nc) to Highlands. A proper contractor report should include dated photos, a written scope of the damage, a recommended remedy, and a cost range, not a vague verbal estimate scribbled on a business card.
 
 Before you hire anyone, ask to see a [sample inspection report](/request-inspection) and confirm license and insurance in writing. That single request weeds out most of the storm-chasing outfits that show up after a bad weather week and disappear once the check clears.
 
@@ -8473,7 +8473,7 @@ Heavy rain finds every weak point in a drainage system, and a good share of what
 
 ## What Elevation Changes
 
-Higher ground is not simply windier. On the Highlands and Cashiers plateau, wind arrives from more directions and rain totals are among the highest in the eastern United States, so the same storm that lifts a few tabs in a [Franklin](/service-areas/franklin-nc) valley can strip a rake edge on an exposed ridge. Ice loading adds a second failure mode in winter, when water that got in during the storm freezes, expands and opens the gap wider. On wooded lots in Sylva, Cullowhee and Bryson City the bigger risk is usually limb impact and blocked valleys rather than uplift.
+Higher ground is not simply windier. On the Highlands and Cashiers plateau, wind arrives from more directions and rain totals are among the highest in the eastern United States, so the same storm that lifts a few tabs in a [Franklin](/service-areas/franklin-nc) valley can strip a rake edge on an exposed ridge. Ice loading adds a second failure mode in winter, when water that got in during the storm freezes, expands and opens the gap wider. On wooded lots in Sylva, Cullowhee and [Bryson City](/service-areas/bryson-city-nc) the bigger risk is usually limb impact and blocked valleys rather than uplift.
 
 If your home sits on an exposed ridge or on the plateau, treat any storm with sustained wind as a reason to inspect, not just the ones that make the news.
 
@@ -8518,7 +8518,7 @@ Highlander inspects storm damage across Western North Carolina and provides writ
 
 ## Valley towns (about 2,000 ft)
 
-In valley towns like [Franklin](/service-areas/franklin-nc), Sylva and Murphy, heat, humidity, algae and tree debris do more damage than snow. A dimensional shingle roof with algae-resistant granules, balanced attic ventilation and sized gutters is the best value for most homes. [Standing seam metal](/roofing/metal) earns its price on steep roofs, long panel runs and homes you plan to keep for decades.
+In valley towns like [Franklin](/service-areas/franklin-nc), Sylva and [Murphy](/service-areas/murphy-nc), heat, humidity, algae and tree debris do more damage than snow. A dimensional shingle roof with algae-resistant granules, balanced attic ventilation and sized gutters is the best value for most homes. [Standing seam metal](/roofing/metal) earns its price on steep roofs, long panel runs and homes you plan to keep for decades.
 
 ## The plateau (3,500–4,100 ft)
 

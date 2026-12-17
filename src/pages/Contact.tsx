@@ -214,6 +214,10 @@ export default function Contact() {
                       </div>
                     </Link>
                   </div>
+                  {/* Site Fix Spec 17 Dec 2026 (HL-11). */}
+                  <p className="mt-4 text-sm font-body text-muted-foreground leading-relaxed">
+                    Property manager or HOA? See <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">services for property managers</Link>. Looking for work? See <Link to="/careers" className="text-primary underline underline-offset-4">careers at Highlander</Link>, or read about <Link to="/community" className="text-primary underline underline-offset-4">our community work</Link>.
+                  </p>
                 </div>
               </motion.div>
             </div>

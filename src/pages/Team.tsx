@@ -183,6 +183,9 @@ const Team = () => {
             { label: "Roofing Services Hub", href: "/roofing", description: "See the roofing division" },
             { label: "Construction Division", href: "/construction", description: "See the construction division" },
             { label: "Recent Highlander Projects", href: "/recent-projects", description: "See our work across WNC" },
+            { label: "Careers at Highlander", href: "/careers", description: "Join the crew" },
+            { label: "Giving back to our community", href: "/community", description: "What we support locally" },
+            { label: "Our certifications", href: "/certifications", description: "CertainTeed, VELUX and NC license" },
             { label: "Get My Questions Answered", href: "/contact", description: "Reach the team directly" },
             { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" }
           ]}

@@ -210,6 +210,7 @@ const GivingBack = () => {
               </div>
               <div className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-white/85 font-body">
                 <Link to="/about" className="hover:text-white transition-colors">About Highlander</Link>
+                <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
                 <Link to="/recent-projects" className="hover:text-white transition-colors">Recent Projects</Link>
                 <Link to="/roofing" className="hover:text-white transition-colors">Roofing</Link>
                 <Link to="/construction" className="hover:text-white transition-colors">Construction</Link>

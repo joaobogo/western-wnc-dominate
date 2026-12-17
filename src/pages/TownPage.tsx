@@ -48,6 +48,9 @@ import { CityNeighborhoods, CityServiceSections, CityShowroomSection } from "@/c
 import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
 
+import { NEARBY_TOWNS } from "@/data/nearby-towns";
+const BRAVA_TOWNS = ["highlands-nc", "cashiers-nc", "sapphire-nc", "lake-toxaway-nc", "lake-glenville-nc"];
+
 const TownPage = () => {
   const { slug } = useParams<{ slug: string }>();
   const town = getTownBySlug(slug || "");
@@ -80,6 +83,10 @@ const TownPage = () => {
   const moreLinks = [
     ...(KEPT_PAGE_LINKS[town.slug] ?? []),
     ...(copy ? [{ href: costHref, label: town.slug === "lake-toxaway-nc" ? "What a roof costs at Lake Toxaway" : `What a roof costs in ${town.name}` }] : []),
+    // HL-11 (Site Fix Spec, 17 Dec 2026): the plateau and lake towns link the Brava page.
+    ...(BRAVA_TOWNS.includes(town.slug) && !(KEPT_PAGE_LINKS[town.slug] ?? []).some((l) => l.href === "/roofing/brava-synthetic")
+      ? [{ href: "/roofing/brava-synthetic", label: "Brava synthetic shake" }]
+      : []),
   ];
   const localRelevance = getLocalRelevance(town.slug);
   // The showroom this town is actually served from — Sylva for the Jackson,
@@ -507,6 +514,26 @@ const TownPage = () => {
 
         {/* 7. SEO fix list, 14 Dec 2026: one line to the hub replaces the nearby-town and local link blocks. */}
         <ServiceAreasLine />
+
+        {/* HL-11 (Site Fix Spec, 17 Dec 2026): the nearest live town pages. */}
+        {(NEARBY_TOWNS[town.slug] ?? []).length > 0 && (
+          <p className="container-rhythm max-w-7xl pb-8 font-body text-body text-foreground" data-also-near>
+            <span className="font-semibold">Also near you:</span>{" "}
+            {(NEARBY_TOWNS[town.slug] ?? []).map((slug, i, all) => {
+              const t = towns.find((x) => x.slug === slug);
+              if (!t) return null;
+              return (
+                <span key={slug}>
+                  {i > 0 && (i === all.length - 1 ? " and " : ", ")}
+                  <Link to={`/service-areas/${slug}`} className="text-primary underline underline-offset-4 hover:no-underline">
+                    roofing in {t.name}, NC
+                  </Link>
+                </span>
+              );
+            })}
+            .
+          </p>
+        )}
 
         {/* 8. PHYSICAL SHOWROOM IN THIS TOWN */}
         {!isPrimaryTownPage && showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (

@@ -452,6 +452,12 @@ const RoofReplacement = () => {
         heading="Two documented roof replacements"
         intro="A shingle replacement in Waynesville and a standing seam metal roof in Highlands. Tap either one for the full scope, photos and timeline."
       />
+      {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+      <p className="container-rhythm max-w-7xl pb-8 font-body text-body text-foreground">
+        Most replacements we do are <Link to="/roofing/residential" className="text-primary underline underline-offset-4">CertainTeed Landmark Pro</Link> shingle roofs like the one in{" "}
+        <Link to="/service-areas/waynesville-nc" className="text-primary underline underline-offset-4">Waynesville</Link>. If the budget is the question,{" "}
+        <Link to="/financing" className="text-primary underline underline-offset-4">financing options</Link> may be available, subject to credit approval.
+      </p>
       <TownServiceLinks
         service="roof-replacement"
         label="roof replacement"

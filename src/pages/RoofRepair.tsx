@@ -248,7 +248,7 @@ const RoofRepair = () => {
               </div>
             </div>
             <p className="mt-8 font-body text-base text-muted-foreground leading-relaxed">
-              Damage from wind, hail or a fallen limb is handled a little differently, with photos and a written report for your insurer: see <Link to="/roofing/storm-damage" className="text-primary underline underline-offset-4">storm damage roof repair</Link>.
+              Damage from wind, hail or a fallen limb is handled a little differently, with photos and a written report for your insurer: see <Link to="/roofing/storm-damage" className="text-primary underline underline-offset-4">storm damage roof repair</Link>. Looking after rentals or an HOA? See <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">roofing for property managers</Link>.
             </p>
           </div>
         </section>

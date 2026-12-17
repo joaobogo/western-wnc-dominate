@@ -15,6 +15,7 @@ import { GOOGLE_REVIEW_AGGREGATE, REVIEWS } from "@/data/reviews";
 import ReviewsExplorer from "@/components/reviews/ReviewsExplorer";
 import { BUSINESS, directionsUrl, REVIEW_AS_OF, FRANKLIN, SYLVA } from "@/data/business";
 
+import { Link } from "react-router-dom";
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
   whileInView: { opacity: 1, y: 0 },
@@ -149,6 +150,12 @@ const ReviewsPage = () => {
               <div className="w-12 h-px bg-[hsl(var(--highland-gold)/0.4)] mx-auto mb-4" />
               <p className="text-muted-foreground font-body text-body-sm max-w-2xl mx-auto leading-relaxed">
                 Every review below is quoted word for word from where the customer published it. Nothing here is written by us.
+              </p>
+              {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+              <p className="mt-3 text-muted-foreground font-body text-body-sm max-w-2xl mx-auto leading-relaxed">
+                Want to know who you'd be hiring? Read <Link to="/about" className="text-primary underline underline-offset-4">about the team</Link>, see{" "}
+                <Link to="/certifications" className="text-primary underline underline-offset-4">our certifications</Link> and how we give back to{" "}
+                <Link to="/community" className="text-primary underline underline-offset-4">our community</Link>.
               </p>
             </motion.div>
 
