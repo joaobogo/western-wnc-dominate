@@ -12,7 +12,7 @@ Use the canonical helpers — do not push raw objects from components.
 | --- | --- | --- |
 | `cta_click` | `trackCtaClick` | `cta_location`, `cta_text`, `cta_type`, `destination_url`, `cta_position`, `cta_viewport_pct`, `town` |
 | `primary_cta_click` | `trackPrimaryCtaClick` | `page_key`, `intent`, `cta_text`, `destination_url`, `click_location`, `cta_position` (also emits `cta_click`) |
-| `phone_click` | delegated listener on `tel:` links | `phone_number`, `click_location`, `town` (also emits `cta_click` with position) |
+| `phone_click` | delegated listener on `tel:` links | `phone_number`, `click_location`, `link_location` (`header` / `hero` / `sticky_mobile` / `body` / `footer` / `form_note`, from `phoneLinkLocation()`, HL-15), `page_path`, `town` (also emits `cta_click` with position) |
 | `email_click` | delegated listener on `mailto:` links | `click_location` |
 
 ### `cta_position` values
@@ -37,7 +37,7 @@ CRO tests can compare hero vs. closing placements.
 | `form_step_complete` | `trackFormStepComplete` | `form_name`, `step_number`, `step_name` |
 | `form_submit_success` | `trackFormSuccess` (pushed only after the lead is stored) | `form_name`, `form_id`, `lead_id`, `service_category`, `property_town`, `landing_page`, `service_intent`, `cta_location` |
 | `form_submit_error` | `trackFormError` (validation or delivery failure; never typed values) | `form_name`, `form_id`, `error_type` |
-| `generate_lead` | `trackGenerateLead`, fired once per `lead_id` right after `form_submit_success` | conversion event for ads |
+| `generate_lead` | `trackGenerateLead`, fired once per `lead_id` right after `form_submit_success` (so only after the lead is stored) | conversion event for ads; `form_location` (HL-15: the form's `metadata.form_location`, e.g. `request_estimate_page`, `embedded_estimate`, `contact_page`, `fast_lead_form`, a landing-page location, or `chatbot`) |
 
 ## Gallery and project proof
 

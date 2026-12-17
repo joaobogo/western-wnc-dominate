@@ -379,6 +379,22 @@ export function callPosition(clickLocation: string): string {
   return "body";
 }
 
+/**
+ * Site Fix Spec 17 Dec 2026 (HL-15): GA4 `link_location` on phone_click, one of
+ * header / hero / sticky_mobile / body / footer / form_note. Derived from the
+ * same click location as callPosition (which call_click keeps unchanged).
+ */
+export type PhoneLinkLocation = "header" | "hero" | "sticky_mobile" | "body" | "footer" | "form_note";
+export function phoneLinkLocation(clickLocation: string): PhoneLinkLocation {
+  const loc = (clickLocation || "").toLowerCase();
+  if (loc.includes("sticky")) return "sticky_mobile";
+  if (loc.includes("hero")) return "hero";
+  if (loc === "header" || loc.startsWith("header") || loc.includes("nav")) return "header";
+  if (loc.includes("footer")) return "footer";
+  if (loc.includes("form")) return "form_note";
+  return "body";
+}
+
 export function trackPhoneClick(opts: {
   phone_number: string;
   link_url: string;
@@ -401,6 +417,7 @@ export function trackPhoneClick(opts: {
     page_path: pagePath(),
     page_title: pageTitle(),
     click_location: opts.click_location,
+    link_location: phoneLinkLocation(opts.click_location),
   });
   push({
     event: GTM_EVENTS.CALL_CLICK,
@@ -571,6 +588,7 @@ export function trackFormSuccess(opts: {
     landing_page: opts.landing_page ?? null,
     service_intent: opts.service_intent ?? null,
     cta_location: opts.cta_location ?? null,
+    form_location: opts.cta_location ?? opts.form_id ?? opts.form_name,
   });
 }
 
@@ -704,6 +722,8 @@ export function trackGenerateLead(opts: {
   landing_page?: string | null;
   service_intent?: string | null;
   cta_location?: string | null;
+  /** HL-15: which form produced the lead (the form's metadata.form_location). */
+  form_location?: string | null;
   value?: number | null;
 }) {
   if (generateLeadFired.has(opts.lead_id)) return;
@@ -719,6 +739,7 @@ export function trackGenerateLead(opts: {
     landing_page: opts.landing_page ?? null,
     service_intent: opts.service_intent ?? null,
     cta_location: opts.cta_location ?? null,
+    form_location: opts.form_location ?? opts.cta_location ?? opts.lead_source,
     town: opts.property_town ?? source?.town ?? null,
     source_context: source?.context ?? null,
     currency: "USD",
@@ -823,6 +844,7 @@ export function trackChatbotLeadSubmit(opts: {
     lead_id: opts.lead_id,
     lead_source: "chatbot",
     lead_type: "chatbot",
+    form_location: "chatbot",
     service_category: opts.service_category ?? null,
     property_town: opts.property_town ?? null,
   });

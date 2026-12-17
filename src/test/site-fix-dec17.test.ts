@@ -267,3 +267,31 @@ describe("HL-16 remaining 404s", () => {
     }
   });
 });
+
+describe("HL-15 call and lead parameters", () => {
+  type Loose = { dataLayer: Record<string, unknown>[] };
+  it("maps every call button placement to one of the six link_location values", async () => {
+    const { phoneLinkLocation } = await import("@/lib/gtm");
+    expect(phoneLinkLocation("header")).toBe("header");
+    expect(phoneLinkLocation("roofing_hero")).toBe("hero");
+    expect(phoneLinkLocation("sticky_bar")).toBe("sticky_mobile");
+    expect(phoneLinkLocation("footer_cta")).toBe("footer");
+    expect(phoneLinkLocation("form_submit_line")).toBe("form_note");
+    expect(phoneLinkLocation("blog_service_cta_end")).toBe("body");
+    expect(phoneLinkLocation("content")).toBe("body");
+  });
+
+  it("phone_click carries page_path and link_location; generate_lead carries form_location", async () => {
+    const { trackPhoneClick, trackFormSuccess } = await import("@/lib/gtm");
+    (window as unknown as Loose).dataLayer = [];
+    window.history.pushState({}, "", "/roofing/roof-repair");
+    trackPhoneClick({ phone_number: "+18285247773", link_url: "tel:+18285247773", click_location: "roofing_hero" });
+    trackFormSuccess({ form_name: "estimate_request", form_id: "estimate_request", cta_location: "request_estimate_page", lead_id: "hl15-lead-1" });
+    const layer = (window as unknown as Loose).dataLayer;
+    expect(layer.filter((e) => e.event === "phone_click")).toHaveLength(1);
+    expect(layer.find((e) => e.event === "phone_click")).toMatchObject({ page_path: "/roofing/roof-repair", link_location: "hero" });
+    expect(layer.filter((e) => e.event === "generate_lead")).toHaveLength(1);
+    expect(layer.find((e) => e.event === "generate_lead")).toMatchObject({ form_location: "request_estimate_page" });
+    window.history.pushState({}, "", "/");
+  });
+});

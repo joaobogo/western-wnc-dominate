@@ -381,19 +381,20 @@ Checked from the post source: the first body paragraph of all 14 posts links the
 - [x] /blog/roof-snow-load-requirements → /roofing/metal
 - [x] /blog/architectural-shingle-lifespan → /roofing/residential
 
-### HL-15 · Call tracking events (P1)
-- [ ] Find existing tracking layer (GTM/gtag helpers, `data-gtm-*`, `docs/analytics-events.md`)
-- [ ] Every `tel:` click → `phone_click` with `page_path`, `link_location`
-- [ ] `link_location` values: `header`
-- [ ] … `hero`
-- [ ] … `sticky_mobile`
-- [ ] … `body`
-- [ ] … `footer`
-- [ ] … `form_note`
-- [ ] Estimate form fires `generate_lead` with `form_location` (after storage only, B1.5)
-- [ ] No second tracking layer; no double counting (A8); Google Ads conversion tags untouched
-- [ ] Update `docs/analytics-events.md` + `docs/gtm-setup-needed.md`; document event names in PR
-- [ ] Verify in GA4 DebugView from preview (John/Andrew)
+### HL-15 · Call tracking events (P1) (see commit "HL-15")
+Existing layer extended (`src/lib/gtm.ts`): `phone_click` gains `link_location` via `phoneLinkLocation()`; `generate_lead` gains `form_location` (from the form's existing `metadata.form_location`; lead payloads unchanged). No new events, no new listeners, call_click unchanged, `check-tracking` passes. The desktop floating call panel reports `body` (the spec's list has no desktop-floating value).
+- [x] Find existing tracking layer (GTM/gtag helpers, `data-gtm-*`, `docs/analytics-events.md`)
+- [x] Every `tel:` click → `phone_click` with `page_path`, `link_location`
+- [x] `link_location` values: `header`
+- [x] … `hero`
+- [x] … `sticky_mobile`
+- [x] … `body`
+- [x] … `footer`
+- [x] … `form_note`
+- [x] Estimate form fires `generate_lead` with `form_location` (after storage only, B1.5)
+- [x] No second tracking layer; no double counting (A8); Google Ads conversion tags untouched
+- [x] Update `docs/analytics-events.md` + `docs/gtm-setup-needed.md`; document event names in PR (do at PR time)
+- [ ] Verify in GA4 DebugView from preview (John/Andrew): needs the two GA4 custom dimensions set up first, see `docs/gtm-setup-needed.md`
 
 ### HL-16 · Remaining 404s (P2), `public/_redirects`, same mechanism as Nov 2026 (see commit "HL-16"; test in site-fix-dec17.test.ts)
 - [x] `/guest-in-law-suites` → 301 `/construction/additions`
