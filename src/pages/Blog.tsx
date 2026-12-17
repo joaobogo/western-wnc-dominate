@@ -16,7 +16,7 @@ import PageCloseCTA from "@/components/PageCloseCTA";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import { ReassuranceBlock } from "@/components/trust";
 import { MountainContours } from "@/components/motion/BackgroundTexture";
-import { linkableBlogPosts } from "@/data/blogs";
+import { linkableBlogPosts, recommendableBlogPosts } from "@/data/blogs";
 import { fieldAttrs } from "@/lib/field-ergonomics";
 import { SNAPSHOT_DAY } from "@/data/google-reviews-snapshot";
 
@@ -97,12 +97,12 @@ const Blog = () => {
     .slice()
     .sort((a, b) => (sortOrder === "newest" ? byNewest(a, b) : byNewest(b, a)));
 
-  const featuredPosts = linkableBlogPosts().slice().sort(byNewest).slice(0, 5);
+  const featuredPosts = recommendableBlogPosts().slice().sort(byNewest).slice(0, 5);
   const heroFeatured = featuredPosts[0];
   const sideFeatured = featuredPosts.slice(1);
-  const stormPosts = linkableBlogPosts().filter((p) => p.category === "Storm" || p.category === "Maintenance").sort(byNewest).slice(0, 4);
-  const localPosts = linkableBlogPosts().filter((p) => p.town).sort(byNewest).slice(0, 4);
-  const seasonalPosts = linkableBlogPosts().filter((p) => seasonal.categories.includes(p.category)).sort(byNewest).slice(0, 3);
+  const stormPosts = recommendableBlogPosts().filter((p) => p.category === "Storm" || p.category === "Maintenance").sort(byNewest).slice(0, 4);
+  const localPosts = recommendableBlogPosts().filter((p) => p.town).sort(byNewest).slice(0, 4);
+  const seasonalPosts = recommendableBlogPosts().filter((p) => seasonal.categories.includes(p.category)).sort(byNewest).slice(0, 3);
   const showFeatured = activeCategory === "All" && !searchQuery;
   // The featured block already shows the newest posts, so the full list below
   // skips them; otherwise the same cover photo appears twice on the page.

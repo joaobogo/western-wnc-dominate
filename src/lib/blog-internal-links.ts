@@ -1,6 +1,7 @@
 import type { BlogPost } from "@/data/blogs";
 import { linkableBlogPosts } from "@/data/blogs";
 import { projectDetails, type ProjectDetail } from "@/data/projects";
+import { isRecommendablePost } from "@/data/widget-excluded-posts";
 
 export interface InternalLink {
   label: string;
@@ -91,7 +92,8 @@ const pickServicePage = (post: BlogPost): InternalLink => {
  * it instead of the first match hoarding the inbound links.
  */
 const pickRelatedBlog = (post: BlogPost): InternalLink | null => {
-  const all = linkableBlogPosts();
+  // Off-list product posts (HL-02) are never recommended; the current post stays so its position is known.
+  const all = linkableBlogPosts().filter((p) => isRecommendablePost(p) || p.slug === post.slug);
   const idx = all.findIndex((p) => p.slug === post.slug);
   const tier = (p: BlogPost) =>
     p.town === post.town && p.category !== post.category ? 0 : p.town === post.town ? 1 : p.category === post.category ? 2 : 3;

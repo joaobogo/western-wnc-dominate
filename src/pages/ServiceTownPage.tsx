@@ -24,7 +24,7 @@ import {
   isServiceTownIndexable,
   serviceTownHref,
 } from "@/data/service-town-content";
-import { linkableBlogPosts } from "@/data/blogs";
+import { recommendableBlogPosts } from "@/data/blogs";
 import { getServiceParentPath } from "@/data/service-town-generated";
 import CallFirstCTA from "@/components/CallFirstCTA";
 import { isUrgentIntentPath } from "@/lib/urgent-intent";
@@ -399,7 +399,7 @@ const ServiceTownPage = ({
               </Link>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
-              {linkableBlogPosts()
+              {recommendableBlogPosts()
                 .filter(b => b.category.toLowerCase().includes(entry.serviceLabel.toLowerCase().split(' ')[0]) || b.town === town.name)
                 .slice(0, 3)
                 .map((post) => (

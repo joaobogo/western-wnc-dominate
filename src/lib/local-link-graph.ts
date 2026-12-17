@@ -1,12 +1,13 @@
 import { PHONE_PLAIN } from "@/data/business";
 import { towns, type TownData } from "@/data/towns";
 import { linkableCounties } from "@/data/counties";
-import { linkableBlogPosts, type BlogPost } from "@/data/blogs";
+import { linkableBlogPosts, recommendableBlogPosts, type BlogPost } from "@/data/blogs";
 import { getServiceTownEntriesForTown, serviceTownHref } from "@/data/service-town-content";
 import { projectDetails, type ProjectDetail } from "@/data/projects";
 import type { RelatedLinkItem } from "@/components/RelatedLinks";
 import { countySlug } from "@/lib/internal-links";
 import { TOWN_ADJACENCY, getNeighborTowns } from "@/data/town-neighbors";
+import { isRecommendablePost } from "@/data/widget-excluded-posts";
 
 export interface LinkGroup {
   title: string;
@@ -43,12 +44,12 @@ const blogLink = (p: BlogPost): RelatedLinkItem => ({
 
 /** Blog posts tied to a town, then to its county neighbors, then general. */
 export const getLocalBlogLinks = (town: TownData, limit = 4): RelatedLinkItem[] => {
-  const local = linkableBlogPosts().filter((p) => p.town === town.name);
+  const local = recommendableBlogPosts().filter((p) => p.town === town.name);
   const neighborNames = getNeighborTowns(town.slug).map((t) => t.name);
-  const neighborly = linkableBlogPosts().filter(
+  const neighborly = recommendableBlogPosts().filter(
     (p) => p.town && neighborNames.includes(p.town) && !local.includes(p),
   );
-  const general = linkableBlogPosts().filter((p) => !p.town);
+  const general = recommendableBlogPosts().filter((p) => !p.town);
   return [...local, ...neighborly, ...general].slice(0, limit).map(blogLink);
 };
 
@@ -83,7 +84,8 @@ export const nearestProjectLink = (town: TownData): RelatedLinkItem | null => {
  * before it, instead of the first four posts soaking up every inbound link.
  */
 export const relatedPostsRing = (post: BlogPost, limit: number): BlogPost[] => {
-  const all = linkableBlogPosts();
+  // Off-list product posts (HL-02) are never recommended; the current post stays so its position is known.
+  const all = linkableBlogPosts().filter((p) => isRecommendablePost(p) || p.slug === post.slug);
   const pool = all.filter(
     (p) => p.slug !== post.slug && (p.town === post.town || p.category === post.category),
   );

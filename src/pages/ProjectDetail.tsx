@@ -14,7 +14,7 @@ import { ReassuranceBlock, TrustSidebar } from "@/components/trust";
 import { BeforeAfterSlider } from "@/components/BeforeAfterShowcase";
 import { getProjectBySlug, projectDetails } from "@/data/projects";
 import ProjectLocationCTA from "@/components/projects/ProjectLocationCTA";
-import { linkableBlogPosts } from "@/data/blogs";
+import { recommendableBlogPosts } from "@/data/blogs";
 import { getProjectServiceTags, getTownPath } from "@/lib/project-service-tags";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 
@@ -63,7 +63,7 @@ const ProjectDetailPage = () => {
   const galleryExtras = Array.from(new Set(project.galleryImages)).filter((img) => !shownElsewhere.has(img));
   const { path: townPath } = getTownPath(project.location);
   const serviceTag = getProjectServiceTags(project.type, project.category)[0];
-  const relatedPosts = linkableBlogPosts()
+  const relatedPosts = recommendableBlogPosts()
     .filter(
       (b) =>
         b.category.toLowerCase().includes(project.type.toLowerCase()) ||

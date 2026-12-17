@@ -14,15 +14,15 @@ export const gutterSubtopics: Subtopic[] = [
     body:
       "We roll K-style aluminium on site, so a run has no seam between the corner and the downspout. Fewer joints is the whole point: on a mountain roof the joints are where a gutter eventually separates and drips behind the fascia.",
     points: [
-      "5-inch and 6-inch profiles, rolled to the length of the run",
+      "6-inch K-style aluminum, rolled to the length of the run",
       "Hidden hangers screwed into the rafter tail, not spiked into fascia",
       "Pitch set to the downspout so the trough drains instead of holding water",
     ],
   },
   {
-    title: "5-inch or 6-inch: which your roof needs",
+    title: "Why we install 6-inch, not 5-inch",
     body:
-      "A 6-inch trough carries substantially more water than a 5-inch and pairs with a larger downspout. Steep pitches, long runs, and valleys that dump two roof planes into one gutter all push the sizing up, and the Highlands plateau is one of the wettest places in the eastern United States. We size from the roof area draining into each run rather than from habit.",
+      "A 6-inch trough carries substantially more water than a 5-inch and pairs with a larger downspout. Steep pitches, long runs, and valleys that dump two roof planes into one gutter all push the sizing up, and the Highlands plateau is one of the wettest places in the eastern United States. That is why we install 6-inch K-style gutters and size the downspouts and outlets from the roof area draining into each run.",
     points: [
       "Roof area, pitch and valley count decide the profile",
       "Downspout count and outlet size matter as much as trough width",
@@ -40,13 +40,13 @@ export const gutterSubtopics: Subtopic[] = [
     ],
   },
   {
-    title: "Copper gutters and half-round",
+    title: "Gutters under a standing seam metal roof",
     body:
-      "Copper is specified for historic homes, timber-framed builds and plateau properties where the gutter is part of the elevation. It is installed differently to aluminium — soldered joints, heavier brackets — and it weathers to a patina rather than staying bright.",
+      "Snow and ice slide off standing seam metal, and a gutter in that path takes the load. When the roof is metal we plan the eave with it: hangers set closer where ice and snow load the edge, the gutter placed so a slide clears it, and snow guards on the roof where a slide would land on a walkway or deck.",
     points: [
-      "Half-round and K-style copper with soldered joints",
-      "Matching copper downspouts, leader heads and conductor pipe",
-      "Compatible fasteners throughout, so no dissimilar metal sits against the copper",
+      "Eave and gutter detailed together with the metal roof",
+      "Closer hanger spacing where ice and snow load the eaves",
+      "Snow guards where needed to control snow slide over walkways",
     ],
   },
   {
