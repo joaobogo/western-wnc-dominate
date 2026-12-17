@@ -135,7 +135,7 @@ Acceptance:
 - [x] Meta `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call (828) 524-7773.` (check 110–160 chars, no-dash rule)
 - [x] H1 `Roofers in Franklin, NC`
 - [x] Subhead `Roof repair, replacement and metal roofing across Macon County`
-- [ ] Hero: primary Call button, secondary `Get my written estimate`, trust bar (HL-05): Call is already first; secondary label done with HL-05
+- [x] Hero: primary Call button, secondary `Get my written estimate`, trust bar (HL-05) (d4b95a9f)
 - [x] H2 `Roof repair in Franklin` (120–200 words) → /roofing/roof-repair
 - [x] H2 `Roof replacement in Franklin` → /roofing/roof-replacement
 - [x] H2 `Standing seam metal roofs in Franklin` → /roofing/metal
@@ -162,33 +162,34 @@ Acceptance:
 - [x] No URL changes; QA passes (Franklin page has no QA findings; 2,292 words in <main>; 8 money pages linked) (6fc3922b)
 
 ### HL-04 · Highlands page (P0)
-- [ ] Title `Highlands, NC Roofers | Standing Seam & Brava | Highlander`
-- [ ] H1 `Highlands, NC Roofers for the Plateau`
-- [ ] Subhead `Standing seam metal and Brava synthetic shake built for 4,118 ft`
-- [ ] Meta (spec text; check length ≤160)
-- [ ] Hero buttons before the long intro paragraph
-- [ ] Keep photo-updates-for-absentee-owners angle
-- [ ] `/blog/roofing-company-highlands-nc-local-factors`: first-paragraph line linking to /service-areas/highlands-nc
-- [ ] Same post: "cedar" → "Brava synthetic shake (cedar look)"
-- [ ] Acceptance: no "Cedar" in title/H1/meta; CTA in first 375×667 viewport
+- [x] Title `Highlands, NC Roofers | Standing Seam & Brava | Highlander`
+- [x] H1 `Highlands, NC Roofers for the Plateau`
+- [x] Subhead `Standing seam metal and Brava synthetic shake built for 4,118 ft`
+- [x] Meta: spec text was 180 chars; trimmed to 157 keeping every point: "Standing seam metal, Brava synthetic shake (cedar or slate look) and Landmark Pro roofs in Highlands, NC. Photo updates for owners away. Call (828) 524-7773."
+- [x] Hero buttons before the long intro paragraph
+- [x] Keep photo-updates-for-absentee-owners angle
+- [x] `/blog/roofing-company-highlands-nc-local-factors`: first-paragraph line linking to /service-areas/highlands-nc
+- [x] Same post: no "cedar" in its text; the only cedar on the page was the auto-picked real-cedar project card, now excluded from blog project picks
+- [x] Acceptance: no "Cedar" in title/H1/meta (built HTML checked); Call button bottom at 473px on 375×667 (d4b95a9f)
 
 ### HL-05 · Hero CTA order + trust bar (P0), component level, all `/roofing/*`, `/construction/*`, `/service-areas/*`
-- [ ] Primary button: Call (tel link) (A1)
-- [ ] Secondary: `Get my written estimate` → /request-inspection
-- [ ] Existing soft CTA ("See what my roof needs") kept as tertiary text link only if it goes to a useful anchor
-- [ ] Trust bar under hero reusing homepage source: rating · review count (from `business.ts`, never hard-coded)
-- [ ] … `Licensed NC General Contractor`
-- [ ] … CertainTeed credential (A6)
-- [ ] … `VELUX Certified`
-- [ ] Mobile: buttons within first 667px
-- [ ] Mobile hero intro ≤45 words (rest moved below)
-- [ ] Sticky mobile "Call direct / Estimate" bar unchanged
-- [ ] Estimate form stays ≤4 fields (do not change fields; B1)
-- [ ] Line under submit: `Prefer to talk? Call (828) 524-7773, Mon–Fri 8–5.` (hours from `business.ts`)
-- [ ] Verify every `/roofing/*` page at 375×667
-- [ ] Verify every `/construction/*` page at 375×667
-- [ ] Verify every `/service-areas/*` page at 375×667
-- [ ] tel links fire HL-15 event
+- [x] Primary button: Call (tel link) (A1): `HERO_CTA.call` in cta-config.ts
+- [x] Secondary: `Get my written estimate` → /request-inspection
+- [x] Soft CTAs all pointed to /request-inspection (same as the new estimate button), so they were removed from heroes, not kept as a duplicate link. Mid-page and closing CTAs unchanged
+- [x] Trust bar under hero reusing homepage source: rating · review count (from `business.ts`, never hard-coded)
+- [x] … `Licensed NC General Contractor`
+- [x] … CertainTeed credential (A6)
+- [x] … `VELUX Certified`
+- [x] Mobile: buttons within first 667px
+- [x] Mobile hero intro ≤45 words (rest moved below): `src/lib/short-lead.ts`; measured on every page, max 45
+- [x] Sticky mobile "Call direct / Estimate" bar unchanged
+- [x] Estimate form stays ≤4 fields (do not change fields; B1)
+- [x] Line under submit: `Prefer to talk? Call (828) 524-7773, Mon–Fri 8–5.` (hours from `business.ts`)
+- [x] Verify every `/roofing/*` page at 375×667
+- [x] Verify every `/construction/*` page at 375×667 (`/construction/consultation` is the noindexed second step of the intake form, not a money page; left as is). Construction heroes keep scrolling to their on-page short form instead of leaving for /request-inspection
+- [x] Verify every `/service-areas/*` page at 375×667
+- [ ] tel links fire HL-15 event (hero taps report a *_hero location through the existing global listener; HL-15 event params still to do)
+- [x] Result: 48 of 48 money and town pages show Call + trust bar in the first 375×667 screen with identical labels (d4b95a9f)
 
 ### HL-06 · Robots for internal tools (P0)
 - [x] `/front-desk` → `X-Robots-Tag: noindex, nofollow` header for `/front-desk` and `/front-desk/*` in `public/_headers`; app code untouched (a51bc997). **Note:** `robots.txt` also has `Disallow: /front-desk`, so Google cannot fetch the page to read the noindex. If the URL ever shows in Search Console, remove that Disallow line (John's call; left as is because the spec says change only the robots tag).
