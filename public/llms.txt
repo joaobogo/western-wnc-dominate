@@ -128,6 +128,7 @@ Founded: 2017
 - https://highlandernc.com/service-areas/cherokee-nc
 - https://highlandernc.com/service-areas/county/jackson-county
 - https://highlandernc.com/service-areas/county/macon-county
+- https://highlandernc.com/service-areas/county/transylvania-county
 - https://highlandernc.com/service-areas/cullowhee-nc
 - https://highlandernc.com/service-areas/dillsboro-nc
 - https://highlandernc.com/service-areas/franklin-nc

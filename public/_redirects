@@ -306,8 +306,6 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /service-areas/county/henderson-county/  /service-areas  301!
 /service-areas/county/swain-county  /service-areas/county/jackson-county  301!
 /service-areas/county/swain-county/  /service-areas/county/jackson-county  301!
-/service-areas/county/transylvania-county  /service-areas/county/jackson-county  301!
-/service-areas/county/transylvania-county/  /service-areas/county/jackson-county  301!
 /service-areas/county/cherokee-county  /service-areas/county/macon-county  301!
 /service-areas/county/cherokee-county/  /service-areas/county/macon-county  301!
 /service-areas/county/clay-county  /service-areas/county/macon-county  301!

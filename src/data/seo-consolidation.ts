@@ -127,7 +127,6 @@ export const MERGE_MAP: Readonly<Record<string, string>> = {
   "/service-areas/county/madison-county": "/service-areas",
   "/service-areas/county/henderson-county": "/service-areas",
   "/service-areas/county/swain-county": "/service-areas/county/jackson-county",
-  "/service-areas/county/transylvania-county": "/service-areas/county/jackson-county",
   "/service-areas/county/cherokee-county": "/service-areas/county/macon-county",
   "/service-areas/county/clay-county": "/service-areas/county/macon-county",
   "/service-areas/asheville-nc/additions": "/construction/additions", // round 4: hub is noindex
@@ -197,7 +196,7 @@ export const MERGED_TOWN_SLUGS: ReadonlySet<string> = new Set(["canton-nc", "cly
 
 /** County hubs folded into Macon, Jackson or Haywood. */
 export const MERGED_COUNTY_SLUGS: ReadonlySet<string> = new Set([
-  "buncombe-county", "madison-county", "henderson-county", "swain-county", "transylvania-county", "cherokee-county", "clay-county",
+  "buncombe-county", "madison-county", "henderson-county", "swain-county", "cherokee-county", "clay-county",
 ]);
 
 const strip = (path: string) => (path.length > 1 ? path.replace(/\/+$/, "") : path);

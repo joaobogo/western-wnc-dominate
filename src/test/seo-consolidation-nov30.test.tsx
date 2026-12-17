@@ -49,11 +49,15 @@ describe("the 118-rule map from the handoff, plus the 39 John approved", () => {
     // Round 4 (1 Dec 2026): the Asheville and Hendersonville hubs are noindex, so
     // John repointed their merged service pages to the division page instead.
     const round4 = /^\/service-areas\/(asheville|hendersonville)-nc\/[^/]+$/;
+    // 17 Dec 2026 (Site Fix Spec HL-17, John approved): the Transylvania County
+    // hub is its own page again, so its 30 Nov rule is gone.
+    const unmerged = new Set(["/service-areas/county/transylvania-county"]);
     for (const [from, to] of handoffMap) {
-      if (round4.test(from) && to.startsWith("/service-areas/")) expect(MERGE_MAP[from], from).toBe(DIVISION_PAGE_FOR_SERVICE[from.split("/").pop()!]);
+      if (unmerged.has(from)) expect(MERGE_MAP[from], from).toBeUndefined();
+      else if (round4.test(from) && to.startsWith("/service-areas/")) expect(MERGE_MAP[from], from).toBe(DIVISION_PAGE_FOR_SERVICE[from.split("/").pop()!]);
       else expect(MERGE_MAP[from], from).toBe(to);
     }
-    expect(Object.keys(MERGE_MAP)).toHaveLength(157 + 17);
+    expect(Object.keys(MERGE_MAP)).toHaveLength(157 + 17 - 1);
   });
 
   it("14 Dec 2026: all 17 retired city x service pages 301 to the fix list's targets", () => {
@@ -109,7 +113,7 @@ describe("links and lists follow the merge", () => {
       expect(towns.some((t) => t.slug === slug), slug).toBe(false);
       expect(allTowns.some((t) => t.slug === slug), slug).toBe(true);
     }
-    expect(counties.map((c) => c.slug).sort()).toEqual(["haywood-county", "jackson-county", "macon-county"]);
+    expect(counties.map((c) => c.slug).sort()).toEqual(["haywood-county", "jackson-county", "macon-county", "transylvania-county"]);
     for (const slug of MERGED_COUNTY_SLUGS) expect(isMergedPath(`/service-areas/county/${slug}`), slug).toBe(true);
   });
 
@@ -229,10 +233,12 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
     // city URLs plus 51 redirected blog posts; 1 Dec 2026 added the 5 outdoor-
     // kitchen URLs from PR #61 (see seo-round3.test.tsx).
     // 14 Dec 2026 added 21: the 17 retired city x service pages, two blog posts,
-    // /finance and /hibu-video-splash.
-    expect(locs).toHaveLength(195);
+    // /finance and /hibu-video-splash. 17 Dec 2026 (HL-17) took the Transylvania
+    // County hub out again: it is a live page now.
+    expect(locs).toHaveLength(194);
     const city = locs.filter((l) => l.startsWith("/service-areas/"));
-    expect(new Set(city)).toEqual(new Set([...handoffMap.keys(), ...Object.keys(RETIRED_DEC14).map((p) => `/service-areas/${p}`)]));
+    const live = "/service-areas/county/transylvania-county";
+    expect(new Set(city)).toEqual(new Set([...[...handoffMap.keys()].filter((k) => k !== live), ...Object.keys(RETIRED_DEC14).map((p) => `/service-areas/${p}`)]));
     expect(readFileSync("public/robots.txt", "utf8")).not.toContain("sitemap-redirects");
     expect(rules.some((r) => r[0] === "/sitemap-redirects.xml" || r[0] === "/sitemap-*")).toBe(false);
   });

@@ -195,24 +195,33 @@ export const allCounties: CountyData[] = [
   {
     slug: "transylvania-county",
     name: "Transylvania County",
-    description: "The 'Land of Waterfalls' demands superior moisture management. We serve Brevard and the surrounding Transylvania County communities.",
-    towns: ["Brevard", "Rosman", "Lake Toxaway"],
-    metaTitle: "Transylvania County Roofing | Highlander Building Services",
-    metaDescription: "Specialized roofing and construction for Transylvania County, NC. Moisture-resistant systems for Brevard and surrounding communities.",
+    // Site Fix Spec 17 Dec 2026 (HL-17, approved by John): the hub comes back
+    // as its own page. It was folded into Jackson County on 30 Nov 2026.
+    description: "Roofing and construction in Transylvania County, NC: Brevard, Lake Toxaway and Rosman, with Sapphire just over the Jackson County line. Heavy rain is the main thing a roof here has to handle.",
+    towns: ["Brevard", "Lake Toxaway"],
+    metaTitle: "Brevard & Transylvania County, NC Roofing | Highlander",
+    metaDescription: `Roofing in Transylvania County, NC: Brevard, Lake Toxaway and Rosman. Standing seam, Brava shake, Landmark Pro and 6-inch gutters. Call ${PHONE_DISPLAY}.`,
+    places: [
+      { name: "Brevard", line: "The county seat, at about 2,200 ft, with bungalows and newer homes near Pisgah Forest. Most of what we do here is shingle and metal re-roofs, gutters sized for heavy rain, and decks and porches.", href: "/service-areas/brevard-nc" },
+      { name: "Lake Toxaway", line: "Lake lodges with heavy timber and stone chimneys. Older metal roofs here often leak at the screws, not the panels; replacing the fasteners and re-sealing usually fixes it.", href: "/service-areas/lake-toxaway-nc" },
+      { name: "Rosman", line: "Upriver from Brevard on the French Broad, with older valley homes where we check the decking and attic ventilation before a re-roof." },
+      { name: "Sapphire (Jackson County)", line: "Just west of Lake Toxaway on US 64. Permits there go through Jackson County, not Transylvania.", href: "/service-areas/sapphire-nc" },
+    ],
     heroImage: "/media/wnc-metal-standing-seam.jpg",
     facts: [
-      { label: "Climate", value: "High Moisture" },
-      { label: "Top Material", value: "Synthetic / Metal" },
-      { label: "Focus", value: "Premier Estates" },
-      { label: "Credentials", value: "Licensed GC" }
+      { label: "Towns", value: "Brevard, Lake Toxaway" },
+      { label: "Common roofs", value: "Standing seam / Brava" },
+      { label: "Gutters", value: "6-inch K-style" },
+      { label: "Credentials", value: "Licensed NC GC" }
     ],
-    housingContext: "Transylvania County ranges from high-traffic tourism gateways in Brevard to some of the Southeast's most exclusive private lakefront estates.",
-    climateRealities: "As part of the temperate rainforest belt, this county sees extreme annual rainfall that requires engineered drainage and high-performance waterproofing.",
-    permitting: "Transylvania County permits are issued through county Building Permitting and Enforcement in Brevard. Given the rainfall totals in this county, stormwater and drainage details draw more scrutiny here than in most of the region — and they deserve it.",
+    housingContext: "Transylvania County runs from in-town Brevard homes to lake lodges around Lake Toxaway, many of them second homes whose owners are away for part of the year.",
+    climateRealities: "The county is called the Land of Waterfalls because it gets a lot of rain. On a roof that means valleys, flashing and gutters do more work here than in most of the region, so we size gutters and detail the valleys for it.",
+    permitting: "Transylvania County permits are issued through county Building Permitting and Enforcement in Brevard. We pull the permit and book the inspections. Work inside Brevard city limits and inside private lake communities can add a review step, which we confirm before we schedule.",
     faqs: [
-      { q: "Why is drainage such a big deal in Transylvania County?", a: "This is the Land of Waterfalls for a reason. Gutter sizing, underlayment coverage, and flashing detail are moisture-management decisions first and aesthetic decisions second." },
-      { q: "Do you work at Lake Toxaway?", a: "Yes. Lake Toxaway estate properties are inside our regular Transylvania County coverage, including premium metal, synthetic systems, and outdoor living work." },
-      { q: "What roofing lasts longest in Brevard?", a: "Standing-seam metal and synthetic composite both perform well against sustained rainfall when the drainage is sized correctly for the roof area." },
+      { q: "Do you work in Brevard and at Lake Toxaway?", a: "Yes. Both are part of our regular service area, along with Rosman and the US 64 corridor toward Sapphire and Cashiers." },
+      { q: "My metal roof leaks at the screws. Do I need a new roof?", a: "Usually not. Exposed fasteners back out and their rubber washers break down. Replacing the fasteners and re-sealing the penetrations fixes most of those leaks; we did that for Tom Scott's Lake Toxaway cabin." },
+      { q: "What roof holds up best to the rain here?", a: "Standing seam metal sheds water fastest and lasts longest. Brava synthetic shake gives the cedar or slate look without the upkeep. CertainTeed Landmark Pro shingles are the lower-cost choice. Whichever you pick, the valleys, flashing and gutters matter as much as the roof itself." },
+      { q: "Who handles roofing permits in Transylvania County?", a: "Transylvania County Building Permitting and Enforcement, in Brevard. We pull the permit and book the inspections." },
     ]
   },
   {
