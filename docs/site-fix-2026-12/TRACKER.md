@@ -338,22 +338,23 @@ Re-crawl of the prerendered build (in-body `<main>` links from indexable pages):
 - [x] No paragraphs copied between town pages (uniqueness check on the build: town body copy is unique; the only repeats are template lines: form text, drive-time widget, the one-line construction pointer, and the permit answer shared by towns in the same county)
 - [x] All titles pass `seo-length.ts` (≤60/65)
 
-### HL-13 · Town-named blog posts → town + service page links (P1), first paragraph, URLs/titles unchanged
-- [ ] /blog/seamless-gutters-highlands-nc → highlands-nc + /roofing/gutters
-- [ ] /blog/gutter-replacement-cashiers-nc → cashiers-nc + /roofing/gutters
-- [ ] /blog/gutter-installation-franklin-nc → franklin-nc + /roofing/gutters
-- [ ] /blog/best-roofing-materials-highlands-nc → highlands-nc + /roofing
-- [ ] /blog/roof-inspection-signs-sylva-nc → sylva-nc + /request-inspection or /roofing/roof-repair
-- [ ] /blog/attic-ventilation-waynesville-nc-winter → waynesville-nc + /roofing/roof-replacement
-- [ ] /blog/winter-roof-preparation-highlands → highlands-nc + /roofing/roof-repair
-- [ ] /blog/construction-services-franklin-nc → franklin-nc + /construction
-- [ ] /blog/outdoor-living-cashiers-nc-mountain-homes → cashiers-nc + /construction/outdoor-living
-- [ ] /blog/exterior-maintenance-checklist-highlands-nc → highlands-nc + matching service
-- [ ] /blog/construction-project-highlands-nc → highlands-nc + /construction
-- [ ] /blog/property-access-terrain-mountain-construction-cashiers-nc → cashiers-nc + /construction
-- [ ] /blog/highlands-nc-storm-damage-july-28-2026 → highlands-nc + /roofing/storm-damage
-- [ ] /blog/roofing-company-highlands-nc-local-factors → highlands-nc + /roofing (overlaps HL-04)
-- [ ] No new town-named posts created (G10)
+### HL-13 · Town-named blog posts → town + service page links (P1), first paragraph, URLs/titles unchanged (see commit "HL-13")
+Checked from the post source: the first body paragraph of all 14 posts links the town page and the service page. Where the service had no natural anchor, one short sentence was added (Waynesville, winter prep, storm July 28, local factors).
+- [x] /blog/seamless-gutters-highlands-nc → highlands-nc + /roofing/gutters
+- [x] /blog/gutter-replacement-cashiers-nc → cashiers-nc + /roofing/gutters
+- [x] /blog/gutter-installation-franklin-nc → franklin-nc + /roofing/gutters
+- [x] /blog/best-roofing-materials-highlands-nc → highlands-nc + /roofing
+- [x] /blog/roof-inspection-signs-sylva-nc → sylva-nc + /request-inspection
+- [x] /blog/attic-ventilation-waynesville-nc-winter → waynesville-nc + /roofing/roof-replacement
+- [x] /blog/winter-roof-preparation-highlands → highlands-nc + /roofing/roof-repair
+- [x] /blog/construction-services-franklin-nc → franklin-nc + /construction
+- [x] /blog/outdoor-living-cashiers-nc-mountain-homes → cashiers-nc + /construction/outdoor-living
+- [x] /blog/exterior-maintenance-checklist-highlands-nc → highlands-nc + matching service (/roofing/roof-repair)
+- [x] /blog/construction-project-highlands-nc → highlands-nc + /construction
+- [x] /blog/property-access-terrain-mountain-construction-cashiers-nc → cashiers-nc + /construction
+- [x] /blog/highlands-nc-storm-damage-july-28-2026 → highlands-nc + /roofing/storm-damage
+- [x] /blog/roofing-company-highlands-nc-local-factors → highlands-nc + /roofing (overlaps HL-04)
+- [x] No new town-named posts created (G10)
 
 ### HL-14 · Blog `ServiceCTA({service, town?})` (P1)
 - [ ] Build component: one sentence, Call button, estimate link, service-page link (labels from `cta-config.ts`, tracking via `data-gtm-*`)
