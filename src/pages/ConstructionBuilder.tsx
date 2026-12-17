@@ -311,7 +311,7 @@ const ConstructionBuilder = () => {
   if (submitted) {
     return (
       <>
-        <SEOHead title="Construction scope brief received | Highlander" description="Your construction scope brief has been received by the Highlander project team." path="/construction-builder" noindex />
+        <SEOHead title="Construction scope brief received | Highlander" description="Your construction scope brief has been received by the Highlander project team." path="/construction-builder" noindex="follow" />
         <Header />
         <main id="main-content" className="pt-28 pb-20 bg-background">
           <div className="max-w-2xl mx-auto px-6">
@@ -337,7 +337,7 @@ const ConstructionBuilder = () => {
         title="Build Your Construction Project | Highlander"
         description="An optional guided builder for premium construction projects in Western North Carolina. Build a scope brief — not an instant quote."
         path="/construction-builder"
-        noindex
+        noindex="follow"
         jsonLd={breadcrumbSchema([
           { name: "Home", url: "/" },
           { name: "Build Your Construction Project", url: "/construction-builder" },

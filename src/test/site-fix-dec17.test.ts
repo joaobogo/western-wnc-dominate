@@ -29,3 +29,30 @@ describe("HL-01: one readable copy of the heading inside every <h1>", () => {
     expect(offenders).toEqual([]);
   });
 });
+
+describe("HL-06: internal tools stay out of the index", () => {
+  const headers = readFileSync("public/_headers", "utf8");
+
+  it("serves /front-desk and every sub-path with noindex, nofollow", () => {
+    expect(headers).toMatch(/^\/front-desk\n\s+X-Robots-Tag: noindex, nofollow$/m);
+    expect(headers).toMatch(/^\/front-desk\/\*\n\s+X-Robots-Tag: noindex, nofollow$/m);
+  });
+
+  it("serves /construction-builder with noindex, follow (header and meta agree)", () => {
+    expect(headers).toMatch(/^\/construction-builder\n\s+X-Robots-Tag: noindex, follow$/m);
+    const page = readFileSync("src/pages/ConstructionBuilder.tsx", "utf8");
+    expect(page).toContain('path="/construction-builder"');
+    expect(page).not.toMatch(/path="\/construction-builder"\s+noindex\s*(\/>|\n)/);
+    expect(page.match(/noindex="follow"/g)?.length).toBe(2);
+  });
+
+  it("keeps the internal tools out of the sitemap", () => {
+    const sitemap = readFileSync("public/sitemap.xml", "utf8");
+    for (const p of ["/front-desk", "/construction-builder", "/roofing-builder", "/roofing-intake", "/construction-intake", "/design-intake", "/consultation", "/construction/consultation", "/thank-you", "/lp/"]) {
+      // exact URL, or anything under it ("/lp/" covers every landing page)
+      const exact = p.endsWith("/") ? null : `highlandernc.com${p}</loc>`;
+      if (exact) expect(sitemap).not.toContain(exact);
+      expect(sitemap).not.toContain(`highlandernc.com${p.replace(/\/$/, "")}/`);
+    }
+  });
+});
