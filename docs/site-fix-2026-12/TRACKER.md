@@ -5,6 +5,8 @@ Nothing is "done" until its box is ticked with the commit hash. Update this file
 
 Status key: `[ ]` to do · `[~]` in progress · `[x]` done (commit) · `[?]` blocked on John/Luke (see §B) · `[!]` conflicts with an existing rule (see §A)
 
+Lovable: John (17 Dec): whenever a task needs Lovable (backend, edge functions, visual polish), send it to Lovable via the Lovable connector and say so here. Also tell Lovable after each Claude Code merge so its knowledge stays in step. Only one tool edits at a time.
+
 Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `claude/*` branch → PR to `main` → John approves → merge. **Lovable must be idle** while Claude Code works and while merging. One task = one commit, message starts with the task ID (`HL-07: …`).
 
 ---
@@ -19,25 +21,25 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 | A4 | Same CTA wording on every service/town page (HL-05) | Lovable memory: "each page has unique CTA language" | HL-05 | [ ] Proposed: call/estimate buttons identical (spec), tertiary link and closing sentence stay page-specific |
 | A5 | Edit `/front-desk` robots tag (HL-06) | B1.7: never touch `/front-desk/*` | HL-06 | [ ] Spec G8 explicitly allows the robots tag only; proceed with the robots tag and nothing else |
 | A6 | Trust bar "CertainTeed ShingleMaster Premier" | Owner item #5: CertainTeed tier wording still open; use the shared Premier badge and approved wording | HL-05 | [ ] Use the existing shared Premier badge/wording from `business.ts` |
-| A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [?] Waiting for John's written yes |
+| A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [x] John: **no Asheville** (17 Dec) |
 | A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [ ] Extend the existing helper/attributes only |
 | A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [ ] Change to "Brava synthetic shake" |
 
-## B. Facts/decisions needed from John or Luke
+## B. Facts/decisions needed from John or Luke (answers received 17 Dec)
 
 | # | Question | For | Answer |
 |---|---|---|---|
-| B1 | Asheville page go-live: yes/no (written) | HL-07, HL-20 | |
-| B2 | How Highlander schedules Asheville jobs (drive time line) | HL-07 | |
-| B3 | `/projects/cedar-shake-estate-highlands`: real cedar or Brava? | HL-02 | |
-| B4 | Siding products Highlander actually installs | HL-02 (/construction/siding) | |
-| B5 | Flat-roof membranes on low-slope: installed or not? | HL-02 (/faq), HL-18 | |
-| B6 | Franklin neighborhoods we serve (Otto, Cartoogechaye, Cowee, Iotla, Holly Springs: which are true?) | HL-03 | |
-| B7 | Insurance-claim help: photos? written scope? meet the adjuster? | HL-09 | |
+| B1 | Asheville page go-live: yes/no (written) | HL-07, HL-20 | **NO** (John, 17 Dec). HL-07 and Asheville parts of HL-11/HL-20 cancelled; page stays noindex. |
+| B2 | How Highlander schedules Asheville jobs (drive time line) | HL-07 | n/a (Asheville cancelled) |
+| B3 | `/projects/cedar-shake-estate-highlands`: real cedar or Brava? | HL-02 | **Real cedar** (John). Keep page, add closing line pointing to Brava for new work. |
+| B4 | Siding products Highlander actually installs | HL-02 (/construction/siding) | **Unknown** (John). Still open: ask Luke. Siding page unchanged until answered. |
+| B5 | Flat-roof membranes on low-slope: installed or not? | HL-02 (/faq), HL-18 | **YES** (John). TPO/EPDM low-slope lines may stay as real offers; QA `banned` regex must not flag tpo/epdm. |
+| B6 | Franklin neighborhoods we serve (Otto, Cartoogechaye, Cowee, Iotla, Holly Springs: which are true?) | HL-03 | **All five** (John). |
+| B7 | Insurance-claim help: photos? written scope? meet the adjuster? | HL-09 | **Yes to all**, and the whole process as needed within NC law (John). No approval promises; no public adjusting (NC bars contractors from negotiating claims for the owner). |
 | B8 | Pre-listing inspection: written report? turnaround? | HL-10 | |
-| B9 | Transylvania County hub approved (new URL)? | HL-17, HL-20 | |
-| B10 | Luke: commercial and specialty product list | HL-18 | |
-| B11 | Decision A1–A6 above | several | |
+| B9 | Transylvania County hub approved (new URL)? | HL-17, HL-20 | **YES** (John). |
+| B10 | Luke: commercial and specialty product list | HL-18 | John: "the same things we install anywhere else" = Landmark Pro, standing seam, Brava, 6" K-style gutters, VELUX, plus low-slope membranes (B5). Copper, natural cedar, real slate come off as offers. |
+| B11 | Decision A1–A6 above | several | No reply yet: proceeding with the proposed default in each row (A1 label added to `cta-config.ts`; A2 unanswered facts left out; A3 spec wins; A4 identical buttons; A5 robots only; A6 existing Premier wording). |
 
 ---
 
@@ -59,16 +61,16 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 ## D. Tasks
 
 ### HL-01 · Fix doubled H1 (P0)
-- [ ] Find the animated hero heading component that splits text
-- [ ] One readable copy inside `<h1>`; decorative copy `aria-hidden="true"` outside `<h1>` (or animate the single copy)
-- [ ] Verify `/team` H1 text appears once
-- [ ] Verify `/about`
-- [ ] Verify `/certifications`
-- [ ] Verify `/community`
-- [ ] Verify `/roofing`
-- [ ] Verify `/blog`
-- [ ] Visually unchanged (screenshots before/after)
-- [ ] QA `h1-doubled` clean on every sitemap URL (no regressions)
+- [x] Cause found: not the animation. Each H1 held an `sr-only` copy + an `aria-hidden` visual copy (7976abf3)
+- [x] One readable copy inside `<h1>`; decorative copy `aria-hidden="true"` outside `<h1>` (or animate the single copy)
+- [x] Verify `/team` H1 text appears once
+- [x] Verify `/about`
+- [x] Verify `/certifications`
+- [x] Verify `/community`
+- [x] Verify `/roofing`
+- [x] Verify `/blog`
+- [x] Visually unchanged: only invisible spans removed; a space added before each `<br>` (7976abf3)
+- [x] QA `h1-doubled` clean: 262 H1s across every prerendered page, 0 doubled; regression test `src/test/site-fix-dec17.test.ts` fails on the old code (7976abf3)
 
 ### HL-02 · Product-accuracy sweep (P0)
 Step 1: "Worth reading" / related-posts widget, exclude from pool (URLs stay live):
@@ -87,7 +89,7 @@ Step 1: "Worth reading" / related-posts widget, exclude from pool (URLs stay liv
 Step 2: core pages, edit in place:
 - [ ] `/roofing/gutters`: "Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain."; remove 5-inch and copper offers
 - [ ] `/service-areas/franklin-nc`: Presidential/Grand Manor → CertainTeed Landmark Pro (architectural); keep "We don't install 3-tab."
-- [ ] `/roofing/roof-repair`: remove TPO/membrane line
+- [x] ~~`/roofing/roof-repair`: remove TPO/membrane line~~ not needed: membranes are installed (B5); keep line
 - [ ] `/roofing/storm-damage`: remove GAF → CertainTeed Landmark Pro / manufacturer-neutral
 - [ ] `/roofing/residential`: "cedar shake roof" → "Brava synthetic shake (cedar look)"
 - [ ] `/roofing/brava-synthetic`: real cedar/slate only as comparisons; no offer to install real cedar/slate
@@ -96,7 +98,7 @@ Step 2: core pages, edit in place:
 - [ ] `/roofing-cost-western-nc`: cedar comparisons framed as "what we install instead"; remove TPO pricing as an offer
 - [ ] `/certifications`: gutter machinery line → "seamless 6-inch gutter machinery for on-site fabrication"
 - [?] `/construction/siding`: keep only installed siding products (B4)
-- [?] `/projects/cedar-shake-estate-highlands`: gate (B3); if real cedar, add closing line pointing to Brava; URL unchanged
+- [ ] `/projects/cedar-shake-estate-highlands`: real cedar (B3) → add closing line pointing to Brava for new work; URL unchanged
 - [ ] Re-crawl after step 1, then fix remaining copper/TPO/EPDM offer lines on: `/`
 - [ ] … `/roofing`
 - [ ] … `/services`
@@ -104,7 +106,7 @@ Step 2: core pages, edit in place:
 - [ ] … county pages (all)
 - [ ] … `/projects/standing-seam-metal-dark-bronze-highlands`
 - [ ] … `/recent-projects`
-- [?] … `/faq`: TPO/EPDM answers → "we install standing seam metal on low-slope sections where the pitch allows; flat-roof membranes: (B5)"
+- [ ] … `/faq`: TPO/EPDM answers: membranes ARE installed (B5); keep accurate, add standing seam on low-slope where pitch allows
 - [ ] (A9) `business.ts` description: "cedar shake" → Brava synthetic shake
 
 Step 3: blog posts on off-list products (top note component, URLs stay):
@@ -132,7 +134,7 @@ Acceptance:
 - [ ] H2 `6-inch seamless gutters in Franklin` → /roofing/gutters
 - [ ] H2 `Visit our Franklin showroom` (40 Depot Street, hours from schema) → /locations/franklin-nc
 - [ ] H2 `Franklin projects` (real Franklin/Macon projects incl. /projects/living-room-addition-franklin)
-- [?] H2 `Franklin neighborhoods we serve` (B6)
+- [ ] H2 `Franklin neighborhoods we serve`: Otto, Cartoogechaye, Cowee, Iotla, Holly Springs (B6)
 - [ ] 3 real Google reviews from Franklin/Macon customers (existing review data only)
 - [ ] FAQ (FAQPage schema): "How much does a roof replacement cost in Franklin, NC?" → /roofing-cost-western-nc
 - [ ] FAQ: "Do you need a permit for a new roof in Macon County?" (existing site facts only)
@@ -181,20 +183,20 @@ Acceptance:
 - [ ] tel links fire HL-15 event
 
 ### HL-06 · Robots for internal tools (P0)
-- [ ] `/front-desk` → `noindex, nofollow` (nothing else changed)
-- [ ] `/construction-builder` → `noindex, follow`
-- [ ] Confirm noindex already: `/roofing-builder`
-- [ ] … `/roofing-intake`
-- [ ] … `/construction-intake`
-- [ ] … `/design-intake`
-- [ ] … `/consultation` (note: currently a 301 per audit)
-- [ ] … `/construction/consultation`
-- [ ] … `/thank-you`
-- [ ] … `/lp/*`
-- [ ] None of these in sitemap
+- [x] `/front-desk` → `X-Robots-Tag: noindex, nofollow` header for `/front-desk` and `/front-desk/*` in `public/_headers`; app code untouched (a51bc997). **Note:** `robots.txt` also has `Disallow: /front-desk`, so Google cannot fetch the page to read the noindex. If the URL ever shows in Search Console, remove that Disallow line (John's call; left as is because the spec says change only the robots tag).
+- [x] `/construction-builder` → `noindex,follow` meta (both states) + header (a51bc997). The built HTML already had `noindex,nofollow`; the crawl result was probably from JS-less fetch of an older deploy
+- [x] Confirm noindex already (built HTML checked 17 Dec): `/roofing-builder`
+- [x] … `/roofing-intake`
+- [x] … `/construction-intake`
+- [x] … `/design-intake`
+- [x] … `/consultation`: is a 301 to /request-inspection (`_redirects` line 1437), so no page to tag
+- [x] … `/construction/consultation`
+- [x] … `/thank-you`
+- [x] … `/lp/*` (`noindex,follow`, untouched)
+- [x] None of these in sitemap (test added, a51bc997)
 
-### HL-07 · Asheville go-live (P0, gated B1/A7)
-- [?] John's written yes
+### HL-07 · Asheville go-live: **CANCELLED** (John, 17 Dec: no Asheville). Nothing below is done; page stays noindex.
+- [x] John's answer: no
 - [ ] Remove noindex
 - [ ] Add to `sitemap.xml` (and every generator: prerender, llms, seo:check, indexation list)
 - [ ] Add Asheville to `areaServed`
@@ -265,7 +267,7 @@ Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, 
 
 ### HL-09 · Insurance-claim help (P1), `/roofing/storm-damage`
 - [ ] H2 `Help with your insurance claim`
-- [?] Only what Highlander does (B7)
+- [ ] Photos, written scope, meeting the adjuster, full process within NC law (B7)
 - [ ] NC denied-claim cancellation-window sentence (spec wording)
 - [ ] Link /blog/roof-insurance-claim-process
 - [ ] CTA `Call (828) 524-7773 for a storm inspection` (A1)
@@ -385,14 +387,14 @@ Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, 
 - [ ] `/wood-shake-installation` → 301 `/roofing/brava-synthetic`
 - [ ] Placed above the SPA rewrite; regression test; no chains
 
-### HL-17 · Transylvania County hub (P2, gated B9)
-- [?] John approves
+### HL-17 · Transylvania County hub (P2, approved B9)
+- [x] John approves (17 Dec)
 - [ ] New `/service-areas/county/transylvania-county` modeled on Macon/Jackson county pages
 - [ ] Links to Brevard, Lake Toxaway, Sapphire; unique copy
 - [ ] Sitemap + every generator; link from `/service-areas`
 
-### HL-18 · Commercial & specialty (P2, gated B10)
-- [?] Luke confirms product list
+### HL-18 · Commercial & specialty (P2, B10 answered)
+- [x] Product list answered (B10)
 - [ ] Rewrite `/roofing/commercial` to confirmed list (URL kept)
 - [ ] Rewrite `/roofing/specialty` to confirmed list (URL kept)
 
@@ -403,7 +405,7 @@ Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, 
 - [ ] Links to matching service and town pages
 
 ### HL-20 · Schema touch-ups (P2)
-- [ ] Asheville in `areaServed` (only with HL-07)
+- [x] ~~Asheville in `areaServed`~~ cancelled (B1)
 - [ ] Transylvania County (only with HL-17; note it's already in `countiesServed`)
 - [ ] Keep `alternateName` ["Highlander Roofing Services", "Highlander Roofing Services, Inc."] (verified present in `business.ts`)
 - [ ] No `aggregateRating` on LocalBusiness
