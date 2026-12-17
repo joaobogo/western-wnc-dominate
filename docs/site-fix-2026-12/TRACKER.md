@@ -75,84 +75,91 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 
 ### HL-02 · Product-accuracy sweep (P0)
 Step 1: "Worth reading" / related-posts widget, exclude from pool (URLs stay live):
-- [ ] `/blog/copper-gutters-patina`
-- [ ] `/blog/copper-roof-benefits`
-- [ ] `/blog/copper-chimney-flashing`
-- [ ] `/blog/copper-roof-maintenance`
-- [ ] `/blog/copper-roof-lifespan`
-- [ ] `/blog/copper-roof-cost`
-- [ ] `/blog/copper-gutters-cost`
-- [ ] `/blog/cedar-shake-roofing`
-- [ ] `/blog/cedar-shake-maintenance`
-- [ ] `/blog/class-4-shingles-cost`
-- [ ] Widget prefers posts linking to installed products (Landmark Pro, standing seam, Brava, 6" gutters)
+- [x] `/blog/copper-gutters-patina`
+- [x] `/blog/copper-roof-benefits`
+- [x] `/blog/copper-chimney-flashing`
+- [x] `/blog/copper-roof-maintenance`
+- [x] `/blog/copper-roof-lifespan`
+- [x] `/blog/copper-roof-cost`
+- [x] `/blog/copper-gutters-cost`
+- [x] `/blog/cedar-shake-roofing`
+- [x] `/blog/cedar-shake-maintenance`
+- [x] `/blog/class-4-shingles-cost`
+- [x] Widget prefers posts linking to installed products (Landmark Pro, standing seam, Brava, 6" gutters) `src/data/widget-excluded-posts.ts` + `recommendableBlogPosts()` (45e152b7, 17e5fe59, 0f583ff1)
 
 Step 2: core pages, edit in place:
-- [ ] `/roofing/gutters`: "Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain."; remove 5-inch and copper offers
-- [ ] `/service-areas/franklin-nc`: Presidential/Grand Manor → CertainTeed Landmark Pro (architectural); keep "We don't install 3-tab."
+- [x] `/roofing/gutters`: "Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain."; remove 5-inch and copper offers (45e152b7, 17e5fe59, 0f583ff1); cost card fixed (6fc3922b)
+- [x] `/service-areas/franklin-nc`: Presidential/Grand Manor → CertainTeed Landmark Pro (architectural); keep "We don't install 3-tab." ("dimensional", A10) (45e152b7, 17e5fe59, 0f583ff1)
 - [x] ~~`/roofing/roof-repair`: remove TPO/membrane line~~ not needed: membranes are installed (B5); keep line
-- [ ] `/roofing/storm-damage`: remove GAF → CertainTeed Landmark Pro / manufacturer-neutral
-- [ ] `/roofing/residential`: "cedar shake roof" → "Brava synthetic shake (cedar look)"
-- [ ] `/roofing/brava-synthetic`: real cedar/slate only as comparisons; no offer to install real cedar/slate
-- [ ] `/service-areas/highlands-nc`: real cedar/copper → Brava, standing seam; no copper offers
-- [ ] `/service-areas/cashiers-nc`: same
-- [ ] `/roofing-cost-western-nc`: cedar comparisons framed as "what we install instead"; remove TPO pricing as an offer
-- [ ] `/certifications`: gutter machinery line → "seamless 6-inch gutter machinery for on-site fabrication"
+- [x] `/roofing/storm-damage`: remove GAF → CertainTeed Landmark Pro / manufacturer-neutral GAF not in source or built HTML; recheck live
+- [x] `/roofing/residential`: "cedar shake roof" → "Brava synthetic shake (cedar look)" (45e152b7, 17e5fe59, 0f583ff1)
+- [x] `/roofing/brava-synthetic`: real cedar/slate only as comparisons; no offer to install real cedar/slate only comparison lines remain (45e152b7, 17e5fe59, 0f583ff1)
+- [x] `/service-areas/highlands-nc`: real cedar/copper → Brava, standing seam; no copper offers (45e152b7, 17e5fe59, 0f583ff1)
+- [x] `/service-areas/cashiers-nc`: same (45e152b7, 17e5fe59, 0f583ff1)
+- [x] `/roofing-cost-western-nc`: cedar comparisons framed as "what we install instead"; remove TPO pricing as an offer card "Real cedar shake vs. Brava"; TPO kept per B5 (45e152b7, 17e5fe59, 0f583ff1)
+- [x] `/certifications`: gutter machinery line → "seamless 6-inch gutter machinery for on-site fabrication" (45e152b7, 17e5fe59, 0f583ff1)
 - [?] `/construction/siding`: keep only installed siding products (B4)
-- [ ] `/projects/cedar-shake-estate-highlands`: real cedar (B3) → add closing line pointing to Brava for new work; URL unchanged
-- [ ] Re-crawl after step 1, then fix remaining copper/TPO/EPDM offer lines on: `/`
-- [ ] … `/roofing`
-- [ ] … `/services`
-- [ ] … `/service-areas`
-- [ ] … county pages (all)
-- [ ] … `/projects/standing-seam-metal-dark-bronze-highlands`
-- [ ] … `/recent-projects`
-- [ ] … `/faq`: TPO/EPDM answers: membranes ARE installed (B5); keep accurate, add standing seam on low-slope where pitch allows
-- [ ] (A9) `business.ts` description: "cedar shake" → Brava synthetic shake
+- [x] `/projects/cedar-shake-estate-highlands`: real cedar (B3) → add closing line pointing to Brava for new work; URL unchanged `newWorkNote` (45e152b7, 17e5fe59, 0f583ff1)
+- [x] Re-crawl after step 1, then fix remaining copper/TPO/EPDM offer lines on: `/` only a paint-color alt ("copper-tone") remains
+- [x] … `/roofing` QA clean
+- [x] … `/services` QA clean
+- [x] … `/service-areas` QA clean
+- [x] … county pages (all) QA clean
+- [?] … `/projects/standing-seam-metal-dark-bronze-highlands`: "Copper accent details on ridge caps" is the job record; left for John to confirm
+- [?] … `/recent-projects`: only the real-cedar project record mentions copper ridge accents (B3); left as the record
+- [x] … `/faq`: TPO/EPDM answers: membranes ARE installed (B5); keep accurate, add standing seam on low-slope where pitch allows QA clean; membrane answers kept (B5)
+- [x] (A9) `business.ts` description: "cedar shake" → Brava synthetic shake (45e152b7, 17e5fe59, 0f583ff1)
 
 Step 3: blog posts on off-list products (top note component, URLs stay):
-- [ ] Build top-note component
-- [ ] Copper gutter posts: "Highlander installs 6-inch K-style aluminum gutters — here's how they compare"
-- [ ] Copper roof posts: note pointing to standing seam
-- [ ] Cedar posts: "Highlander installs Brava synthetic shake — the cedar look without the upkeep"
-- [ ] Class 4 post: note pointing to Landmark Pro
+- [x] Build top-note component `BLOG_PRODUCT_NOTES` + `data-product-note` in BlogPost (45e152b7, 17e5fe59, 0f583ff1)
+- [x] Copper gutter posts: "Highlander installs 6-inch K-style aluminum gutters — here's how they compare" (45e152b7, 17e5fe59, 0f583ff1)
+- [x] Copper roof posts: note pointing to standing seam (45e152b7, 17e5fe59, 0f583ff1)
+- [x] Cedar posts: "Highlander installs Brava synthetic shake — the cedar look without the upkeep" (45e152b7, 17e5fe59, 0f583ff1)
+- [x] Class 4 post: note pointing to Landmark Pro (45e152b7, 17e5fe59, 0f583ff1)
 - [ ] Full rewrites listed for BabyLoveGrowth (other PDF), not done here
 
 Acceptance:
-- [ ] QA `banned-terms`: only reviewed, allowed comparison contexts on core pages (list them in PR)
-- [ ] Widget shows no copper/cedar/class-4 posts
+- [x] QA `banned-terms` (build 6fc3922b): remaining hits all reviewed, listed for the PR:
+  - `/` "copper-tone" porch paint color in a photo alt
+  - `/recent-projects`, `/projects/cedar-shake-estate-highlands`: real cedar job record (B3)
+  - `/projects/standing-seam-metal-dark-bronze-highlands`: job record line (ask John)
+  - `/roofing-cost-western-nc`, `/roofing/brava-synthetic`, `/service-areas/cashiers-nc`, `/service-areas/highlands-nc`: "real cedar" only as the comparison that leads to Brava
+  - `/blog`: full post list keeps the copper titles (posts stay live, excluded from widgets)
+  - `/roofing/specialty`: fixed in HL-18
+  - `/construction/siding`: waits on B4
+- [x] Widget shows no copper/cedar/class-4 posts tests in `site-fix-dec17.test.ts` (45e152b7, 17e5fe59, 0f583ff1)
 
 ### HL-03 · Franklin hub upgrade (P0)
 `/service-areas/franklin-nc`:
-- [ ] Title `Franklin, NC Roofers | Repair & Replacement | Highlander`
-- [ ] Meta `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call (828) 524-7773.` (check 110–160 chars, no-dash rule)
-- [ ] H1 `Roofers in Franklin, NC`
-- [ ] Subhead `Roof repair, replacement and metal roofing across Macon County`
-- [ ] Hero: primary Call button, secondary `Get my written estimate`, trust bar (HL-05)
-- [ ] H2 `Roof repair in Franklin` (120–200 words) → /roofing/roof-repair
-- [ ] H2 `Roof replacement in Franklin` → /roofing/roof-replacement
-- [ ] H2 `Standing seam metal roofs in Franklin` → /roofing/metal
-- [ ] H2 `6-inch seamless gutters in Franklin` → /roofing/gutters
-- [ ] H2 `Visit our Franklin showroom` (40 Depot Street, hours from schema) → /locations/franklin-nc
-- [ ] H2 `Franklin projects` (real Franklin/Macon projects incl. /projects/living-room-addition-franklin)
-- [ ] H2 `Franklin neighborhoods we serve`: Otto, Cartoogechaye, Cowee, Iotla, Holly Springs (B6)
-- [ ] 3 real Google reviews from Franklin/Macon customers (existing review data only)
-- [ ] FAQ (FAQPage schema): "How much does a roof replacement cost in Franklin, NC?" → /roofing-cost-western-nc
-- [ ] FAQ: "Do you need a permit for a new roof in Macon County?" (existing site facts only)
-- [ ] FAQ: "How fast can you repair a leak in Franklin?" (business-hours wording only, no SLA)
-- [ ] Lazy-loaded map of Franklin showroom
-- [ ] ≥6 contextual links to money pages
-- [ ] ≥1,400 words of real content
+- [x] (6fc3922b) Title `Franklin, NC Roofers | Repair & Replacement | Highlander`
+- [x] Meta `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call (828) 524-7773.` (check 110–160 chars, no-dash rule)
+- [x] H1 `Roofers in Franklin, NC`
+- [x] Subhead `Roof repair, replacement and metal roofing across Macon County`
+- [ ] Hero: primary Call button, secondary `Get my written estimate`, trust bar (HL-05): Call is already first; secondary label done with HL-05
+- [x] H2 `Roof repair in Franklin` (120–200 words) → /roofing/roof-repair
+- [x] H2 `Roof replacement in Franklin` → /roofing/roof-replacement
+- [x] H2 `Standing seam metal roofs in Franklin` → /roofing/metal
+- [x] H2 `6-inch seamless gutters in Franklin` → /roofing/gutters
+- [x] H2 `Visit our Franklin showroom` (40 Depot Street, hours from schema) → /locations/franklin-nc
+- [x] H2 `Franklin projects` (real Franklin/Macon projects incl. /projects/living-room-addition-franklin)
+- [x] H2 `Franklin neighborhoods we serve`: Otto, Cartoogechaye, Cowee, Iotla, Holly Springs (B6)
+- [x] 3 real Google reviews from Franklin/Macon customers (existing review data only)
+- [x] FAQ (FAQPage schema): "How much does a roof replacement cost in Franklin, NC?" → /roofing-cost-western-nc
+- [x] FAQ: "Do you need a permit for a new roof in Macon County?" (existing site facts only)
+- [x] FAQ: "How fast can you repair a leak in Franklin?" (business-hours wording only, no SLA)
+- [x] Lazy-loaded map of Franklin showroom
+- [x] ≥6 contextual links to money pages
+- [x] ≥1,400 words of real content
 `/` homepage:
-- [ ] H1 → `Roofing & Construction in Franklin, NC`
-- [ ] "Built for Western North Carolina Mountain Homes." moved to subhead
-- [ ] Service-area block: anchor `roofers in Franklin, NC` → /service-areas/franklin-nc
-- [ ] Service-area block: anchor `Highlands roofers` → /service-areas/highlands-nc
+- [x] H1 → `Roofing & Construction in Franklin, NC`
+- [x] "Built for Western North Carolina Mountain Homes." moved to subhead
+- [x] Service-area block: anchor `roofers in Franklin, NC` → /service-areas/franklin-nc
+- [x] Service-area block: anchor `Highlands roofers` → /service-areas/highlands-nc
 `/locations/franklin-nc`:
-- [ ] Stays about the visit (address, hours, directions, see materials)
-- [ ] Add line linking `Franklin roof repair & replacement` → /service-areas/franklin-nc
-- [ ] Franklin service-area page links back to /locations/franklin-nc
-- [ ] No URL changes; QA passes
+- [x] Stays about the visit (address, hours, directions, see materials)
+- [x] Add line linking `Franklin roof repair & replacement` → /service-areas/franklin-nc
+- [x] Franklin service-area page links back to /locations/franklin-nc
+- [x] No URL changes; QA passes (Franklin page has no QA findings; 2,292 words in <main>; 8 money pages linked) (6fc3922b)
 
 ### HL-04 · Highlands page (P0)
 - [ ] Title `Highlands, NC Roofers | Standing Seam & Brava | Highlander`
