@@ -420,6 +420,20 @@ export const COUNTY_COUNT = BUSINESS.countiesServed.length;
 /** Public staffed-hours label, sourced from the primary showroom. */
 export const PRIMARY_HOURS_LABEL = FRANKLIN.hours[0]?.label ?? "";
 
+/** "Mon–Fri 8–5" from a BusinessHours row (Site Fix Spec HL-05 form line). */
+export const shortHoursLabel = (h?: { days: string[]; opens: string; closes: string }) => {
+  if (!h?.days.length) return "";
+  const day = (d: string) => d.slice(0, 3);
+  const days = h.days.length > 1 ? `${day(h.days[0])}\u2013${day(h.days[h.days.length - 1])}` : day(h.days[0]);
+  const hour = (t: string) => {
+    const [hh, mm] = t.split(":").map(Number);
+    const h12 = hh % 12 || 12;
+    return mm ? `${h12}:${String(mm).padStart(2, "0")}` : `${h12}`;
+  };
+  return `${days} ${hour(h.opens)}\u2013${hour(h.closes)}`;
+};
+export const PRIMARY_HOURS_SHORT = shortHoursLabel(FRANKLIN.hours[0]);
+
 /* ── Review proof — the ONLY source for star ratings and review counts ── */
 
 /**

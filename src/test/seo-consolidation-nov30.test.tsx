@@ -159,7 +159,10 @@ describe("template bugs (handoff section 3)", () => {
 
   it("4 + 5. crew badge and elevation come from one source", () => {
     const page = readFileSync("src/pages/TownPage.tsx", "utf8");
-    expect(page).toContain("base={showroom.location.locality}");
+    // Site Fix Spec 17 Dec 2026 (HL-05): the hero proof line became the shared
+    // trust bar; no crew-base claim is hard-coded and the call uses the showroom's number.
+    expect(page).not.toMatch(/Franklin-based crews/);
+    expect(page).toContain("phoneTel={telHref(callPhoneE164(showroom.location))}");
     expect(readFileSync("src/data/town-proof.ts", "utf8")).not.toContain('"2,800 ft"');
   });
 

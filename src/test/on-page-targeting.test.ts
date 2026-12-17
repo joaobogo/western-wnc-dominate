@@ -43,7 +43,7 @@ const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
   // Franklin updated 5 Dec 2026 (John): Macon County added; "roofing macon nc" sat at position 8 in Search Console.
   // Site Fix Spec 17 Dec 2026 (HL-03): title, H1 and a separate subhead.
   "franklin-nc": { title: "Franklin, NC Roofers | Repair & Replacement | Highlander", h1: "Roofers in Franklin, NC" },
-  "highlands-nc": { title: "Highlands, NC Roofers: Standing Seam, Brava Shake & Cedar", h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar" },
+  "highlands-nc": { title: "Highlands, NC Roofers | Standing Seam & Brava | Highlander", h1: "Highlands, NC Roofers for the Plateau" },
   "waynesville-nc": { title: "Waynesville NC Roofing Contractor: Historic Homes & Re-roofs", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
   "cashiers-nc": { title: "Cashiers, NC Roofers: Roofs for Rain, Fog & Wooded Lots", h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home" },
   // Round 2 (30 Nov 2026, evening).

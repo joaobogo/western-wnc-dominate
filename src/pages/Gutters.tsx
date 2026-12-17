@@ -29,6 +29,8 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const faqs = [
   { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch K-style seamless gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
   { q: "How much do new gutters cost in Western NC?", a: "Pricing is based on linear footage, drop count, material, and whether guards are added. We provide a tailored estimate after measuring your home." },
@@ -128,14 +130,8 @@ const Gutters = () => {
                 Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain, steep terrain and heavily wooded lots.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Link to="/request-inspection" className="btn btn-primary btn-md group">
-                  See What My Gutters Need <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-              </motion.div>
+              <HeroActions location="gutters_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
             </div>
           </div>
         </section>

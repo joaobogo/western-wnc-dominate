@@ -23,6 +23,8 @@ import gutterSet from "@/assets/work/roof-gutter-guard-eave.webp?w=480;800&forma
 import trimImg from "@/assets/work/addition-cullowhee-roofline.webp";
 import trimSet from "@/assets/work/addition-cullowhee-roofline.webp?w=480;800&format=webp&as=srcset";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const PATH = "/construction/handyman";
 const TITLE = "Handyman & Small Home Repairs";
 
@@ -147,21 +149,8 @@ const Handyman = () => {
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">
               The deck board that gives, the gutter that drips, the trim that's started to rot. Call with your list and a licensed local contractor takes care of it, in writing, start to finish.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href={PHONE_TEL} data-cta="handyman-hero" data-gtm-location="hero" className="btn btn-primary btn-md w-full justify-center sm:w-auto">
-                <Phone className="h-4 w-4" aria-hidden="true" />
-                {CTA_SECONDARY.callLabel}
-              </a>
-              <a href="#estimate-form" className="btn btn-secondary btn-md btn-on-dark w-full justify-center sm:w-auto">
-                {CTA.mobileSticky}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
-            <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-white/90">
-              <li>{REVIEW_RATING}★ · {REVIEW_COUNT} Google reviews</li>
-              <li>Licensed &amp; insured · {LICENSE_NUMBER}</li>
-              <li>Franklin office, {PRIMARY_HOURS_LABEL}</li>
-            </ul>
+            <HeroActions location="handyman-hero" estimateHref="#estimate-form" estimateIsAnchor className="mt-8" />
+            <HeroTrustLine className="mt-6" />
           </div>
         </section>
 

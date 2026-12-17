@@ -627,6 +627,8 @@ const BlogPostPage = () => {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {projectDetails
                       .filter(p => !post.town || p.location.includes(post.town))
+                      // HL-02/HL-04: posts recommend installed-product work, not the real-cedar job record.
+                      .filter(p => !p.newWorkNote)
                       .slice(0, 2)
                       .map(project => (
                         <Link 

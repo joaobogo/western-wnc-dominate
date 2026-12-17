@@ -37,6 +37,8 @@ import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -237,28 +239,8 @@ const ResidentialRoofing = () => {
                           Premium materials. Warranties you can count on.
                         </motion.p>
 
-                        <motion.div
-                          initial={{ opacity: 0, y: 16 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ duration: 0.4, delay: 0.3 }}
-                          className="flex flex-col sm:flex-row gap-3 sm:gap-4"
-                        >
-                          <Link
-                            to="/request-inspection"
-                            className="btn btn-primary btn-lg group relative"
-                          >
-                            <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                            <span className="relative">Discuss Your Roof</span>
-                            <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                          </Link>
-                          <a
-                            href={PHONE_TEL}
-                            className="btn btn-secondary btn-lg btn-on-dark group"
-                          >
-                            <Phone className="w-4 h-4" aria-hidden="true" />
-                            {PHONE_DISPLAY}
-                          </a>
-                        </motion.div>
+                        <HeroActions location="residential_hero" />
+                        <HeroTrustLine className="mt-4 md:mt-6" />
 
                         {/* Trust micro-stats — unique to Residential */}
                         <motion.div

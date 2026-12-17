@@ -665,7 +665,7 @@ export const serviceTownContent: ServiceTownEntry[] = [
       "Our Highlands work includes a standing seam metal roof and a cedar shake estate roof. Every gutter job is measured on site and quoted in writing: material, size, downspouts and guards.",
     metaTitle: "Gutter Installation in Highlands, NC | Highlander",
     metaDescription:
-      "Seamless and copper gutters for Highlands homes, sized for heavy plateau rain and winter ice. Guards and repairs too. Measured on site, priced in writing.",
+      "Seamless 6-inch K-style aluminum gutters for Highlands homes, sized for heavy plateau rain and winter ice. Guards and repairs too. Priced in writing.",
     faqs: [
       { q: "What gutters do you install in Highlands?", a: "Seamless 6-inch K-style aluminum gutters, rolled on site, with oversized downspouts and guards where the trees call for them. Every job is measured on site and quoted in writing." },
       { q: "How do gutters handle snow and ice at this elevation?", a: "We set hangers closer together where snow and ice load the eaves and plan the gutters with the roof's ice-and-water protection, so the eave edge stays watertight." },

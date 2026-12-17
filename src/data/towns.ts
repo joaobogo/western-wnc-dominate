@@ -134,10 +134,12 @@ export const allTowns: TownData[] = [
     population: "~1,100 (Full-time)",
     description: "At over 4,118 feet elevation, Highlands estates face some of the Southeast's most aggressive weather patterns. We specialize in high-velocity wind protection and premium synthetic roofing designed to protect your home from the plateau's unique exposure.",
     features: ["Elevation-rated systems", "Design", "Storm damage recovery", "Premium Brava installers"],
-    // 60 chars after the brand is shortened; adds "Roofing" for "highlands roofing" searches.
-    metaTitle: "Highlands, NC Roofers — Standing Seam, Brava Shake & Cedar | Highlander",
-    h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar",
-    metaDescription: "Roofs for the Highlands plateau at 4,118 ft: standing seam metal, Brava synthetic shake and cedar. Estate projects, and photo updates for owners who are away.",
+    // Site Fix Spec 17 Dec 2026 (HL-04): no "Cedar" in title, H1 or meta (G3).
+    // The spec's meta ran 180 characters; trimmed to 157 with the same points.
+    metaTitle: "Highlands, NC Roofers | Standing Seam & Brava | Highlander",
+    h1: "Highlands, NC Roofers for the Plateau",
+    heroSubhead: "Standing seam metal and Brava synthetic shake built for 4,118 ft",
+    metaDescription: `Standing seam metal, Brava synthetic shake (cedar or slate look) and Landmark Pro roofs in Highlands, NC. Photo updates for owners away. Call ${PHONE_DISPLAY}.`,
     housingProfile: "High-end estate homes, historic summer cottages, and gated club communities on the Highlands Plateau.",
     climateExposure: "Extreme high-altitude weather: 80+ inches of rain, heavy ice loading, and high UV levels that test standard roofing systems.",
     localVibe: "A world-class resort destination where design integrity, attention to detail, and high-performance materials are the baseline expectation for every project.",
@@ -290,7 +292,7 @@ export const allTowns: TownData[] = [
     climateExposure: "River-proximate moisture and valley fog that demand algae-resistant materials and precise flashing.",
     localVibe: "A walkable, historic artisan community where the aesthetic impact of every project is carefully considered by neighbors and visitors.",
     constructionContext: "We specialize in preservation-focused renovations and small-scale additions that integrate with 100-year-old mountain home design.",
-    serviceDemandMix: ["Designer Shingle Systems", "Artisan Porch Detailing", "Historic Exterior Repairs", "Gutter Copper Accents"],
+    serviceDemandMix: ["Designer Shingle Systems", "Artisan Porch Detailing", "Historic Exterior Repairs"],
     styleTendency: "Quaint Appalachian village style with a focus on charm, historic accuracy, and river-resistant structural details.",
     notableNeighborhoods: ["Historic Village Center", "Tuckasegee Riverfront", "Monteith Park area"],
     marketAuthorityAngle: "Dillsboro is a destination. We keep our job sites tourism-ready and our craftsmanship village-compliant to protect Dillsboro's unique mountain character.",

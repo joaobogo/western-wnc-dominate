@@ -30,6 +30,8 @@ import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const faqs = [
   { q: "How do I get a metal roof quote?", a: `Call ${PHONE_DISPLAY} or send the short form on this page. We visit, measure every roof plane, check the decking from the attic where we can, photograph the conditions and talk through panel type, gauge, finish and snow retention. You then get a free written estimate that lists the metal system, underlayment, flashing and trim, snow retention, and a per-sheet decking rate agreed before tear-off.` },
   { q: "How long does a metal roof last in Western NC?", a: "A properly installed metal roof can last 40 years or more when it is a correctly specified standing seam system. When that lifespan gets cut short in the field, the cause is almost always workmanship at flashings and terminations — not panel failures." },
@@ -126,14 +128,8 @@ const MetalRoofing = () => {
                   Western North Carolina metal roofing designed to withstand elevation, wind, snow load, and heavy rainfall. Standing seam and exposed-fastener systems are specified and installed as a complete system by a licensed contractor and a knowledgeable team.
                 </motion.p>
 
-                <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                  <Link to="/request-inspection" className="btn btn-primary btn-md group">
-                    Get My Metal Roof Scoped <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                  </Link>
-                  <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark">
-                    <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                  </a>
-                </motion.div>
+                <HeroActions location="metal_hero" />
+                <HeroTrustLine className="mt-4 md:mt-6" />
               </div>
             </div>
           </section>

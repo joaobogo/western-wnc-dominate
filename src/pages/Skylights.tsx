@@ -30,6 +30,8 @@ import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const faqs = [
   { q: "Are you a certified VELUX installer?", a: "Yes. Highlander is a VELUX Certified Installer — trained and accredited by VELUX to install their skylights and Sun Tunnels to manufacturer specification. That accreditation is what unlocks VELUX's installation warranty on top of the product warranty." },
   { q: "Do skylights leak?", a: "Properly installed VELUX skylights with their engineered flashing kit don't leak. Almost every leak we're called out to inspect traces back to a non-kit flashing job, an aging seal on a 20+ year unit, or surrounding roof failure — not the skylight itself." },
@@ -115,14 +117,8 @@ const Skylights = () => {
                 <p className="text-white/90 max-w-2xl text-base md:text-lg mb-8">
                   Team-led, VELUX Certified skylight installation across Western NC. Deck-mounted units, Sun Tunnels, and full leak diagnosis — coordinated with the roof system so the warranty actually holds.
                 </p>
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Link to="/request-inspection" className="btn btn-primary btn-md">
-                    See What My Skylights Need <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                  <a href={PHONE_TEL} className="btn btn-secondary btn-md btn-on-dark">
-                    <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                  </a>
-                </div>
+                <HeroActions location="skylights_hero" />
+                <HeroTrustLine className="mt-4 md:mt-6" />
               </motion.div>
             </div>
           </section>

@@ -9977,7 +9977,7 @@ How the new space connects to the kitchen, living, or primary suite matters more
     town: "Highlands",
     metaTitle: "Choosing a Mountain Roofing Company | Highlander",
     metaDescription: "Choosing a roofing company in Highlands, NC? Elevation, access, and detailing matter. Here's what to look for before you hire.",
-    content: `Highlands roofing is not the same job as roofing in Asheville or Charlotte. Elevation, access, and detailing all change what "good" looks like.
+    content: `Highlands roofing is not the same job as roofing in Asheville or Charlotte. Elevation, access, and detailing all change what "good" looks like. If you're comparing roofers, see our [Highlands, NC roofing](/service-areas/highlands-nc) page.
 
 ## Elevation Experience
 At 4,100+ feet, ice, wind, and freeze/thaw are routine. The right underlayment, flashing, and ventilation choices make the difference between a roof that lasts and one that leaks in year three.

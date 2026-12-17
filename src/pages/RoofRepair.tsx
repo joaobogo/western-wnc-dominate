@@ -37,6 +37,7 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -138,17 +139,7 @@ const RoofRepair = () => {
                 We find the real cause, show you photos of the failure, and price the repair in writing first.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4" data-gtm-location="hero">
-                {/* Primary action on repair pages is the phone call (see page-cta-hierarchy.ts) */}
-                <a href={PHONE_TEL} className="btn btn-primary btn-lg group relative">
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <Phone className="w-4 h-4 relative" aria-hidden="true" /> <span className="relative">{PHONE_DISPLAY}</span>
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark group">
-                  See What My Roof Needs
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
+              <HeroActions location="roof_repair_hero" />
               <HeroTrustLine className="mt-4 md:mt-6" />
 
               {/* One-line reason to call instead of writing (CRO Prompt 12) */}

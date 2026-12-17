@@ -157,3 +157,74 @@ describe("HL-03 Franklin hub", () => {
     expect(readFileSync("src/pages/LocationPage.tsx", "utf8")).toContain("Franklin roof repair &amp; replacement");
   });
 });
+
+describe("HL-04 Highlands page", () => {
+  it("has no Cedar in title, H1 or meta, and the spec heading", async () => {
+    const { getTownBySlug } = await import("@/data/towns");
+    const t = getTownBySlug("highlands-nc")!;
+    expect(t.metaTitle).toBe("Highlands, NC Roofers | Standing Seam & Brava | Highlander");
+    expect(t.h1).toBe("Highlands, NC Roofers for the Plateau");
+    expect(t.heroSubhead).toBe("Standing seam metal and Brava synthetic shake built for 4,118 ft");
+    for (const v of [t.metaTitle, t.h1, t.metaDescription]) expect(v).not.toMatch(/\bcedar\b(?! or slate look)/i);
+    expect(t.metaDescription.length).toBeLessThanOrEqual(160);
+    expect(t.metaDescription).toMatch(/Photo updates for owners/);
+  });
+
+  it("the local-factors post links the town page in its first paragraph", async () => {
+    const { blogPosts } = await import("@/data/blogs");
+    const post = blogPosts.find((p) => p.slug === "roofing-company-highlands-nc-local-factors")!;
+    expect(post.content.split("\n\n")[0]).toContain("[Highlands, NC roofing](/service-areas/highlands-nc)");
+  });
+});
+
+describe("HL-05 hero CTA order and trust bar", () => {
+  it("one hero pair and a data-driven trust bar", async () => {
+    const { HERO_CTA, CTA } = await import("@/lib/cta-config");
+    const { PHONE_DISPLAY } = await import("@/data/business");
+    expect(HERO_CTA.call).toBe(`Call ${PHONE_DISPLAY}`);
+    expect(HERO_CTA.estimate).toBe(CTA.mobileSticky);
+    const { heroTrustItems } = await import("@/components/hero/HeroTrustLine");
+    const { GOOGLE_REVIEW_AGGREGATE } = await import("@/data/reviews");
+    const items = heroTrustItems();
+    expect(items[0]).toBe(`${GOOGLE_REVIEW_AGGREGATE.ratingValue}★ Google · ${GOOGLE_REVIEW_AGGREGATE.reviewCount} reviews`);
+    expect(items.slice(1)).toEqual(["Licensed NC General Contractor", "CertainTeed ShingleMaster PREMIER", "VELUX Certified"]);
+  });
+
+  it("every roofing, construction and town hero uses the shared pair", () => {
+    const files = [
+      "StormDamage", "SyntheticRoofing", "RoofReplacement", "Gutters", "MetalRoofing", "SpecialtyRoofing",
+      "CommercialRoofing", "Skylights", "ResidentialRoofing", "Siding", "RoofRepair", "MetalRoofingCost",
+      "OutdoorLivingSubPage", "RoofingDivision", "Handyman", "TownPage",
+    ].map((f) => `src/pages/${f}.tsx`).concat([
+      "src/components/construction-page/ConstructionHero.tsx",
+      "src/components/service/FocusedServicePage.tsx",
+    ]);
+    for (const f of files) {
+      const src = readFileSync(f, "utf8");
+      expect(src, f).toContain("<HeroActions");
+      expect(src, f).toContain("<HeroTrustLine");
+      const h1 = src.search(/<(motion\.)?h1\b|\{hero\.h1\}|\{p\.h1\}/);
+      const hero = src.slice(Math.max(0, h1), src.indexOf("</section>", h1));
+      expect(hero, f).not.toMatch(/See What My (Roof|Gutters|Skylights) Needs|Discuss Your (Project|Roof)<|Get My (Metal|Brava) Roof Scoped|Get My Storm Damage Documented|Get My Siding Scope/);
+    }
+    const town = readFileSync("src/pages/TownPage.tsx", "utf8");
+    expect(town.indexOf("<HeroActions")).toBeLessThan(town.indexOf("{mobileLead}"));
+  });
+
+  it("phone intros are cut to 45 words at a sentence", async () => {
+    const { shortLead } = await import("@/lib/short-lead");
+    const long = "One two three four five six seven eight nine ten. ".repeat(6).trim();
+    const out = shortLead(long);
+    expect(out.split(/\s+/).length).toBeLessThanOrEqual(45);
+    expect(out.endsWith(".")).toBe(true);
+    expect(shortLead("Short line.")).toBe("Short line.");
+  });
+
+  it("the form line reads its hours from business.ts", async () => {
+    const { PRIMARY_HOURS_SHORT } = await import("@/data/business");
+    expect(PRIMARY_HOURS_SHORT).toBe("Mon\u2013Fri 8\u20135");
+    for (const f of ["src/components/FastLeadForm.tsx", "src/components/InspectionForm.tsx"]) {
+      expect(readFileSync(f, "utf8"), f).toContain("<FormTalkLine");
+    }
+  });
+});

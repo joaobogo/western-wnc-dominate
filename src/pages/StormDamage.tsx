@@ -36,6 +36,8 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -183,17 +185,8 @@ const StormDamage = () => {
                 Storm damage repair across Western North Carolina: a documented assessment of wind or hail damage, repair or replacement guidance, and a local team you can contact directly.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4" data-gtm-location="hero">
-                {/* Primary action on storm pages is the phone call (see page-cta-hierarchy.ts) */}
-                <a href={PHONE_TEL} className="btn btn-primary btn-lg group relative">
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <Phone className="w-4 h-4 relative" aria-hidden="true" /> <span className="relative">{PHONE_DISPLAY}</span>
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark group">
-                  Get My Storm Damage Documented
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
+              <HeroActions location="storm_damage_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
               {/* One-line reason to call instead of writing (CRO Prompt 12) */}
               <p className="mt-3 text-body-xs md:text-body-xs font-body text-white/80 max-w-xl leading-snug">
                 Storm damage can be stressful. Call during office hours to explain what happened, or send a request so the team can discuss the appropriate next step.

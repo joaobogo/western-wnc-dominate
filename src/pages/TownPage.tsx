@@ -1,7 +1,9 @@
 import { HERO_SIZES, mediaSrcSet, mediaWebp } from "@/lib/media-srcset";
 import { BUSINESS, FRANKLIN, formatPhoneDisplay, napLine, PHONE_PLAIN, telHref, callPhoneE164 } from "@/data/business";
 import { nearestShowroom } from "@/data/showrooms";
-import CTAProofLine from "@/components/trust/CTAProofLine";
+import HeroActions from "@/components/hero/HeroActions";
+import { shortLead } from "@/lib/short-lead";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import Section from "@/components/layout/Section";
 import { useParams, Link, Navigate } from "react-router-dom";
@@ -95,6 +97,8 @@ const TownPage = () => {
     : town.slug === "highlands-nc"
       ? `Highlander Building Services is a roofing contractor and licensed builder serving ${town.name}, NC. If you are searching for roofers near ${town.name}, the ${showroom.location.locality} showroom is the nearest Highlander point of contact for this service area.`
       : `Highlander Building Services is a roofing company and licensed builder serving ${town.name}, NC. ${town.slug === "cashiers-nc" ? "For roofing or construction, the" : "The"} ${showroom.location.locality} showroom is the nearest Highlander point of contact for this service area.`;
+  const mobileLead = shortLead(leadParagraph);
+  const mobileRest = leadParagraph.startsWith(mobileLead) ? leadParagraph.slice(mobileLead.length).trim() : leadParagraph;
 
 
 
@@ -202,32 +206,28 @@ const TownPage = () => {
                 tone="dark"
               />
 
+              {/* Site Fix Spec 17 Dec 2026 (HL-04/HL-05): the call and estimate
+                  buttons come straight after the heading, before the intro, so
+                  a 375x667 phone shows them without scrolling. Call uses the
+                  showroom's number (Sylva towns call Sylva). */}
+              <HeroActions
+                location="town_hero"
+                phoneTel={telHref(callPhoneE164(showroom.location))}
+                phoneLabel={`Call ${formatPhoneDisplay(callPhoneE164(showroom.location))}`}
+                className="mb-4"
+              />
+              <HeroTrustLine className="mb-6" />
+
               <motion.p 
                 initial={{ opacity: 0, y: 16 }} 
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: 0.1 }}
                 className="text-body md:text-2xl text-white/95 mb-6 max-w-2xl leading-relaxed font-body font-bold drop-shadow-md"
               >
-                {leadParagraph}
+                {/* HL-05: at most 45 words on phones; the full intro follows the hero there. */}
+                <span className="md:hidden">{mobileLead}</span>
+                <span className="hidden md:inline">{leadParagraph}</span>
               </motion.p>
-
-              {/* Mobile audit F4: the call action sat at y~780 on a 375x667
-                  screen — below the fold, with only the header icon above it.
-                  The CTAs now come before the "local reality" block, the call
-                  leads on phones, and both buttons are full width. */}
-              <motion.div 
-                initial={{ opacity: 0, y: 16 }} 
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.2 }}
-                className="mb-6 md:mb-0 flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6"
-              >
-                <a href={telHref(callPhoneE164(showroom.location))} data-cta="town-hero" className="hero-cta-call btn btn-primary btn-lg w-full sm:w-auto md:text-body-sm sm:min-w-[240px]">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> Call {formatPhoneDisplay(callPhoneE164(showroom.location))}
-                </a>
-                <Link to="/request-inspection" className="hero-cta-estimate btn btn-secondary btn-lg btn-on-dark w-full sm:w-auto md:text-body-sm sm:min-w-[300px]">
-                  Request an Inspection <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
 
               {/* One genuinely local roofing reality, below the CTAs on phones */}
               <motion.p
@@ -241,7 +241,6 @@ const TownPage = () => {
               </motion.p>
               
 
-              <CTAProofLine tone="dark" align="start" area={town.county} base={showroom.location.locality} className="mt-4" />
 
               {/* T12: the price question is the one every town page gets asked. */}
               <p className="mt-4 text-body-sm font-body text-white/85">
@@ -275,6 +274,13 @@ const TownPage = () => {
             </div>
           </div>
         </section>
+
+        {/* HL-05: phones saw only the first 45 words of the intro in the hero; the rest reads here. */}
+        {mobileRest && (
+          <div className="container-rhythm max-w-7xl pt-8 md:hidden" data-mobile-full-intro>
+            <p className="font-body text-body text-foreground leading-relaxed">{mobileRest}</p>
+          </div>
+        )}
 
         {copy?.featuredProject && <FeaturedProjectStrip slug={copy.featuredProject.slug} line={copy.featuredProject.line} />}
 

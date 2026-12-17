@@ -29,6 +29,8 @@ import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -177,16 +179,8 @@ const CommercialRoofing = () => {
                           Commercial roofing for Western North Carolina property owners and managers. New installations, replacements, maintenance programs, and leak or storm repair support — executed with operational awareness and professional coordination.
                         </motion.p>
 
-                        <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                          <Link to="/request-inspection" className="btn btn-primary btn-md group relative">
-                            <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                            <span className="relative">Discuss Your Project</span>
-                            <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                          </Link>
-                          <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                            <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                          </a>
-                        </motion.div>
+                        <HeroActions location="commercial_hero" />
+                        <HeroTrustLine className="mt-4 md:mt-6" />
 
                         {/* Professional credential badges — unique to Commercial */}
                         <motion.div

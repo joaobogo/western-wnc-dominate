@@ -43,6 +43,7 @@ import { towns } from "@/data/towns";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
 
+import HeroActions from "@/components/hero/HeroActions";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -273,28 +274,7 @@ const RoofingDivision = () => {
                 <span className="hidden md:inline">Wind-driven rain, ice, and ridgeline exposure end mountain roofs early. We evaluate your roof's condition, spec the best roofing system for your elevation, shingle or standing seam metal, and put the scope and price in writing before you sign a contract — CertainTeed credentialed, fully insured, and licensed as an NC General Contractor.</span>
               </motion.p>
 
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.3 }}
-                className="order-3 md:order-none flex flex-col sm:flex-row gap-3 sm:gap-4"
-              >
-                <Link
-                  to="/request-inspection"
-                  className="btn btn-primary btn-md group relative"
-                >
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <span className="relative">See What My Roof Needs</span>
-                  <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a
-                  href={PHONE_TEL}
-                  className="btn btn-secondary btn-lg btn-on-dark group"
-                >
-                  <Phone className="w-4 h-4" aria-hidden="true" />
-                  {PHONE_DISPLAY}
-                </a>
-              </motion.div>
+              <HeroActions location="roofing_hero" className="order-3 md:order-none" />
 
               <HeroTrustLine className="order-3 md:order-none mt-4 md:mt-6" />
             </div>

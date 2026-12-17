@@ -18,6 +18,7 @@ import CTAProofPoints from "@/components/trust/CTAProofPoints";
 import Honeypot from "@/components/forms/Honeypot";
 import { useHoneypot } from "@/hooks/use-honeypot";
 
+import FormTalkLine from "@/components/forms/FormTalkLine";
 const HIGHLAND_EASE = [0.22, 1, 0.36, 1] as any;
 const FORM_ID = "inspection-form-main";
 const CONSENT =
@@ -429,6 +430,7 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
                   {submitting ? "Sending your request..." : "Request My Free Estimate"}
                   {!submitting && <ArrowRight className="h-4 w-4" aria-hidden="true" />}
                 </button>
+                <FormTalkLine tone="dark" className="mt-3" />
 
                 <FormConsent className="mt-4 text-white/75" />
               </form>

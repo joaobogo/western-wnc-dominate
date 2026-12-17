@@ -25,6 +25,8 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const Siding = () => {
   const faqs = [
     { q: "What siding material holds up best in Western North Carolina?", a: "Fiber cement (James Hardie) is our most recommended siding for WNC — it handles moisture, temperature swings, and UV exposure better than most alternatives. Cedar and premium composite trim are also strong choices depending on your home and budget." },
@@ -83,14 +85,8 @@ const Siding = () => {
               <p className="text-white/85 text-lg md:text-xl max-w-2xl mb-8 font-body leading-relaxed">
                 Mountain-grade exterior protection. Fiber cement, natural cedar, and premium trim systems engineered for Western NC&apos;s moisture and elevation.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link to="/request-inspection?context=siding&type=construction" className="btn btn-primary btn-md group">
-                  Get My Siding Scope & Price <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a href={PHONE_TEL} className="btn btn-secondary btn-md btn-on-dark">
-                  <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.6)]" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-              </div>
+              <HeroActions location="siding_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
             </motion.div>
           </div>
         </section>
