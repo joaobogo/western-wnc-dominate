@@ -23,7 +23,7 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 | A6 | Trust bar "CertainTeed ShingleMaster Premier" | Owner item #5: CertainTeed tier wording still open; use the shared Premier badge and approved wording | HL-05 | [ ] Use the existing shared Premier badge/wording from `business.ts` |
 | A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [x] John: **no Asheville** (17 Dec) |
 | A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [ ] Extend the existing helper/attributes only |
-| A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [ ] Change to "Brava synthetic shake" |
+| A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [x] Already reads "Brava synthetic shake and slate" (HL-02 sweep) |
 | A10 | "architectural shingles" (G3, HL-02 Franklin row) | `src/test/banned-terms.test.ts` bans "architectural" in user-facing copy (owner brand rule) | all copy | [x] Use "dimensional" (the site's approved word): "CertainTeed Landmark Pro dimensional shingles" |
 
 ## B. Facts/decisions needed from John or Luke (answers received 17 Dec)
@@ -421,12 +421,13 @@ Build check (17 Dec): every page already shows town, product, scope and duration
 - [?] Customer quote only if real: none of the 116 Google reviews can be matched to one of these six jobs. **John: tell us which review (if any) belongs to which job.**
 - [x] Links to matching service and town pages: all six link their town page; the Sylva deck job now also links `/construction/decks`, and the cedar job's service tag now points to Brava (`src/lib/project-service-tags.ts`)
 
-### HL-20 · Schema touch-ups (P2)
+### HL-20 · Schema touch-ups (P2) (checked 17 Dec, no code change needed)
 - [x] ~~Asheville in `areaServed`~~ cancelled (B1)
-- [ ] Transylvania County (only with HL-17; note it's already in `countiesServed`)
-- [ ] Keep `alternateName` ["Highlander Roofing Services", "Highlander Roofing Services, Inc."] (verified present in `business.ts`)
-- [ ] No `aggregateRating` on LocalBusiness
-- [ ] Rich Results Test on all templates after HL-03/04/08
+- [x] Transylvania County: HL-17 shipped and it is already in `countiesServed`, so it is in the LocalBusiness `areaServed` (checked in the built homepage JSON-LD)
+- [x] Keep `alternateName` ["Highlander Roofing Services", "Highlander Roofing Services, Inc."] (in the built Organization and LocalBusiness nodes)
+- [x] No `aggregateRating` on LocalBusiness (none in the built nodes; it stays on /reviews only)
+- [ ] Rich Results Test on all templates after HL-03/04/08: runs against production in final QA (Google's tool can't reach a local build)
+- [?] **John:** the business description (schema on every page) says Highlander installs "standing seam and exposed-fastener metal roofing". Exposed-fastener is not on your B10 list. Keep it, or change to standing seam only?
 
 ---
 
