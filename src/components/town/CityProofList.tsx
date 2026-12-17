@@ -7,7 +7,27 @@ import type { CityPageCopy } from "@/data/city-page-copy";
  * Documented projects only; a job from another town carries its "Nearby —"
  * label so no page implies work happened somewhere it didn't.
  */
-const CityProofList = ({ heading, items, review }: { heading: string; items: CityPageCopy["proof"]; review?: CityPageCopy["review"] }) => (
+const ReviewFigure = ({ review }: { review: NonNullable<CityPageCopy["review"]> }) => (
+  <figure className="border-l-2 border-[hsl(var(--highland-gold))] bg-secondary/40 p-6">
+    <Quote className="w-5 h-5 text-[hsl(var(--gold-ink))] mb-2" aria-hidden="true" />
+    <blockquote className="font-body text-body text-foreground leading-relaxed">“{review.quote}”</blockquote>
+    <figcaption className="mt-3 font-body text-body-sm text-muted-foreground">
+      {review.author} · {review.source}
+    </figcaption>
+  </figure>
+);
+
+const CityProofList = ({
+  heading,
+  items,
+  review,
+  moreReviews = [],
+}: {
+  heading: string;
+  items: CityPageCopy["proof"];
+  review?: CityPageCopy["review"];
+  moreReviews?: CityPageCopy["moreReviews"];
+}) => (
   <section className="container-rhythm max-w-7xl pt-8 md:pt-12" aria-label={heading}>
     <h2 className="font-heading font-bold text-xl md:text-2xl text-foreground mb-5">{heading}</h2>
     <ul className="grid gap-4 md:grid-cols-2">
@@ -28,14 +48,12 @@ const CityProofList = ({ heading, items, review }: { heading: string; items: Cit
         </li>
       ))}
     </ul>
-    {review && (
-      <figure className="mt-6 border-l-2 border-[hsl(var(--highland-gold))] bg-secondary/40 p-6">
-        <Quote className="w-5 h-5 text-[hsl(var(--gold-ink))] mb-2" aria-hidden="true" />
-        <blockquote className="font-body text-body text-foreground leading-relaxed">“{review.quote}”</blockquote>
-        <figcaption className="mt-3 font-body text-body-sm text-muted-foreground">
-          {review.author} · {review.source}
-        </figcaption>
-      </figure>
+    {(review || moreReviews.length > 0) && (
+      <div className="mt-6 grid gap-4" data-city-reviews>
+        {[review, ...moreReviews].filter(Boolean).map((r) => (
+          <ReviewFigure key={r!.author} review={r!} />
+        ))}
+      </div>
     )}
   </section>
 );

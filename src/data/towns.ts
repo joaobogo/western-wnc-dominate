@@ -18,6 +18,8 @@ export interface TownData {
    * Contractor & Builder" heading.
    */
   h1?: string;
+  /** Optional line under the H1 (Site Fix Spec 17 Dec 2026: H1 + subhead on the core towns). */
+  heroSubhead?: string;
   /**
    * Indexation control (Task 7, 7 Sep 2026 work order). Defaults to true.
    * `false` → the page renders robots "noindex,follow", stays reachable and
@@ -176,10 +178,11 @@ export const allTowns: TownData[] = [
     elevation: "2,119 ft",
     description: `Our hometown market. Based at ${FRANKLIN_STREET} in Franklin, Highlander serves family homes, valley farms, and ridge-top residences across Macon County.`,
     features: ["Franklin walk-in showroom", "Residential roofing", "Construction", "Family-owned since 2017"],
-    // 51 chars; targets "roofers franklin" + "roofing macon nc" (GSC Dec 2026: Macon queries sat at position 8).
-    metaTitle: `Roofers in Franklin, NC & Macon County | Highlander`,
-    h1: `Roofers in Franklin, NC — Roofing Across Macon County Since 2017`,
-    metaDescription: `Macon County roofers at ${FRANKLIN_STREET}, Franklin, since 2017: roof repair, replacement and metal roofing from Otto to Cartoogechaye. Call ${PHONE_DISPLAY}.`,
+    // Site Fix Spec 17 Dec 2026, HL-03 (John): 55 chars; the subhead carries Macon County.
+    metaTitle: `Franklin, NC Roofers | Repair & Replacement | Highlander`,
+    h1: `Roofers in Franklin, NC`,
+    heroSubhead: "Roof repair, replacement and metal roofing across Macon County",
+    metaDescription: `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call ${PHONE_DISPLAY}.`,
     housingProfile: "Traditional single-family homes, ridgetop residences, and historic valley farmhouses across Macon County.",
     climateExposure: "Challenging seasonal swings and high winds channeled through the Little Tennessee River Valley.",
     localVibe: "A stable, year-round community where local accountability, quality of work and family-business reliability are the primary priorities.",

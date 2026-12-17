@@ -254,16 +254,22 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* Headline — single H1 revealed as three cinematic lines */}
-            <h1 className={`mb-3 ${textLed ? "md:mb-6" : "md:mb-4 2xl:mb-10"}`}>
+            {/* Headline — one-line H1, then the two-line subhead (HL-03) */}
+            <h1 className="mb-0.5 md:mb-1 2xl:mb-2">
               <span className="block">
                 <span className="block overflow-hidden mb-0.5 md:mb-1 2xl:mb-2 pb-[0.2em] md:pb-[0.18em] 2xl:pb-[0.35em]">
                   <span
                     className={`block leading-[1.08] font-heading font-bold text-primary-foreground tracking-[-0.03em] ${textLed ? "text-heading-sm md:text-heading-lg" : "text-heading-sm md:text-heading-lg 2xl:text-display"}`}
                   >
-                    Roofing & Construction Contractor in Franklin, NC{" "}
+                    Roofing & Construction in Franklin, NC
                   </span>
                 </span>
+              </span>
+            </h1>
+            {/* HL-03 (Site Fix Spec, 17 Dec 2026): the H1 is the 38-character local
+                line; the mountain-homes promise moved into this subhead. */}
+            <p className={`mb-3 ${textLed ? "md:mb-6" : "md:mb-4 2xl:mb-10"}`} data-hero-subhead>
+              <span className="block">
                 <span className="block overflow-hidden mb-0.5 md:mb-1 2xl:mb-2 pb-[0.2em] md:pb-[0.18em] 2xl:pb-[0.35em]">
                   <span
                     className={`block leading-[1.08] font-heading font-bold text-primary-foreground tracking-[-0.03em] ${textLed ? "text-heading-sm md:text-heading-lg" : "text-heading-sm md:text-heading-lg 2xl:text-display"}`}
@@ -279,7 +285,7 @@ const Hero = () => {
                   </span>
                 </span>
               </span>
-            </h1>
+            </p>
 
 
             {/* Subtext — refined positioning statement */}

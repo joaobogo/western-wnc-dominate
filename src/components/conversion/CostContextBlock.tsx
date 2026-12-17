@@ -191,9 +191,9 @@ const gutterDrivers: Driver[] = [
   },
   {
     icon: PackageSearch,
-    title: "Gutter size and material",
+    title: "Gutter run and guards",
     detail:
-      "Five-inch versus six-inch, aluminum versus copper, and guard systems all sit at different price points. Steep mountain roofs often need the larger profile.",
+      "We install seamless 6-inch K-style aluminum gutters, so price moves with the length of each run, the number of corners and whether you add micro-mesh or reverse-curve guards.",
   },
   {
     icon: Home,

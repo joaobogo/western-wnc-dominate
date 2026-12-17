@@ -135,7 +135,9 @@ describe("top-20 pages (Nov 18 plan)", () => {
 
   it("homepage hero keeps its H1 wording", () => {
     const hero = read("src/components/Hero.tsx");
-    expect(hero).toContain("Roofing & Construction Contractor in Franklin, NC");
+    // Site Fix Spec 17 Dec 2026 (HL-03): shortened H1; the promise is the subhead.
+    expect(hero).toContain("Roofing & Construction in Franklin, NC");
+    expect(hero).toContain("data-hero-subhead");
   });
 });
 

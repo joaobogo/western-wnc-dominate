@@ -42,6 +42,7 @@ import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
 import { linkableCounties } from "@/data/counties";
 import CityProofList from "@/components/town/CityProofList";
+import { CityNeighborhoods, CityServiceSections, CityShowroomSection } from "@/components/town/CityHubSections";
 import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
 
@@ -189,6 +190,12 @@ const TownPage = () => {
                 )}
               </motion.h1>
 
+              {town.heroSubhead && (
+                <p className="-mt-2 mb-5 max-w-2xl text-body-lg md:text-2xl font-heading font-semibold text-white/95 leading-snug drop-shadow-md" data-hero-subhead>
+                  {town.heroSubhead}
+                </p>
+              )}
+
               <PageContext
                 division="Roofing & Construction"
                 area={town.county}
@@ -307,7 +314,9 @@ const TownPage = () => {
         />
         )}
 
-        {/* Nearest physical showroom — service-area pages point at a real building */}
+        {/* Nearest physical showroom — service-area pages point at a real building.
+            HL-03: a hub page with its own showroom section shows that instead. */}
+        {!copy?.showroomSection && (
         <Section density="compact" width="wide">
           <div className="flex flex-col gap-4 border border-border bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -325,6 +334,7 @@ const TownPage = () => {
             </Link>
           </div>
         </Section>
+        )}
 
         {/* Round 5: on the Franklin service page the drive-time tool and visit block
             belong to the showroom page (/locations/franklin-nc), not here. */}
@@ -393,6 +403,9 @@ const TownPage = () => {
         </Section>
         )}
 
+        {/* HL-03: one section per money service on a hub city page. */}
+        {copy?.hubSections && <CityServiceSections sections={copy.hubSections} />}
+
         {/* 3. Storm / emergency band */}
         <TownEmergencyBand town={town} />
 
@@ -427,7 +440,11 @@ const TownPage = () => {
 
         {/* 5. TWO LOCAL PROOF POINTS — local work, then local voices */}
         {copy ? (
-          <CityProofList heading={copy.proofHeading} items={copy.proof} review={copy.review} />
+          <>
+            <CityProofList heading={copy.proofHeading} items={copy.proof} review={copy.review} moreReviews={copy.moreReviews} />
+            {copy.showroomSection && <CityShowroomSection section={copy.showroomSection} location={showroom.location} />}
+            {copy.neighborhoods && <CityNeighborhoods block={copy.neighborhoods} />}
+          </>
         ) : townProof ? (
           <>
             <TownProofBlock town={town} content={townProof} />

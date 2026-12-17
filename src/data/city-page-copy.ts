@@ -1,4 +1,4 @@
-import { BUSINESS, FRANKLIN, FRANKLIN_STREET, SYLVA, napLine } from "@/data/business";
+import { BUSINESS, FRANKLIN, FRANKLIN_STREET, PHONE_DISPLAY, SYLVA, napLine } from "@/data/business";
 import { REVIEWS } from "@/data/reviews";
 import type { TownData } from "@/data/towns";
 import type { TownServiceCardLabel } from "@/components/town/TownLandingSections";
@@ -38,6 +38,17 @@ export interface CityPageCopy {
   featuredProject?: { slug: string; line: string };
   /** One true, town-specific line per service card (handoff bug 6). */
   serviceLines?: Partial<Record<TownServiceCardLabel, string>>;
+  /**
+   * Site Fix Spec 17 Dec 2026 (HL-03): one H2 section per money service, each
+   * linking its service page. Facts only from the site; no prices, no SLAs.
+   */
+  hubSections?: { id: string; heading: string; paragraphs: string[]; links: { href: string; label: string }[] }[];
+  /** H2 "Visit our <town> showroom" with the lazy, consent-aware map. */
+  showroomSection?: { heading: string; paragraphs: string[]; link: { href: string; label: string } };
+  /** H2 listing the communities we serve around the town, one true line each. */
+  neighborhoods?: { heading: string; intro: string; items: { name: string; text: string }[] };
+  /** Extra Google reviews shown with `review`, read verbatim from the review data. */
+  moreReviews?: NonNullable<CityPageCopy["review"]>[];
 }
 
 /** The handoff keeps Beth Schumacher's Franklin review (two jobs in five years). Verbatim, never edited. */
@@ -50,6 +61,17 @@ const franklinReview = (): CityPageCopy["review"] => {
 const reviewBy = (name: string, town: string): CityPageCopy["review"] => {
   const r = REVIEWS.find((x) => x.name === name && x.town === town);
   return r ? { quote: r.text, author: `${r.name}, ${r.town}`, source: "Google review" } : undefined;
+};
+
+/**
+ * A review from the Franklin Google listing, verbatim. Every review in the
+ * public data was read from that listing, but only some name the town where
+ * the work was done, so the label says where it was published, not where the
+ * customer lives.
+ */
+const franklinListingReview = (name: string): CityPageCopy["review"] => {
+  const r = REVIEWS.find((x) => x.name === name);
+  return r ? { quote: r.text, author: r.name, source: "Google review of our Franklin showroom" } : undefined;
 };
 
 const franklinAdditionNearby: CityProofItem = {
@@ -73,16 +95,85 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       `Franklin sits low for these mountains, at ${town.elevation}, so our roofs see less snow than the plateau. The big threat here is wind. Storms funnel up the Little Tennessee River valley, and the damage shows up the same way every time: lifted shingle tabs on ridgelines, torn ridge caps, and flashing pulled loose around chimneys.`,
       "Older valley farmhouses in Iotla and Cartoogechaye often have a second or third layer of shingles, and sometimes plank decking that has to be checked before anything new goes on. Newer homes on the ridges around Holly Springs and Burningtown get more wind than their builders planned for. On those we use the high-wind nailing pattern and seal the starter course at the eaves and rakes.",
     ],
-    proofHeading: "Recent work in Franklin",
+    proofHeading: "Franklin projects",
     proof: [
       {
         title: "Living room addition, Franklin",
         text: "An engineered LVL gable, a stone fireplace and a wall of mountain-view windows, roofed to match the house.",
         href: "/projects/living-room-addition-franklin",
       },
+      { ...highlandsStandingSeam, nearby: "Nearby — Highlands, NC" },
     ],
     // Beth Schumacher's Google review, read verbatim from the review data.
     review: franklinReview(),
+    // Two more verbatim reviews from the Franklin listing: wind damage and a new roof.
+    moreReviews: [franklinListingReview("Joseph Capita"), franklinListingReview("Judy Reynolds")].filter(
+      (r): r is NonNullable<CityPageCopy["review"]> => !!r,
+    ),
+    hubSections: [
+      {
+        id: "roof-repair-franklin",
+        heading: "Roof repair in Franklin",
+        paragraphs: [
+          "Most Franklin repair calls trace back to wind. Storms run up the Little Tennessee River valley and lift ridge caps and shingle tabs on the exposed side of the roof. The other repairs we see most are pipe boots that have cracked on 15-year-old shingle roofs, chimney and sidewall flashing that was never properly stepped on older homes, and punctures from fallen limbs.",
+          "We come out, find where the water is actually getting in, photograph it and give you the repair in writing. If the damage is local and the decking is sound, we repair it. If shingles have lost their seal across a whole slope, a patch won't hold, and we'll tell you that before you spend money on one. If water is coming in now, call during business hours and say so: a tarp or temporary patch can protect the inside until the permanent repair is scheduled.",
+        ],
+        links: [{ href: "/roofing/roof-repair", label: "How roof repair works with Highlander" }],
+      },
+      {
+        id: "roof-replacement-franklin",
+        heading: "Roof replacement in Franklin",
+        paragraphs: [
+          "Most Franklin roofs we replace are 20 to 30 year asphalt shingle roofs on ranch, split-level and farmhouse homes in the Cartoogechaye, Cowee and Iotla valleys. Poor attic ventilation and worn-out underlayment are the usual reasons a roof here needs replacing rather than another patch. Older valley farmhouses often carry a second or third layer of shingles, and sometimes plank decking, so the decking gets checked before anything new goes on.",
+          "For most homes we install CertainTeed Landmark Pro dimensional shingles. We don't install 3-tab. On ridge lots around Holly Springs and Burningtown we use the high-wind nailing pattern and seal the starter course at the eaves and rakes. Most single-family replacements take one to three working days once materials are on site. We pull the Macon County permit, book the inspections and put the scope, materials and price in writing before work starts.",
+        ],
+        links: [
+          { href: "/roofing/roof-replacement", label: "Roof replacement" },
+          { href: "/roofing/residential", label: "CertainTeed Landmark Pro shingle roofs" },
+        ],
+      },
+      {
+        id: "standing-seam-franklin",
+        heading: "Standing seam metal roofs in Franklin",
+        paragraphs: [
+          "Standing seam metal is what we put on many of the newer builds around Franklin, and on farmhouses, cabins and additions where the roof is part of the look. On a correctly designed system it lasts 40 years or more here; when a metal roof fails, it is usually the install detail, not the panel. We install it as a complete system, with decking, underlayment, panels, trims and fasteners that belong together, seams straight and parallel, and the valley metal visible.",
+          "Franklin's mix of pasture-edge homes and wooded lots means two things get planned up front: where snow will slide off over walkways and doors, and how water leaves the eaves where the panels meet the gutters. Over solid decking and underlayment, metal is not noticeably louder than shingles from inside the house, and the color and trim can read anywhere from modern farmhouse to a traditional mountain home.",
+        ],
+        links: [
+          { href: "/roofing/metal", label: "Standing seam metal roofing" },
+          { href: "/roofing/metal/cost", label: "Metal roof cost guide" },
+        ],
+      },
+      {
+        id: "gutters-franklin",
+        heading: "6-inch seamless gutters in Franklin",
+        paragraphs: [
+          "Gutters in Franklin have to handle heavy rain and the wind coming up the valley. The problems we see most across Macon County are runs too small for the roof above them, seams leaking on old sectional gutters, and downspouts that empty right next to the foundation. We install seamless 6-inch K-style aluminum gutters, rolled on site to the length of each run, with oversized 3x4 downspouts routed away from the house.",
+          "Wooded lots in Cartoogechaye, Iotla and Burningtown usually need guards to stay clear, and we fit micro-mesh or reverse-curve guards to the tree cover. Where a gutter is only failing at a seam or a sagging section, we repair it rather than replace the whole system. If you're replacing the roof, plan the gutters with it so the drip edge and gutter attachment are done as one detail. Every gutter job is measured on site and quoted in writing.",
+        ],
+        links: [{ href: "/roofing/gutters", label: "6-inch seamless gutters" }],
+      },
+    ],
+    showroomSection: {
+      heading: "Visit our Franklin showroom",
+      paragraphs: [
+        `Our showroom is at ${napLine(FRANKLIN)}, open ${FRANKLIN.hours[0].label}. You can walk in without an appointment, hold the shingle samples and talk to the people who will be on your roof. Highlander started here in ${BUSINESS.foundingYear} and the office is still in town, so an estimate visit anywhere in Macon County is a short drive.`,
+        "Bring photos of the roof or the leak and we can talk through the options at the counter. The written estimate follows an on-site look at the roof itself, because the decking, flashing and ventilation decide the scope more than the shingles you can see from the yard.",
+      ],
+      link: { href: "/locations/franklin-nc", label: "Showroom hours and directions" },
+    },
+    neighborhoods: {
+      heading: "Franklin neighborhoods we serve",
+      intro: "We roof across Macon County from the Franklin office. These are the communities around town we work in most, and what their roofs usually need.",
+      items: [
+        { name: "Otto", text: "South of town toward the Georgia line, along the Little Tennessee. Re-roofs and leak repairs on valley homes." },
+        { name: "Cartoogechaye", text: "Older valley farmhouses, often with two or three layers of shingles, and wooded lots that need gutter guards." },
+        { name: "Cowee", text: "Ranch, split-level and farmhouse homes where 20 to 30 year shingle roofs are coming due." },
+        { name: "Iotla", text: "Valley farmhouses where the decking gets checked before a new roof goes on, and gutters that fill from the trees." },
+        { name: "Holly Springs", text: "Newer homes on the ridges that take more wind than their builders planned for; we use the high-wind nailing pattern." },
+        { name: "Burningtown", text: "Ridge and wooded lots: wind at the ridgeline and gutters that need guards to stay clear." },
+      ],
+    },
     faqs: [
       {
         question: "Where is your office?",
@@ -94,16 +185,21 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
           "CertainTeed Landmark Pro, the dimensional shingle we install on valley homes. We don't install 3-tab.",
       },
       {
-        question: "Do I need a permit for a new roof in Franklin?",
+        question: "Do you need a permit for a new roof in Macon County?",
         answer:
           "Usually, yes. Macon County Building Inspections handles it from its office in Franklin, and we pull the permit and book the inspections for you.",
       },
       {
-        question: "Do you work outside town?",
-        answer: "Yes, all of Macon County: Otto, Cartoogechaye, Iotla, Holly Springs, Burningtown, and up the mountain to Highlands.",
+        question: "How fast can you repair a leak in Franklin?",
+        answer: `Call ${PHONE_DISPLAY} during business hours, ${FRANKLIN.hours[0].label}, and tell us if water is coming in now. Urgent leaks are triaged during staffed hours and get the earliest available visit, and a tarp or temporary patch can protect the inside until the permanent repair is scheduled.`,
+        link: { href: "/roofing/roof-repair", label: "Roof repair" },
       },
       {
-        question: "What does a new roof cost in Franklin?",
+        question: "Do you work outside town?",
+        answer: "Yes, all of Macon County: Otto, Cartoogechaye, Cowee, Iotla, Holly Springs, Burningtown, and up the mountain to Highlands.",
+      },
+      {
+        question: "How much does a roof replacement cost in Franklin, NC?",
         answer: "Most Franklin homes are dimensional shingle re-roofs. See current ranges on our Western NC roof cost guide. Valley homes cost less to roof than plateau homes because access and snow load are easier.",
         link: { href: "/roofing-cost-western-nc", label: "Western NC roof cost guide" },
       },

@@ -82,7 +82,7 @@ const LocationPage = ({ slug: slugProp }: { slug?: string }) => {
               <p className="mb-8 max-w-2xl font-body text-base text-dark-section-foreground">
                 Looking for roofing services rather than a visit?{" "}
                 <Link to="/service-areas/franklin-nc" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">
-                  See roof repair and replacement in Franklin
+                  Franklin roof repair &amp; replacement
                 </Link>
                 .
               </p>

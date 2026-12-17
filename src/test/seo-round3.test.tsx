@@ -133,7 +133,7 @@ describe("section 2: repeated sections trimmed on the service pages", () => {
 
 // The handoff's exact questions ("architect's" written as "designer's": banned word).
 const PDF_QUESTIONS: Record<string, string[]> = {
-  "franklin-nc": ["What does a new roof cost in Franklin?", "How long will a new roof last in Franklin?", "Should I repair or replace after a storm in Franklin?"],
+  "franklin-nc": ["How much does a roof replacement cost in Franklin, NC?" /* HL-03 rename */, "How long will a new roof last in Franklin?", "Should I repair or replace after a storm in Franklin?"],
   "highlands-nc": ["What's the best roof for a house at 4,000 ft in Highlands?", "How much does a metal roof cost in Highlands?", "Can you replace my roof while I'm away for the season?"],
   "waynesville-nc": ["Why does my Waynesville roof get ice dams?", "Can a historic home in Waynesville get a metal roof?", "How long does a re-roof take in Waynesville?"],
   "cashiers-nc": ["Why is there moss on my Cashiers roof?", "Is Brava synthetic shake worth it in Cashiers?", "Should we rebuild our deck with composite in Cashiers?"],

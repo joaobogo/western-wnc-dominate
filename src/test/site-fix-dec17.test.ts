@@ -99,3 +99,61 @@ describe("HL-02: product accuracy", () => {
     expect(readFileSync("src/data/business.ts", "utf8")).not.toMatch(/cedar shake and Brava/);
   });
 });
+
+describe("HL-03 Franklin hub", () => {
+  it("has the spec title, H1, subhead and meta", async () => {
+    const { getTownBySlug } = await import("@/data/towns");
+    const t = getTownBySlug("franklin-nc")!;
+    expect(t.metaTitle).toBe("Franklin, NC Roofers | Repair & Replacement | Highlander");
+    expect(t.h1).toBe("Roofers in Franklin, NC");
+    expect(t.heroSubhead).toBe("Roof repair, replacement and metal roofing across Macon County");
+    expect(t.metaDescription.length).toBeGreaterThanOrEqual(110);
+    expect(t.metaDescription.length).toBeLessThanOrEqual(160);
+  });
+
+  it("has the four service sections, each 120-200 words with its money link", async () => {
+    const { getTownBySlug } = await import("@/data/towns");
+    const { getCityPageCopy } = await import("@/data/city-page-copy");
+    const copy = getCityPageCopy(getTownBySlug("franklin-nc")!)!;
+    const byHeading = Object.fromEntries((copy.hubSections ?? []).map((s) => [s.heading, s]));
+    const want: [string, string][] = [
+      ["Roof repair in Franklin", "/roofing/roof-repair"],
+      ["Roof replacement in Franklin", "/roofing/roof-replacement"],
+      ["Standing seam metal roofs in Franklin", "/roofing/metal"],
+      ["6-inch seamless gutters in Franklin", "/roofing/gutters"],
+    ];
+    for (const [h, href] of want) {
+      const s = byHeading[h];
+      expect(s, h).toBeTruthy();
+      const words = s.paragraphs.join(" ").split(/\s+/).length;
+      expect(words, h).toBeGreaterThanOrEqual(120);
+      expect(words, h).toBeLessThanOrEqual(200);
+      expect(s.links.map((l) => l.href)).toContain(href);
+    }
+    expect(copy.showroomSection?.heading).toBe("Visit our Franklin showroom");
+    expect(copy.showroomSection?.link.href).toBe("/locations/franklin-nc");
+    expect(copy.proofHeading).toBe("Franklin projects");
+    expect(copy.proof.map((p) => p.href)).toContain("/projects/living-room-addition-franklin");
+    expect(copy.neighborhoods?.heading).toBe("Franklin neighborhoods we serve");
+    for (const n of ["Otto", "Cartoogechaye", "Cowee", "Iotla", "Holly Springs"]) {
+      expect(copy.neighborhoods?.items.map((i) => i.name)).toContain(n);
+    }
+    // Three real Google reviews.
+    expect([copy.review, ...(copy.moreReviews ?? [])].filter(Boolean)).toHaveLength(3);
+    const qs = copy.faqs.map((f) => f.question);
+    expect(qs).toContain("How much does a roof replacement cost in Franklin, NC?");
+    expect(qs).toContain("Do you need a permit for a new roof in Macon County?");
+    expect(qs).toContain("How fast can you repair a leak in Franklin?");
+    expect(copy.faqs.find((f) => f.question.startsWith("How much"))?.link?.href).toBe("/roofing-cost-western-nc");
+  });
+
+  it("homepage H1 and anchors, and the showroom page link", () => {
+    const hero = readFileSync("src/components/Hero.tsx", "utf8");
+    const h1 = hero.slice(hero.indexOf("<h1"), hero.indexOf("</h1>"));
+    expect(h1.replace(/<[^>]+>|\{" "\}/g, " ").replace(/\s+/g, " ").trim()).toBe("Roofing & Construction in Franklin, NC");
+    const links = readFileSync("src/components/home/PriorityLocalLinks.tsx", "utf8");
+    expect(links).toMatch(/anchor: "roofers in Franklin, NC",\s+to: "\/service-areas\/franklin-nc"/);
+    expect(links).toMatch(/anchor: "Highlands roofers",\s+to: "\/service-areas\/highlands-nc"/);
+    expect(readFileSync("src/pages/LocationPage.tsx", "utf8")).toContain("Franklin roof repair &amp; replacement");
+  });
+});
