@@ -1,4 +1,5 @@
 import december15Hero0 from "@/assets/blog/ridge-cap-options-hero.webp";
+import { isRecommendablePost } from "@/data/widget-excluded-posts";
 import december15Hero1 from "@/assets/blog/copper-gutters-patina-hero.webp";
 import december15Hero2 from "@/assets/blog/deck-railing-code-nc-hero.webp";
 import december15Hero3 from "@/assets/blog/written-roofing-estimate-hero.webp";
@@ -11014,15 +11015,18 @@ export const getBlogBySlug = (slug: string) => blogPosts.find(b => b.slug === sl
 export const getBlogsByCategory = (category: string) =>
   blogPosts.filter(b => b.category === category);
 
+/** Posts that may appear in "related posts" blocks: linkable and not an off-list product post (HL-02). */
+export const recommendableBlogPosts = () => blogPosts.filter((p) => isLinkableBlogPost(p) && isRecommendablePost(p));
+
 export const getRelatedBlogs = (slug: string, limit = 3) => {
   const post = getBlogBySlug(slug);
   if (!post) return [];
   const related = blogPosts
-    .filter(p => p.slug !== slug && p.indexable !== false && !p.canonicalTo && (p.category === post.category || p.town === post.town))
+    .filter(p => p.slug !== slug && p.indexable !== false && !p.canonicalTo && isRecommendablePost(p) && (p.category === post.category || p.town === post.town))
     .slice(0, limit);
   if (related.length < limit) {
     const extra = blogPosts
-      .filter(p => p.slug !== slug && p.indexable !== false && !p.canonicalTo && !related.find(r => r.slug === p.slug))
+      .filter(p => p.slug !== slug && p.indexable !== false && !p.canonicalTo && isRecommendablePost(p) && !related.find(r => r.slug === p.slug))
       .slice(0, limit - related.length);
     related.push(...extra);
   }

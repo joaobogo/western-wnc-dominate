@@ -39,7 +39,7 @@ export const SERVICE_RELATED: Record<string, string[]> = {
   "roof-repair": ["/blog/brown-ceiling-stains", "/blog/shingle-nail-pops", "/roofing/storm-damage", "/roofing/roof-replacement", "/roofing-cost-western-nc"],
   "storm-damage": ["/blog/storm-damage-roof-inspection", "/blog/roof-insurance-claim-process", "/blog/storm-chaser-roofing", "/roofing/roof-repair", "/roofing-cost-western-nc"],
   "metal-roofing": ["/roofing/metal/cost", "/blog/metal-vs-shingle-roof-western-nc", "/blog/metal-shingles-vs-standing-seam", "/blog/best-roofing-materials-highlands-nc", "/blog/skylights-on-metal-roofs"],
-  gutters: ["/blog/gutter-size-western-nc-mountain-homes", "/blog/gutter-guards-worth-it-western-nc", "/blog/5-inch-vs-6-inch-gutters", "/blog/copper-gutters-cost", "/blog/gutter-installation-franklin-nc"],
+  gutters: ["/blog/gutter-size-western-nc-mountain-homes", "/blog/gutter-guards-worth-it-western-nc", "/blog/5-inch-vs-6-inch-gutters", "/blog/gutter-hanger-types", "/blog/gutter-installation-franklin-nc"],
   "residential-roofing": ["/roofing/roof-repair", "/roofing/roof-replacement", "/roofing/metal", "/blog/best-roofing-materials-highlands-nc", "/roofing-cost-western-nc"],
   skylights: ["/blog/skylights-on-metal-roofs", "/blog/skylight-leak-repair", "/blog/skylight-replacement-cost", "/blog/skylight-placement", "/roofing/roof-replacement"],
   "brava-synthetic": ["/blog/synthetic-slate-roofing", "/blog/brava-synthetic-vs-cedar-shake-vs-slate-wnc", "/blog/best-roofing-materials-highlands-nc", "/roofing/specialty", "/roofing-cost-western-nc"],

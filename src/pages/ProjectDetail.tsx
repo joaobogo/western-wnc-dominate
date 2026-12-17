@@ -165,6 +165,14 @@ const ProjectDetailPage = () => {
                 <p className="text-foreground text-xl md:text-2xl font-heading leading-relaxed">
                   {project.result}
                 </p>
+                {project.newWorkNote && (
+                  <p className="mt-6 text-base md:text-lg font-body text-muted-foreground leading-relaxed" data-new-work-note>
+                    {project.newWorkNote.text}{" "}
+                    <Link to={project.newWorkNote.href} className="font-semibold text-primary underline underline-offset-4">
+                      {project.newWorkNote.label}
+                    </Link>
+                  </p>
+                )}
                 {project.testimonial && (
                   <div className="mt-10 bg-secondary/40 p-8 md:p-10 border border-border relative text-left">
                     <Quote className="absolute top-6 left-6 w-6 h-6 text-primary/10" aria-hidden="true" />

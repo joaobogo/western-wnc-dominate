@@ -33,7 +33,7 @@ const vendors: Vendor[] = [
     href: "https://senox.com/",
     image: logoSenox,
     description:
-      "Specialty gutter and rainware supplier. Highlander uses Senox coil and seamless gutter machinery for on-site fabrication of aluminum and copper gutters.",
+      "Specialty gutter and rainware supplier. Highlander uses Senox coil and seamless 6-inch gutter machinery for on-site fabrication.",
   },
   {
     name: "QXO",

@@ -56,3 +56,46 @@ describe("HL-06: internal tools stay out of the index", () => {
     }
   });
 });
+
+describe("HL-02: product accuracy", () => {
+  it("keeps off-list product posts out of every recommendation pool", async () => {
+    const { WIDGET_EXCLUDED_POST_SLUGS, BLOG_PRODUCT_NOTES } = await import("@/data/widget-excluded-posts");
+    const { pickArticles } = await import("@/lib/proof-kit");
+    const { getRelatedBlogs, recommendableBlogPosts, linkableBlogPosts } = await import("@/data/blogs");
+    const { getServiceBlogLinks, getTownBlogLinks } = await import("@/lib/internal-links");
+    const topics = ["roofing", "replacement", "repair", "metal", "gutters", "storm", "skylights", "commercial", "all"] as const;
+    for (const t of topics) for (const p of pickArticles(t, 50)) expect(WIDGET_EXCLUDED_POST_SLUGS.has(p.slug)).toBe(false);
+    for (const p of recommendableBlogPosts()) expect(WIDGET_EXCLUDED_POST_SLUGS.has(p.slug)).toBe(false);
+    for (const slug of WIDGET_EXCLUDED_POST_SLUGS) {
+      // still live and in the sitemap pool
+      expect(linkableBlogPosts().some((p) => p.slug === slug)).toBe(true);
+      // never recommended from a sibling post
+      for (const other of linkableBlogPosts().slice(0, 40)) {
+        expect(getRelatedBlogs(other.slug, 10).some((p) => p.slug === slug)).toBe(false);
+      }
+      // every excluded post explains what Highlander installs instead
+      expect(BLOG_PRODUCT_NOTES[slug]?.href).toMatch(/^\/roofing/);
+    }
+    const links = [
+      ...getServiceBlogLinks("Copper Gutters", "gutters", 20),
+      ...getServiceBlogLinks("Cedar Shake Roofing", "specialty", 20),
+      ...getTownBlogLinks("Highlands", 50),
+    ];
+    for (const l of links) expect(WIDGET_EXCLUDED_POST_SLUGS.has(l.href.replace("/blog/", ""))).toBe(false);
+  });
+
+  it("offers only 6-inch K-style aluminum gutters on the gutters page", () => {
+    const src = readFileSync("src/pages/Gutters.tsx", "utf8");
+    expect(src).not.toMatch(/copper/i);
+    expect(src).not.toMatch(/5-inch and 6-inch/);
+    expect(src).toContain("6-inch K-style aluminum gutters");
+  });
+
+  it("names Landmark Pro (not Presidential or Grand Manor) on Franklin and drops real cedar offers", () => {
+    const copy = readFileSync("src/data/city-page-copy.ts", "utf8");
+    expect(copy).not.toMatch(/Presidential|Grand Manor/);
+    expect(copy).toContain("We don't install 3-tab.");
+    expect(copy).not.toContain("Real cedar shake for owners who want the original");
+    expect(readFileSync("src/data/business.ts", "utf8")).not.toMatch(/cedar shake and Brava/);
+  });
+});

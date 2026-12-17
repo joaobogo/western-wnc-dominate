@@ -24,8 +24,8 @@ import asphalt006 from "@/assets/gallery/asphalt-006.webp";
 import asphalt007 from "@/assets/gallery/asphalt-007.webp";
 import asphalt008 from "@/assets/gallery/asphalt-008.webp";
 import metalRoof from "@/assets/gallery/metal-005.webp";
-import cedarRoof from "@/assets/gallery/cedar-001.webp";
-import cedarDetail from "@/assets/gallery/cedar-001.webp";
+import bravaChimney from "@/assets/gallery/brava-glenville-chimney-valley.webp";
+import metal006 from "@/assets/gallery/metal-006.webp";
 import bravaGlenville from "@/assets/gallery/brava-glenville-aerial.webp";
 import dormerCabin from "@/assets/gallery/shingle-dormer-cabin-aerial.webp";
 import metalStanding from "@/assets/gallery/metal-010.webp";
@@ -85,7 +85,7 @@ const materialsComparison = [
     lifespan: "Long service life",
     priceRange: "$$",
     best: "Most WNC residential projects",
-    pros: ["Impact-resistant Class 4 options", "20+ designer color profiles", "Algae-resistant technology", "Best value-to-performance ratio"],
+    pros: ["Dimensional profile, never 3-tab", "20+ designer color profiles", "Algae-resistant technology", "Best value-to-performance ratio"],
     image: asphalt006,
   },
   {
@@ -99,14 +99,14 @@ const materialsComparison = [
     image: metalRoof,
   },
   {
-    name: "Cedar Shake",
-    brand: "Premium Western Red Cedar",
-    warranty: "Varies by grade",
-    lifespan: "30–40 years",
+    name: "Brava Synthetic Shake (cedar look)",
+    brand: "Brava composite shake or slate",
+    warranty: "Manufacturer warranty options",
+    lifespan: "Holds its profile far longer than cedar",
     priceRange: "$$$",
-    best: "Heritage & estate properties",
-    pros: ["Natural insulation properties", "Distinctive mountain character", "Ages beautifully over time", "Environmentally renewable"],
-    image: cedarRoof,
+    best: "Highlands, Cashiers & estate properties",
+    pros: ["Cedar shake or slate look", "Doesn't cup, split or grow moss", "Without the weight of real slate", "Often approved by design review committees"],
+    image: bravaChimney,
   },
 ];
 
@@ -142,7 +142,7 @@ const galleryItems = [
   { image: dormerCabin, title: "Dimensional Shingle Re-Roof", category: "Shingle" },
   { image: metalStanding, title: "Standing Seam Metal", category: "Metal" },
   { image: asphalt007, title: "Shingle Roof With Metal Accents", category: "Shingle" },
-  { image: cedarDetail, title: "Cedar Shake Roof", category: "Cedar" },
+  { image: metal006, title: "Standing Seam on a Log Home", category: "Metal" },
   { image: asphalt005, title: "Dimensional Shingle Roof", category: "Shingle" },
 ];
 

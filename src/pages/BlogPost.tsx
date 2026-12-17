@@ -13,7 +13,7 @@ import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
 import { TrustSidebar } from "@/components/trust";
-import { getBlogBySlug, blogPosts, linkableBlogPosts } from "@/data/blogs";
+import { getBlogBySlug, blogPosts, recommendableBlogPosts } from "@/data/blogs";
 import { projectDetails } from "@/data/projects";
 import { FeaturedProjects } from "@/components/FeaturedProjects";
 import { getBlogInternalLinks } from "@/lib/blog-internal-links";
@@ -23,6 +23,7 @@ import { getBlogLocalLinkWeb } from "@/lib/local-link-graph";
 import { getBlogCta } from "@/lib/blog-cta";
 import { BLOG_SERVICE_LINKS } from "@/data/blog-service-links";
 import { BLOG_CITY_LINKS, BLOG_RELATED_GUIDES } from "@/data/guide-links";
+import { BLOG_PRODUCT_NOTES } from "@/data/widget-excluded-posts";
 import BlogMidArticleCTA from "@/components/blog/BlogMidArticleCTA";
 import BlogClosingCTA from "@/components/blog/BlogClosingCTA";
 import BlogSidebarCTA from "@/components/blog/BlogSidebarCTA";
@@ -318,11 +319,11 @@ const BlogPostPage = () => {
   const [contentTop, contentBottom] = splitContentAtMidpoint(post.content);
   const readMinutes = estimateReadTime(post.content);
   const toc = buildToc(post.content);
-  const relatedPosts = linkableBlogPosts()
+  const relatedPosts = recommendableBlogPosts()
     .filter((p) => p.slug !== slug && (p.category === post.category || p.town === post.town))
     .slice(0, 3);
   if (relatedPosts.length < 3) {
-    const extra = linkableBlogPosts().filter((p) => p.slug !== slug && !relatedPosts.find((r) => r.slug === p.slug)).slice(0, 3 - relatedPosts.length);
+    const extra = recommendableBlogPosts().filter((p) => p.slug !== slug && !relatedPosts.find((r) => r.slug === p.slug)).slice(0, 3 - relatedPosts.length);
     relatedPosts.push(...extra);
   }
 
@@ -444,6 +445,14 @@ const BlogPostPage = () => {
             <div className="grid lg:grid-cols-3 gap-10 lg:gap-14">
               {/* Main content */}
               <div className="lg:col-span-2">
+                {BLOG_PRODUCT_NOTES[post.slug] && (
+                  <p data-product-note className="mb-8 border-l-4 border-primary bg-secondary/60 px-5 py-4 font-body text-base leading-relaxed text-foreground">
+                    {BLOG_PRODUCT_NOTES[post.slug].text}{" "}
+                    <Link to={BLOG_PRODUCT_NOTES[post.slug].href} className="font-semibold text-primary underline underline-offset-4">
+                      {BLOG_PRODUCT_NOTES[post.slug].anchor}
+                    </Link>
+                  </p>
+                )}
                 {QuestionVisual && <QuestionVisual />}
                 {/* Key Takeaways */}
                 {takeaways.length > 0 && (

@@ -91,7 +91,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       {
         question: "Which shingle do you install most in Franklin?",
         answer:
-          "CertainTeed Landmark Pro, the best-value dimensional shingle for valley homes. For a higher-end look, CertainTeed Presidential or Grand Manor. We don't install 3-tab.",
+          "CertainTeed Landmark Pro, the dimensional shingle we install on valley homes. We don't install 3-tab.",
       },
       {
         question: "Do I need a permit for a new roof in Franklin?",
@@ -124,7 +124,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
     intro: `A Highlands roof gets weather most of the Southeast never sees: more than 80 inches of rain a year, ice on the eaves, and strong UV at ${town.elevation}. Most of the homes we work on up here are seasonal, so the owner is often in Florida or Atlanta while we're on the roof. We send photos at every stage, and nothing gets covered up before you've seen it.`,
     sectionHeading: "Roofing on the plateau",
     sectionParagraphs: [
-      "On the plateau we install mostly three systems. Standing seam metal, with straight, parallel panels and the valley metal visible, for steep, complicated roofs. Brava synthetic shake or slate, which gives you the look of cedar or slate without the upkeep. Real cedar shake for owners who want the original. We don't recommend Spanish tile up here.",
+      "On the plateau we install mostly three systems. Standing seam metal, with straight, parallel panels and the valley metal visible, for steep, complicated roofs. Brava synthetic shake or slate, which gives you the look of cedar or slate without the upkeep. We don't recommend Spanish tile up here.",
       "Ice-and-water shield goes in every valley and along every eave. Gutters are 6\" K-style seamless, set so they don't overhang the house, with downspouts placed where the water can actually go on a sloped lot. Inside town limits, the Town of Highlands handles the permit. Club communities like Wildcat Cliffs, Highlands Country Club and Cullasaja Club usually add their own design review, and we prepare that submission for you.",
     ],
     proofHeading: "Recent work in Highlands",
@@ -132,7 +132,7 @@ export const CITY_PAGE_COPY: Record<string, (town: TownData) => CityPageCopy> = 
       highlandsStandingSeam,
       {
         title: "Cedar shake estate home",
-        text: "Hand-selected cedar with copper ridge accents, finished in 14 days.",
+        text: "A real cedar estate roof finished in 14 days. For new shake roofs we now install Brava synthetic shake.",
         href: "/projects/cedar-shake-estate-highlands",
       },
     ],

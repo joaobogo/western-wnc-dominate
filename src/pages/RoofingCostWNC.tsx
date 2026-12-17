@@ -88,12 +88,12 @@ const materials: Material[] = [
       "Profile and color blend, hip and ridge treatment, and installation rate — these are installed piece by piece, so labor is a larger share of the number than on a panel roof.",
   },
   {
-    name: "Cedar shake",
-    href: "/roofing/specialty",
+    name: "Real cedar shake vs. Brava",
+    href: "/roofing/brava-synthetic",
     tier: "Premium tier — highest maintenance cost over the life of the roof",
     lifespan: "Highly dependent on exposure, ventilation, and upkeep",
     body:
-      "Real wood, and in our climate it is the material that most rewards or punishes site conditions. A cedar roof on a shaded, wooded north slope in Cashiers holds moisture and grows moss far faster than the same roof on an open southern exposure. We will quote it, and we will also tell you plainly when synthetic is the better long-term decision for a given lot.",
+      "Real wood, and in our climate it is the material that most rewards or punishes site conditions. A cedar roof on a shaded, wooded north slope in Cashiers holds moisture and grows moss far faster than the same roof on an open southern exposure. For the cedar look on new roofs we install Brava synthetic shake instead, which avoids that maintenance cycle.",
     drives:
       "Grade of shake, whether a breathable underlayment or batten system is used, and the realistic maintenance cycle for your specific exposure.",
   },
@@ -208,7 +208,7 @@ const RoofingCostWNC = () => {
           service: {
             name: "Roof Replacement Cost Estimating",
             description:
-              "Measured, written roofing estimates for homeowners across Western North Carolina, covering shingle, metal, synthetic, cedar, and low-slope systems.",
+              "Measured, written roofing estimates for homeowners across Western North Carolina, covering shingle, metal, synthetic shake and slate, and low-slope systems.",
             url: "/roofing-cost-western-nc",
             areaServed: "Western North Carolina",
           },

@@ -51,7 +51,7 @@ export const townLocalRelevance: Record<string, string> = {
   "cashiers-nc":
     "Cashiers properties sit in a temperate rainforest zone — wooded lots, premium finishes, 80+ inches of rain, and persistent fog on the Highlands-Cashiers Plateau. As a roofing contractor and builder, Highlander helps Cashiers homeowners with roof replacement, moisture management, gutter optimization, and exterior construction designed to protect mountain properties and high-end home investments across the Plateau.",
   "franklin-nc":
-    "Based in Franklin, Highlander Building Services serves Macon County with a full range of roofing services: shingle roof installation, cedar shake work, standing seam metal, repairs, gutters and fascia, and construction built for mountain weather and curb appeal. The showroom gives local homeowners a direct place to call or visit when discussing a project.",
+    "Based in Franklin, Highlander Building Services serves Macon County with a full range of roofing services: CertainTeed Landmark Pro shingle roofs, standing seam metal, Brava synthetic shake, repairs, gutters and fascia, and construction built for mountain weather and curb appeal. The showroom gives local homeowners a direct place to call or visit when discussing a project.",
   "sylva-nc":
     "Sylva blends historic downtown homes, university rentals, and hillside residences across Jackson County — and valley moisture, fog, and humidity make roof and exterior choices matter. Highlander supports Sylva homeowners and property owners with roof repair and replacement, gutter work, historic-sensitive exterior renovations, and reliable commercial maintenance.",
   "bryson-city-nc":

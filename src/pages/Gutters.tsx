@@ -46,7 +46,7 @@ const Gutters = () => {
     <>
       <SEOHead
         title="Seamless Gutters & Gutter Guards in Western NC | Highlander"
-        description="Seamless gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva. 5-inch and 6-inch runs sized for Western NC mountain rainfall."
+        description="Seamless 6-inch K-style aluminum gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva, sized for Western NC mountain rainfall."
         path="/roofing/gutters"
         jsonLd={buildPageSchema({
           type: "service",
@@ -125,7 +125,7 @@ const Gutters = () => {
               </div>
 
               <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-base md:text-lg text-white/90 max-w-xl mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
-                Seamless aluminum and copper gutter systems, gutter guards, and drainage coordination — sized for Western NC's heavy rainfall, steep terrain, and heavily wooded lots.
+                Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain, steep terrain and heavily wooded lots.
               </motion.p>
 
               <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
@@ -143,7 +143,7 @@ const Gutters = () => {
         quickAnswer={<>
         <AnswerBlock
           question="What gutters does a Western NC mountain home need?"
-          answer="We install and repair seamless 5-inch and 6-inch aluminum gutters and copper gutters across Western NC, from Franklin and Highlands to Cashiers and Sylva. Most mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
+          answer="We install and repair seamless 6-inch K-style aluminum gutters across Western NC, from Franklin and Highlands to Cashiers and Sylva. Mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
           points={["Sizing matched to roof area and local rainfall", "Downspout routing that protects foundations on sloped lots", "Coordinated with roof edge, drip edge, and fascia detail"]}
         />
         </>}
@@ -167,7 +167,7 @@ const Gutters = () => {
         <section className="section-padding bg-muted/20">
           <div className="container-tight grid md:grid-cols-3 gap-6">
             {[
-              { icon: Droplets, title: "Seamless installation", body: "Continuous aluminum runs rolled on-site — no factory seams, no leaks between drops. Copper available for premium homes and historic details." },
+              { icon: Droplets, title: "Seamless installation", body: "Continuous aluminum runs rolled on-site — no factory seams, no leaks between drops." },
               { icon: Shield, title: "Guards & protection", body: "Micro-mesh and reverse-curve guards that actually hold up under pine needle load, so gutters stay clear year-round in wooded WNC lots." },
               { icon: Wind, title: "Repair & replacement", body: "Reseal leaking seams, rehang sagging runs, replace damaged sections, or fully replace an undersized system with a properly capacitized one." },
             ].map((b) => (
@@ -190,8 +190,7 @@ const Gutters = () => {
             </div>
             <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-4">
               {[
-                "Seamless aluminum gutters — 6\" standard for WNC rainfall",
-                "Copper gutter systems for premium and historic homes",
+                "Seamless 6\" K-style aluminum gutters, rolled on-site for WNC rainfall",
                 "Oversized 3×4 downspouts sized to peak-storm volume",
                 "Micro-mesh and reverse-curve gutter guards",
                 "Custom downspout routing and splash-block or extension planning",

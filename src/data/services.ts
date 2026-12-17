@@ -178,7 +178,7 @@ export const services: ServiceData[] = [
     title: "Gutter Services",
     headline: "Gutter Installation & Repair for Mountain Homes",
     subheadline: "Seamless gutters, gutter guards, and drainage solutions engineered for WNC's heavy rainfall and mountain runoff.",
-    description: "Proper gutter systems are critical for mountain homes where heavy rainfall and steep terrain can cause severe water damage. Highlander installs seamless aluminum and copper gutters, gutter guards, and custom downspout solutions designed to handle Western NC's unique drainage demands.",
+    description: "Proper gutter systems are critical for mountain homes where heavy rainfall and steep terrain can cause severe water damage. Highlander installs seamless 6-inch K-style aluminum gutters, gutter guards, and custom downspout solutions designed to handle Western NC's unique drainage demands.",
     icon: Droplets,
     division: "roofing",
     features: [

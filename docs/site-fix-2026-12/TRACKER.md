@@ -24,6 +24,7 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 | A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [x] John: **no Asheville** (17 Dec) |
 | A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [ ] Extend the existing helper/attributes only |
 | A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [ ] Change to "Brava synthetic shake" |
+| A10 | "architectural shingles" (G3, HL-02 Franklin row) | `src/test/banned-terms.test.ts` bans "architectural" in user-facing copy (owner brand rule) | all copy | [x] Use "dimensional" (the site's approved word): "CertainTeed Landmark Pro dimensional shingles" |
 
 ## B. Facts/decisions needed from John or Luke (answers received 17 Dec)
 

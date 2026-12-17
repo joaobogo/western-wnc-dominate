@@ -656,9 +656,9 @@ export const serviceTownContent: ServiceTownEntry[] = [
     serviceLabel: "Gutter Installation",
     h1: "Gutter Installation in Highlands, NC",
     intro:
-      "At over 4,100 feet, Highlands homes get heavy mountain rain, ice at the eaves and long stretches when the house sits empty. Highlander installs seamless gutters sized for the plateau, including copper where the home calls for it, with guards and repairs too.",
+      "At over 4,100 feet, Highlands homes get heavy mountain rain, ice at the eaves and long stretches when the house sits empty. Highlander installs seamless 6-inch K-style aluminum gutters sized for the plateau, with guards and repairs too.",
     localContext:
-      "Plateau roofs are often steep and complex, so they deliver a lot of water to a few corners fast. We size gutters and downspouts for that volume, set hangers closer where ice and snow load the eaves, and route downspouts away from stone foundations and walkways. On estate homes and historic summer cottages, the gutter is part of the look as well as the drainage, which is why copper is an option alongside seamless aluminum.",
+      "Plateau roofs are often steep and complex, so they deliver a lot of water to a few corners fast. We size gutters and downspouts for that volume, set hangers closer where ice and snow load the eaves, and route downspouts away from stone foundations and walkways. On estate homes and historic summer cottages, the gutter is part of the look as well as the drainage, so we plan downspout placement around the stonework and trim.",
     whoItsFor:
       "Owners of estate homes and summer cottages on the plateau, second-home owners who need gutters that work while they are away, homes under heavy tree cover, and anyone replacing a roof who wants the gutters done with it.",
     proofNote:
@@ -667,7 +667,7 @@ export const serviceTownContent: ServiceTownEntry[] = [
     metaDescription:
       "Seamless and copper gutters for Highlands homes, sized for heavy plateau rain and winter ice. Guards and repairs too. Measured on site, priced in writing.",
     faqs: [
-      { q: "Do you install copper gutters in Highlands?", a: "Yes. Copper is an option alongside seamless aluminum, often chosen for estate homes and historic cottages where the gutter is part of the look." },
+      { q: "What gutters do you install in Highlands?", a: "Seamless 6-inch K-style aluminum gutters, rolled on site, with oversized downspouts and guards where the trees call for them. Every job is measured on site and quoted in writing." },
       { q: "How do gutters handle snow and ice at this elevation?", a: "We set hangers closer together where snow and ice load the eaves and plan the gutters with the roof's ice-and-water protection, so the eave edge stays watertight." },
       { q: "Do you install gutter guards?", a: "Yes. We install micro-mesh and reverse-curve guards that keep leaves, pine needles and debris out of the gutters." },
       { q: "Can you look after the gutters while I'm away?", a: "Tell us how to reach the property. We can inspect, report back with photos and handle repairs between your visits." },

@@ -187,7 +187,7 @@ export const BUSINESS: BusinessIdentity = {
   // profile, both addresses are in `locations` below. Do not add a claim here
   // that cannot be checked from a public record — answer engines cross-check.
   description:
-    "Highlander Building Services, Inc. is a licensed roofing contractor and North Carolina General Contractor (license #87668), founded in 2017 by Luke and Kristy Smith and based at 40 Depot Street in Franklin, North Carolina, with a second showroom in Sylva. The company installs standing seam and exposed-fastener metal roofing, CertainTeed shingle systems, cedar shake and Brava synthetic roofing, seamless gutters, skylights, additions and outdoor living spaces for mountain homes across Western North Carolina.",
+    "Highlander Building Services, Inc. is a licensed roofing contractor and North Carolina General Contractor (license #87668), founded in 2017 by Luke and Kristy Smith and based at 40 Depot Street in Franklin, North Carolina, with a second showroom in Sylva. The company installs standing seam and exposed-fastener metal roofing, CertainTeed Landmark Pro shingle systems, Brava synthetic shake and slate, seamless gutters, skylights, additions and outdoor living spaces for mountain homes across Western North Carolina.",
   priceRange: "$$", // set per the 7 Sep 2026 work order (Task 6)
   reviewSummary: {
     // Single source of truth for every rating badge and JSON-LD node.

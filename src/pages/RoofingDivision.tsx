@@ -92,9 +92,9 @@ const roofingServices = [
     icon: TreePine,
     title: "Specialty Roofing",
     slug: "/roofing/specialty",
-    problem: "Your home's character calls for cedar, slate, or copper — installed by people who detail it right.",
-    description: "Cedar shake, slate, copper accents, and custom details for properties that demand distinctive craftsmanship and heritage character.",
-    features: ["Cedar shake", "Slate systems", "Copper work", "Historic restoration"],
+    problem: "Your home's character calls for the cedar or slate look — installed by people who detail it right.",
+    description: "Brava synthetic shake and slate, standing seam details and complex rooflines for properties that need distinctive craftsmanship and heritage character.",
+    features: ["Brava synthetic shake", "Brava synthetic slate", "Standing seam details", "Complex rooflines"],
   },
 ];
 
