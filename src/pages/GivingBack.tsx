@@ -77,9 +77,8 @@ const GivingBack = () => {
                 <span className="text-body-xs font-body font-bold uppercase tracking-[0.3em] text-[hsl(var(--gold-ink))]">Community Involvement</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-7xl font-heading font-bold text-white leading-tight mb-6 tracking-tight">
-                <span className="sr-only">Built for the Community We Call Home.</span>
-                <span aria-hidden="true" className="block">
-                  Built for the Community<br />
+                <span className="block">
+                  Built for the Community{" "}<br />
                   <span className="text-[hsl(var(--gold-ink))]">We Call Home.</span>
                 </span>
               </h1>

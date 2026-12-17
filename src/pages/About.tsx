@@ -141,9 +141,8 @@ const About = () => {
                 transition={{ duration: 0.4, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
                 className="text-4xl md:text-5xl lg:text-7xl font-heading font-bold tracking-tight leading-[1.0] mb-8"
               >
-                <span className="sr-only">Elevating WNC Standards. Built by a Local Team.</span>
-                <span aria-hidden="true" className="block">
-                  <span className="block text-[hsl(var(--dark-section-foreground))] mb-2">Elevating WNC Standards.</span>
+                <span className="block">
+                  <span className="block text-[hsl(var(--dark-section-foreground))] mb-2">Elevating WNC Standards.</span>{" "}
                   <span className="block text-[hsl(var(--gold-ink))]">Built by a Local Team.</span>
                 </span>
               </motion.h1>

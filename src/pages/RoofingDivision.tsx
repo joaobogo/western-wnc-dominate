@@ -239,8 +239,7 @@ const RoofingDivision = () => {
               </motion.div>
 
               <h1 className="order-1 md:order-none mb-4 md:mb-8 text-heading md:text-5xl lg:text-6xl xl:text-8xl font-heading font-bold text-primary-foreground leading-[0.98] tracking-tight">
-                <span className="sr-only">Roofing Contractor for Western NC Weather.</span>
-                <span aria-hidden="true" className="block">
+                <span className="block">
                   <span className="block overflow-hidden mb-2">
                     <motion.span
                       className="block"
@@ -250,7 +249,7 @@ const RoofingDivision = () => {
                     >
                       Roofing Contractor for
                     </motion.span>
-                  </span>
+                  </span>{" "}
                   <span className="block overflow-hidden">
                     <motion.span
                       className="block"
