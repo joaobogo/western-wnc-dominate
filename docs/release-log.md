@@ -325,3 +325,14 @@ John (Nov 17): keep both branch changes: the shared honeypot on every form, and 
 - Every supplied non-anchor destination retained; all Highlander destinations resolve live with no redirect hops. Twelve external destinations deny automated access and two time out; original addresses remain unchanged.
 - Verification: 951 regression tests passed; all four pages and actual clickable destinations verified at 1280px, plus page layout at 390px, 768px and 1920px; source-title repeated word corrected and exact rendered-copy lint passed.
 - Release remains conditional on the corrected head passing strict production/SEO checks and Netlify deployment; Search Console submission follows live URL and sitemap verification.
+
+
+## December 17 approved flashing article — PR preparation only
+
+John approved “Step Flashing vs Counter Flashing: What Each Does” at `/blog/step-flashing-vs-counter-flashing`. The unsupported CertainTeed/VELUX/James Hardie contractor-certification sentence was removed. All 22 unique non-anchor supplied links are retained, including Arosbid in its original estimate paragraph. The existing page supplies the table of contents and FAQ section.
+
+Cover: AI-generated illustrative roofing detail, not a Highlander project photograph; 1440 × 960 WebP, 196644 bytes, bundled through the existing article image import. Prompt: photorealistic WNC brick-chimney sidewall detail, dimensional shingles, layered galvanized step and counter flashing, natural daylight, forested ridgelines, no text/logos/people, straight roof and metal edges. Visually reviewed as an editorial illustration, not an installation diagram.
+
+Pre-release rollback point: live commit `b2997e2f9d015b71489e0f07cfb8ff2430bb178c`, deploy `6b22983ca8b8d247d6ea2cea`. No merge or production deployment requested in this task. Building-code and Maps destinations may block automated checks; preserve supplied addresses rather than claiming these are broken.
+
+Preparation checks: 46 focused article/backlink tests passed; changed-source lint passed; isolated browser checks passed at 390, 768, 1280 and 1920 pixels with a loaded cover, every supplied clickable destination, FAQs and no horizontal overflow. All eight Highlander destinations returned 200; 18 of 21 HTTPS destinations returned 200 after redirects, while two ICC code pages and Google Maps returned 403 to automated checks. No external source address was changed. Existing development warnings from StickyMobileCTA remain outside this article-only scope. Full-suite/production SEO results will be recorded on the PR.

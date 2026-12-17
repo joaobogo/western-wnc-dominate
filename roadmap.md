@@ -1,3 +1,10 @@
+# December 17 approved flashing article release
+- [x] Prepare one exact approved slug, remove unsupported certification claim, and create an optimized illustrative cover in an isolated release copy.
+- [x] Verify supplied links, focused tests, changed-source lint and desktop/mobile rendering.
+- [x] Full test suite and complete production build passed; strict SEO gate passed all 15 rules.
+- [x] Open PR #79 with only the article release files; main remains untouched and nothing was merged or published.
+- [ ] GitHub Release QA and Netlify preview checks finish on PR #79; review and merge remain separate from this preparation task.
+
 # December 15 approved article release
 - [x] Merge PR #77 after its supported-runner production and SEO checks passed.
 - [x] Prepare four unique owner-approved slugs, covers under 200 KB, all supplied destinations, and regression tests on a separate article branch.
