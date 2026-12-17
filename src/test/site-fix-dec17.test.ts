@@ -295,3 +295,16 @@ describe("HL-15 call and lead parameters", () => {
     window.history.pushState({}, "", "/");
   });
 });
+
+describe("HL-18 commercial and specialty list the installed products only", () => {
+  it("no copper, natural cedar, natural slate, coatings or modified bitumen offered", () => {
+    const com = readFileSync("src/pages/CommercialRoofing.tsx", "utf8").replace(/^\/\/.*$/gm, "");
+    expect(com).not.toMatch(/modified bitumen|coating|silicone|elastomeric/i);
+    expect(com).toMatch(/TPO/);
+    expect(com).toMatch(/EPDM/);
+    expect(com).not.toMatch(/15\+|Years Commercial Experience|several WNC property management groups/);
+    const spec = readFileSync("src/pages/SpecialtyRoofing.tsx", "utf8");
+    expect(spec).not.toMatch(/copper meets|Copper Accents|zinc|Natural Cedar Shake|cedar-001|cedar-shake-estate-highlands/);
+    expect(spec).toContain("Do you install wood shake or stone slate?");
+  });
+});

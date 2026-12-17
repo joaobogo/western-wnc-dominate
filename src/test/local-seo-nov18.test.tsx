@@ -62,7 +62,7 @@ describe("project spotlight", () => {
 
   it("each page in the plan carries its matching real project", () => {
     const plan: Record<string, string> = {
-      "src/pages/SpecialtyRoofing.tsx": "cedar-shake-estate-highlands",
+      "src/pages/SpecialtyRoofing.tsx": "brava-synthetic-shake-glenville", // HL-18 (17 Dec 2026): real cedar is not offered
       "src/pages/SyntheticRoofing.tsx": "brava-synthetic-shake-glenville",
       "src/pages/MetalRoofing.tsx": "standing-seam-metal-dark-bronze-highlands",
       "src/pages/MetalRoofingCost.tsx": "standing-seam-metal-dark-bronze-highlands",

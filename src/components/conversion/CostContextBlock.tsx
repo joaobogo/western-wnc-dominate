@@ -241,7 +241,7 @@ const commercialDrivers: Driver[] = [
     icon: Ruler,
     title: "Square footage and roof system",
     detail:
-      "TPO, EPDM, modified bitumen, and metal price differently per square, and assembly requirements change with building use and deck type.",
+      "TPO, EPDM, shingles and standing seam metal price differently per square, and assembly requirements change with building use and deck type.",
   },
   {
     icon: Layers,

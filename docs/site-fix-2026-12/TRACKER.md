@@ -409,10 +409,10 @@ The URL existed until 30 Nov, when it was 301ed to the Jackson hub; that 301 is 
 - [x] Links to Brevard, Lake Toxaway, Sapphire; unique copy
 - [x] Sitemap + every generator; link from `/service-areas`
 
-### HL-18 · Commercial & specialty (P2, B10 answered)
+### HL-18 · Commercial & specialty (P2, B10 answered) (see commit "HL-18")
 - [x] Product list answered (B10)
-- [ ] Rewrite `/roofing/commercial` to confirmed list (URL kept)
-- [ ] Rewrite `/roofing/specialty` to confirmed list (URL kept)
+- [x] Rewrite `/roofing/commercial` to confirmed list (URL kept): TPO/EPDM on low slope, standing seam, Landmark Pro, Brava, VELUX, 6" gutters; coatings and modified bitumen removed (page, `services.ts`, cost block); unverifiable claims removed ("15+ years commercial experience" contradicted the 2017 founding; "several WNC property management groups"; "40+/50+ year"; "5–10 working days"; "Energy Star"). Maintenance "programs/contracts" reworded to scheduled roof checks. Closing buttons now the standard Call + Get My Written Estimate. Title `Commercial Roofing in WNC: TPO, EPDM & Metal | Highlander`.
+- [x] Rewrite `/roofing/specialty` to confirmed list (URL kept): Brava shake and slate, standing seam, Landmark Pro, VELUX, low-slope membranes; copper, zinc, wood shake, stone slate and tile removed (page, subtopics); hero and mosaic photos swapped from cedar to Brava/metal; project proof now the Brava Glenville and standing seam Highlands jobs; FAQ "Do you install wood shake or stone slate? No." Copper guide link (`guide-links.ts`) and cedar/copper links in `ServiceInternalLinks` replaced. Title `Specialty Roofing in WNC: Brava & Standing Seam | Highlander`.
 
 ### HL-19 · Project pages local proof (P2), each `/projects/*` (6 pages)
 - [ ] Town, exact product, scope, timeline on each

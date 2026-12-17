@@ -200,45 +200,47 @@ export const stormSubtopics: Subtopic[] = [
   },
 ];
 
+// Site Fix Spec 17 Dec 2026 (HL-18): rewritten to what Highlander installs
+// (John, B10). Wood shake, stone slate, copper and tile are not offered.
 export const specialtySubtopics: Subtopic[] = [
   {
-    title: "Slate roofing and slate repair",
+    title: "Brava synthetic shake and slate",
     body:
-      "Natural slate outlasts almost everything else on a roof and fails at the fixings long before the stone gives up. Repair work is a matter of matching thickness and colour and re-hanging with the right hook or nail, which is slow, skilled work rather than a patch.",
+      "Brava reproduces the look of cedar shake or slate without the weight of stone or the rot and moss of wood, which matters on shaded mountain lots and on roofs never framed for slate.",
     points: [
-      "Individual slate replacement and re-hanging",
-      "Flashing, valley and hip detail renewed in copper where appropriate",
-      "Honest assessment of whether a slate roof is worth restoring",
+      "Brava synthetic shake (cedar look) and synthetic slate",
+      "Colour blend chosen before the order, not on the roof",
+      "No reframing for the load of natural slate",
     ],
   },
   {
-    title: "Cedar shake installation and repair",
+    title: "Standing seam metal on complex rooflines",
     body:
-      "Cedar belongs on plenty of mountain homes, and it asks for more than asphalt: a ventilated substrate so the underside can dry, stainless fixings, and an owner who accepts that it weathers. Under heavy canopy it holds moisture, which is the single biggest factor in how long it lasts here.",
+      "Long panel runs, hips, valleys and dormers are where standing seam shows its quality. Panels are measured to the roof and every transition gets its own flashing.",
     points: [
-      "Shake and shingle installation over a ventilated batten system",
-      "Selective replacement of split, cupped or rotted courses",
-      "Treatment and maintenance guidance for shaded lots",
+      "Concealed-fastener standing seam panels",
+      "Snow retention where the roof needs it",
+      "Valley, dormer and wall transitions flashed to suit the roof",
     ],
   },
   {
-    title: "Clay and concrete tile repair",
+    title: "Skylights on specialty roofs",
     body:
-      "Tile is uncommon in Western North Carolina but not unknown, usually on a house built in a Mediterranean or Spanish-revival style. The tiles themselves rarely fail; the underlayment beneath them does, which is why a tile repair usually means lifting, storing and re-laying rather than replacing.",
+      "A skylight in shake, slate-look or metal needs flashing made for that roof. We install VELUX skylights with the flashing kit that matches the roofing.",
     points: [
-      "Cracked and slipped tile replacement",
-      "Underlayment renewal beneath re-laid tile",
-      "Ridge and hip bedding re-pointed",
+      "VELUX skylights, new or replaced",
+      "Flashing matched to Brava, metal or shingle",
+      "Old leaking skylights replaced, not patched",
     ],
   },
   {
-    title: "Synthetic slate and shake",
+    title: "Replacing a worn wood shake or stone slate roof",
     body:
-      "Brava and comparable composite systems reproduce the look of slate or cedar at a fraction of the weight, which matters when a roof structure was never framed for stone. They carry long manufacturer warranties and behave predictably in freeze-thaw.",
+      "We don't install wood shake or stone slate. When one of those roofs is worn out, we assess it honestly and replace it with Brava, which keeps the look, or with standing seam metal.",
     points: [
-      "Brava synthetic slate and shake installation",
-      "A route to the slate or cedar look without reframing for the load",
-      "Colour blending specified before the order, not on the roof",
+      "Honest assessment of what is left in the old roof",
+      "Brava for the same look, standing seam for the longest life",
+      "Low-slope sections redone in TPO or EPDM membrane",
     ],
   },
 ];

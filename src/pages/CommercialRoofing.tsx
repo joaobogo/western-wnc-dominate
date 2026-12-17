@@ -1,5 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
+import { PHONE_TEL } from "@/data/business";
 import CostContextBlock from "@/components/conversion/CostContextBlock";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -30,44 +30,49 @@ import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 import HeroActions from "@/components/hero/HeroActions";
+import { HERO_CTA } from "@/lib/cta-config";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
 
+// Site Fix Spec 17 Dec 2026 (HL-18): rewritten to what Highlander installs
+// (John, B5 and B10): TPO and EPDM membranes on low-slope roofs, plus the same
+// products as on homes. Coatings and modified bitumen came off; no unverified
+// numbers (lifespans, durations, client counts).
 const capabilities = [
-  { icon: Building2, title: "New Construction Roofing", detail: "Complete roofing systems for new commercial builds — from pre-construction coordination through final inspection. We integrate with general contractors and project managers to deliver on schedule." },
-  { icon: Wrench, title: "Roof Replacement & Re-Roofing", detail: "Full tear-off and replacement or recovers for aging commercial roofs. We evaluate existing conditions, recommend the optimal system, and execute with minimal operational disruption." },
-  { icon: Settings, title: "Preventive Maintenance Programs", detail: "Scheduled inspection and maintenance programs that extend roof life, preserve warranty coverage, and catch small issues before they become emergency repairs." },
+  { icon: Building2, title: "New Construction Roofing", detail: "Roofing for new commercial builds, coordinated with the general contractor's schedule from the deck to final inspection." },
+  { icon: Wrench, title: "Roof Replacement & Re-Roofing", detail: "Tear-off and replacement of worn commercial roofs. We check the deck and insulation first, then recommend the system that fits the building." },
+  { icon: Settings, title: "Scheduled Roof Checks", detail: "Inspections on a schedule you set, with drains cleared, small repairs made and photos sent with a written summary." },
   { icon: HardHat, title: "Urgent Leak & Storm Support", detail: "For active leaks or storm damage, contact Highlander to discuss temporary weatherproofing and permanent repair options based on conditions and current scheduling." },
-  { icon: Layers, title: "Roof Coatings & Restoration", detail: "Elastomeric and silicone coating systems that extend the life of existing commercial roofs by 10–15 years at a fraction of replacement cost." },
-  { icon: Eye, title: "Roof Condition Assessments", detail: "Comprehensive roof evaluations with written reports, photo documentation, and capital planning recommendations for property managers and ownership groups." },
+  { icon: Layers, title: "Steep-Slope Commercial Roofs", detail: "Offices, churches and multifamily buildings with pitched roofs get the same products as our homes: CertainTeed Landmark Pro, standing seam metal and Brava synthetic shake, with VELUX skylights and 6-inch seamless gutters." },
+  { icon: Eye, title: "Roof Condition Assessments", detail: "A roof evaluation with photos and a written report on condition, problem areas and what to do next, for owners and property managers." },
 ];
 
 const roofingSystems = [
   {
     title: "TPO Single-Ply Membrane",
-    description: "Thermoplastic polyolefin membrane systems — the most widely specified commercial roofing system in North America. Energy-efficient, highly reflective, and excellent for flat and low-slope applications.",
-    bestFor: "Retail, office, warehouse, and institutional buildings",
-    highlights: ["Heat-welded seams for superior leak resistance", "Energy Star rated reflectivity", "manufacturer system warranties available"],
+    description: "A white thermoplastic membrane with heat-welded seams, for flat and low-slope roofs. It reflects sun and keeps seams sealed where water sits.",
+    bestFor: "Retail, office, warehouse and other flat or low-slope roofs",
+    highlights: ["Heat-welded seams", "White, reflective surface", "Flat and low-slope roofs"],
   },
   {
-    title: "EPDM Rubber Roofing",
-    description: "Ethylene propylene diene monomer — a proven, durable rubber membrane with decades of performance history. Excellent UV and ozone resistance with low lifecycle cost.",
-    bestFor: "Industrial, warehouse, and large footprint buildings",
-    highlights: ["Proven 40+ year track record", "Superior flexibility in cold weather", "Low maintenance requirements"],
+    title: "EPDM Rubber Membrane",
+    description: "A rubber membrane with a long track record on low-slope roofs. It stays flexible in mountain cold and is simple to patch.",
+    bestFor: "Low-slope roofs, additions and large footprints",
+    highlights: ["Flexible in cold weather", "Simple to patch", "Flat and low-slope roofs"],
   },
   {
     title: "Standing Seam Metal",
-    description: "Concealed-fastener and structural standing seam panels for commercial applications requiring long-term performance, aesthetic quality, and superior wind resistance.",
-    bestFor: "Mixed-use, hospitality, retail, and high-visibility commercial",
-    highlights: ["50+ year material lifespan", "Class A fire rating", "Exceptional wind uplift resistance"],
+    description: "Concealed-fastener standing seam panels for pitched commercial roofs. They shed rain and snow quickly and need little upkeep.",
+    bestFor: "Mixed-use, hospitality, retail and high-visibility buildings",
+    highlights: ["Concealed fasteners", "Sheds snow and heavy rain", "Low upkeep"],
   },
   {
-    title: "Modified Bitumen",
-    description: "Multi-ply modified bitumen systems for flat and low-slope roofs requiring superior waterproofing, puncture resistance, and repairability.",
-    bestFor: "Multi-tenant, mechanical equipment areas, high-traffic roofs",
-    highlights: ["Excellent puncture resistance", "Multiple redundant waterproofing layers", "Easy to repair and maintain"],
+    title: "CertainTeed Landmark Pro Shingles",
+    description: "Dimensional shingles installed by a CertainTeed ShingleMaster PREMIER crew, for pitched commercial and multifamily roofs where metal isn't the right fit.",
+    bestFor: "Offices, churches, multifamily and HOA buildings",
+    highlights: ["Dimensional shingle", "ShingleMaster PREMIER crew", "Lower cost than metal"],
   },
 ];
 
@@ -79,10 +84,10 @@ const disruptionPoints = [
 ];
 
 const propertyManagerPoints = [
-  { icon: BarChart3, title: "Capital Planning Support", detail: "Detailed condition reports with remaining life estimates, recommended intervention timelines, and budget projections help you plan capital expenditures with confidence." },
+  { icon: BarChart3, title: "Capital Planning Support", detail: "Condition reports with photos, what needs doing now and what can wait, so you can plan roof spending ahead of time." },
   { icon: FileText, title: "Documentation & Reporting", detail: "Every inspection, repair, and project is documented with photographs, written reports, and warranty information — organized for your records and your ownership group." },
-  { icon: Calendar, title: "Scheduled Maintenance Programs", detail: "Bi-annual or quarterly inspection programs that catch small issues early, extend roof life, and demonstrate due diligence to ownership and insurance carriers." },
-  { icon: HeartHandshake, title: "Multi-Property Relationships", detail: "We manage roofing programs across multiple properties for several WNC property management groups — providing consistent service, consolidated reporting, and priority scheduling." },
+  { icon: Calendar, title: "Scheduled Roof Checks", detail: "Inspections on the schedule you choose, so small issues are found early and you have dated photos for ownership and insurers." },
+  { icon: HeartHandshake, title: "One Contact for Several Buildings", detail: "One office and one set of records for every building you manage with us, so reports and scheduling stay in one place." },
 ];
 
 const processSteps = [
@@ -91,7 +96,7 @@ const processSteps = [
   { number: "03", title: "System Recommendation & Proposal", description: "A clear, detailed proposal specifying the recommended system, materials, scope, timeline, warranty, and cost — with alternatives if appropriate." },
   { number: "04", title: "Pre-Construction Coordination", description: "We develop a work plan accounting for your schedule, tenant communication, material staging, equipment access, and phasing strategy." },
   { number: "05", title: "Execution & Quality Control", description: "Our crews execute the scope with daily oversight, quality checkpoints, and proactive communication. We don't leave until it's right." },
-  { number: "06", title: "Final Inspection & Handover", description: "Walk-through with your team, complete documentation package, warranty registration, and introduction to our ongoing maintenance program." },
+  { number: "06", title: "Final Inspection & Handover", description: "Walk-through with your team, complete documentation package, warranty registration, and and a plan for scheduled roof checks if you want them." },
 ];
 
 const trustProofs = [
@@ -99,16 +104,16 @@ const trustProofs = [
   { icon: BadgeCheck, value: "CertainTeed", label: "ShingleMaster PREMIER" },
   { icon: Clock, value: "Direct", label: "Leak & storm support" },
   { icon: Award, value: "Since 2017", label: "Highlander founded in Western NC" },
-  { icon: Building2, value: "Multi-Property", label: "Programs for management groups" },
+  { icon: Building2, value: "One Contact", label: "For several buildings" },
   { icon: Star, value: "Written", label: "Project-specific scope and terms" },
 ];
 
 const faqs = [
   { q: "What types of commercial buildings do you work on?", a: "We work on retail centers, office buildings, warehouses, industrial facilities, churches, schools, restaurants, multi-family residential, mixed-use buildings, and HOA-managed properties across Western North Carolina. If it has a commercial roof, we're equipped to assess, maintain, repair, or replace it." },
-  { q: "Can you work around our business hours?", a: "Absolutely. We develop project-specific work plans that account for your operating schedule, noise sensitivities, and tenant requirements. Many of our commercial projects involve early-morning starts, phased execution, or weekend scheduling to minimize disruption." },
-  { q: "Do you offer maintenance contracts?", a: "Yes. We offer bi-annual and quarterly maintenance programs that include scheduled inspections, minor repairs, drain clearing, and detailed condition reporting. These programs extend roof life, maintain warranty compliance, and give property managers documentation for ownership reporting." },
-  { q: "What commercial roofing systems do you install?", a: "We install TPO, EPDM, standing seam metal, modified bitumen, and commercial coating systems. The right system depends on your building type, slope, budget, energy goals, and expected service life. We'll recommend the best option for your specific situation." },
-  { q: "How long does a commercial roof replacement take?", a: "Timeline depends on building size, system complexity, and weather. A 10,000 sq ft TPO installation typically takes 5–10 working days. Larger or more complex projects are phased accordingly. We provide a detailed timeline during the proposal phase." },
+  { q: "Can you work around our business hours?", a: "Absolutely. We develop project-specific work plans that account for your operating schedule, noise sensitivities, and tenant requirements. Larger roofs are done in phases so the building stays dry and open." },
+  { q: "Can you check our roof on a schedule?", a: "Yes. We inspect on a schedule you set, clear drains, make small repairs and send a written condition report with photos after each visit." },
+  { q: "What commercial roofing systems do you install?", a: "On flat and low-slope roofs, TPO and EPDM membranes. On pitched roofs, the same products we put on homes: standing seam metal, CertainTeed Landmark Pro shingles and Brava synthetic shake, with VELUX skylights and 6-inch seamless gutters. The right one depends on the slope, the building and your budget." },
+  { q: "How long does a commercial roof replacement take?", a: "Timeline depends on building size, system complexity, and weather. We put the schedule in the written proposal, and larger roofs are phased." },
   { q: "Do you handle warranty claims for existing commercial roofs?", a: "If your commercial roof is under manufacturer warranty, we can assess the issue, determine whether it qualifies for warranty coverage, and coordinate with the manufacturer on your behalf. We'll be transparent about what's covered and what isn't." },
   { q: "Can you provide references from other commercial clients?", a: "Yes. We're happy to provide references from property managers, building owners, and general contractors we've worked with across Western North Carolina. We believe our work and our relationships speak for themselves." },
 ];
@@ -120,8 +125,8 @@ const CommercialRoofing = () => {
   return (
     <>
       <SEOHead
-        title="Commercial Roofing in WNC | TPO, EPDM & Metal"
-        description="Commercial roofing for Western North Carolina property owners and managers: installation, replacement, maintenance, and leak or storm repair support."
+        title="Commercial Roofing in WNC: TPO, EPDM & Metal | Highlander"
+        description="Commercial roofing in Western NC: TPO and EPDM membranes on flat roofs, standing seam metal and Landmark Pro on pitched roofs, plus leak and storm repair."
         path="/roofing/commercial"
         jsonLd={buildPageSchema({
           type: "commercial",
@@ -176,7 +181,7 @@ const CommercialRoofing = () => {
                         </div>
 
                         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-body-lg md:text-body-xl text-white/85 max-w-xl mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
-                          Commercial roofing for Western North Carolina property owners and managers. New installations, replacements, maintenance programs, and leak or storm repair support — executed with operational awareness and professional coordination.
+                          Commercial roofing for Western North Carolina property owners and managers. TPO and EPDM membranes on flat roofs, standing seam metal and Landmark Pro shingles on pitched ones, plus leak and storm repair, planned around your building.
                         </motion.p>
 
                         <HeroActions location="commercial_hero" />
@@ -189,7 +194,7 @@ const CommercialRoofing = () => {
                           transition={{ duration: 0.4, delay: 0.3 }}
                           className="mt-10 flex flex-wrap gap-2.5"
                         >
-                          {["Licensed GC", "Fully Insured", "Multi-Property Programs", "Storm Support", "Maintenance Contracts"].map((badge) => (
+                          {["Licensed GC", "Fully Insured", "TPO & EPDM", "Standing Seam Metal", "Storm Support"].map((badge) => (
                             <span key={badge} className="px-3 py-1.5 text-caption uppercase tracking-wider font-body font-semibold text-primary-foreground border border-white/12 rounded-sm bg-white/5">
                               {badge}
                             </span>
@@ -223,7 +228,7 @@ const CommercialRoofing = () => {
                               A commercial roof is infrastructure. It should be managed like one, with planning, precision, and a partner who understands operations.
                             </h2>
                             <p className="text-muted-foreground text-base md:text-lg leading-relaxed font-body">
-                              Highlander provides commercial roofing services for property owners, managers, and businesses across Western North Carolina. From new construction and full replacements to ongoing maintenance programs, we approach every commercial project with the coordination, documentation, and operational awareness that commercial clients require.
+                              Highlander provides commercial roofing services for property owners, managers, and businesses across Western North Carolina. From new construction and full replacements to scheduled roof checks, we approach every commercial project with the coordination, documentation, and operational awareness that commercial clients require.
                             </p>
                           </motion.div>
                           <motion.div
@@ -234,8 +239,8 @@ const CommercialRoofing = () => {
                             className="lg:col-span-4 bg-secondary border border-border rounded-sm p-6 space-y-5"
                           >
                             {[
-                              { value: "15+", label: "Years Commercial Experience" },
-                              { value: "Multi", label: "Property Programs Active" },
+                              { value: "2017", label: "Founded in Franklin, NC" },
+                              { value: "TPO · EPDM", label: "Flat and low-slope roofs" },
                               { value: "Direct", label: "Storm Support" },
                             ].map((stat) => (
                               <div key={stat.label} className="text-center">
@@ -479,17 +484,17 @@ const CommercialRoofing = () => {
                               Your Roof Protects Your Investment.<br className="hidden md:block" /> We Protect Your Roof.
                             </h2>
                             <p className="text-dark-section-foreground text-base md:text-lg max-w-xl mx-auto mb-10 font-body leading-relaxed">
-                              Whether you're planning a replacement, evaluating a new building, or looking for a long-term maintenance partner — let's have a straightforward conversation about your commercial roofing needs.
+                              Whether you're planning a replacement, evaluating a new building, or want a roof checked on a schedule, call us or ask for a written estimate.
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                               <Link to="/request-inspection" className="btn btn-primary btn-lg group relative">
                                 <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                                <span className="relative">Discuss Your Project</span>
+                                <span className="relative">{HERO_CTA.estimate}</span>
                                 <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                               </Link>
                               <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                                <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {PHONE_DISPLAY}
+                                <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {HERO_CTA.call}
                               </a>
                             </div>
 
@@ -498,7 +503,7 @@ const CommercialRoofing = () => {
                                 { icon: Shield, text: "Licensed & Insured" },
                                 { icon: Clock, text: "Leak & Storm Support" },
                                 { icon: BadgeCheck, text: "Manufacturer Certified" },
-                                { icon: Building2, text: "Multi-Property Programs" },
+                                { icon: Building2, text: "TPO & EPDM Membranes" },
                               ].map((item) => (
                                 <div key={item.text} className="flex items-center gap-2">
                                   {item.text.includes("CertainTeed") ? <CertainTeedPremierBadge /> : <item.icon className="w-3.5 h-3.5 text-[hsl(var(--highland-gold)/0.35)]" />}
