@@ -1,4 +1,5 @@
 import { PHONE_DISPLAY, PHONE_TEL, REVIEW_STARS } from "@/data/business";
+import { HERO_CTA } from "@/lib/cta-config";
 import RoofAdditionLine from "@/components/construction-page/RoofAdditionLine";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -911,7 +912,7 @@ const ResidentialRoofing = () => {
                                 className="btn btn-primary btn-lg group relative"
                               >
                                 <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                                <span className="relative">Schedule a Roofing Consultation</span>
+                                <span className="relative">{HERO_CTA.estimate}</span>
                                 <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                               </Link>
                               <a
@@ -919,7 +920,7 @@ const ResidentialRoofing = () => {
                                 className="btn btn-secondary btn-lg btn-on-dark group"
                               >
                                 <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" />
-                                {PHONE_DISPLAY}
+                                {HERO_CTA.call}
                               </a>
                             </div>
 

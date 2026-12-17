@@ -1,4 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
+import { HERO_CTA } from "@/lib/cta-config";
 import RoofAdditionLine from "@/components/construction-page/RoofAdditionLine";
 import GalleryImage from "@/components/media/GalleryImage";
 import { PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL, REVIEW_STARS } from "@/data/business";
@@ -623,7 +624,7 @@ const RoofingDivision = () => {
                       className="btn btn-primary btn-lg group relative"
                     >
                       <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                      <span className="relative">Get My Roof Protected</span>
+                      <span className="relative">{HERO_CTA.estimate}</span>
                       <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                     <a
@@ -631,7 +632,7 @@ const RoofingDivision = () => {
                       className="btn btn-secondary btn-lg btn-on-dark group"
                     >
                       <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" />
-                      {PHONE_DISPLAY}
+                      {HERO_CTA.call}
                     </a>
                   </div>
 

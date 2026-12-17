@@ -19,7 +19,7 @@ import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
 import FastLeadForm from "@/components/FastLeadForm";
-import { CTA } from "@/lib/cta-config";
+import { CTA, HERO_CTA } from "@/lib/cta-config";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import BuilderPromoBlock from "@/components/builder/BuilderPromoBlock";
 
@@ -486,11 +486,11 @@ const RoofReplacement = () => {
                   <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                     <Link to="/request-inspection" className="btn btn-primary btn-lg group relative">
                       <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                      <span className="relative">Get My Written Estimate</span>
+                      <span className="relative">{HERO_CTA.estimate}</span>
                       <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                     <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                      <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {PHONE_DISPLAY}
+                      <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {HERO_CTA.call}
                     </a>
                   </div>
 

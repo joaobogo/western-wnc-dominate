@@ -1,4 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
+import { HERO_CTA } from "@/lib/cta-config";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -482,10 +483,10 @@ const StormDamage = () => {
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                     <a href={PHONE_TEL} className="btn btn-primary btn-lg group">
-                      <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
+                      <Phone className="w-4 h-4" aria-hidden="true" /> {HERO_CTA.call}
                     </a>
                     <Link to="/request-inspection" className="btn btn-secondary btn-lg btn-on-dark group">
-                      Get My Storm Damage Documented
+                      {HERO_CTA.estimate}
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                   </div>
