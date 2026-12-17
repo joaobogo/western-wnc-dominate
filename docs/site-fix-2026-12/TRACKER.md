@@ -395,11 +395,11 @@ Checked from the post source: the first body paragraph of all 14 posts links the
 - [ ] Update `docs/analytics-events.md` + `docs/gtm-setup-needed.md`; document event names in PR
 - [ ] Verify in GA4 DebugView from preview (John/Andrew)
 
-### HL-16 · Remaining 404s (P2), `public/_redirects`, same mechanism as Nov 2026
-- [ ] `/guest-in-law-suites` → 301 `/construction/additions`
-- [ ] `/landscape-lighting` → 301 `/construction/outdoor-living`
-- [ ] `/wood-shake-installation` → 301 `/roofing/brava-synthetic`
-- [ ] Placed above the SPA rewrite; regression test; no chains
+### HL-16 · Remaining 404s (P2), `public/_redirects`, same mechanism as Nov 2026 (see commit "HL-16"; test in site-fix-dec17.test.ts)
+- [x] `/guest-in-law-suites` → 301 `/construction/additions`
+- [x] `/landscape-lighting` → 301 `/construction/outdoor-living`
+- [x] `/wood-shake-installation` → 301 `/roofing/brava-synthetic`
+- [x] Placed above the SPA rewrite; regression test; no chains
 
 ### HL-17 · Transylvania County hub (P2, approved B9) (1113f0d5)
 The URL existed until 30 Nov, when it was 301ed to the Jackson hub; that 301 is removed (and the URL taken out of `sitemap-redirects.xml`). Title `Brevard & Transylvania County, NC Roofing | Highlander`. Copy uses only facts already on the site; the H1 is the shared county template ("Built for the Transylvania County Corridor").

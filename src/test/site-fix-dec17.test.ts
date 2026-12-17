@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
+import { applyRule, loadRedirectRules } from "@redirect-rules";
 
 /**
  * Regression guards for the 17 Dec 2026 site fix spec
@@ -248,5 +249,21 @@ describe("HL-14 blog service CTA", () => {
     expect(cta).toContain("HERO_CTA.call");
     expect(cta).toContain("HERO_CTA.estimate");
     expect(cta).toContain('data-gtm-cta="request_inspection"');
+  });
+});
+
+describe("HL-16 remaining 404s", () => {
+  it("each old URL is one 301 hop to a live page, no chain", () => {
+    const rules = loadRedirectRules();
+    for (const [from, to] of [
+      ["/guest-in-law-suites", "/construction/additions"],
+      ["/landscape-lighting", "/construction/outdoor-living"],
+      ["/wood-shake-installation", "/roofing/brava-synthetic"],
+    ]) {
+      const hit = applyRule(rules, from);
+      expect(hit?.rule.status, from).toBe(301);
+      expect(hit!.to).toBe(to);
+      expect(applyRule(rules, to), `${to} chains`).toBeNull();
+    }
   });
 });
