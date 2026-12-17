@@ -1,0 +1,436 @@
+# Site Fix Spec (17 Dec 2026): master checklist
+
+Source: [`SPEC.md`](SPEC.md) (PDF copy: `SPEC.pdf`, same content). **Every line of the spec is a box below.**
+Nothing is "done" until its box is ticked with the commit hash. Update this file in the same commit as the work.
+
+Status key: `[ ]` to do · `[~]` in progress · `[x]` done (commit) · `[?]` blocked on John/Luke (see §B) · `[!]` conflicts with an existing rule (see §A)
+
+Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `claude/*` branch → PR to `main` → John approves → merge. **Lovable must be idle** while Claude Code works and while merging. One task = one commit, message starts with the task ID (`HL-07: …`).
+
+---
+
+## A. Conflicts between the spec and existing binding rules (decide before the affected task)
+
+| # | Spec says | Existing rule says | Affects | Decision |
+|---|---|---|---|---|
+| A1 | Call button text `Call (828) 524-7773` | B6: phone CTA comes from `cta-config.ts` → `Call Direct: 828-524-7773`; never hard-code labels | HL-03, HL-05, HL-09, HL-14, §5 | [ ] Proposed: add the spec label to `cta-config.ts` once and use it everywhere, or keep the existing label |
+| A2 | Leave `[[CONFIRM: …]]` placeholders in copy | B3: placeholders are `{{NEEDS_HIGHLANDER: …}}`, logged in `docs/open-items.md`, and **must never ship to production** (build check) | HL-02, HL-03, HL-07, HL-09, HL-10 | [ ] Proposed: get the answers now (§B); any unanswered fact is left out of the copy rather than shipped as a placeholder |
+| A3 | Landmark Pro is the only shingle (G3) | Build brief C3 lists "Landmark Pro, Presidential, Grand Manor" | HL-02, HL-03, HL-08 | [ ] Proposed: the spec (newer, 17 Dec) wins |
+| A4 | Same CTA wording on every service/town page (HL-05) | Lovable memory: "each page has unique CTA language" | HL-05 | [ ] Proposed: call/estimate buttons identical (spec), tertiary link and closing sentence stay page-specific |
+| A5 | Edit `/front-desk` robots tag (HL-06) | B1.7: never touch `/front-desk/*` | HL-06 | [ ] Spec G8 explicitly allows the robots tag only; proceed with the robots tag and nothing else |
+| A6 | Trust bar "CertainTeed ShingleMaster Premier" | Owner item #5: CertainTeed tier wording still open; use the shared Premier badge and approved wording | HL-05 | [ ] Use the existing shared Premier badge/wording from `business.ts` |
+| A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [?] Waiting for John's written yes |
+| A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [ ] Extend the existing helper/attributes only |
+| A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [ ] Change to "Brava synthetic shake" |
+
+## B. Facts/decisions needed from John or Luke
+
+| # | Question | For | Answer |
+|---|---|---|---|
+| B1 | Asheville page go-live: yes/no (written) | HL-07, HL-20 | |
+| B2 | How Highlander schedules Asheville jobs (drive time line) | HL-07 | |
+| B3 | `/projects/cedar-shake-estate-highlands`: real cedar or Brava? | HL-02 | |
+| B4 | Siding products Highlander actually installs | HL-02 (/construction/siding) | |
+| B5 | Flat-roof membranes on low-slope: installed or not? | HL-02 (/faq), HL-18 | |
+| B6 | Franklin neighborhoods we serve (Otto, Cartoogechaye, Cowee, Iotla, Holly Springs: which are true?) | HL-03 | |
+| B7 | Insurance-claim help: photos? written scope? meet the adjuster? | HL-09 | |
+| B8 | Pre-listing inspection: written report? turnaround? | HL-10 | |
+| B9 | Transylvania County hub approved (new URL)? | HL-17, HL-20 | |
+| B10 | Luke: commercial and specialty product list | HL-18 | |
+| B11 | Decision A1–A6 above | several | |
+
+---
+
+## C. Guardrails: check on every commit
+
+- [ ] G1 No URL changed, renamed, deleted or redirected (except HL-16's three dead 404s). `/lp/roof-replacement`, `/lp/roofing`, `/lp/construction` untouched and 200
+- [ ] G2 No new subdomain/site/redesign; existing design system, colors, fonts, tartan
+- [ ] G3 Products: CertainTeed Landmark Pro, standing seam metal, Brava synthetic shake (cedar/slate look), 6" K-style gutters; other products only as comparisons that lead to these
+- [ ] G4 No Angi/HomeAdvisor/marketplaces; no competitor names
+- [ ] G5 Nov 2026 301s kept; `sitemap-redirects.xml` kept
+- [ ] G6 Phone (828) 524-7773 everywhere; Sylva (828) 476-4000 only on Sylva location content; 40 Depot Street, Franklin, NC 28734
+- [ ] G7 No stock photos breaking roof imagery rules
+- [ ] G8 `/front-desk` behaviour untouched (robots only)
+- [ ] G9 Blog posts: only CTA modules, internal links, schema, product accuracy; no full rewrites
+- [ ] G10 No "[topic]-[town]" pages/posts created
+
+---
+
+## D. Tasks
+
+### HL-01 · Fix doubled H1 (P0)
+- [ ] Find the animated hero heading component that splits text
+- [ ] One readable copy inside `<h1>`; decorative copy `aria-hidden="true"` outside `<h1>` (or animate the single copy)
+- [ ] Verify `/team` H1 text appears once
+- [ ] Verify `/about`
+- [ ] Verify `/certifications`
+- [ ] Verify `/community`
+- [ ] Verify `/roofing`
+- [ ] Verify `/blog`
+- [ ] Visually unchanged (screenshots before/after)
+- [ ] QA `h1-doubled` clean on every sitemap URL (no regressions)
+
+### HL-02 · Product-accuracy sweep (P0)
+Step 1: "Worth reading" / related-posts widget, exclude from pool (URLs stay live):
+- [ ] `/blog/copper-gutters-patina`
+- [ ] `/blog/copper-roof-benefits`
+- [ ] `/blog/copper-chimney-flashing`
+- [ ] `/blog/copper-roof-maintenance`
+- [ ] `/blog/copper-roof-lifespan`
+- [ ] `/blog/copper-roof-cost`
+- [ ] `/blog/copper-gutters-cost`
+- [ ] `/blog/cedar-shake-roofing`
+- [ ] `/blog/cedar-shake-maintenance`
+- [ ] `/blog/class-4-shingles-cost`
+- [ ] Widget prefers posts linking to installed products (Landmark Pro, standing seam, Brava, 6" gutters)
+
+Step 2: core pages, edit in place:
+- [ ] `/roofing/gutters`: "Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain."; remove 5-inch and copper offers
+- [ ] `/service-areas/franklin-nc`: Presidential/Grand Manor → CertainTeed Landmark Pro (architectural); keep "We don't install 3-tab."
+- [ ] `/roofing/roof-repair`: remove TPO/membrane line
+- [ ] `/roofing/storm-damage`: remove GAF → CertainTeed Landmark Pro / manufacturer-neutral
+- [ ] `/roofing/residential`: "cedar shake roof" → "Brava synthetic shake (cedar look)"
+- [ ] `/roofing/brava-synthetic`: real cedar/slate only as comparisons; no offer to install real cedar/slate
+- [ ] `/service-areas/highlands-nc`: real cedar/copper → Brava, standing seam; no copper offers
+- [ ] `/service-areas/cashiers-nc`: same
+- [ ] `/roofing-cost-western-nc`: cedar comparisons framed as "what we install instead"; remove TPO pricing as an offer
+- [ ] `/certifications`: gutter machinery line → "seamless 6-inch gutter machinery for on-site fabrication"
+- [?] `/construction/siding`: keep only installed siding products (B4)
+- [?] `/projects/cedar-shake-estate-highlands`: gate (B3); if real cedar, add closing line pointing to Brava; URL unchanged
+- [ ] Re-crawl after step 1, then fix remaining copper/TPO/EPDM offer lines on: `/`
+- [ ] … `/roofing`
+- [ ] … `/services`
+- [ ] … `/service-areas`
+- [ ] … county pages (all)
+- [ ] … `/projects/standing-seam-metal-dark-bronze-highlands`
+- [ ] … `/recent-projects`
+- [?] … `/faq`: TPO/EPDM answers → "we install standing seam metal on low-slope sections where the pitch allows; flat-roof membranes: (B5)"
+- [ ] (A9) `business.ts` description: "cedar shake" → Brava synthetic shake
+
+Step 3: blog posts on off-list products (top note component, URLs stay):
+- [ ] Build top-note component
+- [ ] Copper gutter posts: "Highlander installs 6-inch K-style aluminum gutters — here's how they compare"
+- [ ] Copper roof posts: note pointing to standing seam
+- [ ] Cedar posts: "Highlander installs Brava synthetic shake — the cedar look without the upkeep"
+- [ ] Class 4 post: note pointing to Landmark Pro
+- [ ] Full rewrites listed for BabyLoveGrowth (other PDF), not done here
+
+Acceptance:
+- [ ] QA `banned-terms`: only reviewed, allowed comparison contexts on core pages (list them in PR)
+- [ ] Widget shows no copper/cedar/class-4 posts
+
+### HL-03 · Franklin hub upgrade (P0)
+`/service-areas/franklin-nc`:
+- [ ] Title `Franklin, NC Roofers | Repair & Replacement | Highlander`
+- [ ] Meta `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call (828) 524-7773.` (check 110–160 chars, no-dash rule)
+- [ ] H1 `Roofers in Franklin, NC`
+- [ ] Subhead `Roof repair, replacement and metal roofing across Macon County`
+- [ ] Hero: primary Call button, secondary `Get my written estimate`, trust bar (HL-05)
+- [ ] H2 `Roof repair in Franklin` (120–200 words) → /roofing/roof-repair
+- [ ] H2 `Roof replacement in Franklin` → /roofing/roof-replacement
+- [ ] H2 `Standing seam metal roofs in Franklin` → /roofing/metal
+- [ ] H2 `6-inch seamless gutters in Franklin` → /roofing/gutters
+- [ ] H2 `Visit our Franklin showroom` (40 Depot Street, hours from schema) → /locations/franklin-nc
+- [ ] H2 `Franklin projects` (real Franklin/Macon projects incl. /projects/living-room-addition-franklin)
+- [?] H2 `Franklin neighborhoods we serve` (B6)
+- [ ] 3 real Google reviews from Franklin/Macon customers (existing review data only)
+- [ ] FAQ (FAQPage schema): "How much does a roof replacement cost in Franklin, NC?" → /roofing-cost-western-nc
+- [ ] FAQ: "Do you need a permit for a new roof in Macon County?" (existing site facts only)
+- [ ] FAQ: "How fast can you repair a leak in Franklin?" (business-hours wording only, no SLA)
+- [ ] Lazy-loaded map of Franklin showroom
+- [ ] ≥6 contextual links to money pages
+- [ ] ≥1,400 words of real content
+`/` homepage:
+- [ ] H1 → `Roofing & Construction in Franklin, NC`
+- [ ] "Built for Western North Carolina Mountain Homes." moved to subhead
+- [ ] Service-area block: anchor `roofers in Franklin, NC` → /service-areas/franklin-nc
+- [ ] Service-area block: anchor `Highlands roofers` → /service-areas/highlands-nc
+`/locations/franklin-nc`:
+- [ ] Stays about the visit (address, hours, directions, see materials)
+- [ ] Add line linking `Franklin roof repair & replacement` → /service-areas/franklin-nc
+- [ ] Franklin service-area page links back to /locations/franklin-nc
+- [ ] No URL changes; QA passes
+
+### HL-04 · Highlands page (P0)
+- [ ] Title `Highlands, NC Roofers | Standing Seam & Brava | Highlander`
+- [ ] H1 `Highlands, NC Roofers for the Plateau`
+- [ ] Subhead `Standing seam metal and Brava synthetic shake built for 4,118 ft`
+- [ ] Meta (spec text; check length ≤160)
+- [ ] Hero buttons before the long intro paragraph
+- [ ] Keep photo-updates-for-absentee-owners angle
+- [ ] `/blog/roofing-company-highlands-nc-local-factors`: first-paragraph line linking to /service-areas/highlands-nc
+- [ ] Same post: "cedar" → "Brava synthetic shake (cedar look)"
+- [ ] Acceptance: no "Cedar" in title/H1/meta; CTA in first 375×667 viewport
+
+### HL-05 · Hero CTA order + trust bar (P0), component level, all `/roofing/*`, `/construction/*`, `/service-areas/*`
+- [ ] Primary button: Call (tel link) (A1)
+- [ ] Secondary: `Get my written estimate` → /request-inspection
+- [ ] Existing soft CTA ("See what my roof needs") kept as tertiary text link only if it goes to a useful anchor
+- [ ] Trust bar under hero reusing homepage source: rating · review count (from `business.ts`, never hard-coded)
+- [ ] … `Licensed NC General Contractor`
+- [ ] … CertainTeed credential (A6)
+- [ ] … `VELUX Certified`
+- [ ] Mobile: buttons within first 667px
+- [ ] Mobile hero intro ≤45 words (rest moved below)
+- [ ] Sticky mobile "Call direct / Estimate" bar unchanged
+- [ ] Estimate form stays ≤4 fields (do not change fields; B1)
+- [ ] Line under submit: `Prefer to talk? Call (828) 524-7773, Mon–Fri 8–5.` (hours from `business.ts`)
+- [ ] Verify every `/roofing/*` page at 375×667
+- [ ] Verify every `/construction/*` page at 375×667
+- [ ] Verify every `/service-areas/*` page at 375×667
+- [ ] tel links fire HL-15 event
+
+### HL-06 · Robots for internal tools (P0)
+- [ ] `/front-desk` → `noindex, nofollow` (nothing else changed)
+- [ ] `/construction-builder` → `noindex, follow`
+- [ ] Confirm noindex already: `/roofing-builder`
+- [ ] … `/roofing-intake`
+- [ ] … `/construction-intake`
+- [ ] … `/design-intake`
+- [ ] … `/consultation` (note: currently a 301 per audit)
+- [ ] … `/construction/consultation`
+- [ ] … `/thank-you`
+- [ ] … `/lp/*`
+- [ ] None of these in sitemap
+
+### HL-07 · Asheville go-live (P0, gated B1/A7)
+- [?] John's written yes
+- [ ] Remove noindex
+- [ ] Add to `sitemap.xml` (and every generator: prerender, llms, seo:check, indexation list)
+- [ ] Add Asheville to `areaServed`
+- [ ] Link from `/service-areas` hub
+- [ ] Link from `/service-areas/waynesville-nc` ("Also serving Asheville")
+- [ ] Apply HL-02 (products) to the page
+- [ ] Apply HL-05 (hero) to the page
+- [?] Scheduling honesty line (B2)
+- [ ] Check old Asheville 301s don't point at/conflict with this URL
+- [ ] Acceptance: 200, index, in sitemap, ≥3 internal links in
+
+### HL-08 · Money-page upgrades (P1)
+Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, Waynesville) · H2 "Recent [service] projects" (2–3 real cards) · FAQ with FAQPage schema · HL-05 hero · ≥1,400 words · ≥8 contextual internal links · ends with one sentence + Call + Get my written estimate.
+
+`/roofing/roof-repair`
+- [ ] Title `Roof Repair in Franklin, Highlands & WNC | Highlander`
+- [ ] Lead with leak repair, flashing, valleys, boots
+- [ ] Links: /blog/roof-valley-leak, /blog/roof-flashing-types, /roofing/storm-damage
+- [ ] TPO line removed (HL-02)
+- [ ] FAQ: Can roof repairs be done in winter? · Is roof repair covered by insurance? · Repair or replace? (→ /roofing/roof-replacement)
+- [ ] Pattern items (where we work, projects, words, links, closing CTA)
+
+`/roofing/gutters`
+- [ ] Title `6-Inch Seamless Gutters in Western NC | Highlander`
+- [ ] Unmistakably WNC: Franklin, Highlands, Cashiers, Sylva, Waynesville
+- [ ] 6" K-style aluminum only; guards; pairing with standing seam (snow/ice)
+- [ ] Links: /blog/5-inch-vs-6-inch-gutters, /blog/gutter-hanger-types, /blog/drip-edge-vs-gutter-apron
+- [ ] FAQ: Are gutters necessary on a mountain home? · Can gutters cause roof leaks? · Gutters on a metal roof? · Can gutters be installed in winter?
+- [ ] Pattern items
+
+`/roofing/storm-damage`
+- [ ] Title `Storm Damage Roof Repair & Insurance Claims | Highlander`
+- [ ] HL-09 section
+- [ ] Emergency tarping (only as the site already states it; no 24/7/SLA)
+- [ ] Link /blog/roof-insurance-claim-process
+- [ ] FAQ: Is roof replacement covered by home insurance? · How long do I have to file in NC? · What does an adjuster look at?
+- [ ] Pattern items
+
+`/roofing/skylights`
+- [ ] Title kept `VELUX Skylight Installation in Western NC | Highlander`
+- [ ] Section "Skylights on standing seam roofs" → /blog/skylights-on-metal-roofs
+- [ ] Franklin/Highlands project proof
+- [ ] FAQ: Can you put a skylight in a metal roof? · Replace a leaking skylight?
+- [ ] Pattern items
+
+`/roofing`
+- [ ] Title kept `Roofing Contractor in Western NC | Highlander`
+- [ ] After HL-01: "Choose your roof" section: Landmark Pro vs standing seam vs Brava (link each)
+- [ ] Link town pages
+- [ ] FAQ: Metal or shingles in the mountains? · What does a new roof cost in WNC?
+- [ ] Pattern items
+
+`/construction/outdoor-living`
+- [ ] Title `Porches, Decks & Outdoor Living in WNC | Highlander`
+- [ ] H1 → `Outdoor Living Contractor in Western NC`
+- [ ] Franklin/Cashiers projects
+- [ ] FAQ: Do I need a permit for a deck in Macon County?
+- [ ] Pattern items
+
+`/construction/renovations`
+- [ ] Title `Home Renovations in Franklin & Highlands, NC | Highlander` (keep if same)
+- [ ] Real renovation projects
+- [ ] "Plan in winter, build in spring" scheduling section
+- [ ] Links: /construction/additions, /financing
+- [ ] FAQ: Are home additions worth it? · Can you finance a renovation?
+- [ ] Pattern items
+- [ ] Rich Results Test valid (FAQPage) on all 7 pages
+
+### HL-09 · Insurance-claim help (P1), `/roofing/storm-damage`
+- [ ] H2 `Help with your insurance claim`
+- [?] Only what Highlander does (B7)
+- [ ] NC denied-claim cancellation-window sentence (spec wording)
+- [ ] Link /blog/roof-insurance-claim-process
+- [ ] CTA `Call (828) 524-7773 for a storm inspection` (A1)
+- [ ] No promises about approval rates
+
+### HL-10 · Realtor pre-listing inspections (P1)
+- [ ] `/request-inspection`: H2 `Selling a home? Pre-listing roof inspections`
+- [ ] What's checked
+- [?] Written report, turnaround (B8)
+- [ ] Form option "I'm a real estate agent" (check JobTread mapper allowed options first; no new field names, B1)
+- [ ] Link from `/roofing/property-managers`
+
+### HL-11 · Internal-link plan (P1), target ≥8 contextual inbound links each
+- [ ] /roofing/brava-synthetic ← highlands, cashiers, sapphire, lake-toxaway, lake-glenville town pages ("Brava synthetic shake"); /roofing; /roofing/residential; cedar blog posts
+- [ ] /roofing/residential ← /roofing, /roofing/roof-replacement, /blog/architectural-shingle-lifespan ("CertainTeed Landmark Pro")
+- [ ] /service-areas/waynesville-nc ← /service-areas hub, /roofing/metal ("Waynesville metal roofing"), /roofing/roof-replacement, /blog/attic-ventilation-waynesville-nc-winter, Asheville page (if HL-07)
+- [ ] /financing ← /roofing/roof-replacement, /roofing-cost-western-nc, /construction/additions, /construction/renovations ("financing options")
+- [ ] /service-areas/bryson-city-nc ← hub (one-line description), nearest towns ("Also near you"), county hub
+- [ ] /service-areas/cherokee-nc ← same
+- [ ] /service-areas/brevard-nc ← same
+- [ ] /service-areas/murphy-nc ← same
+- [ ] /service-areas/hayesville-nc ← same
+- [ ] /service-areas/lake-toxaway-nc ← same
+- [ ] /service-areas/scaly-mountain-nc ← same
+- [ ] /construction/basements ← /construction hub card + paragraph, /construction/renovations, projects
+- [ ] /construction/roof-and-addition ← same
+- [ ] /construction/kitchen-remodeling ← same (check: audit says these 301 to renovations; G1 no URL changes)
+- [ ] /construction/bathroom-remodeling ← same (same check)
+- [ ] /construction/outdoor-living/patios ← same
+- [ ] /construction/hardscape ← same
+- [ ] /construction/siding ← same
+- [ ] /construction/handyman ← same
+- [ ] /roofing/property-managers ← /roofing/commercial, /request-inspection (HL-10), /faq
+- [ ] /about ← homepage trust section ("about the team"), /reviews
+- [ ] /certifications ← homepage trust section ("our certifications"), /reviews
+- [ ] /careers ← in-body links
+- [ ] /community ← in-body links
+- [ ] Re-run crawl: every target ≥8
+
+### HL-12 · Town-page titles + H1s (P1)
+- [ ] /service-areas/cullowhee-nc `Cullowhee, NC Roofing & Roof Repair | Highlander`
+- [ ] /service-areas/dillsboro-nc `Dillsboro, NC Roofing & Roof Replacement | Highlander`
+- [ ] /service-areas/brevard-nc `Brevard, NC Roofers | Metal & Shingle Roofs | Highlander`
+- [ ] /service-areas/sapphire-nc `Sapphire, NC Roofing: Standing Seam & Brava | Highlander`
+- [ ] /service-areas/cherokee-nc `Cherokee, NC Roofing & Roof Repair | Highlander`
+- [ ] /service-areas/cashiers-nc `Cashiers, NC Roofers | Metal & Brava Shake | Highlander`
+- [ ] /service-areas/sylva-nc `Sylva, NC Roofers & Showroom | Highlander`
+- [ ] /service-areas/waynesville-nc `Waynesville, NC Roofers | Re-roofs & Metal | Highlander`
+- [ ] /service-areas/murphy-nc keep wording + ` | Highlander` if ≤60
+- [ ] /service-areas/hayesville-nc same
+- [ ] /service-areas/lake-toxaway-nc same
+- [ ] Cashiers H1 ≤60 chars, starts with town
+- [ ] Lake Toxaway H1 ≤60 chars, starts with town
+- [ ] Every town page: HL-05 hero
+- [ ] "Projects near [town]" only where real projects exist
+- [ ] No paragraphs copied between town pages (uniqueness check)
+- [ ] All titles pass `seo-length.ts` (≤60/65)
+
+### HL-13 · Town-named blog posts → town + service page links (P1), first paragraph, URLs/titles unchanged
+- [ ] /blog/seamless-gutters-highlands-nc → highlands-nc + /roofing/gutters
+- [ ] /blog/gutter-replacement-cashiers-nc → cashiers-nc + /roofing/gutters
+- [ ] /blog/gutter-installation-franklin-nc → franklin-nc + /roofing/gutters
+- [ ] /blog/best-roofing-materials-highlands-nc → highlands-nc + /roofing
+- [ ] /blog/roof-inspection-signs-sylva-nc → sylva-nc + /request-inspection or /roofing/roof-repair
+- [ ] /blog/attic-ventilation-waynesville-nc-winter → waynesville-nc + /roofing/roof-replacement
+- [ ] /blog/winter-roof-preparation-highlands → highlands-nc + /roofing/roof-repair
+- [ ] /blog/construction-services-franklin-nc → franklin-nc + /construction
+- [ ] /blog/outdoor-living-cashiers-nc-mountain-homes → cashiers-nc + /construction/outdoor-living
+- [ ] /blog/exterior-maintenance-checklist-highlands-nc → highlands-nc + matching service
+- [ ] /blog/construction-project-highlands-nc → highlands-nc + /construction
+- [ ] /blog/property-access-terrain-mountain-construction-cashiers-nc → cashiers-nc + /construction
+- [ ] /blog/highlands-nc-storm-damage-july-28-2026 → highlands-nc + /roofing/storm-damage
+- [ ] /blog/roofing-company-highlands-nc-local-factors → highlands-nc + /roofing (overlaps HL-04)
+- [ ] No new town-named posts created (G10)
+
+### HL-14 · Blog `ServiceCTA({service, town?})` (P1)
+- [ ] Build component: one sentence, Call button, estimate link, service-page link (labels from `cta-config.ts`, tracking via `data-gtm-*`)
+- [ ] Inserted after "Key Takeaways" and at end of each post:
+- [ ] /blog/roof-sheathing-thickness → /roofing/roof-replacement
+- [ ] /blog/roof-flashing-types → /roofing/roof-repair
+- [ ] /blog/class-4-shingles-cost → /roofing/residential (Landmark Pro)
+- [ ] /blog/roof-replacement-tax-deductible → /financing + /roofing/roof-replacement
+- [ ] /blog/pine-needles-on-roof → /roofing/gutters
+- [ ] /blog/gutter-hanger-types → /roofing/gutters
+- [ ] /blog/roof-ventilation-requirements → /roofing/roof-replacement
+- [ ] /blog/roof-valley-leak → /roofing/roof-repair
+- [ ] /blog/roof-insurance-claim-process → /roofing/storm-damage
+- [ ] /blog/roof-lifespan-mountain-home-wnc → /roofing/roof-replacement
+- [ ] /blog/shingle-blistering → /roofing/storm-damage
+- [ ] /blog/standing-seam-vs-exposed-fastener → /roofing/metal
+- [ ] /blog/deck-waterproofing-membrane → /construction/decks (check URL exists)
+- [ ] /blog/fascia-and-soffit-repair → /roofing/roof-repair
+- [ ] /blog/drip-edge-vs-gutter-apron → /roofing/gutters
+- [ ] /blog/metal-roof-noise → /roofing/metal
+- [ ] /blog/hip-roof-vs-gable-roof → /roofing/roof-replacement
+- [ ] /blog/metal-roof-colors → /roofing/metal
+- [ ] /blog/roof-snow-load-requirements → /roofing/metal
+- [ ] /blog/architectural-shingle-lifespan → /roofing/residential
+
+### HL-15 · Call tracking events (P1)
+- [ ] Find existing tracking layer (GTM/gtag helpers, `data-gtm-*`, `docs/analytics-events.md`)
+- [ ] Every `tel:` click → `phone_click` with `page_path`, `link_location`
+- [ ] `link_location` values: `header`
+- [ ] … `hero`
+- [ ] … `sticky_mobile`
+- [ ] … `body`
+- [ ] … `footer`
+- [ ] … `form_note`
+- [ ] Estimate form fires `generate_lead` with `form_location` (after storage only, B1.5)
+- [ ] No second tracking layer; no double counting (A8); Google Ads conversion tags untouched
+- [ ] Update `docs/analytics-events.md` + `docs/gtm-setup-needed.md`; document event names in PR
+- [ ] Verify in GA4 DebugView from preview (John/Andrew)
+
+### HL-16 · Remaining 404s (P2), `public/_redirects`, same mechanism as Nov 2026
+- [ ] `/guest-in-law-suites` → 301 `/construction/additions`
+- [ ] `/landscape-lighting` → 301 `/construction/outdoor-living`
+- [ ] `/wood-shake-installation` → 301 `/roofing/brava-synthetic`
+- [ ] Placed above the SPA rewrite; regression test; no chains
+
+### HL-17 · Transylvania County hub (P2, gated B9)
+- [?] John approves
+- [ ] New `/service-areas/county/transylvania-county` modeled on Macon/Jackson county pages
+- [ ] Links to Brevard, Lake Toxaway, Sapphire; unique copy
+- [ ] Sitemap + every generator; link from `/service-areas`
+
+### HL-18 · Commercial & specialty (P2, gated B10)
+- [?] Luke confirms product list
+- [ ] Rewrite `/roofing/commercial` to confirmed list (URL kept)
+- [ ] Rewrite `/roofing/specialty` to confirmed list (URL kept)
+
+### HL-19 · Project pages local proof (P2), each `/projects/*` (6 pages)
+- [ ] Town, exact product, scope, timeline on each
+- [ ] 6–10 photos following G7 (real photos needed from Highlander)
+- [ ] Customer quote only if real
+- [ ] Links to matching service and town pages
+
+### HL-20 · Schema touch-ups (P2)
+- [ ] Asheville in `areaServed` (only with HL-07)
+- [ ] Transylvania County (only with HL-17; note it's already in `countiesServed`)
+- [ ] Keep `alternateName` ["Highlander Roofing Services", "Highlander Roofing Services, Inc."] (verified present in `business.ts`)
+- [ ] No `aggregateRating` on LocalBusiness
+- [ ] Rich Results Test on all templates after HL-03/04/08
+
+---
+
+## E. §5 copy rules (check every new sentence)
+- [ ] Plain, local, specific; no hype words (except real credentials)
+- [ ] Product always named exactly
+- [ ] Every money page ends: one sentence + Call + Get my written estimate
+- [ ] "blog posts" in UI copy
+- [ ] No competitor/marketplace names; no prices not already on site
+- [ ] Also repo banned words (B3): architect/architecture, 24/7, GAF, dream home, top-rated, book now, get started, call now, click here, submit, free inspection/quote
+
+## F. §6 QA script
+- [ ] Save as `scripts/seo-qa.mjs` (spec version)
+- [ ] Run against local preview after every task
+- [ ] Run against prod after release
+
+## G. §7 Definition of done
+- [ ] QA script: 0 problems (or only reviewed comparison lines, listed)
+- [ ] All P0 and P1 merged and deployed; `/lp/*` untouched and 200
+- [ ] Changed-URL list handed to John for "Request indexing" (kept in §H below)
+- [ ] Re-crawl: Call button in first mobile viewport on every money and town page
+- [ ] Re-crawl: ≥8 contextual inbound links on every HL-11 target
+- [ ] Repo gates (B4): lint, test, build, seo:check, perf:check pass; release-log updated with rollback deployId
+
+## H. Changed URLs (for Search Console "Request indexing")
+_(append every URL whose content changed, with the task ID)_
