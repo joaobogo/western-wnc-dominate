@@ -96,7 +96,7 @@ const processSteps = [
   { number: "03", title: "System Recommendation & Proposal", description: "A clear, detailed proposal specifying the recommended system, materials, scope, timeline, warranty, and cost — with alternatives if appropriate." },
   { number: "04", title: "Pre-Construction Coordination", description: "We develop a work plan accounting for your schedule, tenant communication, material staging, equipment access, and phasing strategy." },
   { number: "05", title: "Execution & Quality Control", description: "Our crews execute the scope with daily oversight, quality checkpoints, and proactive communication. We don't leave until it's right." },
-  { number: "06", title: "Final Inspection & Handover", description: "Walk-through with your team, complete documentation package, warranty registration, and and a plan for scheduled roof checks if you want them." },
+  { number: "06", title: "Final Inspection & Handover", description: "Walk-through with your team, complete documentation package, warranty registration, and a plan for scheduled roof checks if you want them." },
 ];
 
 const trustProofs = [
