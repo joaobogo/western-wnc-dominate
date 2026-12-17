@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "step-flashing-vs-counter-flashing",
+    "slug": "step-flashing-vs-counter-flashing",
+    "title": "Step Flashing vs Counter Flashing: What Each Does",
+    "excerpt": "Learn how step flashing and counter flashing protect roof-to-wall joints, what North Carolina code requires, and which leak signs need attention.",
+    "category": "Maintenance",
+    "date": "2026-12-17",
+    "readTime": "12 min"
+  },
+  {
     "id": "written-roofing-estimate",
     "slug": "written-roofing-estimate",
     "title": "What a Written Roofing Estimate Should Include",
@@ -110,14 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Roofing",
     "date": "2026-12-03",
     "readTime": "11 min"
-  },
-  {
-    "id": "copper-chimney-flashing",
-    "slug": "copper-chimney-flashing",
-    "title": "Copper Chimney Flashing: Cost, Lifespan and Installation",
-    "excerpt": "What copper chimney flashing is, how it is installed, what it costs and how long it lasts, with guidance for Western North Carolina mountain homes.",
-    "category": "Roofing",
-    "date": "2026-12-02",
-    "readTime": "12 min"
   }
 ];

@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "step-flashing-vs-counter-flashing",
+    "title": "Step Flashing vs Counter Flashing: What Each Does",
+    "excerpt": "Learn how step flashing and counter flashing protect roof-to-wall joints, what North Carolina code requires, and which leak signs need attention.",
+    "category": "Maintenance",
+    "date": "2026-12-17",
+    "town": ""
+  },
+  {
     "slug": "written-roofing-estimate",
     "title": "What a Written Roofing Estimate Should Include",
     "excerpt": "Learn what a written roofing estimate should include: measured squares, materials, decking rates, exclusions and clear payment terms for Western NC homes.",

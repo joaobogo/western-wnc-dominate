@@ -1,3 +1,9 @@
+# December 17 approved flashing article release
+- [x] Prepare one exact approved slug, remove unsupported certification claim, and create an optimized illustrative cover in an isolated release copy.
+- [x] Verify supplied links, focused tests, changed-source lint and desktop/mobile rendering.
+- [ ] Finish full-suite and production SEO checks; report their results on the PR.
+- [ ] Open the required separate release PR; leave main untouched and do not merge or publish.
+
 # December 15 approved article release
 - [x] Merge PR #77 after its supported-runner production and SEO checks passed.
 - [x] Prepare four unique owner-approved slugs, covers under 200 KB, all supplied destinations, and regression tests on a separate article branch.

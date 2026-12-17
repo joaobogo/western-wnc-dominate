@@ -3,6 +3,7 @@ import { blogPosts } from "@/data/blogs";
 
 // Partner backlinks promised through BabyLoveGrowth; each article must keep its link.
 const REQUIRED: Record<string, string[]> = {
+  "step-flashing-vs-counter-flashing": ["arosbid.com"],
   "5-inch-vs-6-inch-gutters": ["ivanslandscaping.com"],
   "acv-vs-rcv-roof": ["rentriq.io"],
   "aluminum-vs-vinyl-soffit": ["workily.ie"],
