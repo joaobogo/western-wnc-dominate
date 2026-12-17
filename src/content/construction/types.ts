@@ -83,6 +83,12 @@ export interface ConstructionPageContent {
   angle?: { eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
   /** Optional second angle block (SEO round 3: "Outdoor living in Franklin"). */
   secondAngle?: { id?: string; eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
+  /** Site Fix Spec 17 Dec 2026 (HL-08): a third angle section, the same shape. */
+  thirdAngle?: { id?: string; eyebrow?: string; heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
+  /** HL-08: real project cards from src/data/projects.ts. */
+  projectProof?: { heading: string; intro?: string; slugs: string[] };
+  /** HL-08: "Where we work" with the five strongest town pages. */
+  whereWeWork?: { service: string; intro: string };
   serviceCards?: { heading: string; intro?: string; cards: ServiceCard[] };
   included?: { eyebrow?: string; heading: string; cards: IconCard[] };
   featuredProjects?: { heading: string; slugs: string[] };

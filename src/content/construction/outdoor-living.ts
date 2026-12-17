@@ -15,7 +15,7 @@ import patioSet from "@/assets/work/patio-cashiers-cover.webp?w=480;800&format=w
 /** /construction/outdoor-living, rebuilt as a short mini-hub (plan §4 row 5 and page notes 3 & 4). */
 export const outdoorLivingContent: ConstructionPageContent = {
   path: "/construction/outdoor-living",
-  title: "Deck Builder & Outdoor Living in Highlands, NC | Highlander",
+  title: "Porches, Decks & Outdoor Living in WNC | Highlander",
   description:
     "Custom decks, screened porches, covered patios and outdoor kitchens for Highlands, Cashiers and Western NC homes, roofed and flashed by our own roofers.",
   serviceName: "porch, deck or patio",
@@ -23,7 +23,7 @@ export const outdoorLivingContent: ConstructionPageContent = {
   areaServed: ["Cashiers", "Sylva"],
   breadcrumbs: [{ name: "Home", url: "/" }, constructionCrumb, { name: "Outdoor Living", url: "/construction/outdoor-living" }],
   hero: {
-    h1: "Outdoor Living Contractor in Western NC — Porches, Decks, Outdoor Kitchens & Fireplaces",
+    h1: "Outdoor Living Contractor in Western NC",
     subhead: "Outdoor rooms for mountain homes, built for rain, freeze-thaw and slopes, with the roof work done by roofers.",
     image: {
       src: heroImg,
@@ -82,13 +82,21 @@ export const outdoorLivingContent: ConstructionPageContent = {
       "Gas lines, GFCI circuits and water need permits and licensed trades, and we coordinate them inside one schedule. Stone, brick, stainless and sealed concrete winter well; anything that holds water cracks in freeze-thaw, so drainage is built into the base.",
     ],
   },
+  whereWeWork: {
+    service: "Porches and decks",
+    intro: "We build porches, decks and covered patios across Western North Carolina from Franklin and Sylva, including the Cashiers porch and patio and the Sylva deck shown on this page.",
+  },
   faqs: [
     {
       question: "Should I build a deck or a screened porch?",
       answer:
         "A deck is open and usually costs less; a screened porch adds a roof and screens so you can sit out in rain and bug season. We look at the site and how you want to use it before we recommend one.",
     },
-    permitFaq("decks, porches and patio roofs"),
+    {
+      // Site Fix Spec 17 Dec 2026 (HL-08)
+      question: "Do I need a permit for a deck in Macon County?",
+      answer: "Most new decks and deck rebuilds need a Macon County building permit, and so do porch and patio roofs. We confirm what your project needs during planning and coordinate the permits and inspections for the work we're hired to do; the same applies in Jackson County.",
+    },
     {
       question: "Which decking holds up best in the mountains?",
       answer:

@@ -32,6 +32,7 @@ import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 import HeroActions from "@/components/hero/HeroActions";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import { ProjectProof } from "@/components/seo/MoneyPageLocalSections";
 const faqs = [
   { q: "Are you a certified VELUX installer?", a: "Yes. Highlander is a VELUX Certified Installer — trained and accredited by VELUX to install their skylights and Sun Tunnels to manufacturer specification. That accreditation is what unlocks VELUX's installation warranty on top of the product warranty." },
   { q: "Do skylights leak?", a: "Properly installed VELUX skylights with their engineered flashing kit don't leak. Almost every leak we're called out to inspect traces back to a non-kit flashing job, an aging seal on a 20+ year unit, or surrounding roof failure — not the skylight itself." },
@@ -39,6 +40,8 @@ const faqs = [
   { q: "What are the signs a skylight needs replacing?", a: "Water stains on the shaft walls or ceiling around it, fog between the panes, cracked or hail-damaged glazing, and a unit 20 or more years old sitting under a roof you're about to replace. We inspect before recommending a full replacement, because some leaks are only flashing." },
   { q: "Can a skylight be added to an existing roof?", a: "In most cases, yes. We coordinate the cut, framing, flashing, and interior light shaft as a single scope so the skylight and the roof system are detailed together — not handed off between trades." },
   { q: "How long does a VELUX skylight last?", a: "VELUX deck-mounted skylights typically run 20–25 years before the seals and flashings warrant replacement. We document install date and unit IDs at handoff so future service work is straightforward." },
+  { q: "Can you put a skylight in a metal roof?", a: "Yes. VELUX makes flashing for metal roofs, matched to the panel profile. On standing seam the skylight is usually set on a curb and the seams under the flashing are handled one by one. It is simplest and driest when the skylight goes in with a new metal roof, so the opening is built into the panel layout instead of cut into finished panels." },
+  { q: "Can you replace a leaking skylight?", a: "Yes. We first find out whether the skylight itself, its flashing or the roof around it is leaking. A unit with failed seals, fogged glass or flashing that was never the manufacturer's kit is usually replaced with a new VELUX unit and its matching flashing kit; a sound unit with a local flashing problem can be reflashed." },
   { q: "Do you replace skylights during a roof replacement?", a: "We strongly recommend it. Reflashing an aging skylight under a brand-new roof is the most common source of preventable leaks we see in the field. Replacement is far cheaper now than a callback later." },
 ];
 
@@ -196,6 +199,23 @@ const Skylights = () => {
           </>
         }
         faq={
+          <>
+          {/* Site Fix Spec 17 Dec 2026 (HL-08) */}
+          <section className="section-padding bg-muted/20" aria-labelledby="skylights-metal-h">
+            <div className="container-tight max-w-4xl">
+              <h2 id="skylights-metal-h" className="text-2xl md:text-3xl font-heading font-bold mb-4">Skylights on standing seam roofs</h2>
+              <p className="text-muted-foreground mb-4 leading-relaxed">More of the roofs we install in the mountains are standing seam metal, and a skylight on one needs its own detail. The flashing has to match the panel profile, the skylight usually sits on a curb, and every seam that runs under the flashing has to be closed so water is steered around the opening and back onto the panels below.</p>
+              <p className="text-muted-foreground mb-4 leading-relaxed">The driest skylights we install on metal go in with the roof itself: one crew lays out the panels around the opening and flashes it as part of the same system, instead of cutting into finished panels later. If you are planning a <Link to="/roofing/metal" className="text-primary underline underline-offset-4">standing seam metal roof</Link>, plan the skylights with it.</p>
+              <p className="text-muted-foreground leading-relaxed">Our guide to <Link to="/blog/skylights-on-metal-roofs" className="text-primary underline underline-offset-4">skylights on metal roofs</Link> walks through panel types and flashing in detail.</p>
+            </div>
+          </section>
+
+          <ProjectProof
+            heading="Recent skylight projects"
+            intro="Near Lake Glenville we tore off an 80-plus-square wood shake roof, re-roofed it in Brava synthetic shake and installed 10 VELUX skylights as part of the same job."
+            slugs={["brava-synthetic-shake-glenville"]}
+          />
+
           <section className="section-padding bg-background">
             <div className="container-tight max-w-3xl">
               <h2 className="text-2xl md:text-3xl font-heading font-bold mb-6">Skylight FAQs</h2>
@@ -209,6 +229,7 @@ const Skylights = () => {
               </Accordion>
             </div>
           </section>
+          </>
         }
         coverage={
           <>
@@ -235,7 +256,7 @@ const Skylights = () => {
 
             <section className="section-padding bg-muted/20">
               <div className="container-tight">
-                <h2 className="text-2xl md:text-3xl font-heading font-bold mb-6">Skylight service across the Western NC mountains</h2>
+                <h2 className="text-2xl md:text-3xl font-heading font-bold mb-6">Where we work</h2>
                 <p className="text-muted-foreground mb-8 max-w-2xl">VELUX Certified skylight installation and repair throughout our {COUNTY_COUNT}-county service area in Western North Carolina.</p>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                   {towns.filter((t) => t.indexable !== false).map((t) => (

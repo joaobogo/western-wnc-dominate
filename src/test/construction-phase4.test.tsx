@@ -50,7 +50,8 @@ describe("Phase 4 content", () => {
       expect(routes).toContain(`path="${c.path}"`);
       expect(sitemap).toContain(`path: "${c.path}"`);
       expect(c.faqs.length).toBeGreaterThanOrEqual(4);
-      expect(c.faqs.length).toBeLessThanOrEqual(6);
+      // Site Fix Spec 17 Dec 2026 (HL-08) adds two FAQs to renovations.
+      expect(c.faqs.length).toBeLessThanOrEqual(c.path === "/construction/renovations" ? 8 : 6);
       expect(c.related).toHaveLength(3);
       for (const l of [...c.related, ...(c.serviceCards?.cards ?? []), ...(c.angle?.links ?? [])]) {
         const href = l.href.split("#")[0];
@@ -117,7 +118,8 @@ describe("Phase 4 pages render", () => {
       for (const f of c.faqs) expect(main.textContent).toContain(f.answer);
       expect(main.textContent).not.toMatch(/TODO/);
       if (c.hero.image.example) expect(main.textContent).toContain("Design example");
-      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(1300);
+      // HL-08 (17 Dec 2026) asks ≥1,400 words on renovations.
+      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(c.path === "/construction/renovations" ? 2200 : 1300);
       cleanup();
     });
   }

@@ -31,6 +31,7 @@ import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
 import HeroActions from "@/components/hero/HeroActions";
 import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
 const faqs = [
   { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch K-style seamless gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
   { q: "How much do new gutters cost in Western NC?", a: "Pricing is based on linear footage, drop count, material, and whether guards are added. We provide a tailored estimate after measuring your home." },
@@ -40,6 +41,10 @@ const faqs = [
   { q: "Do you install seamless gutters?", a: "Yes — seamless aluminum is our standard. Seams are the most common failure point on older gutter runs, so we roll continuous lengths on-site to match each elevation of the home." },
   { q: "Do you repair gutters in Western North Carolina?", a: "Yes. We reseal leaking seams and corners, rehang sagging runs, replace bent sections and reroute downspouts that dump water against the foundation. If a run has failed in several places, we show you photos and tell you plainly whether repair or a new seamless run makes more sense." },
   { q: "Which towns do you install seamless gutters in?", a: "Our main gutter area is Franklin, Highlands, Cashiers and Sylva, plus nearby towns such as Otto, Scaly Mountain, Sapphire, Lake Glenville, Cullowhee, Dillsboro and Bryson City. Call the office during business hours, Monday to Friday, 8 AM to 5 PM Eastern, and we will confirm your address." },
+  { q: "Are gutters necessary on a mountain home?", a: "On almost every one we see. Western NC roofs are steep and shed a lot of water fast, and without gutters it lands at the foundation, splashes the siding and trim, and freezes on steps and walkways in winter. A few homes with wide overhangs on well-drained ground can do without on some sides; we tell you where that is true." },
+  { q: "Can gutters cause roof leaks?", a: "They can. Clogged gutters hold water and debris at the eave, and in winter that water freezes and backs up under the shingles as an ice dam. Gutters hung without proper drip edge or gutter apron also let water run behind them into the fascia. Keeping them clear, with guards where the trees call for them, and detailing the eave correctly prevents both." },
+  { q: "Can you put gutters on a metal roof?", a: "Yes. Under a standing seam metal roof we plan the eave with the roof: hangers set closer where snow and ice load the edge, the gutter placed so a sliding load clears it, and snow guards on the roof where a slide would land on a walkway or deck." },
+  { q: "Can gutters be installed in winter?", a: "Yes, on dry days without ice on the eaves. Seamless aluminum gutters are rolled on site to length, so cold weather doesn't stop the work; snow, ice or freezing rain on the roof edge moves the visit to the next safe day." },
   { q: "Can you coordinate gutters with a new roof install?", a: "Yes. When we replace a roof, we detail the eaves, drip edge, and gutter attachment as one system. Gutters installed after a fresh roof by a separate crew often leak at the transition — we plan the two together." },
 ];
 
@@ -47,7 +52,7 @@ const Gutters = () => {
   return (
     <>
       <SEOHead
-        title="Seamless Gutters & Gutter Guards in Western NC | Highlander"
+        title="6-Inch Seamless Gutters in Western NC | Highlander"
         description="Seamless 6-inch K-style aluminum gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva, sized for Western NC mountain rainfall."
         path="/roofing/gutters"
         jsonLd={buildPageSchema({
@@ -218,6 +223,32 @@ const Gutters = () => {
         <WhoShowsUpLine />
         </>}
         faq={<>
+        {/* Site Fix Spec 17 Dec 2026 (HL-08): what we install, and where. */}
+        <section className="section-padding bg-background border-t border-border" aria-labelledby="gutters-how-h">
+          <div className="container-tight max-w-4xl">
+            <h2 id="gutters-how-h" className="section-heading mb-4">6-inch K-style aluminum, sized and hung for the mountains</h2>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              We install one gutter: seamless 6-inch K-style aluminum, rolled on site to the length of each run, with oversized 3x4 downspouts carried away from the foundation. A 6-inch gutter holds noticeably more water than a 5-inch one, which matters on steep roofs that empty a whole slope into a few corners during a mountain downpour. Our comparison of <Link to="/blog/5-inch-vs-6-inch-gutters" className="text-primary underline underline-offset-4">5-inch vs 6-inch gutters</Link> explains the difference.
+            </p>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              How a gutter is hung decides whether it survives its first heavy snow. We set hidden hangers closer together where snow and ice load the eaves; our guide to <Link to="/blog/gutter-hanger-types" className="text-primary underline underline-offset-4">gutter hanger types</Link> covers the options. At the roof edge, drip edge or gutter apron carries water into the gutter instead of behind it, and we detail that edge with the roof: see <Link to="/blog/drip-edge-vs-gutter-apron" className="text-primary underline underline-offset-4">drip edge vs gutter apron</Link>.
+            </p>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed">
+              Under a <Link to="/roofing/metal" className="text-primary underline underline-offset-4">standing seam metal roof</Link>, snow and ice slide off in sheets, so we plan the gutter position, hanger spacing and snow guards with the roof. Under tree cover we add micro-mesh or reverse-curve guards. If you are replacing the roof, we do the gutters in the same project so the eave is built once.
+            </p>
+          </div>
+        </section>
+
+        <WhereWeWork
+          service="Seamless gutters"
+          intro="We install and repair gutters across Western North Carolina from our Franklin and Sylva showrooms. Every job is measured on site and quoted in writing."
+        />
+        <ProjectProof
+          heading="Recent roofing projects"
+          intro="We haven't written up a gutter-only job yet. These are documented Highlander roofs by the same crews."
+          slugs={["standing-seam-metal-dark-bronze-highlands", "certainteed-landmark-weathered-wood-waynesville", "brava-synthetic-shake-glenville"]}
+        />
+
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10 md:mb-14">

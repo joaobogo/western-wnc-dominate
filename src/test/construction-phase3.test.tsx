@@ -93,7 +93,7 @@ describe("Phase 3 pages render", () => {
       expect(main.textContent).not.toMatch(/TODO/);
       if (c.hero.image.example) expect(main.textContent).toContain("Design example");
       // The December 2026 guide added 600–900 words to the thin screened porches page.
-      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(c.path === "/construction/screened-porches" ? 2200 : 1300);
+      expect((main.textContent ?? "").split(/\s+/).filter(Boolean).length).toBeLessThanOrEqual(["/construction/screened-porches", "/construction/outdoor-living"].includes(c.path) ? 2200 : 1300); // HL-08 (17 Dec 2026) asks ≥1,400 on outdoor living
       cleanup();
     });
   }
