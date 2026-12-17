@@ -319,24 +319,24 @@ Re-crawl of the prerendered build (in-body `<main>` links from indexable pages):
 - [x] /community ← in-body links
 - [x] Re-run crawl: every target ≥8
 
-### HL-12 · Town-page titles + H1s (P1)
-- [ ] /service-areas/cullowhee-nc `Cullowhee, NC Roofing & Roof Repair | Highlander`
-- [ ] /service-areas/dillsboro-nc `Dillsboro, NC Roofing & Roof Replacement | Highlander`
-- [ ] /service-areas/brevard-nc `Brevard, NC Roofers | Metal & Shingle Roofs | Highlander`
-- [ ] /service-areas/sapphire-nc `Sapphire, NC Roofing: Standing Seam & Brava | Highlander`
-- [ ] /service-areas/cherokee-nc `Cherokee, NC Roofing & Roof Repair | Highlander`
-- [ ] /service-areas/cashiers-nc `Cashiers, NC Roofers | Metal & Brava Shake | Highlander`
-- [ ] /service-areas/sylva-nc `Sylva, NC Roofers & Showroom | Highlander`
-- [ ] /service-areas/waynesville-nc `Waynesville, NC Roofers | Re-roofs & Metal | Highlander`
-- [ ] /service-areas/murphy-nc keep wording + ` | Highlander` if ≤60
-- [ ] /service-areas/hayesville-nc same
-- [ ] /service-areas/lake-toxaway-nc same
-- [ ] Cashiers H1 ≤60 chars, starts with town
-- [ ] Lake Toxaway H1 ≤60 chars, starts with town
-- [ ] Every town page: HL-05 hero
-- [ ] "Projects near [town]" only where real projects exist
-- [ ] No paragraphs copied between town pages (uniqueness check)
-- [ ] All titles pass `seo-length.ts` (≤60/65)
+### HL-12 · Town-page titles + H1s (P1) (see commit "HL-12")
+- [x] /service-areas/cullowhee-nc `Cullowhee, NC Roofing & Roof Repair | Highlander`
+- [x] /service-areas/dillsboro-nc `Dillsboro, NC Roofing & Roof Replacement | Highlander`
+- [x] /service-areas/brevard-nc `Brevard, NC Roofers | Metal & Shingle Roofs | Highlander`
+- [x] /service-areas/sapphire-nc `Sapphire, NC Roofing: Standing Seam & Brava | Highlander`
+- [x] /service-areas/cherokee-nc `Cherokee, NC Roofing & Roof Repair | Highlander`
+- [x] /service-areas/cashiers-nc `Cashiers, NC Roofers | Metal & Brava Shake | Highlander`
+- [x] /service-areas/sylva-nc `Sylva, NC Roofers & Showroom | Highlander`
+- [x] /service-areas/waynesville-nc `Waynesville, NC Roofers | Re-roofs & Metal | Highlander`
+- [x] /service-areas/murphy-nc keep wording + ` | Highlander` if ≤60: wording kept; with the suffix it is 70 chars, so the title fitter drops the suffix (same as before)
+- [x] /service-areas/hayesville-nc same (69 with suffix: kept as is)
+- [x] /service-areas/lake-toxaway-nc same (72 with suffix: kept as is)
+- [x] Cashiers H1 ≤60 chars, starts with town
+- [x] Lake Toxaway H1 ≤60 chars, starts with town
+- [x] Every town page: HL-05 hero
+- [x] "Projects near [town]" only where real projects exist (proof blocks only on the 9 towns with a real job in or near town, each labelled "Nearby — X" when not in town)
+- [x] No paragraphs copied between town pages (uniqueness check on the build: town body copy is unique; the only repeats are template lines: form text, drive-time widget, the one-line construction pointer, and the permit answer shared by towns in the same county)
+- [x] All titles pass `seo-length.ts` (≤60/65)
 
 ### HL-13 · Town-named blog posts → town + service page links (P1), first paragraph, URLs/titles unchanged
 - [ ] /blog/seamless-gutters-highlands-nc → highlands-nc + /roofing/gutters

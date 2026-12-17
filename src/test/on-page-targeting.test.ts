@@ -39,18 +39,26 @@ describe("homepage head (P3.6)", () => {
 // SEO handoff (30 Nov 2026), section 4: John wrote new titles and H1s for
 // Franklin, Highlands, Waynesville and Cashiers. Each renders in full (no cut
 // words) inside the 60-char guard; the brand suffix gives way to the keywords.
-const HANDOFF_HEADS: Record<string, { title: string; h1: string }> = {
+const HANDOFF_HEADS: Record<string, { title: string; h1: string | undefined }> = {
   // Franklin updated 5 Dec 2026 (John): Macon County added; "roofing macon nc" sat at position 8 in Search Console.
   // Site Fix Spec 17 Dec 2026 (HL-03): title, H1 and a separate subhead.
   "franklin-nc": { title: "Franklin, NC Roofers | Repair & Replacement | Highlander", h1: "Roofers in Franklin, NC" },
   "highlands-nc": { title: "Highlands, NC Roofers | Standing Seam & Brava | Highlander", h1: "Highlands, NC Roofers for the Plateau" },
-  "waynesville-nc": { title: "Waynesville NC Roofing Contractor: Historic Homes & Re-roofs", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
-  "cashiers-nc": { title: "Cashiers, NC Roofers: Roofs for Rain, Fog & Wooded Lots", h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home" },
+  "waynesville-nc": { title: "Waynesville, NC Roofers | Re-roofs & Metal | Highlander", h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska" },
+  "cashiers-nc": { title: "Cashiers, NC Roofers | Metal & Brava Shake | Highlander", h1: "Cashiers, NC Roofing for Rain, Fog and Wooded Lots" },
   // Round 2 (30 Nov 2026, evening).
-  "sylva-nc": { title: "Roofers in Sylva, NC: Showroom on Cross Stitch Mountain Rd", h1: "Roofers in Sylva, NC — Our Jackson County Showroom Is Right Here" },
+  "sylva-nc": { title: "Sylva, NC Roofers & Showroom | Highlander", h1: "Roofers in Sylva, NC — Our Jackson County Showroom Is Right Here" },
   "murphy-nc": { title: "Murphy, NC Roofing: Homes, Rentals & Hiwassee Lake Houses", h1: "Murphy, NC Roofing — From Town Center to Hiwassee Lake" },
   "hayesville-nc": { title: "Hayesville, NC Roofing & Lakefront Decks: Lake Chatuge", h1: "Hayesville, NC Roofing and Lakefront Building on Lake Chatuge" },
-  "lake-toxaway-nc": { title: "Lake Toxaway Roofing: Standing Seam & Shake for Lake Homes", h1: "Lake Toxaway, NC Roofing for Lake Homes — Metal, Brava Shake & Additions" },
+  "lake-toxaway-nc": { title: "Lake Toxaway Roofing: Standing Seam & Shake for Lake Homes", h1: "Lake Toxaway, NC Roofing: Metal, Brava Shake & Additions" },
+  // Site Fix Spec 17 Dec 2026 (HL-12): Waynesville, Cashiers and Sylva titles,
+  // Cashiers and Lake Toxaway H1s (≤60, town first), and the five below (their
+  // H1 stays the template default, so no h1 field in towns.ts).
+  "cullowhee-nc": { title: "Cullowhee, NC Roofing & Roof Repair | Highlander", h1: undefined },
+  "dillsboro-nc": { title: "Dillsboro, NC Roofing & Roof Replacement | Highlander", h1: undefined },
+  "brevard-nc": { title: "Brevard, NC Roofers | Metal & Shingle Roofs | Highlander", h1: undefined },
+  "sapphire-nc": { title: "Sapphire, NC Roofing: Standing Seam & Brava | Highlander", h1: undefined },
+  "cherokee-nc": { title: "Cherokee, NC Roofing & Roof Repair | Highlander", h1: undefined },
   // Round 5 (2 Dec 2026): "glenville roofing company" ranked #16 with no clicks.
   "lake-glenville-nc": { title: "Glenville Roofing Company | Lake Glenville, NC | Highlander", h1: "Glenville Roofing Company — Lake Glenville, NC" },
 };
@@ -98,7 +106,7 @@ describe("page-2 local searches (Oct 2026)", () => {
     // Handoff titles (30 Nov 2026) keep the searched words; the brand suffix gives way.
     ["highlands-nc", ["Highlands", "Roofers"]],
     ["franklin-nc", ["Franklin", "Roofers"]],
-    ["waynesville-nc", ["Waynesville", "Roofing"]],
+    ["waynesville-nc", ["Waynesville", "Roofers"]], // HL-12 (17 Dec 2026) spec title
   ])("%s title targets its search terms", (slug, terms) => {
     const rendered = normalizeTitle(town(slug).metaTitle);
     expect(rendered.length).toBeLessThanOrEqual(60);
