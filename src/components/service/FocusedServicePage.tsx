@@ -42,7 +42,7 @@ export interface FocusedServicePageProps {
   topic: ProofTopic;
   ctaId: string;
   /** Optional local-context section ("Kitchens in mountain homes"): heading + short paragraphs. */
-  local?: { heading: string; paragraphs: string[] };
+  local?: { heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
   /** Show "Where we work" with links to the main town pages. */
   showTowns?: boolean;
 }
@@ -130,6 +130,16 @@ export default function FocusedServicePage({ showReviews = true, showTowns = fal
                 {p.local.paragraphs.map((para) => (
                   <p key={para} className="text-[1.05rem] leading-relaxed text-foreground/90">{para}</p>
                 ))}
+                {p.local.links?.length ? (
+                  <p className="text-[1.05rem] leading-relaxed text-foreground/90">
+                    {p.local.links.map((l, i) => (
+                      <span key={l.href}>
+                        {i > 0 && " · "}
+                        <Link to={l.href} className="font-semibold text-primary underline underline-offset-4">{l.label}</Link>
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
               </div>
             </div>
           </section>

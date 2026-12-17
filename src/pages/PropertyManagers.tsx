@@ -35,6 +35,12 @@ const PropertyManagers = () => (
       paragraphs: [
         "HOA communities, condominiums, vacation rentals and small commercial buildings. Larger low-slope and commercial roofs are covered on the commercial roofing page.",
         "After a storm, the same office documents the damage in a format you can use for the claim conversation; see storm damage response.",
+        "Real estate agents use the same inspection before a home goes on the market, so the roof's condition is known before a buyer's inspector finds it.",
+      ],
+      // Site Fix Spec 17 Dec 2026 (HL-10)
+      links: [
+        { label: "Pre-listing roof inspections for agents", href: "/request-inspection#pre-listing" },
+        { label: "Storm damage response", href: "/roofing/storm-damage" },
       ],
     }}
     faqs={[
