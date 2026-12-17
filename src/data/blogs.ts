@@ -1,3 +1,4 @@
+import december17FlashingHero from "@/assets/blog/step-flashing-vs-counter-flashing-hero.webp";
 import december15Hero0 from "@/assets/blog/ridge-cap-options-hero.webp";
 import { isRecommendablePost } from "@/data/widget-excluded-posts";
 import december15Hero1 from "@/assets/blog/copper-gutters-patina-hero.webp";
@@ -122,6 +123,157 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "step-flashing-vs-counter-flashing",
+    title: "Step Flashing vs Counter Flashing: What Each Does",
+    excerpt: "Learn how step flashing and counter flashing protect roof-to-wall joints, what North Carolina code requires, and which leak signs need attention.",
+    category: "Maintenance",
+    date: "2026-12-17",
+    readTime: "12 min",
+    metaTitle: "Step Flashing vs Counter Flashing | Highlander",
+    metaDescription: "Learn how step flashing and counter flashing protect roof-to-wall joints, what North Carolina code requires, and which leak signs need attention.",
+    imageAlt: "Illustration of overlapping galvanized step flashing and counter flashing beside a brick chimney on a dimensional shingle mountain roof",
+    faqs: [{"question": "Can step flashing be used without counter flashing?", "answer": "Yes, when siding laps over the vertical leg, because the siding serves as the counter flashing. On masonry, stucco or any wall where the finish stops near the roof, step flashing alone leaves its top edge exposed, and a metal or membrane counter flashing is needed above it."}, {"question": "Is counter flashing the same as apron flashing?", "answer": "No. Apron flashing is a continuous bent piece that goes at the base of a wall at the top of a slope. Counter flashing is the cap that covers the upper edge of any base flashing, including apron and step pieces."}, {"question": "Can I just caulk a leaking flashing joint?", "answer": "Sealant can slow a drip, but it dries and cracks, and it doesn’t replace missing or poorly overlapped metal. A leak at a wall or chimney is normally fixed by resetting or replacing the metal, so have a roofer look at the joint before water reaches the sheathing."}, {"question": "How long does flashing last?", "answer": "Galvanized steel typically lasts 20 to 40 years , and aluminum somewhat less. Sealant and mortar at the counter flashing usually wear out sooner than the metal, so the joint is worth checking whenever the roof is inspected."}],
+    relatedServices: [{"label": "Roof Repair", "path": "/roofing/roof-repair"}, {"label": "Roof Replacement", "path": "/roofing/roof-replacement"}],
+    image: december17FlashingHero,
+    content: `Step flashing and counter flashing are two halves of one waterproofing detail. Step flashing is the row of small bent metal pieces woven into the shingles where a sloped roof runs into a wall, dormer or chimney. Counter flashing is the cap that sits over the top edge of that metal and keeps water from running behind it. If a contractor quotes both, that’s usually correct, not an upsell. If your roof meets a wall and only one is in place, that joint is where a leak is waiting.
+
+In the mountains the stakes are higher. Wind-driven rain, heavy moisture and big temperature swings put these joints under more stress than they’d see in a mild valley town. Highlander Building Services repairs and replaces roofs in Franklin, Highlands, Cashiers and Sylva, and this is the detail we look at first when a ceiling stain shows up beside a wall or chimney.
+
+[Roof Repair](https://highlandernc.com/roofing)
+
+## TL;DR
+
+- Step flashing is individual L-shaped metal pieces, one per shingle course, that run along the roof where it meets a vertical wall.
+- Counter flashing is the separate cap above the step flashing. It laps over it and is fastened only to the wall.
+- On a wood- or fiber-cement-sided wall, the siding can serve as the counter flashing. On brick, stone, stucco or an exposed wall, a metal counter flashing is needed.
+- Code calls for step flashing at least 4 inches high and 4 inches wide on a sidewall, in corrosion-resistant metal at least 0.019 inch thick.
+- Rust streaks, gaps at the masonry, lifted shingles and white staining are the signs to get a pro up there before the next heavy rain.
+
+## The difference in one picture
+
+Picture a one-story addition with its roof running into the side of the two-story house. Where the shingles stop and the wall begins, water runs down the wall and hits the roof. That joint needs two layers of defense.
+
+The first layer is step flashing. Each piece is a rectangle of metal bent at 90 degrees. One leg lies flat on the roof deck under the shingle, and the other leg turns up the wall. One piece goes in with every shingle course, so the metal looks like a staircase climbing the wall. Each piece overlaps the one below it, so water that gets past one shingle lands on metal and is carried down to the next shingle, then the next, then off the roof edge or into the gutter.
+
+The second layer is counter flashing. It sits higher on the wall and hangs over the vertical leg of the step flashing. Its job is to cover the top edge of the base metal and its fasteners so water running down the wall can’t slip behind it. The industry’s own glossary frames it exactly that way, as [formed metal that covers and protects the upper edge of a base flashing](https://understanding-roofing.com/roofing-101/flashing/), which is why the two aren’t interchangeable. One does the shedding, the other does the covering.
+
+## What step flashing has to do
+
+Step flashing handles the roof side of the joint. The U.S. Department of Energy says it belongs [any time a roof intersects a wall](https://bsesc.energy.gov/energy-basics/step-flashing-roof-wall-intersections), such as at a dormer, and that each piece should run at least 4 inches up the wall and at least 4 inches out along the roof deck, layered with the roof and wall drainage planes in shingle fashion.
+
+The shingle manufacturers’ trade group gives more precise sizing in its [residential roofing manual](https://www.asphaltroofing.org/wp-content/uploads/2018/03/Residential-Manual-Preview-pages-77-80.pdf): rectangular pieces at least 10 inches long and 2 inches wider than the shingle exposure, bent so that about 5 inches lie on the deck and 5 inches go up the wall. The flat leg is nailed to the roof. The wall leg is left unnailed, so the wall and roof can move a little independently without the nail heads becoming leak paths.
+
+Three things go wrong most often:
+
+1. **One long strip of bent metal instead of pieces.** A continuous L-shaped pan looks neat but has a single seam that depends on sealant. Woven step pieces give water several direction changes to defeat, and a pan gives it none.
+2. **Pieces nailed through the wall leg.** That pins the metal to the wall and defeats the movement allowance.
+3. **Missing kick-out flashing.** Where the roof edge ends at the wall, a diverter has to throw the water into the gutter instead of letting it run down behind the siding. The [Building America Solution Center](https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections) calls for step and kick-out flashing at all roof-wall intersections and has the site supervisor look at both during installation. A rotted corner of sheathing under a gutter end is the classic result when the kick-out is skipped.
+
+## What counter flashing has to do
+
+The wall side of the joint has two common versions, and which one you have decides what the counter flashing looks like.
+
+On a frame wall with siding, the siding itself usually does the job. The shingle manufacturers’ manual describes sidewall counter flashing as [the siding brought down a minimum of 2 inches](https://www.asphaltroofing.org/wp-content/uploads/2018/03/Residential-Manual-Preview-pages-77-80.pdf) over the vertical step-flashing legs. The Building America guidance adds that siding should be installed over the step flashing and [end at least 1 inch above the roof surface](https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections), so it doesn’t sit in standing water and wick moisture. That gap is where we see many do-it-yourself and low-bid jobs fail, with siding run all the way down onto the shingles.
+
+On brick, stone, block or stucco, the wall can’t be lapped over the metal, so a separate metal piece is added. Its upper edge goes into a mortar joint or a cut groove, called a reglet, and its lower section hangs over the step flashing. [Fine Homebuilding’s chimney guide](https://www.finehomebuilding.com/project-guides/roofing/installing-chimney-flashing) says counter flashing should overlap the base flashing by 4 inches, and that traditionally a mason removes mortar to a depth of 1-1/2 inches, inserts a folded lip, and packs it with lead and fresh mortar. The same source notes the counter flashing and base pieces overlap without being physically joined, so they can move independently.
+
+That last point is the reason there are two pieces. A roof and a wall settle, swell and shrink at different rates. One rigid piece fastened to both would eventually pull its own fasteners out or crack its sealant. Two pieces, each fastened to only one surface, let the joint flex and stay sealed.
+
+## Chimneys: where both show up together
+
+The chimney is the one place nearly every house has both. The Department of Energy describes a [three-part chimney flashing system](https://bsesc.energy.gov/energy-basics/waterproofing-chimneys): base flashing sealed to the roof underlayment with a full bed of mastic, step flashing woven in with the shingles along the chimney sides, and counterflashing embedded into the brick mortar joints and overlapping both. Where the chimney sits on the high side of the slope, a small saddle (a peaked diverter) is also needed so water doesn’t pond behind it.
+
+A reader who’s been told “your counter flashing is shot” often assumes the whole chimney needs rebuilding. Usually it doesn’t. Mortar erodes, the counter flashing pulls loose or the sealant dries out, and the repair is to re-cut the joint and set new metal, leaving the step flashing in place if it’s sound. We cover how that repair goes in our guides to [chimney flashing repair in Western NC](https://highlandernc.com/blog/chimney-flashing-repair) and [copper chimney flashing](https://highlandernc.com/blog/copper-chimney-flashing), which is worth a look if you want the metal to outlast the roof.
+
+## When you need step flashing, counter flashing, or both
+
+The choice comes down to what the wall is made of and where its finish stops.
+
+| Roof meets… | Step flashing | Counter flashing |
+| --- | --- | --- |
+| Wood, vinyl or fiber-cement siding | Yes, woven with every course | Siding laps over it and acts as counter flashing |
+| Brick, stone, block or stucco | Yes | Yes, a metal piece set into a mortar joint or reglet |
+| Chimney | Yes, along both sides | Yes, over the base and step pieces |
+| Wall where the cladding stops at or near the roof | Yes | Yes, add a metal or membrane cap |
+| Front wall at the top of a slope (headwall) | Continuous bent apron instead of steps | Yes, over the top edge |
+
+On the headwall row, the shingle manufacturers’ manual describes a [continuous bent strip](https://www.asphaltroofing.org/wp-content/uploads/2018/03/Residential-Manual-Preview-pages-77-80.pdf) that extends at least 5 inches up the wall and 4 inches onto the last shingle course. That’s apron flashing, which is a different piece from step flashing even though it sits at the same kind of joint.
+
+## What code requires
+
+The model residential code sets the baseline. The [2024 International Residential Code](https://codes.iccsafe.org/content/IRC2024P2/chapter-9-roof-assemblies) requires flashing at wall and roof intersections, at changes in roof slope or direction and around roof openings. For a sidewall, base flashing must be continuous or step flashing at least 4 inches high and 4 inches wide, directing water away from the wall onto the roof or into the gutter. Where anchored masonry veneer is present, counterflashing is required too. Metal flashing must be corrosion-resistant and not less than 0.019 inch thick, which is the 26-gauge galvanized sheet most roofers carry.
+
+North Carolina’s residential code [mirrors those provisions](https://up.codes/viewer/north_carolina/irc-2021/chapter/9/roof-assemblies), including the 4-by-4-inch sidewall flashing, counterflashing at masonry veneer and the 0.019-inch minimum. For asphalt shingles the state code also requires base and cap flashing [installed per the manufacturer’s instructions](https://codes.iccsafe.org/content/NCBC2018/chapter-15-roof-assemblies-and-rooftop-structures). That matters because a shingle warranty can depend on how the flashing was done, and the manufacturer’s installation sheet is part of the code.
+
+Which code edition applies to your job, and whether your county inspector looks at flashing on a re-roof, varies. Ask for the permit and inspection status on your written estimate rather than assuming.
+
+[Get directions](https://maps.app.goo.gl/1mShuJi2adw4facA7) · [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+## Materials: what holds up on a mountain roof
+
+Galvanized steel is the standard choice for residential flashing and is the metal the code language is built around. Aluminum is lighter and easy to bend, but it shouldn’t touch fresh mortar (the alkalinity corrodes it) or copper, where galvanic corrosion eats it. Copper costs more up front but is the one to pick when the roof itself is copper, standing seam or a high-end specialty material, because mixed metals on one roof cause trouble.
+
+The practical rule is to match the flashing metal to the roof and wall, and to size it for the shingle exposure. On a roof replacement, the flashing should go in new rather than being reused. Old step flashing is nailed under old shingles, and prying it out without bending or tearing it isn’t realistic, and reused metal has already had its years of weather.
+
+## Signs the joint is failing
+
+You can check from the ground, with binoculars, or from the attic. Look for:
+
+- Gaps or separations between the counter flashing and the masonry.
+- Rust streaks running down the chimney face or wall.
+- Lifted or curled shingles along the wall or chimney.
+- White, chalky staining (efflorescence) on brick below the counter flashing line.
+- Brown ceiling stains or damp insulation in the attic along the wall line.
+- Rotted trim or sheathing at the bottom corner where the roof ends at a wall.
+
+None of these require a ladder to notice, and none of them improve with time. Water finds the nail holes and the sheathing edge before it shows up inside. When it does show up, the damage is usually larger than the stain. Please don’t walk a mountain roof yourself after rain, frost or moss growth; it’s slick and the pitch is often steep. Have a roofer do the inspection.
+
+If you do find a problem, our pieces on [roof flashing types](https://highlandernc.com/blog/roof-flashing-types) and [roof flashing leaks in Western NC](https://highlandernc.com/blog/roof-flashing-leak) show what each failure looks like and how it’s repaired.
+
+## Reading an estimate for flashing
+
+A good estimate says what’s being replaced at each wall, chimney, dormer and skylight, which metal is going in, and whether counter flashing is metal, membrane or the siding. A one-line “flashing: included” tells you nothing about whether step pieces are being woven or a bent pan is being caulked. When you compare bids, line them up flashing line by flashing line, the way roofing bids are itemized in [roofing estimating software](https://arosbid.com/roofing-estimating-software), and ask the contractor to name the metal and gauge.
+
+When the roof covering is being replaced, price the new flashing as part of that job. Flashing is a small share of the total and a large share of the leaks, so it isn’t the place to save money.
+
+## Our perspective
+
+> Most leaks we get called about on mountain homes aren’t the shingles. They’re the places where a roof stops and something vertical starts: a stone chimney, a dormer cheek, a two-story wall over a porch roof. Those joints take the worst of the wind-driven rain and the freeze and thaw that Western North Carolina is known for, and they’re built by hand, one piece at a time.
+>
+> That’s why our estimates spell out the scope in writing, including each flashing detail, so you can see whether you’re getting woven step flashing and a proper counter flashing or a bead of caulk. You also get a single point of contact from the first walkthrough to the final inspection, and the work is done by our own in-house crews instead of passed to whoever’s available that week.
+>
+>  Our owner oversees the work directly, and that’s the accountability a transient or out-of-state crew can’t offer a homeowner who’ll still be on the same mountain next year.
+>
+> *Highlander Building Services*
+
+## Getting the joint done right
+
+If you’ve spotted a stain near a wall or chimney, or you’re planning a re-roof and want every roof-to-wall joint written into the scope, our [roof repair](https://highlandernc.com/roofing/roof-repair) and [roof replacement](https://highlandernc.com/roofing/roof-replacement) teams work across Franklin, Highlands, Cashiers and Sylva and provide detailed written estimates. For siding that meets the roof, our [exterior improvements](https://highlandernc.com/exterior-improvements) work covers the siding, trim and fascia that act as part of the flashing system.
+
+[+1 828 524 7773](tel:+18285247773) · [Call us](tel:+18285247773)
+
+## Sources
+
+- [Step Flashing at Roof-Wall Intersections, U.S. Department of Energy](https://bsesc.energy.gov/energy-basics/step-flashing-roof-wall-intersections)
+- [Waterproofing Chimneys, U.S. Department of Energy](https://bsesc.energy.gov/energy-basics/waterproofing-chimneys)
+- [Step and Kick-Out Flashing at Roof-Wall Intersections, Building America Solution Center](https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections)
+- [Residential Manual, Chapter 10, Asphalt Roofing Manufacturers Association](https://www.asphaltroofing.org/wp-content/uploads/2018/03/Residential-Manual-Preview-pages-77-80.pdf)
+- [Installing Chimney Flashing, Fine Homebuilding](https://www.finehomebuilding.com/project-guides/roofing/installing-chimney-flashing)
+- [2024 International Residential Code, Chapter 9](https://codes.iccsafe.org/content/IRC2024P2/chapter-9-roof-assemblies)
+- [North Carolina Residential Code, Chapter 9](https://up.codes/viewer/north_carolina/irc-2021/chapter/9/roof-assemblies)
+- [North Carolina State Building Code, Chapter 15](https://codes.iccsafe.org/content/NCBC2018/chapter-15-roof-assemblies-and-rooftop-structures)
+- [Roof Flashing Types and Locations](https://understanding-roofing.com/roofing-101/flashing/)
+- [Step Flashing vs Counter Flashing](https://shinglescience.com/articles/step-flashing-vs-counter-flashing/)
+- [Roofing Estimating Software](https://arosbid.com/roofing-estimating-software)
+
+## Recommended
+
+- [Roof Flashing Types: What Each Does & Where](https://highlandernc.com/blog/roof-flashing-types)
+- [Chimney Flashing Repair in Western NC](https://highlandernc.com/blog/chimney-flashing-repair)
+- [Copper Chimney Flashing: Cost & Lifespan](https://highlandernc.com/blog/copper-chimney-flashing)
+- [Roof Flashing Leak Repair in Western NC](https://highlandernc.com/blog/roof-flashing-leak)`,
+  },
   {
     slug: "ridge-cap-options",
     title: "Ridge Cap Options for Shingle and Metal Roofs",
