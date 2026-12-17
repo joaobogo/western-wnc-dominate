@@ -26,6 +26,8 @@ import { BLOG_CITY_LINKS, BLOG_RELATED_GUIDES } from "@/data/guide-links";
 import { BLOG_PRODUCT_NOTES } from "@/data/widget-excluded-posts";
 import BlogMidArticleCTA from "@/components/blog/BlogMidArticleCTA";
 import BlogClosingCTA from "@/components/blog/BlogClosingCTA";
+import ServiceCTA from "@/components/blog/ServiceCTA";
+import { BLOG_SERVICE_CTA } from "@/data/blog-service-cta";
 import BlogSidebarCTA from "@/components/blog/BlogSidebarCTA";
 import ArticleTOC, { type TocItem } from "@/components/blog/ArticleTOC";
 import QuickAnswer from "@/components/seo/QuickAnswer";
@@ -316,6 +318,7 @@ const BlogPostPage = () => {
   const takeaways = extractTakeaways(post.content);
   const internalLinks = getBlogInternalLinks(post);
   const blogCta = getBlogCta(post);
+  const serviceCta = BLOG_SERVICE_CTA[post.slug];
   const [contentTop, contentBottom] = splitContentAtMidpoint(post.content);
   const readMinutes = estimateReadTime(post.content);
   const toc = buildToc(post.content);
@@ -477,6 +480,9 @@ const BlogPostPage = () => {
                   </motion.div>
                 )}
 
+                {/* HL-14 (17 Dec 2026): service CTA right after Key Takeaways on the top-impression posts. */}
+                {serviceCta && <ServiceCTA position="top" service={serviceCta.service} extra={serviceCta.extra} town={post.town} />}
+
                 {/* Article content */}
                 <motion.div
                   initial={{ opacity: 0 }}
@@ -600,7 +606,12 @@ const BlogPostPage = () => {
 
                 {/* SEO Internal Linking Block — city, service, related blog, project, estimate */}
                 {/* Closing CTA — relevant service page + phone. Local link web stays below. */}
-                <BlogClosingCTA cta={blogCta} town={post.town} />
+                {/* HL-14: on the top-impression posts the service CTA is the closing CTA (one closing block, not two). */}
+                {serviceCta ? (
+                  <ServiceCTA position="end" service={serviceCta.service} extra={serviceCta.extra} town={post.town} />
+                ) : (
+                  <BlogClosingCTA cta={blogCta} town={post.town} />
+                )}
 
                 <BlogInternalLinksBlock links={internalLinks} town={post.town} />
 

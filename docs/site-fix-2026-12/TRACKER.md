@@ -356,29 +356,30 @@ Checked from the post source: the first body paragraph of all 14 posts links the
 - [x] /blog/roofing-company-highlands-nc-local-factors → highlands-nc + /roofing (overlaps HL-04)
 - [x] No new town-named posts created (G10)
 
-### HL-14 · Blog `ServiceCTA({service, town?})` (P1)
-- [ ] Build component: one sentence, Call button, estimate link, service-page link (labels from `cta-config.ts`, tracking via `data-gtm-*`)
-- [ ] Inserted after "Key Takeaways" and at end of each post:
-- [ ] /blog/roof-sheathing-thickness → /roofing/roof-replacement
-- [ ] /blog/roof-flashing-types → /roofing/roof-repair
-- [ ] /blog/class-4-shingles-cost → /roofing/residential (Landmark Pro)
-- [ ] /blog/roof-replacement-tax-deductible → /financing + /roofing/roof-replacement
-- [ ] /blog/pine-needles-on-roof → /roofing/gutters
-- [ ] /blog/gutter-hanger-types → /roofing/gutters
-- [ ] /blog/roof-ventilation-requirements → /roofing/roof-replacement
-- [ ] /blog/roof-valley-leak → /roofing/roof-repair
-- [ ] /blog/roof-insurance-claim-process → /roofing/storm-damage
-- [ ] /blog/roof-lifespan-mountain-home-wnc → /roofing/roof-replacement
-- [ ] /blog/shingle-blistering → /roofing/storm-damage
-- [ ] /blog/standing-seam-vs-exposed-fastener → /roofing/metal
-- [ ] /blog/deck-waterproofing-membrane → /construction/decks (check URL exists)
-- [ ] /blog/fascia-and-soffit-repair → /roofing/roof-repair
-- [ ] /blog/drip-edge-vs-gutter-apron → /roofing/gutters
-- [ ] /blog/metal-roof-noise → /roofing/metal
-- [ ] /blog/hip-roof-vs-gable-roof → /roofing/roof-replacement
-- [ ] /blog/metal-roof-colors → /roofing/metal
-- [ ] /blog/roof-snow-load-requirements → /roofing/metal
-- [ ] /blog/architectural-shingle-lifespan → /roofing/residential
+### HL-14 · Blog `ServiceCTA({service, town?})` (P1) (see commit "HL-14")
+`src/components/blog/ServiceCTA.tsx` + map in `src/data/blog-service-cta.ts`. On these 20 posts the service CTA *replaces* the generic closing CTA, so a post ends with one CTA block, not two (the mid-article and sidebar CTAs stay). No click handlers; tracking through `data-gtm-location` / `data-gtm-cta`.
+- [x] Build component: one sentence, Call button, estimate link, service-page link (labels from `cta-config.ts`, tracking via `data-gtm-*`)
+- [x] Inserted after "Key Takeaways" and at end of each post:
+- [x] /blog/roof-sheathing-thickness → /roofing/roof-replacement
+- [x] /blog/roof-flashing-types → /roofing/roof-repair
+- [x] /blog/class-4-shingles-cost → /roofing/residential (Landmark Pro)
+- [x] /blog/roof-replacement-tax-deductible → /financing + /roofing/roof-replacement
+- [x] /blog/pine-needles-on-roof → /roofing/gutters
+- [x] /blog/gutter-hanger-types → /roofing/gutters
+- [x] /blog/roof-ventilation-requirements → /roofing/roof-replacement
+- [x] /blog/roof-valley-leak → /roofing/roof-repair
+- [x] /blog/roof-insurance-claim-process → /roofing/storm-damage
+- [x] /blog/roof-lifespan-mountain-home-wnc → /roofing/roof-replacement
+- [x] /blog/shingle-blistering → /roofing/storm-damage
+- [x] /blog/standing-seam-vs-exposed-fastener → /roofing/metal
+- [x] /blog/deck-waterproofing-membrane → /construction/decks (URL checked: live)
+- [x] /blog/fascia-and-soffit-repair → /roofing/roof-repair
+- [x] /blog/drip-edge-vs-gutter-apron → /roofing/gutters
+- [x] /blog/metal-roof-noise → /roofing/metal
+- [x] /blog/hip-roof-vs-gable-roof → /roofing/roof-replacement
+- [x] /blog/metal-roof-colors → /roofing/metal
+- [x] /blog/roof-snow-load-requirements → /roofing/metal
+- [x] /blog/architectural-shingle-lifespan → /roofing/residential
 
 ### HL-15 · Call tracking events (P1)
 - [ ] Find existing tracking layer (GTM/gtag helpers, `data-gtm-*`, `docs/analytics-events.md`)

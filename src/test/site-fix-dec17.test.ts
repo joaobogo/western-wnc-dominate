@@ -228,3 +228,25 @@ describe("HL-05 hero CTA order and trust bar", () => {
     }
   });
 });
+
+describe("HL-14 blog service CTA", () => {
+  it("covers the 20 spec posts, each mapped to a live service page", async () => {
+    const { BLOG_SERVICE_CTA } = await import("@/data/blog-service-cta");
+    const { blogPosts } = await import("@/data/blogs");
+    expect(Object.keys(BLOG_SERVICE_CTA)).toHaveLength(20);
+    for (const slug of Object.keys(BLOG_SERVICE_CTA)) expect(blogPosts.some((p) => p.slug === slug), slug).toBe(true);
+    expect(BLOG_SERVICE_CTA["roof-replacement-tax-deductible"].extra?.href).toBe("/financing");
+    expect(BLOG_SERVICE_CTA["class-4-shingles-cost"].service).toBe("/roofing/residential");
+  });
+
+  it("renders after Key Takeaways and as the closing CTA, with no click handlers", () => {
+    const post = readFileSync("src/pages/BlogPost.tsx", "utf8");
+    expect(post.indexOf('<ServiceCTA position="top"')).toBeGreaterThan(post.indexOf("Key Takeaways"));
+    expect(post).toContain('<ServiceCTA position="end"');
+    const cta = readFileSync("src/components/blog/ServiceCTA.tsx", "utf8");
+    expect(cta).not.toMatch(/onClick/);
+    expect(cta).toContain("HERO_CTA.call");
+    expect(cta).toContain("HERO_CTA.estimate");
+    expect(cta).toContain('data-gtm-cta="request_inspection"');
+  });
+});
