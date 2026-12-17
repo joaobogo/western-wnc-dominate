@@ -1,13 +1,13 @@
 {
   "source": "scripts/generate-prerender-manifest.ts",
   "counts": {
-    "sitemap": 208,
+    "sitemap": 209,
     "coverageNoindex": 0,
     "counties": 1,
     "noindexTowns": 2,
     "noindexBlogPosts": 22,
     "noindexFunnels": 18,
-    "total": 251
+    "total": 252
   },
   "routes": [
     "/",
