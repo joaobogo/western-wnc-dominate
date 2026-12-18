@@ -127,7 +127,11 @@ export default defineConfig(({ mode }) => ({
           // its own. These three are dependencies of the link helpers above and
           // are used on every page, so they need their own home or every page
           // would import the blog library to reach them.
+          // widget-excluded-posts (HL-02) is read by blogs.ts and by internal-links
+          // alike. Without a home it went into blogs-data, and every page then
+          // downloaded the blog library (~500 KB) to reach a 2 KB filter.
           if (/\/src\/(data\/projects|data\/blog-index\.generated|lib\/internal-links)\.ts$/.test(p)) return "site-data";
+          if (/\/src\/data\/widget-excluded-posts\.ts$/.test(p)) return "site-data";
           // The 30 Nov 2026 merge list and the possessive helper import nothing and
           // are read by towns.ts, counties.ts and the service-town data alike.
           // Left without a chunk they were pulled into service-town-data, which
