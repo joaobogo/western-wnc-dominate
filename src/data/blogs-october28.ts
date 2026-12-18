@@ -172,8 +172,6 @@ If you are planning a replacement, repair or storm-damage response in Western NC
 
 - [How to Determine a Roofing Project Timeline (Contractor Guide 2026)](https://www.ilroofinginstitute.com/blog/roofing-project-timeline-guide)
 - [Residential Permits (City of Asheville)](https://www.ashevillenc.gov/department/development-services/residential-permits-and-development/)
-- [11 Warning Signs You Need a New Roof (Angi)](https://www.angi.com/articles/7-warning-signs-you-need-new-roof.htm)
-- [How Long Does It Take To Replace a Roof? (Angi)](https://www.angi.com/articles/how-long-replace-roof.htm)
 
 **Related reading:** [drywall and storm damage repair](https://tampakitchenandbath.com/drywall-and-hurricane-damage-repair)
 `,
@@ -238,7 +236,7 @@ That difference explains nearly everything else in this comparison. A downspout 
 
 ### Heavy rain and big roofs
 
-This is the deciding point in our region. [Downspouts are rated to handle much higher rainfall than rain chains](https://www.homebuilding.co.uk/advice/what-are-rain-chains), which effectively perform only in light to moderate rain. In a heavy storm, water can jump off a chain and spill over the gutter or splash against the wall. [Angi notes](https://www.angi.com/articles/what-rain-chain.htm) that rain chains are not the best solution if you live where high winds and heavy rainfall are common.
+This is the deciding point in our region. [Downspouts are rated to handle much higher rainfall than rain chains](https://www.homebuilding.co.uk/advice/what-are-rain-chains), which effectively perform only in light to moderate rain. In a heavy storm, water can jump off a chain and spill over the gutter or splash against the wall. That makes rain chains a poor fit where high winds and heavy rainfall are common, which describes much of our region.
 
 The larger the roof section feeding one outlet, the more that matters. A long, steep mountain roof sends a lot of water to a single corner very quickly.
 
@@ -262,7 +260,7 @@ Because the water arrives slowly, there is less force on the ground at the end. 
 
 ### Low clogging risk
 
-Chains do not trap leaves the way a narrow pipe can. That is a real advantage under oaks and poplars. Do not read it as no maintenance, though. [Angi points out](https://www.angi.com/articles/what-rain-chain.htm) that you still need to clean the gutters twice a year and inspect the base of the chain so the ground stays sloped and water does not pool near the foundation.
+Chains do not trap leaves the way a narrow pipe can. That is a real advantage under oaks and poplars. Do not read it as no maintenance, though. You still need to clean the gutters twice a year and inspect the base of the chain so the ground stays sloped and water does not pool near the foundation.
 
 ## The Hidden Problems Nobody Mentions at the Garden Center
 
@@ -326,7 +324,7 @@ If your roof is due for replacement or repair, bring up drainage at the estimate
 
 The best drainage still fails when it is neglected. A seasonal routine keeps both options working:
 
-- Clean gutters twice a year, as [Angi recommends](https://www.angi.com/articles/what-rain-chain.htm), and again after big leaf drops.
+- Clean gutters twice a year, and again after big leaf drops.
 - Flush downspouts with a hose and make sure buried pipe runs freely.
 - Check the chain's hanging point, anchor and any metal sleeves.
 - Look at the ground beneath for pooling, erosion or settled soil.
@@ -336,7 +334,6 @@ The best drainage still fails when it is neglected. A seasonal routine keeps bot
 
 - [What are rain chains and how do they compare to downspouts? (Homebuilding)](https://www.homebuilding.co.uk/advice/what-are-rain-chains)
 - [Rain Chain (Clemson HGIC)](https://hgic.clemson.edu/factsheet/rain-chain/)
-- [What Is a Rain Chain? Pros and Cons (Angi)](https://www.angi.com/articles/what-rain-chain.htm)
 - [Gutters and Downspouts (Building America Solution Center)](https://basc.pnnl.gov/resource-guides/gutters-and-downspouts?existing_homes=577)
 - [Foundation Drain Gutters Downspouts (Building Science Education)](https://bsesc.energy.gov/energy-basics/foundation-drain-gutters-downspouts)
 - [Chapter 4 Foundations: North Carolina Residential Code (UpCodes)](https://up.codes/viewer/north_carolina/irc-2021/chapter/4/foundations)
@@ -546,7 +543,7 @@ If you are planning soffit, fascia or trim work, we handle it as part of our [ex
 
 ## Start with the House, Not the Color Chart
 
-A chart shows you 30 or 100 swatches and no context. A better first question is what your house already looks like. Design guidance from [Angi](https://www.angi.com/articles/how-choose-between-metal-roof-colors.htm) points out that the best color is not one standard pick. It balances the home's style with the natural environment. Homes in mountainous, wooded settings often do well with earth tones such as forest green, dark brown, or slate gray, while modern designs often lean on matte black or charcoal for a sleek, high-contrast look.
+A chart shows you 30 or 100 swatches and no context. A better first question is what your house already looks like. The best color is not one standard pick. It balances the home's style with the natural environment. Homes in mountainous, wooded settings often do well with earth tones such as forest green, dark brown, or slate gray, while modern designs often lean on matte black or charcoal for a sleek, high-contrast look.
 
 That matches what we see on mountain homes around Franklin, Highlands, Cashiers, and Sylva. Before you look at any swatch, walk the property and note four things:
 
@@ -657,7 +654,6 @@ If you are comparing colors for a repair, replacement, or new build in Franklin,
 
 ## Sources
 
-- [How to Choose the Best Color For Your Metal Roof, Angi](https://www.angi.com/articles/how-choose-between-metal-roof-colors.htm)
 - [Metal Building Colors, Color Visualizer & Color Schemes, Buildings Guide](https://www.buildingsguide.com/design/metal-building-colors/)
 - [Why Data Center Energy Management Starts on the Roof, Roofing Contractor](https://www.roofingcontractor.com/articles/102474-why-data-center-energy-management-starts-on-the-roof)
 - [Cool Roofs, U.S. Department of Energy](https://www1.eere.energy.gov/wip/pdfs/20110411_cool_roofs.pdf)

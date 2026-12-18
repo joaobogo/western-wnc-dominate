@@ -26,7 +26,7 @@ const richAnswers: Record<string, ReactNode> = {
   ),
   "Does Highlander install metal roofing?": (
     <>
-      Yes. <Link to="/roofing/metal" className={linkClass}>Metal roofing options</Link> are among our most-installed systems for Western NC mountain homes. We install standing seam and exposed-fastener metal roofing with flashing details, fastening schedules, and underlayments sized for high-elevation wind, snow, and ice loading. Homeowners choose it for snow-shedding performance, high-wind protection, heat protection in summer, and long-lasting installations. For a deeper comparison, see our guide to <Link to="/blog/metal-vs-shingle-roof-western-nc" className={linkClass}>metal vs. shingle roofs in Western NC</Link>.
+      Yes. <Link to="/roofing/metal" className={linkClass}>Metal roofing options</Link> are among our most-installed systems for Western NC mountain homes. We install standing seam metal roofing with flashing details, fastening schedules, and underlayments sized for high-elevation wind, snow, and ice loading. Homeowners choose it for snow-shedding performance, high-wind protection, heat protection in summer, and long-lasting installations. For a deeper comparison, see our guide to <Link to="/blog/metal-vs-shingle-roof-western-nc" className={linkClass}>metal vs. shingle roofs in Western NC</Link>.
     </>
   ),
   "Does Highlander serve Franklin, Highlands, Cashiers, and Sylva?": (

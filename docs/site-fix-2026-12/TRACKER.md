@@ -15,14 +15,14 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 
 | # | Spec says | Existing rule says | Affects | Decision |
 |---|---|---|---|---|
-| A1 | Call button text `Call (828) 524-7773` | B6: phone CTA comes from `cta-config.ts` → `Call Direct: 828-524-7773`; never hard-code labels | HL-03, HL-05, HL-09, HL-14, §5 | [ ] Proposed: add the spec label to `cta-config.ts` once and use it everywhere, or keep the existing label |
-| A2 | Leave `[[CONFIRM: …]]` placeholders in copy | B3: placeholders are `{{NEEDS_HIGHLANDER: …}}`, logged in `docs/open-items.md`, and **must never ship to production** (build check) | HL-02, HL-03, HL-07, HL-09, HL-10 | [ ] Proposed: get the answers now (§B); any unanswered fact is left out of the copy rather than shipped as a placeholder |
-| A3 | Landmark Pro is the only shingle (G3) | Build brief C3 lists "Landmark Pro, Presidential, Grand Manor" | HL-02, HL-03, HL-08 | [ ] Proposed: the spec (newer, 17 Dec) wins |
-| A4 | Same CTA wording on every service/town page (HL-05) | Lovable memory: "each page has unique CTA language" | HL-05 | [ ] Proposed: call/estimate buttons identical (spec), tertiary link and closing sentence stay page-specific |
-| A5 | Edit `/front-desk` robots tag (HL-06) | B1.7: never touch `/front-desk/*` | HL-06 | [ ] Spec G8 explicitly allows the robots tag only; proceed with the robots tag and nothing else |
-| A6 | Trust bar "CertainTeed ShingleMaster Premier" | Owner item #5: CertainTeed tier wording still open; use the shared Premier badge and approved wording | HL-05 | [ ] Use the existing shared Premier badge/wording from `business.ts` |
+| A1 | Call button text `Call (828) 524-7773` | B6: phone CTA comes from `cta-config.ts` → `Call Direct: 828-524-7773`; never hard-code labels | HL-03, HL-05, HL-09, HL-14, §5 | [x] Applied: spec label `Call (828) 524-7773` lives once in `cta-config.ts` (`HERO_CTA`) and every hero and closing band reads it |
+| A2 | Leave `[[CONFIRM: …]]` placeholders in copy | B3: placeholders are `{{NEEDS_HIGHLANDER: …}}`, logged in `docs/open-items.md`, and **must never ship to production** (build check) | HL-02, HL-03, HL-07, HL-09, HL-10 | [x] Applied: unanswered facts are left out of the copy (e.g. B8 report format/turnaround); no placeholder ships |
+| A3 | Landmark Pro is the only shingle (G3) | Build brief C3 lists "Landmark Pro, Presidential, Grand Manor" | HL-02, HL-03, HL-08 | [x] Applied: the spec wins; Landmark Pro is the only shingle offered |
+| A4 | Same CTA wording on every service/town page (HL-05) | Lovable memory: "each page has unique CTA language" | HL-05 | [x] Applied: buttons identical, closing sentence page-specific |
+| A5 | Edit `/front-desk` robots tag (HL-06) | B1.7: never touch `/front-desk/*` | HL-06 | [x] Applied: robots header only (a51bc997) |
+| A6 | Trust bar "CertainTeed ShingleMaster Premier" | Owner item #5: CertainTeed tier wording still open; use the shared Premier badge and approved wording | HL-05 | [x] Applied: shared Premier wording from `business.ts` |
 | A7 | Asheville go-live (HL-07) | C5: Asheville dropped 15 Sep 2026; build nothing until John confirms in writing | HL-07, HL-11 (Asheville link), HL-20 | [x] John: **no Asheville** (17 Dec) |
-| A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [ ] Extend the existing helper/attributes only |
+| A8 | `phone_click` with `link_location` params (HL-15) | C6: `phone_click` exists (intent only), driven by `data-gtm-*`; never add manual tracking on elements with `data-gtm-cta` (double count) | HL-15 | [x] Applied: global listener extended, no handlers on tel links (2dab5f82) |
 | A9 | Not in spec: `business.ts` `description` (feeds schema on every page) says "cedar shake and Brava synthetic roofing" | G3 | HL-02 / HL-20 | [x] Already reads "Brava synthetic shake and slate" (HL-02 sweep) |
 | A10 | "architectural shingles" (G3, HL-02 Franklin row) | `src/test/banned-terms.test.ts` bans "architectural" in user-facing copy (owner brand rule) | all copy | [x] Use "dimensional" (the site's approved word): "CertainTeed Landmark Pro dimensional shingles" |
 
@@ -287,7 +287,7 @@ Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, 
 - [x] `/request-inspection`: H2 `Selling a home? Pre-listing roof inspections`
 - [x] What's checked
 - [?] Written report, turnaround (B8): still unanswered, so the section makes no report-format or turnaround claim
-- [~] Form option "I'm a real estate agent": lead payload and JobTread mapper are Lovable lane (G-rules: Claude Code never touches the mapper); sent to Lovable, see task log below
+- [~] Form option "I'm a real estate agent": lead payload and JobTread mapper are Lovable lane (G-rules: Claude Code never touches the mapper). Sent to Lovable 18 Dec (see task log at the end). Until it ships, the section tells agents to mention the listing in the message
 - [x] Link from `/roofing/property-managers`
 
 ### HL-11 · Internal-link plan (P1), target ≥8 contextual inbound links each (52a0167b)
@@ -478,3 +478,12 @@ _(append every URL whose content changed, with the task ID)_
 | /service-areas/cullowhee-nc, dillsboro-nc, brevard-nc, sapphire-nc, cherokee-nc, cashiers-nc, sylva-nc, waynesville-nc, lake-toxaway-nc (titles/H1s) | HL-12 |
 | /roofing/commercial, /roofing/specialty | HL-18, §5 |
 | /projects (deck and cedar tags) | HL-19 |
+
+## I. Follow-ups decided 18 Dec (from John's B4/B10 answers and G4)
+- [x] B10: natural cedar is not offered, so it came off `/construction/siding` (title, meta, hero, list, FAQ) and the `services.ts` siding entry. Fiber cement and trim lines kept. Job photo captions describing real cedar jobs kept (B3). B4 (exact siding products) still open for John
+- [x] B10: exposed-fastener metal is not on the product list, so the business description (schema/llms.txt), the homepage metal FAQ and the patio-roof FAQ now say standing seam only. Blog comparison posts about exposed fastener unchanged (comparisons). John can say if Highlander does install it and it goes back
+- [x] G4: Angi removed from the rain-chain, roof-timeline and metal-color posts (in-text attributions and source-list entries); the advice stays in Highlander's voice. The Angi profile link in schema `sameAs` is a citation, not page copy; kept, John's call
+- [x] "Copper accent" on the standing-seam Highlands project and copper ridge on the cedar estate: real job records, kept like B3
+
+## Lovable task log
+- 18 Dec: asked Lovable to add the "I'm a real estate agent" option to the inspection request form and carry it through the lead payload, notification and JobTread mapping (Lovable lane). Result: see below

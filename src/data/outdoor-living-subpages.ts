@@ -81,7 +81,7 @@ export const OUTDOOR_SUBPAGES: OutdoorSubPage[] = [
       { q: "Can you build a patio on a steep lot?", a: "Yes. Steep lots are the norm in our service area. The patio becomes a terrace with a retaining edge, and the design sets the levels, the steps and the drainage before any surface material is chosen." },
       { q: "Paver, stone or concrete: which lasts longest in Western NC?", a: "All three last when the base and drainage are right. Pavers and dry-laid stone tolerate freeze-thaw movement and can be lifted for repairs. Concrete is the most economical for large, simple shapes and needs properly placed control joints. We recommend based on the site and how the space will be used, not a default." },
       { q: "Can you add a roof over an existing patio?", a: "Usually. We check the patio's footing capacity and the attachment point on the house, then frame a roof that is flashed into the existing roofline. If the existing patio cannot carry posts, we add footings." },
-      { q: "Do you match the patio roof to my house roof?", a: "Yes. Standing seam metal, exposed-fastener metal or shingles to match the main roof, with the same underlayment and flashing standards we use on a roof replacement." },
+      { q: "Do you match the patio roof to my house roof?", a: "Yes. Standing seam metal or shingles to match the main roof, with the same underlayment and flashing standards we use on a roof replacement." },
       { q: "Do patios and patio roofs need a permit?", a: "A ground-level patio usually does not. An attached roof structure, a raised patio above a certain height, or anything with wiring or gas usually does. We confirm with the county and include the permit in the scope." },
     ],
     related: [

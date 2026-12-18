@@ -276,7 +276,7 @@ export const services: ServiceData[] = [
     title: "Siding & Exterior",
     headline: "Mountain-Grade Exterior Protection",
     subheadline: "Fiber cement, cedar, and premium trim systems engineered for Western NC's moisture and elevation.",
-    description: "Your home's exterior envelope is its first line of defense. We install premium siding systems like James Hardie fiber cement and natural cedar, ensuring proper moisture management and aesthetic continuity.",
+    description: "Your home's exterior envelope is its first line of defense. We install premium siding systems like James Hardie fiber cement, ensuring proper moisture management and aesthetic continuity.",
     icon: Shield,
     division: "construction",
     features: [
