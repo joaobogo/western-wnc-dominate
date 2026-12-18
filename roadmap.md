@@ -3,7 +3,8 @@
 - [x] Backfill exactly 12 real booked calls with outcome_at matching created_at; verify no qualifying booked appointment remains without an outcome.
 - [x] Save booked appointments as booked outcomes automatically and show each taker's unresolved calls older than one business day as needing a result.
 - [x] Pass 1,001 tests, changed-file lint, type checking, production bundle and desktop/phone browser QA without synthetic CRM writes; open PR #82 without merging or publishing.
-- [ ] Finish full release prerender/SEO and automated PR checks; review/merge and Netlify deployment await release approval.
+- [x] Complete full production build, all 253 prerendered routes and all 15 strict SEO checks.
+- [ ] Automated PR checks and review/merge; Netlify deployment awaits release approval.
 
 # HL-10 real estate agent inspection requests
 - [x] Add an optional agent checkbox only to the standalone inspection form, preserving three required contact fields and the hidden honeypot.
