@@ -2,9 +2,11 @@ import { useMemo, useState } from "react";
 import { addDays, callbacksDue, callPersonKey, missedPersonKey, personKey, scoreLabel, type PhonePerson, dayCounts, dayKey, goalStreak, OUTCOMES, tally, since, type CallRow, type Outcome } from "./tracker";
 import type { MyDay } from "./useMyDay";
 import { formatPhone } from "./scoring";
+import { olderThanOneBusinessDay } from "./business-time";
 
 const timeFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
 const whenFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" });
+const reviewFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 
 /** A local "tomorrow at 10:00" for the callback picker. */
 function defaultCallbackInput() {
@@ -189,7 +191,10 @@ export function MyDayCard({ myDay, person, onSwitch }: { myDay: MyDay; person: P
     const streak = goalStreak(dayCounts(mine, myMissed), person.daily_goal, today);
     const due = callbacksDue(myDay.calls, today);
     const missedToCall = myDay.missed.filter((m) => !m.called_back && dayKey(m.created_at) >= addDays(today, -2));
-    return { todayCalls, t, streak, due, missedToCall };
+    const needsResult = mine
+      .filter((c) => c.outcome === null && olderThanOneBusinessDay(c.created_at))
+      .sort((a, b) => a.created_at.localeCompare(b.created_at));
+    return { todayCalls, t, streak, due, missedToCall, needsResult };
   }, [myDay.calls, myDay.missed, person, today]);
 
   if (!myDay.loaded) {
@@ -245,6 +250,26 @@ export function MyDayCard({ myDay, person, onSwitch }: { myDay: MyDay; person: P
       </div>
 
       {missedOpen && <MissedCallForm onSave={(phone, note) => myDay.logMissed(phone, note, person)} onClose={() => setMissedOpen(false)} />}
+
+      {view.needsResult.length > 0 && (
+        <div className="mt-4">
+          <h3 className="hl-q">Needs a result ({view.needsResult.length})</h3>
+          <p className="text-[13px] mt-1 opacity-70">Your calls older than one business day with no outcome.</p>
+          <ul className="mt-2 grid gap-3">
+            {view.needsResult.map((c) => (
+              <li key={c.id} data-testid={`needs-result-${c.id}`} className="rounded-md border p-3" style={{ borderColor: "var(--hl-brass)" }}>
+                <div className="flex flex-wrap items-baseline gap-x-2 mb-2">
+                  <b className="text-[15px]">{callerName(c)}</b>
+                  {c.phone && <a className="underline text-[14px]" href={`tel:${c.phone}`}>{c.phone}</a>}
+                  {c.town && <span className="text-[14px] opacity-75">· {c.town}</span>}
+                  <span className="text-[13px] opacity-60">· {reviewFmt.format(new Date(c.created_at))}</span>
+                </div>
+                <OutcomePicker compact value={c.outcome} onChoose={(o, at) => myDay.setOutcome(c.id, o, at)} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {view.due.length > 0 && (
         <div className="mt-4">

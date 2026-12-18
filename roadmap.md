@@ -1,3 +1,9 @@
+# Front-desk call outcomes cleanup
+- [x] Verify and delete the four named test intake rows; the three linked JobTread jobs were already absent, so no blind CRM deletes were attempted.
+- [x] Backfill exactly 12 real booked calls with outcome_at matching created_at; verify no qualifying booked appointment remains without an outcome.
+- [ ] Save booked appointments as booked outcomes automatically and show each taker's unresolved calls older than one business day as needing a result.
+- [ ] Pass focused and full tests, type checking and browser QA without synthetic CRM writes; open a separate release PR without merging or publishing.
+
 # HL-10 real estate agent inspection requests
 - [x] Add an optional agent checkbox only to the standalone inspection form, preserving three required contact fields and the hidden honeypot.
 - [x] Carry a boolean through the shared lead payload and metadata to admin, office email, Teams and the exact JobTread requester note.

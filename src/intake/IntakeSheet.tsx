@@ -39,7 +39,7 @@ import {
   type LeadDraft,
   type MissingField,
 } from "./scoring";
-import { saveLead } from "./save";
+import { hasBookedAppointment, saveLead } from "./save";
 import { useReadySession } from "./session";
 import { useMyDay } from "./useMyDay";
 import { MyDayCard, OutcomePicker } from "./MyDayCard";
@@ -162,7 +162,7 @@ export default function IntakeSheet() {
       // Back to the start: a blank sheet under "Hi Frank" with the new count.
       // The lead is already saved and on its way to JobTread.
       setLead({ ...EMPTY_LEAD, takenBy: person.name });
-      setSavedOutcome(null);
+      setSavedOutcome(hasBookedAppointment(lead.appointment) ? "booked" : null);
       setMissing([]);
       setShowAppointment(false);
       setShowPoc(false);
