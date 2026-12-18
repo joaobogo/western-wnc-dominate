@@ -47,6 +47,12 @@ describe("canonical payload: county, context, timestamp", () => {
     const n = normalizeLeadPayload({ source: "inspection_form", source_context: "town_faq_cta" });
     expect(n.source_context).toBe("town_faq_cta");
   });
+  it("preserves the optional real-estate-agent choice as a boolean", () => {
+    const agent = normalizeLeadPayload({ source: "inspection_form", is_real_estate_agent: true });
+    const other = normalizeLeadPayload({ source: "inspection_form", is_real_estate_agent: false });
+    expect(agent.metadata.is_real_estate_agent).toBe(true);
+    expect(other.metadata.is_real_estate_agent).toBe(false);
+  });
 });
 
 describe("intake upload rules", () => {

@@ -96,6 +96,8 @@ export type CanonicalLeadPayload = {
    */
   decision_maker?: string | null;
   project_description?: string | null;
+  /** Optional inspection-request choice; persisted in metadata for office and CRM notes. */
+  is_real_estate_agent?: boolean | null;
 
   // ----- Scoring & context -----
   /** Computed from the other fields when omitted. */
@@ -328,6 +330,9 @@ export function normalizeLeadPayload(input: LeadPayload) {
     metadata: {
       ...(input.metadata ?? {}),
       ...(clean(input.decision_maker) ? { decision_maker: clean(input.decision_maker) } : {}),
+      ...(typeof input.is_real_estate_agent === "boolean"
+        ? { is_real_estate_agent: input.is_real_estate_agent }
+        : {}),
       ...(attachmentErrors.length ? { attachment_errors: attachmentErrors } : {}),
     },
   };

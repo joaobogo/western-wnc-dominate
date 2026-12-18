@@ -287,7 +287,7 @@ Pattern on each page: H2 "Where we work" (Franklin, Highlands, Cashiers, Sylva, 
 - [x] `/request-inspection`: H2 `Selling a home? Pre-listing roof inspections`
 - [x] What's checked
 - [?] Written report, turnaround (B8): still unanswered, so the section makes no report-format or turnaround claim
-- [~] Form option "I'm a real estate agent": lead payload and JobTread mapper are Lovable lane (G-rules: Claude Code never touches the mapper). Sent to Lovable 18 Dec (see task log at the end). Until it ships, the section tells agents to mention the listing in the message
+- [x] Form option "I'm a real estate agent": optional checkbox on the standalone form, boolean lead metadata, office email/Teams alerts, admin detail and exact JobTread requester note completed in the Lovable lane with mocked tests only
 - [x] Link from `/roofing/property-managers`
 
 ### HL-11 · Internal-link plan (P1), target ≥8 contextual inbound links each (52a0167b)
@@ -486,4 +486,4 @@ _(append every URL whose content changed, with the task ID)_
 - [x] "Copper accent" on the standing-seam Highlands project and copper ridge on the cedar estate: real job records, kept like B3
 
 ## Lovable task log
-- 18 Dec: asked Lovable to add the "I'm a real estate agent" option to the inspection request form and carry it through the lead payload, notification and JobTread mapping (Lovable lane). Result: see below
+- 18 Dec: asked Lovable to add the "I'm a real estate agent" option to the inspection request form and carry it through the lead payload, notification and JobTread mapping (Lovable lane). Result: completed on this branch without synthetic storage or CRM submissions; PR #80 remains unmerged.

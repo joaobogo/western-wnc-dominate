@@ -126,7 +126,7 @@ function adminLink(table: string, id: unknown): string {
     : `${SITE}/admin/leads`;
 }
 
-function buildLeadMessage(kind: string, row: Record<string, any>, table = "leads") {
+export function buildLeadMessage(kind: string, row: Record<string, any>, table = "leads") {
   const name = row.name || "Name not provided";
   const town = row.property_town || row.town || "";
   const service =
@@ -152,6 +152,12 @@ function buildLeadMessage(kind: string, row: Record<string, any>, table = "leads
     line("Address", row.property_address),
     line("Service", service),
     line("Project type", row.project_type),
+    line(
+      "Requester",
+      row.is_real_estate_agent === true || row.metadata?.is_real_estate_agent === true
+        ? "Real estate agent (pre-listing inspection)"
+        : "",
+    ),
     line("Urgency", row.urgency),
     line("Timeline", row.timeline),
     line("Lead score", `${score}/100`),

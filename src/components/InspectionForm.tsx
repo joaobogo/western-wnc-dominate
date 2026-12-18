@@ -89,9 +89,10 @@ interface InspectionFormProps {
 /**
  * Canonical first-contact estimate form.
  *
- * Only three fields are visible before durable storage: first name, email
- * and phone. Service/town/page context is inferred from the page and
- * attribution instead of blocking the homeowner with qualification questions.
+ * Only three contact fields are visible before durable storage: first name,
+ * email and phone. The standalone page adds one optional agent checkbox.
+ * Service/town/page context is inferred from the page and attribution instead
+ * of blocking the homeowner with qualification questions.
  */
 const InspectionForm = ({ variant = "section", townName, county }: InspectionFormProps) => {
   const navigate = useNavigate();
@@ -104,6 +105,7 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
     firstName: "",
     email: "",
     phone: "",
+    isRealEstateAgent: false,
   });
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -171,6 +173,7 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
       landing_page: isPage ? "request_estimate" : "embedded_estimate",
       consent_given: true,
       consent_text: CONSENT,
+      is_real_estate_agent: formData.isRealEstateAgent,
       metadata: {
         service_intent: category,
         form_location: isPage ? "request_estimate_page" : "embedded_estimate",
@@ -313,7 +316,7 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
                 <Honeypot id={`${FORM_ID}-website`} value={honeypot.value} onChange={honeypot.setValue} />
                 <div className="mb-6">
                   <p className="text-caption font-body font-bold uppercase tracking-[0.16em] text-[hsl(var(--gold-ink))]">
-                    Three fields · one step
+                    {isPage ? "Three contact fields · one optional choice" : "Three fields · one step"}
                   </p>
                   <p className="mt-2 font-heading text-2xl font-bold text-white">
                     How should Highlander reach you?
@@ -419,6 +422,27 @@ const InspectionForm = ({ variant = "section", townName, county }: InspectionFor
                       {contact.errorFor("phone")}
                     </InlineFieldError>
                   </div>
+
+                  {isPage && (
+                    <div className="flex min-h-12 items-center gap-3 border border-white/15 bg-white/[0.03] px-4 py-3">
+                      <input
+                        id="estimate-real-estate-agent"
+                        name="is_real_estate_agent"
+                        type="checkbox"
+                        checked={formData.isRealEstateAgent}
+                        onChange={(event) =>
+                          setFormData((current) => ({
+                            ...current,
+                            isRealEstateAgent: event.target.checked,
+                          }))
+                        }
+                        className="h-5 w-5 shrink-0 accent-[hsl(var(--gold-ink))]"
+                      />
+                      <label htmlFor="estimate-real-estate-agent" className="font-body text-sm text-white">
+                        I'm a real estate agent
+                      </label>
+                    </div>
+                  )}
                 </div>
 
                 <button

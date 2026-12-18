@@ -3,6 +3,7 @@ import {
   buildJobCustomFieldValues,
   buildLocationCustomFieldValues,
   buildPayload,
+  buildStructuredFields,
   countNoteWrites,
   scrubDescription,
 } from "./index.ts";
@@ -72,6 +73,30 @@ Deno.test("budget and insurance sections are omitted when not provided", () => {
   const note = (buildPayload({ ...stormRow, metadata: {} }, "lead") as any).note as string;
   assertEquals(note.includes("\nBudget\n"), false);
   assertEquals(note.includes("\nInsurance\n"), false);
+});
+
+Deno.test("real estate agent requests add only the requester note", () => {
+  const row = {
+    ...stormRow,
+    source: "inspection_form",
+    metadata: { ...stormRow.metadata, is_real_estate_agent: true },
+  };
+  const payload = buildPayload(row, "lead") as any;
+  const nonAgentPayload = buildPayload({
+    ...row,
+    metadata: { ...row.metadata, is_real_estate_agent: false },
+  }, "lead") as any;
+  assert(payload.note.includes("Requester: real estate agent (pre-listing inspection)"));
+  assertEquals(payload.structured, nonAgentPayload.structured);
+});
+
+Deno.test("the requester note is absent when the optional choice is false", () => {
+  const note = (buildPayload({
+    ...stormRow,
+    source: "inspection_form",
+    metadata: { ...stormRow.metadata, is_real_estate_agent: false },
+  }, "lead") as any).note as string;
+  assertEquals(note.includes("Requester:"), false);
 });
 
 Deno.test("lead notes are written exactly once, on the Job custom field", () => {

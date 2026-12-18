@@ -1,3 +1,9 @@
+# HL-10 real estate agent inspection requests
+- [x] Add an optional agent checkbox only to the standalone inspection form, preserving three required contact fields and the hidden honeypot.
+- [x] Carry a boolean through the shared lead payload and metadata to admin, office email, Teams and the exact JobTread requester note.
+- [x] Pass 992 website tests, seven backend tests, type checking, production build and desktop/phone browser QA; no synthetic data reached storage or JobTread.
+- [x] Add the change to PR #80's branch without merging or publishing it.
+
 # December 17 approved flashing article release
 - [x] Prepare one exact approved slug, remove unsupported certification claim, and create an optimized illustrative cover in an isolated release copy.
 - [x] Verify supplied links, focused tests, changed-source lint and desktop/mobile rendering.
