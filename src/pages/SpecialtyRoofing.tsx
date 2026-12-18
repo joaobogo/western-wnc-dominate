@@ -159,8 +159,8 @@ const SpecialtyRoofing = () => {
                           </motion.h2>
                         </div>
 
-                        <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-body-lg md:text-body-xl text-white/85 max-w-xl mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
-                          Specialty roofing for custom homes, visually distinctive properties, and projects where precision and aesthetics matter as much as weather protection. Brava synthetic shake and slate, standing seam metal and VELUX skylights on complex rooflines, built to be seen.
+                        <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-body-lg md:text-body-xl text-white/85 max-w-xl mb-6 md:mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
+                          Brava synthetic shake and slate, standing seam metal and VELUX skylights on complex rooflines, for custom homes where looks matter as much as weather protection.
                         </motion.p>
 
                         <HeroActions location="specialty_hero" />
