@@ -107,7 +107,7 @@ const RequestInspection = () => {
               You get photos of what we find and our written findings, the same documentation we give property managers and HOA boards. If something needs fixing, we price the repair in writing so it can go into the listing plan.
             </p>
             <p className="text-muted-foreground font-body leading-relaxed">
-              Agents: send the request with the form above and mention the listing in your message, or call {PHONE_DISPLAY}. We also work with <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">property managers and HOAs</Link>.
+              Agents: tick "I'm a real estate agent" on the form above, or call {PHONE_DISPLAY}. We also work with <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">property managers and HOAs</Link>.
             </p>
           </div>
         </section>
