@@ -13,7 +13,7 @@ import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
 import { TrustSidebar } from "@/components/trust";
-import { getBlogBySlug, blogPosts, linkableBlogPosts } from "@/data/blogs";
+import { getBlogBySlug, blogPosts, recommendableBlogPosts } from "@/data/blogs";
 import { projectDetails } from "@/data/projects";
 import { FeaturedProjects } from "@/components/FeaturedProjects";
 import { getBlogInternalLinks } from "@/lib/blog-internal-links";
@@ -23,8 +23,11 @@ import { getBlogLocalLinkWeb } from "@/lib/local-link-graph";
 import { getBlogCta } from "@/lib/blog-cta";
 import { BLOG_SERVICE_LINKS } from "@/data/blog-service-links";
 import { BLOG_CITY_LINKS, BLOG_RELATED_GUIDES } from "@/data/guide-links";
+import { BLOG_PRODUCT_NOTES } from "@/data/widget-excluded-posts";
 import BlogMidArticleCTA from "@/components/blog/BlogMidArticleCTA";
 import BlogClosingCTA from "@/components/blog/BlogClosingCTA";
+import ServiceCTA from "@/components/blog/ServiceCTA";
+import { BLOG_SERVICE_CTA } from "@/data/blog-service-cta";
 import BlogSidebarCTA from "@/components/blog/BlogSidebarCTA";
 import ArticleTOC, { type TocItem } from "@/components/blog/ArticleTOC";
 import QuickAnswer from "@/components/seo/QuickAnswer";
@@ -315,14 +318,15 @@ const BlogPostPage = () => {
   const takeaways = extractTakeaways(post.content);
   const internalLinks = getBlogInternalLinks(post);
   const blogCta = getBlogCta(post);
+  const serviceCta = BLOG_SERVICE_CTA[post.slug];
   const [contentTop, contentBottom] = splitContentAtMidpoint(post.content);
   const readMinutes = estimateReadTime(post.content);
   const toc = buildToc(post.content);
-  const relatedPosts = linkableBlogPosts()
+  const relatedPosts = recommendableBlogPosts()
     .filter((p) => p.slug !== slug && (p.category === post.category || p.town === post.town))
     .slice(0, 3);
   if (relatedPosts.length < 3) {
-    const extra = linkableBlogPosts().filter((p) => p.slug !== slug && !relatedPosts.find((r) => r.slug === p.slug)).slice(0, 3 - relatedPosts.length);
+    const extra = recommendableBlogPosts().filter((p) => p.slug !== slug && !relatedPosts.find((r) => r.slug === p.slug)).slice(0, 3 - relatedPosts.length);
     relatedPosts.push(...extra);
   }
 
@@ -444,6 +448,14 @@ const BlogPostPage = () => {
             <div className="grid lg:grid-cols-3 gap-10 lg:gap-14">
               {/* Main content */}
               <div className="lg:col-span-2">
+                {BLOG_PRODUCT_NOTES[post.slug] && (
+                  <p data-product-note className="mb-8 border-l-4 border-primary bg-secondary/60 px-5 py-4 font-body text-base leading-relaxed text-foreground">
+                    {BLOG_PRODUCT_NOTES[post.slug].text}{" "}
+                    <Link to={BLOG_PRODUCT_NOTES[post.slug].href} className="font-semibold text-primary underline underline-offset-4">
+                      {BLOG_PRODUCT_NOTES[post.slug].anchor}
+                    </Link>
+                  </p>
+                )}
                 {QuestionVisual && <QuestionVisual />}
                 {/* Key Takeaways */}
                 {takeaways.length > 0 && (
@@ -467,6 +479,9 @@ const BlogPostPage = () => {
                     </div>
                   </motion.div>
                 )}
+
+                {/* HL-14 (17 Dec 2026): service CTA right after Key Takeaways on the top-impression posts. */}
+                {serviceCta && <ServiceCTA position="top" service={serviceCta.service} extra={serviceCta.extra} town={post.town} />}
 
                 {/* Article content */}
                 <motion.div
@@ -591,7 +606,12 @@ const BlogPostPage = () => {
 
                 {/* SEO Internal Linking Block — city, service, related blog, project, estimate */}
                 {/* Closing CTA — relevant service page + phone. Local link web stays below. */}
-                <BlogClosingCTA cta={blogCta} town={post.town} />
+                {/* HL-14: on the top-impression posts the service CTA is the closing CTA (one closing block, not two). */}
+                {serviceCta ? (
+                  <ServiceCTA position="end" service={serviceCta.service} extra={serviceCta.extra} town={post.town} />
+                ) : (
+                  <BlogClosingCTA cta={blogCta} town={post.town} />
+                )}
 
                 <BlogInternalLinksBlock links={internalLinks} town={post.town} />
 
@@ -618,6 +638,8 @@ const BlogPostPage = () => {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {projectDetails
                       .filter(p => !post.town || p.location.includes(post.town))
+                      // HL-02/HL-04: posts recommend installed-product work, not the real-cedar job record.
+                      .filter(p => !p.newWorkNote)
                       .slice(0, 2)
                       .map(project => (
                         <Link 

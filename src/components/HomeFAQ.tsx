@@ -26,12 +26,12 @@ const richAnswers: Record<string, ReactNode> = {
   ),
   "Does Highlander install metal roofing?": (
     <>
-      Yes. <Link to="/roofing/metal" className={linkClass}>Metal roofing options</Link> are among our most-installed systems for Western NC mountain homes. We install standing seam and exposed-fastener metal roofing with flashing details, fastening schedules, and underlayments sized for high-elevation wind, snow, and ice loading. Homeowners choose it for snow-shedding performance, high-wind protection, heat protection in summer, and long-lasting installations. For a deeper comparison, see our guide to <Link to="/blog/metal-vs-shingle-roof-western-nc" className={linkClass}>metal vs. shingle roofs in Western NC</Link>.
+      Yes. <Link to="/roofing/metal" className={linkClass}>Metal roofing options</Link> are among our most-installed systems for Western NC mountain homes. We install standing seam metal roofing with flashing details, fastening schedules, and underlayments sized for high-elevation wind, snow, and ice loading. Homeowners choose it for snow-shedding performance, high-wind protection, heat protection in summer, and long-lasting installations. For a deeper comparison, see our guide to <Link to="/blog/metal-vs-shingle-roof-western-nc" className={linkClass}>metal vs. shingle roofs in Western NC</Link>.
     </>
   ),
   "Does Highlander serve Franklin, Highlands, Cashiers, and Sylva?": (
     <>
-      Yes. Franklin is our home base, and we regularly work in <Link to="/service-areas/highlands-nc" className={linkClass}>Highlands</Link>, Cashiers, Sylva, Waynesville, Bryson City, Hayesville, Murphy, and the surrounding mountain communities including Scaly Mountain, Otto, and Lake Glenville. See our <Link to="/blog/best-roofing-materials-highlands-nc" className={linkClass}>guide to the best roofing materials for Highlands NC</Link> for a local material breakdown.
+      Yes. Franklin is our home base, and we regularly work in <Link to="/service-areas/highlands-nc" className={linkClass}>Highlands</Link>, Cashiers, Sylva, Waynesville, <Link to="/service-areas/bryson-city-nc" className={linkClass}>Bryson City</Link>, <Link to="/service-areas/cherokee-nc" className={linkClass}>Cherokee</Link>, <Link to="/service-areas/brevard-nc" className={linkClass}>Brevard</Link>, <Link to="/service-areas/hayesville-nc" className={linkClass}>Hayesville</Link>, <Link to="/service-areas/murphy-nc" className={linkClass}>Murphy</Link>, and the surrounding mountain communities including Scaly Mountain, Otto, and Lake Glenville. See our <Link to="/blog/best-roofing-materials-highlands-nc" className={linkClass}>guide to the best roofing materials for Highlands NC</Link> for a local material breakdown.
     </>
   ),
   "Can Highlander help with construction and design services?": (

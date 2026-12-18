@@ -1,7 +1,9 @@
 import { blogIndex } from "@/data/blog-index.generated";
 
-// Folded posts (canonicalTo set, P3.5) never appear in link blocks.
-const blogPosts = blogIndex.filter((p) => !p.canonicalTo);
+import { isRecommendablePost } from "@/data/widget-excluded-posts";
+
+// Folded posts (canonicalTo set, P3.5) and off-list product posts (HL-02) never appear in link blocks.
+const blogPosts = blogIndex.filter((p) => !p.canonicalTo && isRecommendablePost(p));
 import { projectDetails } from "@/data/projects";
 
 export type LeadCategory = "roofing" | "construction" | "general";

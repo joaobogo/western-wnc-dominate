@@ -25,7 +25,8 @@ export const SERVICE_RELATED_GUIDES: Record<string, GuideLink[]> = {
   "/roofing/metal": [{ href: "/blog/metal-shingles-vs-standing-seam", anchor: "metal shingles vs. standing seam" }],
   "/roofing/storm-damage": [{ href: "/blog/storm-chaser-roofing", anchor: "how to spot storm-chaser roofers" }],
   "/roofing/roof-repair": [{ href: "/blog/brown-ceiling-stains", anchor: "what brown ceiling stains mean" }],
-  "/roofing/specialty": [{ href: "/blog/copper-roof-lifespan", anchor: "how long a copper roof lasts" }],
+  // HL-18 (17 Dec 2026): copper is not offered; point to the Brava comparison instead.
+  "/roofing/specialty": [{ href: "/blog/brava-synthetic-vs-cedar-shake-vs-slate-wnc", anchor: "Brava vs cedar shake vs slate" }],
   "/roofing/roof-replacement": [
     { href: "/blog/roof-underlayment-types", anchor: "roof underlayment types compared" },
     { href: "/blog/roof-lifespan-mountain-home-wnc", anchor: "roof lifespan in Western NC by material" },

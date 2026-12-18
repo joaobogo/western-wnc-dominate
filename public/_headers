@@ -52,3 +52,12 @@
   X-Robots-Tag: noindex, nofollow
 /seo-monitoring
   X-Robots-Tag: noindex, nofollow
+# Staff-only receptionist app (SPA shell, never prerendered). Without this the
+# shell's homepage robots/canonical tags were all a crawler saw (HL-06, 17 Dec 2026).
+/front-desk
+  X-Robots-Tag: noindex, nofollow
+/front-desk/*
+  X-Robots-Tag: noindex, nofollow
+# Guided construction builder: a form tool, kept out of the index but its links followed (HL-06).
+/construction-builder
+  X-Robots-Tag: noindex, follow

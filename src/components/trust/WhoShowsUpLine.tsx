@@ -12,6 +12,15 @@ const WhoShowsUpLine = ({ className = "" }: { className?: string }) => (
     <Link to="/team" className="font-semibold text-primary underline underline-offset-4">
       Meet the team
     </Link>
+    {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+    , read{" "}
+    <Link to="/about" className="font-semibold text-primary underline underline-offset-4">
+      about Highlander
+    </Link>{" "}
+    or see{" "}
+    <Link to="/certifications" className="font-semibold text-primary underline underline-offset-4">
+      our certifications
+    </Link>
     .
   </p>
 );

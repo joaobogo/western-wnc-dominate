@@ -2,6 +2,19 @@
 
 Running list, newest first. Nothing here changes the ad URLs.
 
+
+## Dec 17, 2026 — Site Fix Spec HL-15 (call and lead parameters)
+
+Nothing changes in which events fire or how often (one tap = one `phone_click`, one lead = one `generate_lead`). Two parameters are added:
+
+- **`phone_click` → `link_location`**: `header`, `hero`, `sticky_mobile`, `body`, `footer` or `form_note` (the "Prefer to talk? Call …" line under every estimate form). `page_path` was already sent.
+- **`generate_lead` → `form_location`**: which form produced the lead (`request_estimate_page`, `embedded_estimate`, `contact_page`, `fast_lead_form`, landing-page locations, `chatbot`).
+
+To do in GTM / GA4 (Andrew):
+1. In the GA4 event tags for `phone_click` and `generate_lead`, pass `link_location` and `form_location` as event parameters (Data Layer Variables of the same name).
+2. In GA4 → Admin → Custom definitions, register both as event-scoped custom dimensions.
+3. Check them in GA4 DebugView from the Netlify deploy preview of this branch. **Don't touch the Google Ads conversion tags.**
+
 ## Nov 17, 2026 — Phase 2 (landing page v2, `/lp/construction` first)
 
 ### 1. Phone-click counts drop by about half. This is a fix, not a loss.

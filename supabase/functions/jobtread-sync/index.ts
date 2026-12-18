@@ -619,6 +619,9 @@ function buildHumanNoteLines(row: LeadRow, attachments?: AttachmentInfo): string
 
   section("Project Summary");
   kv("Service Category", row.service_category);
+  if (row.is_real_estate_agent === true || meta.is_real_estate_agent === true) {
+    lines.push("Requester: real estate agent (pre-listing inspection)");
+  }
   // Front desk calls carry the same job type in all three fields; say it once.
   const sameAs = (v: any, ...others: any[]) => others.some((o) => humanizeValue(o) === humanizeValue(v));
   if (!sameAs(row.project_type, row.service_category)) kv("Project Type", row.project_type);

@@ -17,7 +17,7 @@ const HERO = "/media/highlander-renovated-kitchen-living.webp";
  */
 export const renovationsContent: ConstructionPageContent = {
   path: "/construction/renovations",
-  title: "Home Renovations in Highlands & Franklin, NC | Highlander",
+  title: "Home Renovations in Franklin & Highlands, NC | Highlander",
   description:
     "Whole-home and interior renovations in Franklin, Highlands, Cashiers and Western NC. Indoor work runs all winter, while you're away for the season.",
   serviceName: "renovation",
@@ -85,6 +85,31 @@ export const renovationsContent: ConstructionPageContent = {
       { label: "Basement finishing", href: "/construction/basements" },
     ],
   },
+  // Site Fix Spec 17 Dec 2026 (HL-08): scheduling, real proof and where we work.
+  thirdAngle: {
+    id: "plan-winter-build-spring",
+    eyebrow: "Scheduling",
+    heading: "Plan in winter, build in spring",
+    paragraphs: [
+      "Mountain construction has a season. Indoor renovations run all winter, but anything that opens the outside of the house, such as an addition, new windows, a porch or a roof tie-in, goes best once the hard freezes and snow are behind us. The owners who build in spring are the ones who planned over the winter.",
+      "Winter is when the walk-through, the layout, your selections and the written scope come together, and when county permit review runs. Design is drawn first, so by the time the weather turns the plan is approved and the materials are ordered. Inside work can start right away; outside work is ready to go when the ground and the roof allow.",
+      "If the renovation grows into more room, an addition is planned the same way, with the roof tie-in done by our own roofers. Financing may be available, subject to credit approval, and it helps to know the numbers before the scope is final.",
+    ],
+    links: [
+      { label: "Home additions", href: "/construction/additions" },
+      { label: "Financing options", href: "/financing" },
+      { label: "Design & planning", href: "/construction/design" },
+    ],
+  },
+  projectProof: {
+    heading: "Recent construction projects",
+    intro: "We don't have a renovation written up with photos yet. This Franklin addition is the most recent construction job we've documented from start to finish.",
+    slugs: ["living-room-addition-franklin", "deck-railing-rebuild-sylva"],
+  },
+  whereWeWork: {
+    service: "Renovations",
+    intro: "Our crews renovate homes across Western North Carolina from Franklin and Sylva. These are the towns we work in most.",
+  },
   cost: {
     heading: "What a renovation costs",
     ranges: [],
@@ -102,7 +127,14 @@ export const renovationsContent: ConstructionPageContent = {
       question: "Can you renovate in winter?",
       answer: "Yes. Indoor work carries on through the winter. Deliveries on steep or icy driveways are planned ahead.",
     },
-    financingFaq,
+    {
+      question: "Are home additions worth it?",
+      answer: "For many owners an addition is the way to get the room they need without leaving a house and lot they love. Whether it is worth it for you depends on the lot, the structure and the budget, which is what the walk-through and written scope answer. See how we build home additions.",
+    },
+    {
+      question: "Can you finance a renovation?",
+      answer: financingFaq.answer,
+    },
   ],
   related: [
     { label: "All construction services", href: "/construction", description: "Additions, porches, decks and remodels" },

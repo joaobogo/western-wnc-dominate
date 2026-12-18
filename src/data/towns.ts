@@ -18,6 +18,8 @@ export interface TownData {
    * Contractor & Builder" heading.
    */
   h1?: string;
+  /** Optional line under the H1 (Site Fix Spec 17 Dec 2026: H1 + subhead on the core towns). */
+  heroSubhead?: string;
   /**
    * Indexation control (Task 7, 7 Sep 2026 work order). Defaults to true.
    * `false` → the page renders robots "noindex,follow", stays reachable and
@@ -51,7 +53,7 @@ export const townLocalRelevance: Record<string, string> = {
   "cashiers-nc":
     "Cashiers properties sit in a temperate rainforest zone — wooded lots, premium finishes, 80+ inches of rain, and persistent fog on the Highlands-Cashiers Plateau. As a roofing contractor and builder, Highlander helps Cashiers homeowners with roof replacement, moisture management, gutter optimization, and exterior construction designed to protect mountain properties and high-end home investments across the Plateau.",
   "franklin-nc":
-    "Based in Franklin, Highlander Building Services serves Macon County with a full range of roofing services: shingle roof installation, cedar shake work, standing seam metal, repairs, gutters and fascia, and construction built for mountain weather and curb appeal. The showroom gives local homeowners a direct place to call or visit when discussing a project.",
+    "Based in Franklin, Highlander Building Services serves Macon County with a full range of roofing services: CertainTeed Landmark Pro shingle roofs, standing seam metal, Brava synthetic shake, repairs, gutters and fascia, and construction built for mountain weather and curb appeal. The showroom gives local homeowners a direct place to call or visit when discussing a project.",
   "sylva-nc":
     "Sylva blends historic downtown homes, university rentals, and hillside residences across Jackson County — and valley moisture, fog, and humidity make roof and exterior choices matter. Highlander supports Sylva homeowners and property owners with roof repair and replacement, gutter work, historic-sensitive exterior renovations, and reliable commercial maintenance.",
   "bryson-city-nc":
@@ -132,10 +134,12 @@ export const allTowns: TownData[] = [
     population: "~1,100 (Full-time)",
     description: "At over 4,118 feet elevation, Highlands estates face some of the Southeast's most aggressive weather patterns. We specialize in high-velocity wind protection and premium synthetic roofing designed to protect your home from the plateau's unique exposure.",
     features: ["Elevation-rated systems", "Design", "Storm damage recovery", "Premium Brava installers"],
-    // 60 chars after the brand is shortened; adds "Roofing" for "highlands roofing" searches.
-    metaTitle: "Highlands, NC Roofers — Standing Seam, Brava Shake & Cedar | Highlander",
-    h1: "Highlands, NC Roofing for the Plateau — Metal, Brava Shake & Cedar",
-    metaDescription: "Roofs for the Highlands plateau at 4,118 ft: standing seam metal, Brava synthetic shake and cedar. Estate projects, and photo updates for owners who are away.",
+    // Site Fix Spec 17 Dec 2026 (HL-04): no "Cedar" in title, H1 or meta (G3).
+    // The spec's meta ran 180 characters; trimmed to 157 with the same points.
+    metaTitle: "Highlands, NC Roofers | Standing Seam & Brava | Highlander",
+    h1: "Highlands, NC Roofers for the Plateau",
+    heroSubhead: "Standing seam metal and Brava synthetic shake built for 4,118 ft",
+    metaDescription: `Standing seam metal, Brava synthetic shake (cedar or slate look) and Landmark Pro roofs in Highlands, NC. Photo updates for owners away. Call ${PHONE_DISPLAY}.`,
     housingProfile: "High-end estate homes, historic summer cottages, and gated club communities on the Highlands Plateau.",
     climateExposure: "Extreme high-altitude weather: 80+ inches of rain, heavy ice loading, and high UV levels that test standard roofing systems.",
     localVibe: "A world-class resort destination where design integrity, attention to detail, and high-performance materials are the baseline expectation for every project.",
@@ -155,8 +159,8 @@ export const allTowns: TownData[] = [
     description: "Cashiers sits in a temperate rainforest zone, demanding superior moisture management. Every roof assembly we build is engineered to handle 80+ inches of wind-driven rain, with attic ventilation matched to the fog and humidity, while maintaining the high-end rustic aesthetic of the plateau.",
     features: ["Design", "Engineered deck expansions", "Moisture-resistant materials", "Gutter optimization"],
     // 58 chars so the service differentiator survives the 60-char title guard.
-    metaTitle: "Cashiers, NC Roofers — Roofs for Rain, Fog & Wooded Lots | Highlander",
-    h1: "Cashiers, NC Roofing — Built for Rain, Fog and the Trees Around Your Home",
+    metaTitle: "Cashiers, NC Roofers | Metal & Brava Shake | Highlander",
+    h1: "Cashiers, NC Roofing for Rain, Fog and Wooded Lots",
     metaDescription: `Cashiers, Lake Glenville and Sapphire roofing: moisture-proof underlayment, debris-ready gutters and Brava shake or slate. Licensed NC builder, ${LICENSE_NUMBER}.`,
     housingProfile: "Rustic luxury residences and expansive seasonal mountain estates across the Cashiers Plateau.",
     climateExposure: "Temperate rainforest conditions: Persistent moisture, 80+ inches of rain, and low-visibility fog that require advanced drainage.",
@@ -176,10 +180,11 @@ export const allTowns: TownData[] = [
     elevation: "2,119 ft",
     description: `Our hometown market. Based at ${FRANKLIN_STREET} in Franklin, Highlander serves family homes, valley farms, and ridge-top residences across Macon County.`,
     features: ["Franklin walk-in showroom", "Residential roofing", "Construction", "Family-owned since 2017"],
-    // 51 chars; targets "roofers franklin" + "roofing macon nc" (GSC Dec 2026: Macon queries sat at position 8).
-    metaTitle: `Roofers in Franklin, NC & Macon County | Highlander`,
-    h1: `Roofers in Franklin, NC — Roofing Across Macon County Since 2017`,
-    metaDescription: `Macon County roofers at ${FRANKLIN_STREET}, Franklin, since 2017: roof repair, replacement and metal roofing from Otto to Cartoogechaye. Call ${PHONE_DISPLAY}.`,
+    // Site Fix Spec 17 Dec 2026, HL-03 (John): 55 chars; the subhead carries Macon County.
+    metaTitle: `Franklin, NC Roofers | Repair & Replacement | Highlander`,
+    h1: `Roofers in Franklin, NC`,
+    heroSubhead: "Roof repair, replacement and metal roofing across Macon County",
+    metaDescription: `Roof repair, replacement and standing seam metal in Franklin and Macon County. CertainTeed Landmark Pro, 6" gutters, written estimates. Call ${PHONE_DISPLAY}.`,
     housingProfile: "Traditional single-family homes, ridgetop residences, and historic valley farmhouses across Macon County.",
     climateExposure: "Challenging seasonal swings and high winds channeled through the Little Tennessee River Valley.",
     localVibe: "A stable, year-round community where local accountability, quality of work and family-business reliability are the primary priorities.",
@@ -199,7 +204,7 @@ export const allTowns: TownData[] = [
     description: "From historic downtown renovations to commercial maintenance programs, our Sylva operations serve as a critical hub for Jackson County's diverse roofing and construction needs.",
     features: ["Historic home expertise", "Commercial maintenance", "Jackson County hub", "Rental property service"],
     // 56 chars so the service differentiator survives the 60-char title guard.
-    metaTitle: `Roofers in Sylva, NC — Showroom on ${SYLVA.streetAddress.replace(/^\d+\s+/, "")} | Highlander`,
+    metaTitle: "Sylva, NC Roofers & Showroom | Highlander",
     h1: "Roofers in Sylva, NC — Our Jackson County Showroom Is Right Here",
     metaDescription: `Sylva roofers with a showroom at ${SYLVA.streetAddress}. Roof repair, replacement and metal roofing for downtown homes, rentals and hillside houses.`,
     housingProfile: "Historic downtown homes, university rentals, and hillside residential properties across the Sylva valley.",
@@ -240,7 +245,7 @@ export const allTowns: TownData[] = [
     elevation: "2,753 ft",
     description: "Serving Waynesville's historic districts and established Haywood County neighborhoods with expert roofing modernization and whole-home additions.",
     features: ["Historic district care", "Whole-home renovations", "Haywood County authority", "Structural modernization"],
-    metaTitle: "Waynesville NC Roofing Contractor — Historic Homes & Re-roofs | Highlander",
+    metaTitle: "Waynesville, NC Roofers | Re-roofs & Metal | Highlander",
     h1: "Waynesville, NC Roofing — From Historic Main Street to Lake Junaluska",
     metaDescription: "Re-roofs and repairs for Waynesville homes, from Main Street historic houses to Lake Junaluska. CertainTeed ShingleMaster PREMIER crews from our Sylva showroom.",
     housingProfile: "Historic district estates, mid-century residential neighborhoods, and newer hillside builds in Haywood County.",
@@ -261,7 +266,7 @@ export const allTowns: TownData[] = [
     elevation: "2,100 ft",
     description: "Home to WCU, our Cullowhee services prioritize fast, budget-conscious solutions for student housing, local staff residences, and multi-unit rental assets.",
     features: ["Student housing timing", "Rental property repairs", "Budget-conscious plans", "Reliable maintenance"],
-    metaTitle: "Cullowhee, NC Roofing | Highlander Building Services",
+    metaTitle: "Cullowhee, NC Roofing & Roof Repair | Highlander",
     metaDescription: "Reliable roofing and construction for Cullowhee student housing and residential properties. Fast response for WCU area landlords. Licensed & Insured.",
     housingProfile: "Multi-unit rentals, student housing, and faculty residences near WCU.",
     climateExposure: "Heavy valley fog and humidity typical of the Tuckasegee basin that accelerate biological growth.",
@@ -281,13 +286,13 @@ export const allTowns: TownData[] = [
     elevation: "2,041 ft",
     description: "A historic village where precision matters. We provide preservation-sensitive roofing and construction for Dillsboro's unique cottages and tourism properties.",
     features: ["Historic village care", "Precision flashing", "Tourism-ready cleanup", "Mountain cottage charm"],
-    metaTitle: "Dillsboro, NC Roofing | Highlander Building Services",
+    metaTitle: "Dillsboro, NC Roofing & Roof Replacement | Highlander",
     metaDescription: "Preservation-sensitive roofing and construction for Dillsboro. Expert care for historic mountain cottages and village properties. Licensed & Insured.",
     housingProfile: "Historic village cottages, artisan shops, and riverfront residences in Dillsboro.",
     climateExposure: "River-proximate moisture and valley fog that demand algae-resistant materials and precise flashing.",
     localVibe: "A walkable, historic artisan community where the aesthetic impact of every project is carefully considered by neighbors and visitors.",
     constructionContext: "We specialize in preservation-focused renovations and small-scale additions that integrate with 100-year-old mountain home design.",
-    serviceDemandMix: ["Designer Shingle Systems", "Artisan Porch Detailing", "Historic Exterior Repairs", "Gutter Copper Accents"],
+    serviceDemandMix: ["Designer Shingle Systems", "Artisan Porch Detailing", "Historic Exterior Repairs"],
     styleTendency: "Quaint Appalachian village style with a focus on charm, historic accuracy, and river-resistant structural details.",
     notableNeighborhoods: ["Historic Village Center", "Tuckasegee Riverfront", "Monteith Park area"],
     marketAuthorityAngle: "Dillsboro is a destination. We keep our job sites tourism-ready and our craftsmanship village-compliant to protect Dillsboro's unique mountain character.",
@@ -353,7 +358,7 @@ export const allTowns: TownData[] = [
     elevation: "2,231 ft",
     description: "The gateway to Pisgah Forest. We specialize in moisture-resistant roofing and outdoor living expansions for Brevard's active, outdoor-centric homeowners.",
     features: ["Moisture management", "Outdoor living focus", "Pisgah area experts", "Gutter optimization"],
-    metaTitle: "Brevard, NC Roofing | Highlander Building Services",
+    metaTitle: "Brevard, NC Roofers | Metal & Shingle Roofs | Highlander",
     metaDescription: "Expert roofing and construction for Brevard and the Land of Waterfalls. Specialized in moisture management and outdoor living. Licensed & Insured.",
     housingProfile: "Traditional mountain bungalows, outdoor-centric residential neighborhoods, and ridgetop retreats near Pisgah.",
     climateExposure: "Persistent humidity and record-setting rainfall that require double-underlayment and oversized gutter systems.",
@@ -478,7 +483,7 @@ export const allTowns: TownData[] = [
     description: "Lake Toxaway is the largest private lake in North Carolina and one of Transylvania County's most established estate communities. Homes here are built for view, water, and long-term ownership.",
     features: ["Estate lake homes", "Premium metal & synthetic", "In-house design", "Outdoor living"],
     metaTitle: "Lake Toxaway Roofing — Standing Seam & Shake for Lake Homes | Highlander",
-    h1: "Lake Toxaway, NC Roofing for Lake Homes — Metal, Brava Shake & Additions",
+    h1: "Lake Toxaway, NC Roofing: Metal, Brava Shake & Additions",
     metaDescription: "Roof replacement, metal roof maintenance and additions for Lake Toxaway estates. Standing seam and Brava synthetic shake, built to work with your designer.",
     housingProfile: "Established lakefront estates, timber-frame lodges, and long-tenured second homes around North Carolina's largest private lake.",
     climateExposure: "High rainfall totals, lake-generated humidity, and localized wind events that make oversized drainage and premium flashing standard, not optional.",
@@ -498,7 +503,7 @@ export const allTowns: TownData[] = [
     elevation: "3,376 ft",
     description: "Sapphire and the Sapphire Valley resort area sit on the eastern edge of the Highlands-Cashiers Plateau. Elevation, rainfall, and wooded lots make roofing and moisture management the primary discipline here.",
     features: ["Plateau weather planning", "Metal & synthetic roofing", "Skylights & gutters", "Design and construction"],
-    metaTitle: "Sapphire, NC Roofing | Highlander Building Services",
+    metaTitle: "Sapphire, NC Roofing: Standing Seam & Brava | Highlander",
     metaDescription: "Roofing and construction in Sapphire, NC for Plateau homes, including roof repair, metal roofing, skylights, gutters and outdoor living.",
     housingProfile: "Resort-community homes, private-club residences, and second homes across Sapphire Valley and the surrounding Plateau ridges.",
     climateExposure: "Plateau elevation with heavy rain, ice loading, and wooded-lot moisture that demands algae-resistant materials, proper ventilation, and oversized gutters.",
@@ -518,7 +523,7 @@ export const allTowns: TownData[] = [
     elevation: "2,001 ft",
     description: "Cherokee, NC — the Qualla Boundary and surrounding Swain County corridor — combines full-time family homes, riverfront residences, and high-use tourism properties along the Oconaluftee River.",
     features: ["River-valley moisture", "Metal roofing focus", "Rental-property fit", "Fast turnaround"],
-    metaTitle: "Cherokee, NC Roofing | Highlander Building Services",
+    metaTitle: "Cherokee, NC Roofing & Roof Repair | Highlander",
     metaDescription: "Highlander serves Cherokee, NC with roofing, repair, replacement, metal roofing, gutters, and construction for Swain County river-valley homes.",
     housingProfile: "Family homes, riverfront residences, and short-term-rental properties throughout the Qualla Boundary and Swain County corridor.",
     climateExposure: "Oconaluftee river-valley humidity, sudden Smoky Mountain rainfall, and biological growth pressure on aging roof systems.",

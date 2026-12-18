@@ -1,5 +1,6 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import { PHONE_DISPLAY, PHONE_TEL, REVIEW_COUNT_LABEL, REVIEW_STARS } from "@/data/business";
+import { HERO_CTA } from "@/lib/cta-config";
+import { COUNTY_COUNT, PHONE_DISPLAY, PHONE_TEL, REVIEW_COUNT_LABEL, REVIEW_STARS } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -37,6 +38,8 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -80,6 +83,9 @@ const faqs = [
   { q: "How do I know if the leak is coming from my roof and not somewhere else?", a: "Not all interior water stains come from the roof — condensation, plumbing issues, and window failures can mimic roof problems. Our diagnostic process identifies the actual source before recommending a solution. If it's not your roof, we'll tell you." },
   { q: "Do you repair roofs in Highlands and Cashiers?", a: "Yes. Highlands sits at about 4,118 feet and Cashiers at about 3,484 feet, so roofs there see more snow, ice and wind than the valley towns. Repairs on the plateau focus on ice-and-water protection at eaves and valleys, flashing at chimneys and walls, and fastening on exposed ridgelines. Both towns are served from our Franklin showroom." },
   { q: "Which Western North Carolina towns do you cover for roof repair?", a: "Our main roof repair area is Franklin, Highlands, Cashiers and Sylva, plus nearby towns such as Otto, Scaly Mountain, Sapphire, Lake Toxaway, Cullowhee, Dillsboro and Bryson City. Call the office during business hours, Monday to Friday, 8 AM to 5 PM Eastern, and we will confirm your address." },
+  { q: "Can roof repairs be done in winter?", a: "Yes. We repair roofs through the winter on dry days when the roof is safe to walk; snow, ice or rain on the roof moves the visit to the next safe day. New shingles don't seal on their own in the cold, so we follow the manufacturer's cold-weather instructions and seal them by hand. If water is getting in now, call during business hours and we can talk about temporary protection until the repair day." },
+  { q: "Is roof repair covered by insurance?", a: "It depends on the cause and your policy. Homeowner policies are generally written for sudden damage, such as wind, hail or a fallen limb, not for wear and age. We photograph the damage and put the repair scope in writing so you can file with your insurer, and we can meet the adjuster on site. We don't file the claim for you or act as a public adjuster. See how we handle storm damage on our storm damage page." },
+  { q: "Should I repair or replace my roof?", a: "Repair when the problem is local: one flashing, a pipe boot, a valley or a storm-damaged section on a roof with life left in it. Replace when the shingles are failing across whole slopes, the decking is soft, or the same areas keep leaking. We show you photos and give you both options in writing when both are real, and our roof replacement page explains what a full replacement involves." },
   { q: "What if the repair reveals bigger problems underneath?", a: "If we discover additional issues during repair — like decking damage or widespread underlayment failure — we stop, document what we've found, and discuss your options before proceeding. You always approve the scope of work." },
 ];
 
@@ -90,7 +96,7 @@ const RoofRepair = () => {
   return (
     <>
       <SEOHead
-        title="Roof Repair in Western NC: Highlands to Sylva | Highlander"
+        title="Roof Repair in Franklin, Highlands & WNC | Highlander"
         description="Roof leak and flashing repair in Franklin, Highlands, Cashiers and Sylva. We find the real cause, fix it properly and document the work with photos."
         path="/roofing/roof-repair"
         jsonLd={[
@@ -138,17 +144,7 @@ const RoofRepair = () => {
                 We find the real cause, show you photos of the failure, and price the repair in writing first.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4" data-gtm-location="hero">
-                {/* Primary action on repair pages is the phone call (see page-cta-hierarchy.ts) */}
-                <a href={PHONE_TEL} className="btn btn-primary btn-lg group relative">
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <Phone className="w-4 h-4 relative" aria-hidden="true" /> <span className="relative">{PHONE_DISPLAY}</span>
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark group">
-                  See What My Roof Needs
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
+              <HeroActions location="roof_repair_hero" />
               <HeroTrustLine className="mt-4 md:mt-6" />
 
               {/* One-line reason to call instead of writing (CRO Prompt 12) */}
@@ -227,6 +223,37 @@ const RoofRepair = () => {
             </motion.div>
           </div>
         </section>
+        {/* Site Fix Spec 17 Dec 2026 (HL-08): lead with what people search for. */}
+        <section className="section-padding bg-background border-t border-border" aria-labelledby="repair-most-h">
+          <div className="container-tight max-w-5xl">
+            <h2 id="repair-most-h" className="section-heading mb-4">The roof repairs we do most</h2>
+            <p className="max-w-3xl font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8">
+              Most leaks in Western North Carolina start at the same few places. We find which one it is before we price anything, and we show you the photos.
+            </p>
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="border border-border bg-card p-6">
+                <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Leak repair</h3>
+                <p className="font-body text-body text-muted-foreground leading-relaxed">A stain on the ceiling is rarely under the hole. Water runs along the decking and rafters first, so we trace it back from the attic and the roof surface before we cut into anything. If the source turns out to be a window, plumbing or condensation, we tell you that instead of selling a roof repair.</p>
+              </div>
+              <div className="border border-border bg-card p-6">
+                <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Flashing at chimneys and walls</h3>
+                <p className="font-body text-body text-muted-foreground leading-relaxed">Stone chimneys and sidewalls are where many mountain roofs leak. Caulk over old flashing only buys time; we replace step and counter flashing so each piece sheds water over the one below. Our guide to <Link to="/blog/roof-flashing-types" className="text-primary underline underline-offset-4">roof flashing types</Link> shows what each piece does.</p>
+              </div>
+              <div className="border border-border bg-card p-6">
+                <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Valleys</h3>
+                <p className="font-body text-body text-muted-foreground leading-relaxed">Two slopes empty into a valley, so it carries more water than any other part of the roof, and leaves and ice sit there longest. We open the valley, check the underlayment and ice-and-water protection beneath it, and rebuild it rather than patch the surface. More on <Link to="/blog/roof-valley-leak" className="text-primary underline underline-offset-4">why roof valleys leak</Link>.</p>
+              </div>
+              <div className="border border-border bg-card p-6">
+                <h3 className="font-heading font-semibold text-xl text-foreground mb-2">Pipe boots and vents</h3>
+                <p className="font-body text-body text-muted-foreground leading-relaxed">The rubber collar around a plumbing vent cracks in the sun long before the shingles around it wear out. It is one of the most common small leaks we fix, and one of the simplest, when it is caught before the decking under it rots.</p>
+              </div>
+            </div>
+            <p className="mt-8 font-body text-base text-muted-foreground leading-relaxed">
+              Damage from wind, hail or a fallen limb is handled a little differently, with photos and a written report for your insurer: see <Link to="/roofing/storm-damage" className="text-primary underline underline-offset-4">storm damage roof repair</Link>. Looking after rentals or an HOA? See <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">roofing for property managers</Link>.
+            </p>
+          </div>
+        </section>
+
         <section className="bg-primary text-primary-foreground tartan-dark">
           <div className="container-tight px-5 md:px-8 py-10 md:py-12">
             <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
@@ -360,6 +387,16 @@ const RoofRepair = () => {
           }
           faq={
             <>
+        <WhereWeWork
+          service="Roof repair"
+          intro={`We repair roofs across ${COUNTY_COUNT} Western North Carolina counties from our Franklin and Sylva showrooms. These are the towns we work in most.`}
+        />
+        <ProjectProof
+          heading="Recent roofing projects"
+          intro="We don't have a repair-only job written up yet. These are documented Highlander roofs, the same crews and standards that do our repairs."
+          slugs={["standing-seam-metal-dark-bronze-highlands", "certainteed-landmark-weathered-wood-waynesville", "brava-synthetic-shake-glenville"]}
+        />
+
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10 md:mb-14">
@@ -414,10 +451,10 @@ const RoofRepair = () => {
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                     <a href={PHONE_TEL} className="btn btn-primary btn-lg group">
-                      <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
+                      <Phone className="w-4 h-4" aria-hidden="true" /> {HERO_CTA.call}
                     </a>
                     <Link to="/request-inspection" className="btn btn-secondary btn-lg btn-on-dark group">
-                      See What My Roof Needs
+                      {HERO_CTA.estimate}
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                   </div>

@@ -165,6 +165,12 @@ const Index = () => {
               <h2 id="franklin-hq" className="font-heading font-bold text-xl md:text-2xl text-foreground mb-2">Franklin headquarters and showroom</h2>
               <p>{napLine(FRANKLIN)}</p>
               <p className="text-muted-foreground">Open {FRANKLIN.hours[0].label} · <a href={PHONE_TEL} className="font-semibold text-primary underline underline-offset-4">{PHONE_DISPLAY}</a></p>
+              {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+              <p className="mt-2 text-muted-foreground">
+                Learn <Link to="/about" className="font-semibold text-primary underline underline-offset-4">about the team</Link>, see{" "}
+                <Link to="/certifications" className="font-semibold text-primary underline underline-offset-4">our certifications</Link>, or{" "}
+                <Link to="/careers" className="font-semibold text-primary underline underline-offset-4">join the crew</Link>.
+              </p>
             </div>
             <Link to="/service-areas/franklin-nc" className="btn btn-secondary">
               <span>Roofing services in Franklin</span>

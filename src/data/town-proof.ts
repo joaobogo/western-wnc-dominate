@@ -325,7 +325,7 @@ const townProofMap: Record<string, TownProofContent> = {
     faqs: [
       {
         question: "How do you maintain Dillsboro's historic look during a roof project?",
-        answer: "We help you choose designer shingles and copper accents that complement Dillsboro's historic mountain cottage style while providing modern waterproofing and ventilation.",
+        answer: "We help you choose a CertainTeed Landmark Pro color, or a Brava synthetic shake or slate profile, that suits Dillsboro's historic mountain cottage style while the roof gets modern waterproofing and ventilation.",
       },
       {
         question: "Are Dillsboro cottages harder to reroof than newer homes?",

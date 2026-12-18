@@ -77,9 +77,8 @@ const GivingBack = () => {
                 <span className="text-body-xs font-body font-bold uppercase tracking-[0.3em] text-[hsl(var(--gold-ink))]">Community Involvement</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-7xl font-heading font-bold text-white leading-tight mb-6 tracking-tight">
-                <span className="sr-only">Built for the Community We Call Home.</span>
-                <span aria-hidden="true" className="block">
-                  Built for the Community<br />
+                <span className="block">
+                  Built for the Community{" "}<br />
                   <span className="text-[hsl(var(--gold-ink))]">We Call Home.</span>
                 </span>
               </h1>
@@ -211,6 +210,7 @@ const GivingBack = () => {
               </div>
               <div className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-white/85 font-body">
                 <Link to="/about" className="hover:text-white transition-colors">About Highlander</Link>
+                <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
                 <Link to="/recent-projects" className="hover:text-white transition-colors">Recent Projects</Link>
                 <Link to="/roofing" className="hover:text-white transition-colors">Roofing</Link>
                 <Link to="/construction" className="hover:text-white transition-colors">Construction</Link>

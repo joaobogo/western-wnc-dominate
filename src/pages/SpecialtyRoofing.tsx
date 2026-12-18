@@ -1,4 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
+import { HERO_CTA } from "@/lib/cta-config";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -16,9 +17,9 @@ import Footer from "@/components/Footer";
 import InspectionForm from "@/components/InspectionForm";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 
-import heroImg from "@/assets/gallery/cedar-001.webp";
-import cedar001 from "@/assets/gallery/cedar-001.webp";
-import cedar002 from "@/assets/gallery/cedar-002.webp";
+import heroImg from "@/assets/gallery/brava-glenville-top-down.webp";
+import metal003 from "@/assets/gallery/metal-003.webp";
+import metal005 from "@/assets/gallery/metal-005.webp";
 import metal009 from "@/assets/gallery/metal-010.webp";
 import bravaGlenvilleAerial from "@/assets/gallery/brava-glenville-aerial.webp";
 import bravaGlenvilleChimney from "@/assets/gallery/brava-glenville-chimney-valley.webp";
@@ -34,6 +35,8 @@ import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -42,27 +45,28 @@ const complexRooflines = [
   { title: "Multi-Gable & Cross-Hip Intersections", detail: "Complex rooflines create dozens of valleys, transitions, and flashing points where precision is essential. Each intersection is a potential failure point if not executed with exact geometry and proper waterproofing sequence." },
   { title: "Steep-Slope & High-Pitch Applications", detail: "Mountain homes often feature dramatic pitches that require specialized safety systems, staging techniques, and material handling. The visual impact of steep slopes makes every line, every course, and every detail visible." },
   { title: "Curved, Turret, & Conical Rooflines", detail: "Turret roofs, eyebrow dormers, and curved transitions require hand-cut materials, custom flashing fabrication, and craftsmen who understand compound geometry — not just standard installation patterns." },
-  { title: "Mixed-Material Transitions", detail: "Where shingle meets standing seam, where copper meets slate, where flat roof meets steep slope — these transitions define the visual and waterproofing integrity of the entire system." },
+  { title: "Mixed-Material Transitions", detail: "Where shingle meets standing seam, where Brava meets a stone chimney, where a flat roof meets a steep slope: these transitions decide whether the whole roof stays dry and looks right." },
 ];
 
+// Site Fix Spec 17 Dec 2026 (HL-18): only what Highlander installs (John, B10).
 const premiumMaterials = [
-  { title: "Natural Cedar Shake & Shingle", detail: "Hand-split cedar shakes and precision-cut shingles deliver a warmth and texture that no synthetic can replicate. We source premium grades and install with proper ventilation detailing to maximize the 30–40 year lifespan these materials can deliver in mountain conditions." },
-  { title: "Design-Oriented Standing Seam Metal", detail: "Custom-fabricated standing seam panels in copper, zinc, galvalume, and painted steel. We work with panels formed on-site to exact measurements — no pre-cut compromises, no exposed fasteners, and clean lines that define your project's aesthetic." },
-  { title: "Synthetic Slate & Designer Shingles", detail: "For homes where the slate aesthetic matters but weight or budget constraints apply, we install premium synthetic slate and designer-class dimensional shingles that deliver genuine visual presence." },
-  { title: "Copper Accents & Custom Metal Work", detail: "Copper ridge caps, finials, custom chimney shrouds, and decorative flashings add the kind of hand-crafted detail that separates exceptional roofing from standard installation. We fabricate in-house." },
+  { title: "Brava Synthetic Shake & Slate", detail: "Brava synthetic shake gives the cedar look and Brava slate the slate look, without the rot, moss or weight of the real thing. We installed more than 80 squares of Brava shake, with ten VELUX skylights, near Lake Glenville." },
+  { title: "Design-Oriented Standing Seam Metal", detail: "Concealed-fastener standing seam panels in painted steel, measured to the roof, with clean lines and no exposed screws. Snow retention is added where the roof needs it." },
+  { title: "CertainTeed Landmark Pro Shingles", detail: "Where a complex roof suits shingles, we use CertainTeed Landmark Pro dimensional shingles, installed by a ShingleMaster PREMIER crew." },
+  { title: "VELUX Skylights & Low-Slope Membranes", detail: "VELUX skylights with flashing matched to the roofing, and TPO or EPDM membrane where a low-slope section meets the pitched roof." },
 ];
 
 const detailExecution = [
   { icon: PenTool, title: "Custom Flashing Fabrication", detail: "Every specialty roof requires custom-fabricated flashing — step flashing profiles, counter-flashing receivers, cricket assemblies, and transition details designed for the specific geometry of your roof." },
   { icon: Ruler, title: "Precision Layout & Coursing", detail: "On steep, visible rooflines, shingle coursing and panel alignment are immediately apparent. We lay out every course with string lines and laser reference to ensure visually perfect alignment across the entire plane." },
   { icon: Compass, title: "Valley & Transition Engineering", detail: "Valleys, hips, and transitions are where roofs succeed or fail. We engineer each transition for both waterproofing performance and visual continuity — because on a specialty roof, both matter equally." },
-  { icon: Palette, title: "Color & Material Coordination", detail: "We work with designers, builders, and homeowners to select materials, finishes, and accent metals that complement the home's layout, landscaping, and site context — not just what's available at the supply house." },
+  { icon: Palette, title: "Color & Material Coordination", detail: "We work with designers, builders and homeowners to choose the product, colour and trim metal that suit the house and the site." },
 ];
 
 const whyHigherStandard = [
   "Standard installation methods fail on complex geometry — every cut, every angle, every transition requires custom fitting",
   "Visible rooflines expose every imperfection — misaligned courses, uneven reveals, and inconsistent overhangs are immediately apparent",
-  "Premium materials demand premium handling — cedar, copper, and natural slate are unforgiving of careless installation",
+  "Brava and standing seam need their own flashing and fastening details; shortcuts show on a visible roof",
   "Warranty coverage requires manufacturer-specified installation — and on specialty systems, those specifications are more exacting",
   "Mistakes on specialty roofs are exponentially more expensive to correct than on standard installations",
 ];
@@ -79,18 +83,18 @@ const processSteps = [
   { number: "01", title: "Design Consultation", description: "We meet with you — and your designer or lead project planner if involved — to understand the vision, review plans, and discuss material options that serve both the aesthetic and the environment." },
   { number: "02", title: "Site & Structure Assessment", description: "We evaluate roof geometry, structural capacity, ventilation requirements, and access logistics. Complex rooflines require detailed planning before a single material is ordered." },
   { number: "03", title: "Material Selection & Sourcing", description: "Premium materials often require advance ordering and specification. We confirm colors, profiles, grades, and quantities — and coordinate delivery timing with the project schedule." },
-  { number: "04", title: "Custom Fabrication", description: "Flashing, trim, accent metals, and transition components are fabricated to exact specifications before installation begins. Nothing is improvised on-site." },
+  { number: "04", title: "Custom Fabrication", description: "Flashing, trim and transition pieces are made to fit the roof before installation begins." },
   { number: "05", title: "Precision Installation", description: "Our specialty crews install with the care these materials and designs demand — string lines, laser alignment, documented quality checkpoints, and daily progress review." },
   { number: "06", title: "Final Walk-Through", description: "Every detail is reviewed with you. Every transition, every accent, every line — verified for visual perfection and waterproofing integrity before we consider the project complete." },
 ];
 
 const faqs = [
-  { q: "What qualifies as specialty roofing?", a: "Specialty roofing includes any project involving premium or non-standard materials (cedar shake, natural slate, copper, custom metal), complex roof geometry (turrets, eyebrow dormers, steep pitches above 8:12), mixed-material transitions, or visually complex installations where the final look matters as much as weather performance." },
-  { q: "How much more does specialty roofing cost compared to standard?", a: "Specialty roofing typically costs 2–4x more than standard dimensional shingle installation, depending on materials, complexity, and custom fabrication requirements. Cedar shake and standing seam metal are in the mid-premium range; copper accents and natural slate are at the higher end. We provide detailed proposals so you know exactly what you're investing in." },
-  { q: "Do you work with designers and builders?", a: "Yes. Many of our specialty projects involve coordination with designers, project planners, and general contractors. We're comfortable reading plans, participating in planning discussions, and integrating our scope with the broader construction schedule." },
-  { q: "How long does a specialty roofing project take?", a: "Specialty projects typically take longer than standard installations due to custom fabrication, material lead times, and the precision required. A complex cedar shake or standing seam project may take 2–4 weeks depending on size and geometry. We provide a detailed timeline during the proposal phase." },
-  { q: "Can you match existing specialty materials for repairs or additions?", a: "In most cases, yes. We source matching cedar grades, metal profiles, and slate to blend seamlessly with existing installations. For older or discontinued materials, we'll source the closest available match and discuss options before proceeding." },
-  { q: "Do specialty materials require more maintenance?", a: "Some do. Cedar shake benefits from periodic cleaning and treatment every 3–5 years. Copper develops a natural patina that most homeowners prefer to leave untreated. Standing seam metal is essentially maintenance-free. We'll provide material-specific maintenance guidance as part of your project documentation." },
+  { q: "What qualifies as specialty roofing?", a: "A roof where the look matters as much as keeping water out, or where the geometry is complex: Brava synthetic shake or slate, standing seam on a complicated roof, steep pitches, dormers, turrets and transitions between materials." },
+  { q: "Do you install wood shake or stone slate?", a: "No. For the shake or slate look we install Brava synthetic shake and slate, which keep the look without the rot, moss or weight. For metal we install standing seam in painted steel." },
+  { q: "How much more does specialty roofing cost?", a: "More than a standard shingle roof, because of the product and the extra detail work. Brava and standing seam cost more than Landmark Pro shingles. We put the full price in a written proposal before any work starts." },
+  { q: "Do you work with designers and builders?", a: "Yes. We build to the design team's drawings and coordinate the roof with the rest of the construction schedule." },
+  { q: "How long does a specialty roof take?", a: "Longer than a standard roof, because of the detail work and material lead times. We put the schedule in the written proposal." },
+  { q: "Do specialty roofs need more upkeep?", a: "Brava and standing seam need very little: keep valleys and gutters clear and have the flashing checked after big storms." },
 ];
 
 /* ═══════════════════════════════════════════
@@ -100,8 +104,8 @@ const SpecialtyRoofing = () => {
   return (
     <>
       <SEOHead
-        title="Specialty Roofing in WNC | Custom & Designer Systems"
-        description="Specialty roofing for custom Western North Carolina homes: cedar shake, copper, standing seam metal, and complex roofline expertise."
+        title="Specialty Roofing in WNC: Brava & Standing Seam | Highlander"
+        description="Specialty roofing for custom Western NC homes: Brava synthetic shake and slate, standing seam metal, VELUX skylights and complex rooflines, done in detail."
         path="/roofing/specialty"
         jsonLd={[
           serviceSchema({ name: "Specialty Roofing", description: "Specialty roofing for custom homes and visually distinctive properties across Western North Carolina.", url: "/roofing/specialty" }),
@@ -115,7 +119,7 @@ const SpecialtyRoofing = () => {
         subtopics={
           <ServiceSubtopics
             heading="Specialty systems we install and repair"
-            intro="Slate, cedar, tile and synthetic each behave differently in the mountains, and each is priced and detailed differently."
+            intro="Brava, standing seam metal and skylights each behave differently in the mountains, and each is priced and detailed differently."
             items={specialtySubtopics}
           />
         }
@@ -123,7 +127,7 @@ const SpecialtyRoofing = () => {
         hero={
                   <section className="relative min-h-[60vh] md:min-h-[70vh] flex items-end overflow-hidden hero-legible">
                     <div className="absolute inset-0">
-                      <img width={1600} height={1067} decoding="async" src={heroImg} alt="Cedar shake roof on a wooded mountain home, from Highlander's roofing gallery" className="w-full h-full object-cover" loading="eager" />
+                      <img width={1600} height={1067} decoding="async" src={heroImg} alt="Brava synthetic shake roof seen from above near Lake Glenville, North Carolina" className="w-full h-full object-cover" loading="eager" />
                       <div className="absolute inset-0 bg-gradient-to-r from-[hsl(var(--hero-overlay)/0.65)] via-[hsl(var(--hero-overlay)/0.35)] to-[hsl(var(--hero-overlay)/0.15)]" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--hero-overlay)/0.5)] via-transparent to-transparent" />
                     </div>
@@ -155,20 +159,12 @@ const SpecialtyRoofing = () => {
                           </motion.h2>
                         </div>
 
-                        <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-body-lg md:text-body-xl text-white/85 max-w-xl mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
-                          Specialty roofing for custom homes, visually distinctive properties, and projects where precision and aesthetics matter as much as weather protection. Cedar, copper, standing seam, complex rooflines — built to be seen.
+                        <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-body-lg md:text-body-xl text-white/85 max-w-xl mb-6 md:mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
+                          Brava synthetic shake and slate, standing seam metal and VELUX skylights on complex rooflines, for custom homes where looks matter as much as weather protection.
                         </motion.p>
 
-                        <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                          <Link to="/request-inspection" className="btn btn-primary btn-lg group relative">
-                            <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                            <span className="relative">Discuss Your Project</span>
-                            <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                          </Link>
-                          <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                            <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                          </a>
-                        </motion.div>
+                        <HeroActions location="specialty_hero" />
+                        <HeroTrustLine className="mt-4 md:mt-6" />
 
                         {/* Material preview thumbnails — unique to Specialty */}
                         <motion.div
@@ -177,7 +173,7 @@ const SpecialtyRoofing = () => {
                           transition={{ duration: 0.4, delay: 0.3 }}
                           className="mt-10 flex gap-2"
                         >
-                          {[cedar001, metal009, cedar002].map((img, i) => (
+                          {[metal003, metal009, metal005].map((img, i) => (
                             <motion.div
                               key={i}
                               initial={{ opacity: 0, scale: 0.9 }}
@@ -199,8 +195,8 @@ const SpecialtyRoofing = () => {
         quickAnswer={
                   <AnswerBlock
                     question="What is specialty roofing?"
-                    answer="Specialty roofing covers systems outside standard asphalt shingles — including slate, cedar, synthetic, and complex roof designs with unusual geometry or detailing. These roofs demand specific flashing, fastening, and ventilation approaches. Highlander installs and restores specialty roof systems on mountain homes across Western North Carolina."
-                    points={["Slate, cedar, synthetic, and complex roof geometry", "Detail-driven flashing and ventilation work", "Restoration as well as new installation"]}
+                    answer="Specialty roofing covers roofs beyond a standard shingle job: Brava synthetic shake and slate, standing seam metal on complex rooflines, skylights and unusual geometry. These roofs need their own flashing, fastening and ventilation details. Highlander installs them on mountain homes across Western North Carolina."
+                    points={["Brava synthetic shake and slate", "Standing seam on complex rooflines", "Detail-driven flashing and ventilation work"]}
                   />
         }
         whatWeDo={
@@ -402,8 +398,8 @@ const SpecialtyRoofing = () => {
         cta={
           <>
           <ProjectSpotlight
-            slugs={["cedar-shake-estate-highlands"]}
-            heading="A Recent Specialty Roof: Cedar Shake in Highlands."
+            slugs={["brava-synthetic-shake-glenville", "standing-seam-metal-dark-bronze-highlands"]}
+            heading="Recent Specialty Roofs: Brava Shake and Standing Seam."
           />
           {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
           <InspectionForm />
@@ -424,11 +420,11 @@ const SpecialtyRoofing = () => {
                             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                               <Link to="/request-inspection" className="btn btn-primary btn-lg group relative">
                                 <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                                <span className="relative">Discuss Your Project</span>
+                                <span className="relative">{HERO_CTA.estimate}</span>
                                 <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                               </Link>
                               <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                                <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {PHONE_DISPLAY}
+                                <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {HERO_CTA.call}
                               </a>
                             </div>
 

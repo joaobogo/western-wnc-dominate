@@ -54,3 +54,10 @@ describe("static file caching", () => {
     expect(rule("/build-info.json")).toContain("no-store");
   });
 });
+
+describe("HL-02 filter stays out of the blog chunk", () => {
+  it("gives widget-excluded-posts its own home in site-data", () => {
+    const cfg = read("vite.config.ts");
+    expect(cfg).toMatch(/data\\\/widget-excluded-posts[^\n]*return "site-data"/);
+  });
+});

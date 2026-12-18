@@ -364,6 +364,7 @@ const FAQ = () => {
             { label: "Roof Replacement Options", href: "/roofing/roof-replacement", description: "Materials, planning, and process" },
             { label: "Construction Division", href: "/construction", description: "Additions, renovations, and outdoor living" },
             { label: "Design & Planning Services", href: "/construction/design", description: "Design agreements and planning" },
+            { label: "Roofing for Property Managers & HOAs", href: "/roofing/property-managers", description: "Photo reports and scheduled upkeep" },
             { label: "Get My Questions Answered", href: "/contact", description: "Reach a project advisor" },
             { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" }
           ]}

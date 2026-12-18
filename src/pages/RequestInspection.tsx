@@ -86,6 +86,32 @@ const RequestInspection = () => {
           </div>
         </section>
 
+        {/* Site Fix Spec 17 Dec 2026 (HL-10). Report format and turnaround are
+            left out until Highlander confirms them (TRACKER B8). */}
+        <section id="pre-listing" className="section-padding bg-secondary/40 border-b border-border" aria-labelledby="pre-listing-h">
+          <div className="container-tight max-w-3xl">
+            <span className="eyebrow block mb-3">For sellers and real estate agents</span>
+            <h2 id="pre-listing-h" className="section-heading mb-4">Selling a home? Pre-listing roof inspections</h2>
+            <p className="text-muted-foreground font-body leading-relaxed mb-4">
+              A roof problem found by the buyer's inspector turns into a price cut or a delayed closing. Finding it before the listing gives the seller time to repair it, price it in or disclose it on their own terms.
+            </p>
+            <p className="text-foreground font-body font-semibold mb-2">What we check</p>
+            <ul className="mb-4 list-disc pl-5 text-muted-foreground font-body leading-relaxed space-y-1">
+              <li>Every slope for worn, damaged or missing shingles or panels</li>
+              <li>Flashing at chimneys, walls, skylights and pipe boots</li>
+              <li>Valleys, ridges and roof-to-wall transitions</li>
+              <li>Gutters, drip edge and where downspouts send water</li>
+              <li>Signs of leaks, soft decking or poor ventilation from the attic where it is accessible</li>
+            </ul>
+            <p className="text-muted-foreground font-body leading-relaxed mb-4">
+              You get photos of what we find and our written findings, the same documentation we give property managers and HOA boards. If something needs fixing, we price the repair in writing so it can go into the listing plan.
+            </p>
+            <p className="text-muted-foreground font-body leading-relaxed">
+              Agents: tick "I'm a real estate agent" on the form above, or call {PHONE_DISPLAY}. We also work with <Link to="/roofing/property-managers" className="text-primary underline underline-offset-4">property managers and HOAs</Link>.
+            </p>
+          </div>
+        </section>
+
         {/* FOOT CTA */}
         <section className="section-padding bg-primary">
           <div className="container-tight text-center">

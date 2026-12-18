@@ -1,4 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
+import { HERO_CTA } from "@/lib/cta-config";
 import RoofAdditionLine from "@/components/construction-page/RoofAdditionLine";
 import GalleryImage from "@/components/media/GalleryImage";
 import { PHONE_DISPLAY, PHONE_PLAIN, PHONE_TEL, REVIEW_STARS } from "@/data/business";
@@ -43,6 +44,8 @@ import { towns } from "@/data/towns";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import TownServiceLinks from "@/components/seo/TownServiceLinks";
 
+import HeroActions from "@/components/hero/HeroActions";
+import { ProjectProof } from "@/components/seo/MoneyPageLocalSections";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -92,9 +95,9 @@ const roofingServices = [
     icon: TreePine,
     title: "Specialty Roofing",
     slug: "/roofing/specialty",
-    problem: "Your home's character calls for cedar, slate, or copper — installed by people who detail it right.",
-    description: "Cedar shake, slate, copper accents, and custom details for properties that demand distinctive craftsmanship and heritage character.",
-    features: ["Cedar shake", "Slate systems", "Copper work", "Historic restoration"],
+    problem: "Your home's character calls for the cedar or slate look — installed by people who detail it right.",
+    description: "Brava synthetic shake and slate, standing seam details and complex rooflines for properties that need distinctive craftsmanship and heritage character.",
+    features: ["Brava synthetic shake", "Brava synthetic slate", "Standing seam details", "Complex rooflines"],
   },
 ];
 
@@ -112,6 +115,7 @@ const faqs = [
   { q: "How long does a roof replacement take in WNC?", a: "Timing depends on roof size, pitch, access, material system, weather, and any decking repairs discovered during tear-off. Highlander provides the project schedule and updates for the specific scope before work begins." },
   { q: "What roofing materials work best for mountain homes?", a: "It depends on your elevation, wind exposure, aesthetic preference, and budget. We typically recommend CertainTeed Landmark PRO dimensional shingles or standing seam metal for WNC homes — both handle high winds, heavy rain, and snow loads exceptionally well." },
   { q: "Do you handle insurance claims for storm damage?", a: "Yes. We provide complete damage documentation with photos and measurements, meet with your adjuster on-site, and coordinate the entire repair or replacement process through your insurance claim." },
+  { q: "Metal or shingles in the mountains?", a: "Both work here when they are installed for the site. CertainTeed Landmark Pro dimensional shingles cost less up front and suit most homes. Standing seam metal costs more, lasts 40 years or more on a correctly designed system, sheds snow and holds up on exposed ridges, so it often wins on second homes, steep roofs and high-elevation lots. We price both in writing when both make sense for your roof." },
   { q: "What does a new roof cost in Western North Carolina?", a: "Replacement pricing is scope-based — every proposal reflects size, material system, pitch complexity, and access conditions. We provide free estimates as a detailed, grouped-cost proposal after assessing your specific property rather than publishing a generic range." },
   { q: "Are you certified to install specific roofing brands?", a: "Highlander is a CertainTeed ShingleMaster PREMIER Credentialed Contractor and a VELUX Certified Installer. Product, system, and warranty eligibility are confirmed for the specific project before installation." },
   { q: "Do you offer warranties on your roofing work?", a: "Warranty coverage, for materials and for workmanship, depends on the manufacturer, products, roof assembly, and written scope. Highlander reviews the coverage that applies to your project before installation and provides the applicable documentation." },
@@ -239,8 +243,7 @@ const RoofingDivision = () => {
               </motion.div>
 
               <h1 className="order-1 md:order-none mb-4 md:mb-8 text-heading md:text-5xl lg:text-6xl xl:text-8xl font-heading font-bold text-primary-foreground leading-[0.98] tracking-tight">
-                <span className="sr-only">Roofing Contractor for Western NC Weather.</span>
-                <span aria-hidden="true" className="block">
+                <span className="block">
                   <span className="block overflow-hidden mb-2">
                     <motion.span
                       className="block"
@@ -250,7 +253,7 @@ const RoofingDivision = () => {
                     >
                       Roofing Contractor for
                     </motion.span>
-                  </span>
+                  </span>{" "}
                   <span className="block overflow-hidden">
                     <motion.span
                       className="block"
@@ -274,28 +277,7 @@ const RoofingDivision = () => {
                 <span className="hidden md:inline">Wind-driven rain, ice, and ridgeline exposure end mountain roofs early. We evaluate your roof's condition, spec the best roofing system for your elevation, shingle or standing seam metal, and put the scope and price in writing before you sign a contract — CertainTeed credentialed, fully insured, and licensed as an NC General Contractor.</span>
               </motion.p>
 
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.3 }}
-                className="order-3 md:order-none flex flex-col sm:flex-row gap-3 sm:gap-4"
-              >
-                <Link
-                  to="/request-inspection"
-                  className="btn btn-primary btn-md group relative"
-                >
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <span className="relative">See What My Roof Needs</span>
-                  <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a
-                  href={PHONE_TEL}
-                  className="btn btn-secondary btn-lg btn-on-dark group"
-                >
-                  <Phone className="w-4 h-4" aria-hidden="true" />
-                  {PHONE_DISPLAY}
-                </a>
-              </motion.div>
+              <HeroActions location="roofing_hero" className="order-3 md:order-none" />
 
               <HeroTrustLine className="order-3 md:order-none mt-4 md:mt-6" />
             </div>
@@ -519,10 +501,45 @@ const RoofingDivision = () => {
             positions 8–15 on this hub with almost no clicks. A visible list of the
             counties and towns we actually drive to, linked to the town pages,
             gives those queries something concrete to land on. */}
+        {/* Site Fix Spec 17 Dec 2026 (HL-08): the three roofs we install, side by side. */}
+        <Section density="default" aria-labelledby="choose-roof-h">
+          <h2 id="choose-roof-h" className="section-heading mb-4">Choose your roof</h2>
+          <p className="max-w-3xl text-muted-foreground font-body leading-relaxed mb-8">
+            We install three roofing systems on homes, and each one wins on a different kind of house and lot. We'll tell you which fits yours, and price the alternatives in writing when more than one does.
+          </p>
+          <div className="grid gap-5 md:grid-cols-3">
+            <div className="border border-border bg-card p-6">
+              <h3 className="font-heading font-bold text-xl text-foreground mb-2">CertainTeed Landmark Pro shingles</h3>
+              <p className="font-body text-body-sm text-muted-foreground leading-relaxed mb-4">Dimensional asphalt shingles, installed as a complete CertainTeed system by a ShingleMaster PREMIER contractor. The lowest cost per square of the three and right for most valley and in-town homes. We don't install 3-tab.</p>
+              <Link to="/roofing/residential" className="font-semibold text-primary underline underline-offset-4">Landmark Pro shingle roofs</Link>
+            </div>
+            <div className="border border-border bg-card p-6">
+              <h3 className="font-heading font-bold text-xl text-foreground mb-2">Standing seam metal</h3>
+              <p className="font-body text-body-sm text-muted-foreground leading-relaxed mb-4">Concealed-fastener panels that last 40 years or more on a correctly designed system and shed snow and ice. The choice for steep roofs, exposed ridges and second homes that sit empty in winter.</p>
+              <Link to="/roofing/metal" className="font-semibold text-primary underline underline-offset-4">Standing seam metal roofs</Link>
+            </div>
+            <div className="border border-border bg-card p-6">
+              <h3 className="font-heading font-bold text-xl text-foreground mb-2">Brava synthetic shake and slate</h3>
+              <p className="font-body text-body-sm text-muted-foreground leading-relaxed mb-4">The look of cedar shake or slate without the weight of slate or the rot and upkeep of wood. Common on Highlands, Cashiers and lake homes where the roof is a big part of how the house looks.</p>
+              <Link to="/roofing/brava-synthetic" className="font-semibold text-primary underline underline-offset-4">Brava synthetic roofing</Link>
+            </div>
+          </div>
+          <p className="mt-6 font-body text-body text-muted-foreground">
+            Wondering about price? See <Link to="/roofing-cost-western-nc" className="text-primary underline underline-offset-4">2026 roof cost ranges for Western NC</Link>.
+          </p>
+        </Section>
+
+        <ProjectProof
+          heading="Recent roofing projects"
+          intro="One of each: a standing seam estate roof in Highlands, a Landmark replacement in Waynesville and a Brava re-roof near Lake Glenville."
+          slugs={["standing-seam-metal-dark-bronze-highlands", "certainteed-landmark-weathered-wood-waynesville", "brava-synthetic-shake-glenville"]}
+        />
+
         <Section density="default" className="bg-secondary/40 border-t border-border/60">
           <div className="max-w-2xl mb-8 md:mb-10">
             <span className="eyebrow mb-3 block">Service Area</span>
-            <h2 className="section-heading mb-4">Roofing across Western North Carolina.</h2>
+            {/* HL-08: spec heading; the full county and town list stays. */}
+            <h2 className="section-heading mb-4">Where we work</h2>
             <p className="text-muted-foreground font-body leading-relaxed">
               Crews are based in Franklin and Sylva, southwest of Asheville, and we roof homes across {wncCounties.length} counties in the Blue Ridge mountains of Western NC. Unlike roofing companies that travel in from outside the area, we work where we live. Pick your town for local conditions, drive times, and how we schedule work there.
             </p>
@@ -607,7 +624,7 @@ const RoofingDivision = () => {
                       className="btn btn-primary btn-lg group relative"
                     >
                       <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                      <span className="relative">Get My Roof Protected</span>
+                      <span className="relative">{HERO_CTA.estimate}</span>
                       <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                     <a
@@ -615,7 +632,7 @@ const RoofingDivision = () => {
                       className="btn btn-secondary btn-lg btn-on-dark group"
                     >
                       <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" />
-                      {PHONE_DISPLAY}
+                      {HERO_CTA.call}
                     </a>
                   </div>
 

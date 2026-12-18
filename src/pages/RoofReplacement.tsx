@@ -19,7 +19,7 @@ import Footer from "@/components/Footer";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import InspectionForm from "@/components/InspectionForm";
 import FastLeadForm from "@/components/FastLeadForm";
-import { CTA } from "@/lib/cta-config";
+import { CTA, HERO_CTA } from "@/lib/cta-config";
 import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import BuilderPromoBlock from "@/components/builder/BuilderPromoBlock";
 
@@ -51,6 +51,7 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -148,7 +149,7 @@ const faqs = [
   // compares us with Asheville roofers, so only the terms that fit Highlander were
   // used: what a replacement includes, the shingles we install and where we work.
   { q: "What does a roof replacement include besides new shingles?", a: "A full replacement removes the old roof down to the deck, inspects and repairs damaged decking, then installs new underlayment, flashing and ventilation before the finish material goes on. Cleanup is done daily, and the written proposal lists every one of these items so nothing is left to assume." },
-  { q: "Which shingles does Highlander install?", a: "Our most-installed residential shingle is CertainTeed Landmark PRO, a dimensional asphalt shingle. We also install standing seam metal, Brava synthetic shake and slate, and cedar shake, and we recommend based on your elevation, wind exposure and style." },
+  { q: "Which shingles does Highlander install?", a: "Our most-installed residential shingle is CertainTeed Landmark PRO, a dimensional asphalt shingle. We also install standing seam metal and Brava synthetic shake and slate, and we recommend based on your elevation, wind exposure and style." },
   { q: "Where do you replace roofs in Western North Carolina?", a: "We work from our Franklin office and Sylva showroom across Western North Carolina, including Franklin, Highlands, Cashiers, Sylva and the towns around them. Each town page covers local roof conditions and the showroom that serves it." },
 ];
 
@@ -211,16 +212,7 @@ const RoofReplacement = () => {
                 We measure your home, spec a system for your elevation, and hand you a firm written price.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Link to="/request-inspection" className="btn btn-primary btn-md group relative">
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                   <span className="relative">See What My Roof Needs</span>
-                  <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-              </motion.div>
+              <HeroActions location="roof_replacement_hero" />
 
               <HeroTrustLine className="mt-4 md:mt-6" />
 
@@ -460,6 +452,12 @@ const RoofReplacement = () => {
         heading="Two documented roof replacements"
         intro="A shingle replacement in Waynesville and a standing seam metal roof in Highlands. Tap either one for the full scope, photos and timeline."
       />
+      {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+      <p className="container-rhythm max-w-7xl pb-8 font-body text-body text-foreground">
+        Most replacements we do are <Link to="/roofing/residential" className="text-primary underline underline-offset-4">CertainTeed Landmark Pro</Link> shingle roofs like the one in{" "}
+        <Link to="/service-areas/waynesville-nc" className="text-primary underline underline-offset-4">Waynesville</Link>. If the budget is the question,{" "}
+        <Link to="/financing" className="text-primary underline underline-offset-4">financing options</Link> may be available, subject to credit approval.
+      </p>
       <TownServiceLinks
         service="roof-replacement"
         label="roof replacement"
@@ -488,11 +486,11 @@ const RoofReplacement = () => {
                   <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                     <Link to="/request-inspection" className="btn btn-primary btn-lg group relative">
                       <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                      <span className="relative">Get My Written Estimate</span>
+                      <span className="relative">{HERO_CTA.estimate}</span>
                       <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                     <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark group">
-                      <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {PHONE_DISPLAY}
+                      <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" /> {HERO_CTA.call}
                     </a>
                   </div>
 

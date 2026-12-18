@@ -13,7 +13,8 @@ import { FRANKLIN, SYLVA } from "@/data/business";
  */
 const townLinks: { anchor: string; to: string; note: string }[] = [
   {
-    anchor: "roofing contractor in Highlands, NC",
+    // Site Fix Spec 17 Dec 2026 (HL-03): exact anchors for the two hub pages.
+    anchor: "Highlands roofers",
     to: "/service-areas/highlands-nc",
     note: "Plateau homes above 4,000 feet — ice loading, high UV, steep rooflines.",
   },
@@ -28,9 +29,9 @@ const townLinks: { anchor: string; to: string; note: string }[] = [
     note: "Historic downtown homes and Jackson County rentals near our Sylva showroom.",
   },
   {
-    anchor: "roofing in Franklin, NC neighborhoods",
+    anchor: "roofers in Franklin, NC",
     to: "/service-areas/franklin-nc",
-    note: "Cartoogechaye, Iotla, Holly Springs and the rest of our home market.",
+    note: "Otto, Cartoogechaye, Cowee, Iotla, Holly Springs and the rest of our home market.",
   },
 ];
 

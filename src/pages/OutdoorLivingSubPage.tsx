@@ -20,6 +20,10 @@ import NotFound from "@/pages/NotFound";
 import outdoorMobileHero from "@/assets/work/patio-cashiers-wide.webp";
 import { getOutdoorSubPage } from "@/data/outdoor-living-subpages";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import { shortLead } from "@/lib/short-lead";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 /**
  * One template for the three outdoor-living sub-pages
  * (src/data/outdoor-living-subpages.ts). Structure mirrors the roofing
@@ -80,15 +84,16 @@ const OutdoorLivingSubPage = ({ slug }: { slug: string }) => {
                   Outdoor Living · Western North Carolina
                 </span>
                 <h1 className="text-3xl md:text-5xl lg:text-6xl font-heading font-bold mb-4 text-balance">{page.h1}</h1>
-                <p className="text-white/90 max-w-2xl text-base md:text-lg mb-8">{page.lead}</p>
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Link to="/request-inspection?context=outdoor_living&type=construction-outdoor-living&service=outdoor-living" className="btn btn-primary btn-md">
-                    Get My Written Scope <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                  <a href={PHONE_TEL} className="btn btn-secondary btn-md btn-on-dark">
-                    <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                  </a>
-                </div>
+                {/* HL-05: at most 45 words above the buttons on phones; the rest follows them. */}
+                <p className="text-white/90 max-w-2xl text-base md:text-lg mb-8">
+                  <span className="md:hidden">{shortLead(page.lead)}</span>
+                  <span className="hidden md:inline">{page.lead}</span>
+                </p>
+                <HeroActions location="outdoor_living_hero" estimateHref="/request-inspection?context=outdoor_living&type=construction-outdoor-living&service=outdoor-living" />
+                <HeroTrustLine className="mt-4 md:mt-6" />
+                {page.lead !== shortLead(page.lead) && (
+                  <p className="mt-4 max-w-2xl text-sm text-white/85 md:hidden">{page.lead.slice(shortLead(page.lead).length).trim()}</p>
+                )}
               </motion.div>
             </div>
           </section>
@@ -182,6 +187,7 @@ const OutdoorLivingSubPage = ({ slug }: { slug: string }) => {
             {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
             <InspectionForm />
             <CTABlock />
+            <OtherConstructionServices current={page.path} />
           </>
         }
       />

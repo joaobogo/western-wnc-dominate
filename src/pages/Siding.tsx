@@ -25,9 +25,12 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 const Siding = () => {
   const faqs = [
-    { q: "What siding material holds up best in Western North Carolina?", a: "Fiber cement (James Hardie) is our most recommended siding for WNC — it handles moisture, temperature swings, and UV exposure better than most alternatives. Cedar and premium composite trim are also strong choices depending on your home and budget." },
+    { q: "What siding material holds up best in Western North Carolina?", a: "Fiber cement (James Hardie) is our most recommended siding for WNC — it handles moisture, temperature swings, and UV exposure better than most alternatives. Premium PVC and composite trim finish the job without the rot risk of wood trim." },
     { q: "Can you replace just damaged sections, or do I need full siding replacement?", a: "Many partial replacements are possible, especially after storm damage. Highlander will assess the existing system and recommend the smallest scope that protects the home long-term." },
     { q: "How long does siding installation typically take?", a: "Most residential projects in Franklin, Highlands, Cashiers, and Sylva take 1 to 3 weeks depending on size, complexity, and any required repairs to sheathing or trim." },
     { q: "Do you handle paint, trim, and exterior accents too?", a: "Yes. We coordinate trim, soffit, fascia, and decorative millwork as part of the siding scope. Painting and stain finishes can be included on most projects." },
@@ -36,15 +39,15 @@ const Siding = () => {
   return (
     <>
       <SEOHead
-        title="Siding Installation in Western NC | Fiber Cement & Cedar"
-        description="Mountain-grade siding installation across Highlands, Franklin, and Sylva. James Hardie fiber cement, natural cedar, and premium moisture-proof trim."
+        title="Siding Installation in Western NC: Fiber Cement | Highlander"
+        description="Mountain-grade siding installation across Highlands, Franklin, and Sylva. James Hardie fiber cement and premium moisture-proof trim."
         path="/construction/siding"
         jsonLd={buildPageSchema({
           type: "service",
           service: {
             name: "Siding & Exterior Installation",
             description:
-              "Fiber cement, cedar, and composite siding installation with flashing, trim, and moisture management for Western North Carolina homes.",
+              "Fiber cement and composite siding installation with flashing, trim, and moisture management for Western North Carolina homes.",
             url: "/construction/siding",
           },
           breadcrumbs: [
@@ -81,16 +84,10 @@ const Siding = () => {
               <span className="eyebrow mb-3 block text-[hsl(var(--gold-ink))]">Construction Division</span>
               <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6 text-white tracking-tight">Siding & Exterior.</h1>
               <p className="text-white/85 text-lg md:text-xl max-w-2xl mb-8 font-body leading-relaxed">
-                Mountain-grade exterior protection. Fiber cement, natural cedar, and premium trim systems engineered for Western NC&apos;s moisture and elevation.
+                Mountain-grade exterior protection. Fiber cement and premium trim systems engineered for Western NC&apos;s moisture and elevation.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link to="/request-inspection?context=siding&type=construction" className="btn btn-primary btn-md group">
-                  Get My Siding Scope & Price <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a href={PHONE_TEL} className="btn btn-secondary btn-md btn-on-dark">
-                  <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.6)]" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-              </div>
+              <HeroActions location="siding_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
             </motion.div>
           </div>
         </section>
@@ -111,7 +108,6 @@ const Siding = () => {
                 <ul className="space-y-4">
                   {[
                     "James Hardie fiber cement systems (Rot-proof, Fire-rated)",
-                    "Natural cedar shake and lap siding",
                     "Premium PVC and composite trim (rot-resistant)",
                     "Advanced house-wrap and moisture management",
                     "Soffit, fascia, and decorative millwork",
@@ -205,6 +201,7 @@ const Siding = () => {
         {/* Every service page ends with the 3-field estimate form (Nov 2026). */}
         <InspectionForm />
         <ServiceInternalLinks title="Siding & Exterior" slug="siding" intent="consultation" />
+        <OtherConstructionServices current="/construction/siding" />
       </main>
       <CostContextBlock serviceLabel="siding" variant="exterior" />
       <NextStepLine context="siding" />

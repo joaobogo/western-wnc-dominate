@@ -20,6 +20,8 @@ import {
   METAL_COST_YEAR,
 } from "@/data/metal-roof-cost";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const faqs = [
   {
     q: "How much does a metal roof cost in Western North Carolina?",
@@ -100,18 +102,8 @@ const MetalRoofingCost = () => (
             Installed price ranges per square by system, and the mountain conditions — pitch, access,
             and snow retention — that decide where inside the range your roof lands.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link to="/request-inspection" className="btn btn-primary btn-md">
-              Get My Written Estimate <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
-            <a
-              href={PHONE_TEL}
-              aria-label={`Call Highlander Building Services at ${PHONE_PLAIN}`}
-              className="btn btn-secondary btn-md btn-on-dark"
-            >
-              <Phone className="w-4 h-4" aria-hidden="true" /> Call {PHONE_DISPLAY}
-            </a>
-          </div>
+          <HeroActions location="metal_cost_hero" />
+          <HeroTrustLine className="mt-4 md:mt-6" />
         </div>
       </section>
 

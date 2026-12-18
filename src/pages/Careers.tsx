@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone, CheckCircle, Upload, Send, Users, ShieldCheck, Mountain, HardHat, Briefcase } from "lucide-react";
@@ -125,7 +126,7 @@ const Careers = () => {
                   <h2 className="text-3xl font-heading font-bold mb-6">Who We're Looking For</h2>
                   <p className="text-muted-foreground font-body leading-relaxed mb-8 font-bold">
 
-                    We hire for attitude and train for skill. If you're honest, hardworking, and local to Western North Carolina, we'd like to hear from you—even if you don't see a specific opening that fits.
+                    We hire for attitude and train for skill. If you're honest, hardworking, and local to Western North Carolina, we'd like to hear from you—even if you don't see a specific opening that fits. To see who you'd be working with, read <Link to="/about" className="text-primary underline underline-offset-4">about the team</Link> and <Link to="/community" className="text-primary underline underline-offset-4">what we support locally</Link>.
                   </p>
                   <div className="space-y-4">
                     {openRoles.map((role) => (

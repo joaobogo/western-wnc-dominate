@@ -38,9 +38,8 @@ const Team = () => {
               The People Behind Highlander
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight mb-6 max-w-3xl">
-              <span className="sr-only">Meet the Team Behind Highlander Building Services</span>
-              <span aria-hidden="true" className="block">
-                Meet the Team Behind<br /><span className="text-[hsl(var(--gold-ink))]">Highlander Building Services</span>
+              <span className="block">
+                Meet the Team Behind{" "}<br /><span className="text-[hsl(var(--gold-ink))]">Highlander Building Services</span>
               </span>
             </h1>
             <p className="text-white/95 text-lg md:text-xl max-w-2xl leading-relaxed font-body">
@@ -184,6 +183,9 @@ const Team = () => {
             { label: "Roofing Services Hub", href: "/roofing", description: "See the roofing division" },
             { label: "Construction Division", href: "/construction", description: "See the construction division" },
             { label: "Recent Highlander Projects", href: "/recent-projects", description: "See our work across WNC" },
+            { label: "Careers at Highlander", href: "/careers", description: "Join the crew" },
+            { label: "Giving back to our community", href: "/community", description: "What we support locally" },
+            { label: "Our certifications", href: "/certifications", description: "CertainTeed, VELUX and NC license" },
             { label: "Get My Questions Answered", href: "/contact", description: "Reach the team directly" },
             { label: "Request an Inspection", href: "/request-inspection", description: "Get a written scope and estimate" }
           ]}

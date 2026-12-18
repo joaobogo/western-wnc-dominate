@@ -16,6 +16,7 @@ import { trackFormError, trackFormStart, trackPhoneClick } from "@/lib/gtm";
 import Honeypot from "@/components/forms/Honeypot";
 import { useHoneypot } from "@/hooks/use-honeypot";
 
+import FormTalkLine from "@/components/forms/FormTalkLine";
 interface FastLeadFormProps {
   ctaLabel: string;
   serviceLabel: string;
@@ -278,6 +279,7 @@ const FastLeadForm = ({ ctaLabel, serviceLabel, serviceCategory: categoryOverrid
             </>
           )}
         </motion.button>
+        <FormTalkLine />
 
         <FormConsent />
       </form>

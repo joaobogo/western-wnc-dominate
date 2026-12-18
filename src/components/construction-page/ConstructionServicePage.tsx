@@ -15,6 +15,8 @@ import ConstructionReviews from "./ConstructionReviews";
 import FaqAccordion from "./FaqAccordion";
 import FinalCtaBand from "./FinalCtaBand";
 
+import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
+import OtherConstructionServices from "@/components/construction-page/OtherConstructionServices";
 interface Props {
   c: ConstructionPageContent;
   /** schema.org serviceType, e.g. "Home Addition". */
@@ -54,13 +56,17 @@ const ConstructionServicePage = ({ c, serviceType, form, featured, after }: Prop
     {c.included && <IconCards {...c.included} />}
     {c.angle && <AngleBlock {...c.angle} />}
     {c.secondAngle && <AngleBlock {...c.secondAngle} id={c.secondAngle.id ?? "second-angle-heading"} />}
+    {c.thirdAngle && <AngleBlock {...c.thirdAngle} id={c.thirdAngle.id ?? "third-angle-heading"} />}
     {featured}
+    {c.projectProof && <ProjectProof {...c.projectProof} />}
     {c.cost && <CostSection {...c.cost} />}
     <HowItWorks />
     <ConstructionReviews />
+    {c.whereWeWork && <WhereWeWork {...c.whereWeWork} />}
     <FaqAccordion faqs={c.faqs} />
     <FinalCtaBand service={c.serviceName}>{form}</FinalCtaBand>
     <RelatedLinks eyebrow="Also from Highlander" heading="Related services" links={c.related} columns={3} />
+    <OtherConstructionServices current={c.path} />
     {after}
   </ConstructionPageShell>
 );

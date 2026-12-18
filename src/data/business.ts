@@ -187,7 +187,7 @@ export const BUSINESS: BusinessIdentity = {
   // profile, both addresses are in `locations` below. Do not add a claim here
   // that cannot be checked from a public record — answer engines cross-check.
   description:
-    "Highlander Building Services, Inc. is a licensed roofing contractor and North Carolina General Contractor (license #87668), founded in 2017 by Luke and Kristy Smith and based at 40 Depot Street in Franklin, North Carolina, with a second showroom in Sylva. The company installs standing seam and exposed-fastener metal roofing, CertainTeed shingle systems, cedar shake and Brava synthetic roofing, seamless gutters, skylights, additions and outdoor living spaces for mountain homes across Western North Carolina.",
+    "Highlander Building Services, Inc. is a licensed roofing contractor and North Carolina General Contractor (license #87668), founded in 2017 by Luke and Kristy Smith and based at 40 Depot Street in Franklin, North Carolina, with a second showroom in Sylva. The company installs standing seam metal roofing, CertainTeed Landmark Pro shingle systems, Brava synthetic shake and slate, seamless gutters, skylights, additions and outdoor living spaces for mountain homes across Western North Carolina.",
   priceRange: "$$", // set per the 7 Sep 2026 work order (Task 6)
   reviewSummary: {
     // Single source of truth for every rating badge and JSON-LD node.
@@ -419,6 +419,20 @@ export const PHONE_TEL = telHref(BUSINESS.primaryPhoneE164);
 export const COUNTY_COUNT = BUSINESS.countiesServed.length;
 /** Public staffed-hours label, sourced from the primary showroom. */
 export const PRIMARY_HOURS_LABEL = FRANKLIN.hours[0]?.label ?? "";
+
+/** "Mon–Fri 8–5" from a BusinessHours row (Site Fix Spec HL-05 form line). */
+export const shortHoursLabel = (h?: { days: string[]; opens: string; closes: string }) => {
+  if (!h?.days.length) return "";
+  const day = (d: string) => d.slice(0, 3);
+  const days = h.days.length > 1 ? `${day(h.days[0])}\u2013${day(h.days[h.days.length - 1])}` : day(h.days[0]);
+  const hour = (t: string) => {
+    const [hh, mm] = t.split(":").map(Number);
+    const h12 = hh % 12 || 12;
+    return mm ? `${h12}:${String(mm).padStart(2, "0")}` : `${h12}`;
+  };
+  return `${days} ${hour(h.opens)}\u2013${hour(h.closes)}`;
+};
+export const PRIMARY_HOURS_SHORT = shortHoursLabel(FRANKLIN.hours[0]);
 
 /* ── Review proof — the ONLY source for star ratings and review counts ── */
 

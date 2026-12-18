@@ -1,7 +1,8 @@
-import { ArrowDown, Phone } from "lucide-react";
 import HeroImage from "@/components/media/HeroImage";
-import { BUSINESS, LICENSE_NUMBER, PHONE_DISPLAY, PHONE_TEL, REVIEW_STARS } from "@/data/business";
+import { BUSINESS, LICENSE_NUMBER, REVIEW_STARS } from "@/data/business";
 import type { HeroContent } from "@/content/construction/types";
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 
 export const FORM_ANCHOR = "written-scope-form";
 
@@ -13,8 +14,8 @@ export const CALL_MICROCOPY = "Call to ask what your project might cost. We'll t
 
 /**
  * Template hero (plan §3.2.1): one real photo (eager, high priority), the H1,
- * a one-sentence subhead, the call button first, "Get My Written Scope"
- * second (scrolls to the form at the bottom), and the trust line.
+ * a one-sentence subhead, the call button first, the written estimate
+ * second (scrolls to the form at the bottom), and the shared trust bar.
  */
 const ConstructionHero = ({ hero }: { hero: HeroContent }) => (
   <section className="relative isolate flex min-h-[560px] items-end overflow-hidden md:min-h-[620px]">
@@ -43,23 +44,11 @@ const ConstructionHero = ({ hero }: { hero: HeroContent }) => (
       <p className="mt-4 max-w-2xl font-body text-body md:text-body-lg font-semibold leading-snug text-white/95 drop-shadow">
         {hero.subhead}
       </p>
-      <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-        <a href={PHONE_TEL} data-gtm-location="construction_hero" className="btn btn-primary btn-lg">
-          <Phone className="h-4 w-4" aria-hidden="true" /> Call {PHONE_DISPLAY}
-        </a>
-        <a href={`#${FORM_ANCHOR}`} data-gtm-location="construction_hero_scope" className="btn btn-secondary btn-lg btn-on-dark">
-          Get My Written Scope <ArrowDown className="h-4 w-4" aria-hidden="true" />
-        </a>
-      </div>
+      {/* HL-05 (Site Fix Spec, 17 Dec 2026): the shared hero pair. The estimate
+          still scrolls to the short form at the bottom of this page. */}
+      <HeroActions location="construction_hero" estimateHref={`#${FORM_ANCHOR}`} estimateIsAnchor className="mt-6" />
       <p className="mt-3 max-w-xl font-body text-body-xs text-white/85">{CALL_MICROCOPY}</p>
-      <p className="mt-5 flex flex-wrap gap-x-3 gap-y-1 font-body text-caption font-bold uppercase tracking-[0.1em] text-primary-foreground">
-        {constructionTrustLine().map((item, i) => (
-          <span key={item} className="flex items-center gap-3">
-            {i > 0 && <span aria-hidden="true" className="h-3 w-px bg-white/40" />}
-            <span className={i === 0 ? "text-[hsl(var(--highland-gold))]" : undefined}>{item}</span>
-          </span>
-        ))}
-      </p>
+      <HeroTrustLine className="mt-5" />
     </div>
   </section>
 );

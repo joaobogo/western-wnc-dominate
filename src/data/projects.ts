@@ -34,6 +34,8 @@ export interface ProjectDetail {
   materials: Array<{ name: string; detail: string }>;
   processHighlights: string[];
   result: string;
+  /** Closing line when the project used a material we no longer offer for new work (HL-02). */
+  newWorkNote?: { text: string; href: string; label: string };
   galleryImages: string[];
   testimonial?: {
     quote: string;
@@ -178,6 +180,11 @@ export const projectDetails: ProjectDetail[] = [
       "Final walkthrough documented with project photographs",
     ],
     result: "The completed cedar shake roof transformed the estate into one of the most visually striking properties in Highlands. The copper accents will develop a natural patina over time, deepening the roof's character. The preservative treatment and spaced sheathing system are designed to extend the cedar's lifespan well beyond typical mountain installations.",
+    newWorkNote: {
+      text: "This roof is real cedar. For new shake roofs on the plateau we now install Brava synthetic shake, which keeps the cedar look without the cupping, splitting and moss.",
+      href: "/roofing/brava-synthetic",
+      label: "See Brava synthetic shake",
+    },
     galleryImages: [cedar004],
     seo: {
       title: "Cedar Shake Roof — Highlands Estate | Highlander Building Services",

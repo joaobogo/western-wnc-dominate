@@ -176,9 +176,8 @@ const Certifications = () => {
             <motion.div {...fadeUp} className="max-w-3xl">
               <span className="eyebrow mb-4 block text-[hsl(var(--gold-ink))]">Credentials & Standards</span>
               <h1 className="text-display-lg md:text-display-xl font-heading font-bold text-[hsl(var(--dark-section-foreground))] mb-6 leading-[0.95] tracking-tightest">
-                <span className="sr-only">Credentials That Mean Something to Your Project.</span>
-                <span aria-hidden="true" className="block">
-                  Credentials That Mean<br />
+                <span className="block">
+                  Credentials That Mean{" "}<br />
                   <span className="text-[hsl(var(--gold-ink))]">Something to Your Project.</span>
                 </span>
               </h1>
@@ -431,6 +430,12 @@ const Certifications = () => {
 
         {/* ── CLOSING CTA ── */}
         <VendorPartners />
+        {/* HL-11 (Site Fix Spec, 17 Dec 2026) */}
+        <p className="container-tight py-6 font-body text-body text-foreground">
+          The people behind these credentials: read <Link to="/about" className="font-semibold text-primary underline underline-offset-4">about Highlander</Link>, how we support{" "}
+          <Link to="/community" className="font-semibold text-primary underline underline-offset-4">our community</Link>, and{" "}
+          <Link to="/careers" className="font-semibold text-primary underline underline-offset-4">careers on our crews</Link>.
+        </p>
 
         <ReassuranceBlock
           headline={"Credentials That Translate\nInto Better Outcomes."}

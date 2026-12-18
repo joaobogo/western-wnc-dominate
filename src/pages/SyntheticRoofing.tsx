@@ -22,6 +22,8 @@ import ServicePageTemplate from "@/components/service/ServicePageTemplate";
 import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import NextStepLine from "@/components/conversion/NextStepLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 const faqs = [
   { q: "How does Brava compare to real cedar shake?", a: "Brava holds color and profile dramatically longer than cedar in mountain climates. Real cedar cups, splits, and grows moss in the moisture and UV conditions across Highlands and Cashiers." },
   { q: "Is Brava a composite shake or a tile?", a: "Both names are used. Brava sells composite roof tiles in two looks, cedar shake and slate, and they go on one tile at a time like the real thing. On the plateau we install them where owners want the cedar or slate look without real cedar's maintenance." },
@@ -108,14 +110,8 @@ const SyntheticRoofing = () => {
                   The look of cedar or natural slate, without the weight, the splitting, or the maintenance cycle. Specified and installed as a complete system across Western NC's premium homes.
                 </motion.p>
 
-                <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                  <Link to="/request-inspection" className="btn btn-primary btn-md group">
-                    Get My Brava Roof Scoped <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                  </Link>
-                  <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark">
-                    <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                  </a>
-                </motion.div>
+                <HeroActions location="brava_hero" />
+                <HeroTrustLine className="mt-4 md:mt-6" />
               </div>
             </div>
           </section>

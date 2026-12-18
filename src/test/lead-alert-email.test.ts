@@ -77,6 +77,21 @@ describe("lead alert email builder", () => {
     expect(html).toContain('href="mailto:mary@example.org"');
     expect(html).toContain("Sent automatically by highlandernc.com");
   });
+
+  it("identifies real estate agents only when the stored boolean is true", () => {
+    const agent = buildLeadAlertHtml(leadAlertFields("leads", {
+      ...webLead,
+      metadata: { is_real_estate_agent: true },
+    }), { kind: "success" });
+    expect(agent).toContain("Requester");
+    expect(agent).toContain("Real estate agent (pre-listing inspection)");
+
+    const other = buildLeadAlertHtml(leadAlertFields("leads", {
+      ...webLead,
+      metadata: { is_real_estate_agent: false },
+    }), { kind: "success" });
+    expect(other).not.toContain("Requester");
+  });
 });
 
 describe("who gets an alert", () => {

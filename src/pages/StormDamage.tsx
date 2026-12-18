@@ -1,4 +1,5 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
+import { HERO_CTA } from "@/lib/cta-config";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/data/business";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -36,6 +37,9 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -121,6 +125,9 @@ const faqs = [
   { q: "Should I get a tarp on my roof right away?", a: "Temporary weather protection can help limit additional water entry, but it should only be installed when conditions are safe. Call Highlander during office hours to discuss the situation, and do not climb onto a wet or damaged roof yourself." },
   { q: "Can hail damage be invisible from the ground?", a: "Absolutely. Hail bruising — where the impact breaks the granule bond without visibly dislodging granules — is extremely common and virtually invisible from ground level. It accelerates aging and voids certain warranty protections. A professional roof inspection is the only reliable way to identify it." },
   { q: "Do I need to replace my whole roof if only part was damaged?", a: "Not necessarily. If damage is isolated to one area and we can match your existing materials, targeted repair is often the right approach. However, if damage is widespread or your roof was already near end-of-life, the storm may have simply accelerated a timeline that was already approaching. We'll give you an honest assessment either way." },
+  { q: "Is roof replacement covered by home insurance?", a: "Sometimes. Policies are generally written for sudden damage, such as wind, hail or a fallen tree, and not for wear and age, and your policy and your insurer's adjuster decide what is covered. We document the damage with photos and a written scope, separating storm damage from pre-existing wear, so the claim is judged on what is actually on the roof. We can't promise an approval, and nobody honest can." },
+  { q: "How long do I have to file a roof claim in North Carolina?", a: "Your policy sets the deadline, so check its section on what to do after a loss; most policies ask you to report damage promptly. Reporting soon after the storm also makes it easier to show the damage came from that event. If you are unsure, call your agent or insurer first, then call us to document the roof." },
+  { q: "What does an insurance adjuster look at on a roof?", a: "Adjusters look for damage they can tie to the storm: hail bruises and fractured shingles, creased or missing tabs from wind, dented vents and metal, and damage from limbs. They also note the roof's age and existing wear. We can meet the adjuster on site with our photos and written scope so nothing on the roof is missed." },
   { q: "What if a tree fell on my roof?", a: "Keep people away from the affected area and do not climb onto the roof or attempt to remove the tree yourself. Contact the appropriate emergency service if there is an immediate safety hazard, then call Highlander during office hours to discuss roof assessment and repair options." },
 ];
 
@@ -131,7 +138,7 @@ const StormDamage = () => {
   return (
     <>
       <SEOHead
-        title="Storm Damage Roof Repair: Highlands to Sylva | Highlander"
+        title="Storm Damage Roof Repair & Insurance Claims | Highlander"
         description="Storm damage roof inspection and repair for Franklin, Highlands, Cashiers and Sylva homes, with photos and a written report you can share with your insurer."
         path="/roofing/storm-damage"
         jsonLd={[
@@ -183,17 +190,8 @@ const StormDamage = () => {
                 Storm damage repair across Western North Carolina: a documented assessment of wind or hail damage, repair or replacement guidance, and a local team you can contact directly.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4" data-gtm-location="hero">
-                {/* Primary action on storm pages is the phone call (see page-cta-hierarchy.ts) */}
-                <a href={PHONE_TEL} className="btn btn-primary btn-lg group relative">
-                  <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                  <Phone className="w-4 h-4 relative" aria-hidden="true" /> <span className="relative">{PHONE_DISPLAY}</span>
-                </a>
-                <Link to="/request-inspection" className="btn btn-secondary btn-md btn-on-dark group">
-                  Get My Storm Damage Documented
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
+              <HeroActions location="storm_damage_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
               {/* One-line reason to call instead of writing (CRO Prompt 12) */}
               <p className="mt-3 text-body-xs md:text-body-xs font-body text-white/80 max-w-xl leading-snug">
                 Storm damage can be stressful. Call during office hours to explain what happened, or send a request so the team can discuss the appropriate next step.
@@ -401,6 +399,41 @@ const StormDamage = () => {
           faq={
             <>
         {/* ─── FAQS ─── */}
+        {/* Site Fix Spec 17 Dec 2026 (HL-09): what Highlander actually does on a claim (John, B7). */}
+        <section className="section-padding bg-background border-t border-border" aria-labelledby="claim-help-h" id="insurance-claim-help">
+          <div className="container-tight max-w-4xl">
+            <h2 id="claim-help-h" className="section-heading mb-4">Help with your insurance claim</h2>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              Your insurer decides the claim. Our job is to make sure the decision is made on what is really on your roof. After a storm we:
+            </p>
+            <ul className="mb-6 grid gap-3 font-body text-base text-foreground">
+              <li className="border-l-2 border-[hsl(var(--highland-gold))] pl-4"><strong>Photograph the damage</strong> on every slope, with close-ups of hail bruising, lifted or creased shingles, flashing and vents, and wide shots that show where each finding is.</li>
+              <li className="border-l-2 border-[hsl(var(--highland-gold))] pl-4"><strong>Write the scope</strong>: what was damaged, what it takes to repair or replace it, and which wear was already there before the storm.</li>
+              <li className="border-l-2 border-[hsl(var(--highland-gold))] pl-4"><strong>Meet the adjuster on site</strong> if you want us there, and send supplemental documentation if damage was missed on the first visit.</li>
+              <li className="border-l-2 border-[hsl(var(--highland-gold))] pl-4"><strong>Protect the house</strong> in the meantime: where water is getting in and the roof is safe to work on, a tarp or temporary patch keeps the inside dry until the permanent repair.</li>
+            </ul>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              We don't file the claim for you or negotiate it on your behalf, and we don't promise approvals. In North Carolina, if your insurer denies a claim you get extra time to cancel a residential roof contract, and the roofer can't start work or take payment until that window closes.
+            </p>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8">
+              For the step-by-step process, read our guide to <Link to="/blog/roof-insurance-claim-process" className="text-primary underline underline-offset-4">the roof insurance claim process</Link>.
+            </p>
+            <a href={PHONE_TEL} data-gtm-location="claim_help_band" className="btn btn-primary btn-lg">
+              <Phone className="w-4 h-4" aria-hidden="true" /> Call {PHONE_DISPLAY} for a storm inspection
+            </a>
+          </div>
+        </section>
+
+        <WhereWeWork
+          service="Storm damage repair"
+          intro="Storm calls come from all over Western North Carolina. These are the towns we serve most, from our Franklin and Sylva showrooms."
+        />
+        <ProjectProof
+          heading="Recent roofing projects"
+          intro="We haven't written up a storm job yet. These are documented Highlander roofs by the same crews who do storm repairs."
+          slugs={["standing-seam-metal-dark-bronze-highlands", "certainteed-landmark-weathered-wood-waynesville", "brava-synthetic-shake-glenville"]}
+        />
+
         <section className="section-padding bg-secondary tartan-bg">
           <div className="container-tight max-w-4xl">
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10 md:mb-14">
@@ -450,10 +483,10 @@ const StormDamage = () => {
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
                     <a href={PHONE_TEL} className="btn btn-primary btn-lg group">
-                      <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
+                      <Phone className="w-4 h-4" aria-hidden="true" /> {HERO_CTA.call}
                     </a>
                     <Link to="/request-inspection" className="btn btn-secondary btn-lg btn-on-dark group">
-                      Get My Storm Damage Documented
+                      {HERO_CTA.estimate}
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </Link>
                   </div>

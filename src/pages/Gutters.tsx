@@ -29,6 +29,9 @@ import TownServiceLinks from "@/components/seo/TownServiceLinks";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
+import { ProjectProof, WhereWeWork } from "@/components/seo/MoneyPageLocalSections";
 const faqs = [
   { q: "What size gutters do mountain homes need?", a: "Most WNC homes benefit from 6-inch K-style seamless gutters with oversized 3x4 downspouts. The steep terrain and heavy rainfall here demand higher-capacity systems than standard 5-inch gutters provide." },
   { q: "How much do new gutters cost in Western NC?", a: "Pricing is based on linear footage, drop count, material, and whether guards are added. We provide a tailored estimate after measuring your home." },
@@ -38,6 +41,10 @@ const faqs = [
   { q: "Do you install seamless gutters?", a: "Yes — seamless aluminum is our standard. Seams are the most common failure point on older gutter runs, so we roll continuous lengths on-site to match each elevation of the home." },
   { q: "Do you repair gutters in Western North Carolina?", a: "Yes. We reseal leaking seams and corners, rehang sagging runs, replace bent sections and reroute downspouts that dump water against the foundation. If a run has failed in several places, we show you photos and tell you plainly whether repair or a new seamless run makes more sense." },
   { q: "Which towns do you install seamless gutters in?", a: "Our main gutter area is Franklin, Highlands, Cashiers and Sylva, plus nearby towns such as Otto, Scaly Mountain, Sapphire, Lake Glenville, Cullowhee, Dillsboro and Bryson City. Call the office during business hours, Monday to Friday, 8 AM to 5 PM Eastern, and we will confirm your address." },
+  { q: "Are gutters necessary on a mountain home?", a: "On almost every one we see. Western NC roofs are steep and shed a lot of water fast, and without gutters it lands at the foundation, splashes the siding and trim, and freezes on steps and walkways in winter. A few homes with wide overhangs on well-drained ground can do without on some sides; we tell you where that is true." },
+  { q: "Can gutters cause roof leaks?", a: "They can. Clogged gutters hold water and debris at the eave, and in winter that water freezes and backs up under the shingles as an ice dam. Gutters hung without proper drip edge or gutter apron also let water run behind them into the fascia. Keeping them clear, with guards where the trees call for them, and detailing the eave correctly prevents both." },
+  { q: "Can you put gutters on a metal roof?", a: "Yes. Under a standing seam metal roof we plan the eave with the roof: hangers set closer where snow and ice load the edge, the gutter placed so a sliding load clears it, and snow guards on the roof where a slide would land on a walkway or deck." },
+  { q: "Can gutters be installed in winter?", a: "Yes, on dry days without ice on the eaves. Seamless aluminum gutters are rolled on site to length, so cold weather doesn't stop the work; snow, ice or freezing rain on the roof edge moves the visit to the next safe day." },
   { q: "Can you coordinate gutters with a new roof install?", a: "Yes. When we replace a roof, we detail the eaves, drip edge, and gutter attachment as one system. Gutters installed after a fresh roof by a separate crew often leak at the transition — we plan the two together." },
 ];
 
@@ -45,8 +52,8 @@ const Gutters = () => {
   return (
     <>
       <SEOHead
-        title="Seamless Gutters & Gutter Guards in Western NC | Highlander"
-        description="Seamless gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva. 5-inch and 6-inch runs sized for Western NC mountain rainfall."
+        title="6-Inch Seamless Gutters in Western NC | Highlander"
+        description="Seamless 6-inch K-style aluminum gutters, guards and gutter repair in Franklin, Highlands, Cashiers and Sylva, sized for Western NC mountain rainfall."
         path="/roofing/gutters"
         jsonLd={buildPageSchema({
           type: "service",
@@ -125,17 +132,11 @@ const Gutters = () => {
               </div>
 
               <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="text-base md:text-lg text-white/90 max-w-xl mb-10 leading-relaxed font-body font-medium drop-shadow-sm">
-                Seamless aluminum and copper gutter systems, gutter guards, and drainage coordination — sized for Western NC's heavy rainfall, steep terrain, and heavily wooded lots.
+                Seamless 6-inch K-style aluminum gutters, guards and downspouts sized for Western NC rain, steep terrain and heavily wooded lots.
               </motion.p>
 
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.3 }} className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Link to="/request-inspection" className="btn btn-primary btn-md group">
-                  See What My Gutters Need <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-                <a href={PHONE_TEL} className="btn btn-secondary btn-lg btn-on-dark">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_DISPLAY}
-                </a>
-              </motion.div>
+              <HeroActions location="gutters_hero" />
+              <HeroTrustLine className="mt-4 md:mt-6" />
             </div>
           </div>
         </section>
@@ -143,7 +144,7 @@ const Gutters = () => {
         quickAnswer={<>
         <AnswerBlock
           question="What gutters does a Western NC mountain home need?"
-          answer="We install and repair seamless 5-inch and 6-inch aluminum gutters and copper gutters across Western NC, from Franklin and Highlands to Cashiers and Sylva. Most mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
+          answer="We install and repair seamless 6-inch K-style aluminum gutters across Western NC, from Franklin and Highlands to Cashiers and Sylva. Mountain homes need 6-inch gutters with 3x4 downspouts, because plateau storms drop more water than standard sizing assumes. Gutter guards, downspout routing and fascia repair are scoped with the gutters, and every estimate is written after we measure the runs."
           points={["Sizing matched to roof area and local rainfall", "Downspout routing that protects foundations on sloped lots", "Coordinated with roof edge, drip edge, and fascia detail"]}
         />
         </>}
@@ -167,7 +168,7 @@ const Gutters = () => {
         <section className="section-padding bg-muted/20">
           <div className="container-tight grid md:grid-cols-3 gap-6">
             {[
-              { icon: Droplets, title: "Seamless installation", body: "Continuous aluminum runs rolled on-site — no factory seams, no leaks between drops. Copper available for premium homes and historic details." },
+              { icon: Droplets, title: "Seamless installation", body: "Continuous aluminum runs rolled on-site — no factory seams, no leaks between drops." },
               { icon: Shield, title: "Guards & protection", body: "Micro-mesh and reverse-curve guards that actually hold up under pine needle load, so gutters stay clear year-round in wooded WNC lots." },
               { icon: Wind, title: "Repair & replacement", body: "Reseal leaking seams, rehang sagging runs, replace damaged sections, or fully replace an undersized system with a properly capacitized one." },
             ].map((b) => (
@@ -190,8 +191,7 @@ const Gutters = () => {
             </div>
             <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-4">
               {[
-                "Seamless aluminum gutters — 6\" standard for WNC rainfall",
-                "Copper gutter systems for premium and historic homes",
+                "Seamless 6\" K-style aluminum gutters, rolled on-site for WNC rainfall",
                 "Oversized 3×4 downspouts sized to peak-storm volume",
                 "Micro-mesh and reverse-curve gutter guards",
                 "Custom downspout routing and splash-block or extension planning",
@@ -223,6 +223,32 @@ const Gutters = () => {
         <WhoShowsUpLine />
         </>}
         faq={<>
+        {/* Site Fix Spec 17 Dec 2026 (HL-08): what we install, and where. */}
+        <section className="section-padding bg-background border-t border-border" aria-labelledby="gutters-how-h">
+          <div className="container-tight max-w-4xl">
+            <h2 id="gutters-how-h" className="section-heading mb-4">6-inch K-style aluminum, sized and hung for the mountains</h2>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              We install one gutter: seamless 6-inch K-style aluminum, rolled on site to the length of each run, with oversized 3x4 downspouts carried away from the foundation. A 6-inch gutter holds noticeably more water than a 5-inch one, which matters on steep roofs that empty a whole slope into a few corners during a mountain downpour. Our comparison of <Link to="/blog/5-inch-vs-6-inch-gutters" className="text-primary underline underline-offset-4">5-inch vs 6-inch gutters</Link> explains the difference.
+            </p>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-5">
+              How a gutter is hung decides whether it survives its first heavy snow. We set hidden hangers closer together where snow and ice load the eaves; our guide to <Link to="/blog/gutter-hanger-types" className="text-primary underline underline-offset-4">gutter hanger types</Link> covers the options. At the roof edge, drip edge or gutter apron carries water into the gutter instead of behind it, and we detail that edge with the roof: see <Link to="/blog/drip-edge-vs-gutter-apron" className="text-primary underline underline-offset-4">drip edge vs gutter apron</Link>.
+            </p>
+            <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed">
+              Under a <Link to="/roofing/metal" className="text-primary underline underline-offset-4">standing seam metal roof</Link>, snow and ice slide off in sheets, so we plan the gutter position, hanger spacing and snow guards with the roof. Under tree cover we add micro-mesh or reverse-curve guards. If you are replacing the roof, we do the gutters in the same project so the eave is built once.
+            </p>
+          </div>
+        </section>
+
+        <WhereWeWork
+          service="Seamless gutters"
+          intro="We install and repair gutters across Western North Carolina from our Franklin and Sylva showrooms. Every job is measured on site and quoted in writing."
+        />
+        <ProjectProof
+          heading="Recent roofing projects"
+          intro="We haven't written up a gutter-only job yet. These are documented Highlander roofs by the same crews."
+          slugs={["standing-seam-metal-dark-bronze-highlands", "certainteed-landmark-weathered-wood-waynesville", "brava-synthetic-shake-glenville"]}
+        />
+
         <section className="section-padding bg-background">
           <div className="container-tight max-w-4xl">
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10 md:mb-14">

@@ -76,6 +76,7 @@ export interface LeadAlertFields {
   address: string;
   town: string;
   jobType: string;
+  isRealEstateAgent: boolean;
   source: string;
   preferredContact: string;
   bestTime: string;
@@ -105,6 +106,10 @@ export function leadAlertFields(table: string, row: Row): LeadAlertFields {
     address: pick(row.property_address, row.address),
     town: pick(row.property_town, row.town),
     jobType: humanize(pick(row.job_type, row.project_type, row.service_category, row.lead_type)),
+    isRealEstateAgent:
+      row.is_real_estate_agent === true ||
+      row.metadata?.is_real_estate_agent === true ||
+      row.payload?.is_real_estate_agent === true,
     source: pick(
       isFrontDesk ? [row.source, row.source_detail].filter(Boolean).join(" · ") : "",
       row.utm_source && row.page_path ? `${row.utm_source} · ${row.page_path}` : "",
@@ -170,6 +175,7 @@ export function buildLeadAlertHtml(f: LeadAlertFields, opts: LeadAlertOptions): 
   add("Email", f.email, `<a href="mailto:${escapeHtml(f.email)}">${escapeHtml(f.email)}</a>`);
   add("Address / town", [f.address, f.town && !f.address.includes(f.town) ? f.town : ""].filter(Boolean).join(", "));
   add("Job type", f.jobType);
+  add("Requester", f.isRealEstateAgent ? "Real estate agent (pre-listing inspection)" : "");
   add("Source", f.source);
   add("Preferred contact", f.preferredContact);
   add("Best time", f.bestTime);

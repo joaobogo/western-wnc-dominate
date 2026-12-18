@@ -14,6 +14,8 @@ import { LICENSE_NUMBER, PHONE_TEL, PRIMARY_HOURS_LABEL } from "@/data/business"
 import { CTA, CTA_SECONDARY } from "@/lib/cta-config";
 import type { ProofTopic } from "@/lib/proof-kit";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 export interface FocusedServicePageProps {
   path: string;
   name: string;
@@ -40,7 +42,7 @@ export interface FocusedServicePageProps {
   topic: ProofTopic;
   ctaId: string;
   /** Optional local-context section ("Kitchens in mountain homes"): heading + short paragraphs. */
-  local?: { heading: string; paragraphs: string[] };
+  local?: { heading: string; paragraphs: string[]; links?: { label: string; href: string }[] };
   /** Show "Where we work" with links to the main town pages. */
   showTowns?: boolean;
 }
@@ -84,20 +86,8 @@ export default function FocusedServicePage({ showReviews = true, showTowns = fal
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[hsl(var(--gold-ink))]">{p.eyebrow}</p>
             <h1 className="max-w-3xl font-heading text-4xl font-bold leading-[1.05] !text-white md:text-6xl">{p.h1}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">{p.intro}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href={PHONE_TEL} data-cta={`${p.ctaId}-hero`} data-gtm-location="hero" className="btn btn-primary btn-md w-full justify-center sm:w-auto">
-                <Phone className="h-4 w-4" aria-hidden="true" />
-                {CTA_SECONDARY.callLabel}
-              </a>
-              <a href="#estimate-form" className="btn btn-secondary btn-md btn-on-dark w-full justify-center sm:w-auto">
-                {CTA.mobileSticky}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
-            <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-white/90">
-              <li>Licensed &amp; insured · {LICENSE_NUMBER}</li>
-              <li>Franklin office, {PRIMARY_HOURS_LABEL}</li>
-            </ul>
+            <HeroActions location={`${p.ctaId}-hero`} estimateHref="#estimate-form" estimateIsAnchor className="mt-8" />
+            <HeroTrustLine className="mt-6" />
           </div>
         </section>
 
@@ -140,6 +130,16 @@ export default function FocusedServicePage({ showReviews = true, showTowns = fal
                 {p.local.paragraphs.map((para) => (
                   <p key={para} className="text-[1.05rem] leading-relaxed text-foreground/90">{para}</p>
                 ))}
+                {p.local.links?.length ? (
+                  <p className="text-[1.05rem] leading-relaxed text-foreground/90">
+                    {p.local.links.map((l, i) => (
+                      <span key={l.href}>
+                        {i > 0 && " · "}
+                        <Link to={l.href} className="font-semibold text-primary underline underline-offset-4">{l.label}</Link>
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
               </div>
             </div>
           </section>

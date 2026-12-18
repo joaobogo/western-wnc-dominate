@@ -1,7 +1,9 @@
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
-import { COUNTY_COUNT, PHONE_DISPLAY, PHONE_TEL, REVIEW_STARS } from "@/data/business";
+import { COUNTY_COUNT, PHONE_TEL, REVIEW_STARS } from "@/data/business";
 import { Link, useLocation } from "react-router-dom";
 import { getPagePrimaryAction } from "@/lib/page-cta-hierarchy";
+// Site Fix Spec 17 Dec 2026 (§5): every money page ends with Call + Get My Written Estimate.
+import { HERO_CTA } from "@/lib/cta-config";
 import { motion } from "framer-motion";
 import { ArrowRight, Phone, Shield, Award, Clock, Mountain, CheckCircle2 } from "lucide-react";
 import CTAProofPoints from "@/components/trust/CTAProofPoints";
@@ -81,14 +83,14 @@ const CTABlock = () => {
                       >
                         <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
                         <Phone className="w-4 h-4 relative" aria-hidden="true" />
-                        <span className="relative">Call {PHONE_DISPLAY}</span>
+                        <span className="relative">{HERO_CTA.call}</span>
                       </a>
                       <Link
                         to="/request-inspection"
-                        onClick={() => trackEvent("cta_click", { label: "Start Your Project", elementId: "cta-block-start" })}
+                        onClick={() => trackEvent("cta_click", { label: HERO_CTA.estimate, elementId: "cta-block-start" })}
                         className="btn btn-secondary btn-lg btn-on-dark group md:text-lg md:px-12 md:py-5"
                       >
-                        Start Your Project
+                        {HERO_CTA.estimate}
                         <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                       </Link>
                     </>
@@ -96,11 +98,11 @@ const CTABlock = () => {
                     <>
                       <Link
                         to="/request-inspection"
-                        onClick={() => trackEvent("cta_click", { label: "Start Your Project", elementId: "cta-block-start" })}
+                        onClick={() => trackEvent("cta_click", { label: HERO_CTA.estimate, elementId: "cta-block-start" })}
                         className="group cta-gradient cta-glow text-accent-foreground font-body font-bold text-base md:text-lg px-10 md:px-16 py-4 md:py-5 rounded-none inline-flex items-center justify-center gap-3 hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 relative overflow-hidden tracking-[0.1em] uppercase shadow-floating min-h-[60px]"
                       >
                         <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                        <span className="relative">Start Your Project</span>
+                        <span className="relative">{HERO_CTA.estimate}</span>
                         <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                       </Link>
                       <a
@@ -108,7 +110,7 @@ const CTABlock = () => {
                         className="btn btn-secondary btn-lg btn-on-dark group md:text-lg md:px-12 md:py-5"
                       >
                         <Phone className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
-                        Speak With a Project Advisor
+                        {HERO_CTA.call}
                       </a>
                     </>
                   )}

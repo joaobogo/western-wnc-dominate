@@ -58,6 +58,7 @@ export const additionsContent: ConstructionPageContent = {
     links: [
       { label: "Plan before you build: design & planning", href: "/construction/design" },
       { label: "Home addition permits in North Carolina", href: "/blog/home-addition-permits" },
+      { label: "Financing options", href: "/financing" },
     ],
   },
   featuredProjects: { heading: "A Franklin addition, start to finish", slugs: ["living-room-addition-franklin"] },

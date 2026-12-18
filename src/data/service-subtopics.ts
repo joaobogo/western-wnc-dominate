@@ -14,15 +14,15 @@ export const gutterSubtopics: Subtopic[] = [
     body:
       "We roll K-style aluminium on site, so a run has no seam between the corner and the downspout. Fewer joints is the whole point: on a mountain roof the joints are where a gutter eventually separates and drips behind the fascia.",
     points: [
-      "5-inch and 6-inch profiles, rolled to the length of the run",
+      "6-inch K-style aluminum, rolled to the length of the run",
       "Hidden hangers screwed into the rafter tail, not spiked into fascia",
       "Pitch set to the downspout so the trough drains instead of holding water",
     ],
   },
   {
-    title: "5-inch or 6-inch: which your roof needs",
+    title: "Why we install 6-inch, not 5-inch",
     body:
-      "A 6-inch trough carries substantially more water than a 5-inch and pairs with a larger downspout. Steep pitches, long runs, and valleys that dump two roof planes into one gutter all push the sizing up, and the Highlands plateau is one of the wettest places in the eastern United States. We size from the roof area draining into each run rather than from habit.",
+      "A 6-inch trough carries substantially more water than a 5-inch and pairs with a larger downspout. Steep pitches, long runs, and valleys that dump two roof planes into one gutter all push the sizing up, and the Highlands plateau is one of the wettest places in the eastern United States. That is why we install 6-inch K-style gutters and size the downspouts and outlets from the roof area draining into each run.",
     points: [
       "Roof area, pitch and valley count decide the profile",
       "Downspout count and outlet size matter as much as trough width",
@@ -40,13 +40,13 @@ export const gutterSubtopics: Subtopic[] = [
     ],
   },
   {
-    title: "Copper gutters and half-round",
+    title: "Gutters under a standing seam metal roof",
     body:
-      "Copper is specified for historic homes, timber-framed builds and plateau properties where the gutter is part of the elevation. It is installed differently to aluminium — soldered joints, heavier brackets — and it weathers to a patina rather than staying bright.",
+      "Snow and ice slide off standing seam metal, and a gutter in that path takes the load. When the roof is metal we plan the eave with it: hangers set closer where ice and snow load the edge, the gutter placed so a slide clears it, and snow guards on the roof where a slide would land on a walkway or deck.",
     points: [
-      "Half-round and K-style copper with soldered joints",
-      "Matching copper downspouts, leader heads and conductor pipe",
-      "Compatible fasteners throughout, so no dissimilar metal sits against the copper",
+      "Eave and gutter detailed together with the metal roof",
+      "Closer hanger spacing where ice and snow load the eaves",
+      "Snow guards where needed to control snow slide over walkways",
     ],
   },
   {
@@ -200,45 +200,47 @@ export const stormSubtopics: Subtopic[] = [
   },
 ];
 
+// Site Fix Spec 17 Dec 2026 (HL-18): rewritten to what Highlander installs
+// (John, B10). Wood shake, stone slate, copper and tile are not offered.
 export const specialtySubtopics: Subtopic[] = [
   {
-    title: "Slate roofing and slate repair",
+    title: "Brava synthetic shake and slate",
     body:
-      "Natural slate outlasts almost everything else on a roof and fails at the fixings long before the stone gives up. Repair work is a matter of matching thickness and colour and re-hanging with the right hook or nail, which is slow, skilled work rather than a patch.",
+      "Brava reproduces the look of cedar shake or slate without the weight of stone or the rot and moss of wood, which matters on shaded mountain lots and on roofs never framed for slate.",
     points: [
-      "Individual slate replacement and re-hanging",
-      "Flashing, valley and hip detail renewed in copper where appropriate",
-      "Honest assessment of whether a slate roof is worth restoring",
+      "Brava synthetic shake (cedar look) and synthetic slate",
+      "Colour blend chosen before the order, not on the roof",
+      "No reframing for the load of natural slate",
     ],
   },
   {
-    title: "Cedar shake installation and repair",
+    title: "Standing seam metal on complex rooflines",
     body:
-      "Cedar belongs on plenty of mountain homes, and it asks for more than asphalt: a ventilated substrate so the underside can dry, stainless fixings, and an owner who accepts that it weathers. Under heavy canopy it holds moisture, which is the single biggest factor in how long it lasts here.",
+      "Long panel runs, hips, valleys and dormers are where standing seam shows its quality. Panels are measured to the roof and every transition gets its own flashing.",
     points: [
-      "Shake and shingle installation over a ventilated batten system",
-      "Selective replacement of split, cupped or rotted courses",
-      "Treatment and maintenance guidance for shaded lots",
+      "Concealed-fastener standing seam panels",
+      "Snow retention where the roof needs it",
+      "Valley, dormer and wall transitions flashed to suit the roof",
     ],
   },
   {
-    title: "Clay and concrete tile repair",
+    title: "Skylights on specialty roofs",
     body:
-      "Tile is uncommon in Western North Carolina but not unknown, usually on a house built in a Mediterranean or Spanish-revival style. The tiles themselves rarely fail; the underlayment beneath them does, which is why a tile repair usually means lifting, storing and re-laying rather than replacing.",
+      "A skylight in shake, slate-look or metal needs flashing made for that roof. We install VELUX skylights with the flashing kit that matches the roofing.",
     points: [
-      "Cracked and slipped tile replacement",
-      "Underlayment renewal beneath re-laid tile",
-      "Ridge and hip bedding re-pointed",
+      "VELUX skylights, new or replaced",
+      "Flashing matched to Brava, metal or shingle",
+      "Old leaking skylights replaced, not patched",
     ],
   },
   {
-    title: "Synthetic slate and shake",
+    title: "Replacing a worn wood shake or stone slate roof",
     body:
-      "Brava and comparable composite systems reproduce the look of slate or cedar at a fraction of the weight, which matters when a roof structure was never framed for stone. They carry long manufacturer warranties and behave predictably in freeze-thaw.",
+      "We don't install wood shake or stone slate. When one of those roofs is worn out, we assess it honestly and replace it with Brava, which keeps the look, or with standing seam metal.",
     points: [
-      "Brava synthetic slate and shake installation",
-      "A route to the slate or cedar look without reframing for the load",
-      "Colour blending specified before the order, not on the roof",
+      "Honest assessment of what is left in the old roof",
+      "Brava for the same look, standing seam for the longest life",
+      "Low-slope sections redone in TPO or EPDM membrane",
     ],
   },
 ];

@@ -81,6 +81,18 @@ export const CTA_SECONDARY = {
 } as const;
 
 /**
+ * Site Fix Spec 17 Dec 2026 (HL-05, decisions A1/A4): the one hero pair on
+ * every /roofing/*, /construction/* and /service-areas/* page. Call first,
+ * written estimate second, the same words everywhere. The estimate label is
+ * the sticky bar's, so both say the same thing.
+ */
+export const HERO_CTA = {
+  call: `Call ${PHONE_DISPLAY}`,
+  estimate: CTA.mobileSticky,
+  estimateHref: "/request-inspection",
+} as const;
+
+/**
  * Paid landing pages (Build Brief v2, B6/C4): exactly two actions everywhere,
  * the phone and the written estimate. The number stays in the call label so
  * Google's forwarding-number swap still replaces it for ad visitors.

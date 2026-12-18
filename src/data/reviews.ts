@@ -332,11 +332,18 @@ export const publicListReviews = (rows: PublicListRow[], handCopied: Review[] = 
 const PUBLIC_REVIEWS = publicListReviews((PUBLIC_LIST as { reviews: PublicListRow[] }).reviews);
 
 /** Every published review: hand-copied, the public Google list, and the daily import. */
+/**
+ * Lead marketplaces are never named on the site (Site Fix Spec 17 Dec 2026,
+ * guardrail G4), so reviews published there stay in the record above but are
+ * not shown. Relabelling them would misstate where they were published.
+ */
+const MARKETPLACE_SOURCE = /homeadvisor|angi/i;
+
 export const REVIEWS: Review[] = [
   ...HAND_COPIED_REVIEWS,
   ...PUBLIC_REVIEWS,
   ...importedReviews(snapshotReviews(), [...HAND_COPIED_REVIEWS, ...PUBLIC_REVIEWS]),
-];
+].filter((r) => !MARKETPLACE_SOURCE.test(r.source));
 
 // ── Daily rotation ─────────────────────────────────────────────────────────
 // Pages show a different mix of real reviews each day. The seed is the build

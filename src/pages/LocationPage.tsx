@@ -82,7 +82,7 @@ const LocationPage = ({ slug: slugProp }: { slug?: string }) => {
               <p className="mb-8 max-w-2xl font-body text-base text-dark-section-foreground">
                 Looking for roofing services rather than a visit?{" "}
                 <Link to="/service-areas/franklin-nc" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">
-                  See roof repair and replacement in Franklin
+                  Franklin roof repair &amp; replacement
                 </Link>
                 .
               </p>
@@ -97,6 +97,14 @@ const LocationPage = ({ slug: slugProp }: { slug?: string }) => {
                 .
               </p>
             )}
+            {/* Site Fix Spec 17 Dec 2026 (HL-11): in-body links to the company pages. */}
+            <p className="mb-8 max-w-2xl font-body text-base text-dark-section-muted">
+              The crew works out of this showroom. Read{" "}
+              <Link to="/about" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">about the team</Link>,{" "}
+              <Link to="/community" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">our community work</Link>{" "}
+              or{" "}
+              <Link to="/careers" className="font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4 hover:no-underline">join the crew</Link>.
+            </p>
             <div className="flex flex-wrap gap-3">
               <Link to="/request-inspection" className="btn btn-primary">
                 <span>Get My Written Estimate</span>

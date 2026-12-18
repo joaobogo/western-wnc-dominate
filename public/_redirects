@@ -306,8 +306,6 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /service-areas/county/henderson-county/  /service-areas  301!
 /service-areas/county/swain-county  /service-areas/county/jackson-county  301!
 /service-areas/county/swain-county/  /service-areas/county/jackson-county  301!
-/service-areas/county/transylvania-county  /service-areas/county/jackson-county  301!
-/service-areas/county/transylvania-county/  /service-areas/county/jackson-county  301!
 /service-areas/county/cherokee-county  /service-areas/county/macon-county  301!
 /service-areas/county/cherokee-county/  /service-areas/county/macon-county  301!
 /service-areas/county/clay-county  /service-areas/county/macon-county  301!
@@ -620,6 +618,10 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /about-us                                                    /about                                             301!
 /meet-the-team                                               /team                                              301!
 /service-area                                                /service-areas                                     301!
+# Site Fix Spec 17 Dec 2026 (HL-16): old-site URLs Google still crawls (404).
+/guest-in-law-suites                                         /construction/additions                            301!
+/landscape-lighting                                          /construction/outdoor-living                       301!
+/wood-shake-installation                                     /roofing/brava-synthetic                           301!
 /service-areas-served                                        /service-areas                                     301!
 /highlands                                                   /service-areas/highlands-nc                        301!
 /franklin                                                    /service-areas/franklin-nc                         301!

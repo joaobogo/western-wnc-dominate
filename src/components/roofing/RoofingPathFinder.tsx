@@ -33,9 +33,9 @@ const options: Option[] = [
     cta: "Go to Residential Roofing",
   },
   {
-    symptom: "I want metal, cedar, slate, or copper",
+    symptom: "I want standing seam metal, or the cedar or slate look",
     answer:
-      "These are specialty systems with different detailing and lead times. We'll walk you through the trade-offs before you commit.",
+      "Standing seam metal and Brava synthetic shake or slate have different detailing and lead times. We'll walk you through the trade-offs before you commit.",
     to: "/roofing/metal",
     cta: "Go to Metal & Specialty",
   },

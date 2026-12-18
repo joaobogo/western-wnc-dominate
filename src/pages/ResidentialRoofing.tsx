@@ -1,4 +1,5 @@
 import { PHONE_DISPLAY, PHONE_TEL, REVIEW_STARS } from "@/data/business";
+import { HERO_CTA } from "@/lib/cta-config";
 import RoofAdditionLine from "@/components/construction-page/RoofAdditionLine";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -24,8 +25,8 @@ import asphalt006 from "@/assets/gallery/asphalt-006.webp";
 import asphalt007 from "@/assets/gallery/asphalt-007.webp";
 import asphalt008 from "@/assets/gallery/asphalt-008.webp";
 import metalRoof from "@/assets/gallery/metal-005.webp";
-import cedarRoof from "@/assets/gallery/cedar-001.webp";
-import cedarDetail from "@/assets/gallery/cedar-001.webp";
+import bravaChimney from "@/assets/gallery/brava-glenville-chimney-valley.webp";
+import metal006 from "@/assets/gallery/metal-006.webp";
 import bravaGlenville from "@/assets/gallery/brava-glenville-aerial.webp";
 import dormerCabin from "@/assets/gallery/shingle-dormer-cabin-aerial.webp";
 import metalStanding from "@/assets/gallery/metal-010.webp";
@@ -37,6 +38,8 @@ import ProjectSpotlight from "@/components/conversion/ProjectSpotlight";
 import NextStepLine from "@/components/conversion/NextStepLine";
 import WhoShowsUpLine from "@/components/trust/WhoShowsUpLine";
 
+import HeroActions from "@/components/hero/HeroActions";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 /* ═══════════════════════════════════════════
    DATA
    ═══════════════════════════════════════════ */
@@ -85,11 +88,13 @@ const materialsComparison = [
     lifespan: "Long service life",
     priceRange: "$$",
     best: "Most WNC residential projects",
-    pros: ["Impact-resistant Class 4 options", "20+ designer color profiles", "Algae-resistant technology", "Best value-to-performance ratio"],
+    pros: ["Dimensional profile, never 3-tab", "20+ designer color profiles", "Algae-resistant technology", "Best value-to-performance ratio"],
     image: asphalt006,
   },
   {
     name: "Standing Seam Metal",
+    href: "/roofing/metal",
+    linkLabel: "Standing seam metal roofing",
     brand: "Custom-fabricated panels",
     warranty: "Manufacturer paint warranty options",
     lifespan: "Premium long-term system",
@@ -99,14 +104,16 @@ const materialsComparison = [
     image: metalRoof,
   },
   {
-    name: "Cedar Shake",
-    brand: "Premium Western Red Cedar",
-    warranty: "Varies by grade",
-    lifespan: "30–40 years",
+    name: "Brava Synthetic Shake (cedar look)",
+    href: "/roofing/brava-synthetic",
+    linkLabel: "Brava synthetic shake and slate",
+    brand: "Brava composite shake or slate",
+    warranty: "Manufacturer warranty options",
+    lifespan: "Holds its profile far longer than cedar",
     priceRange: "$$$",
-    best: "Heritage & estate properties",
-    pros: ["Natural insulation properties", "Distinctive mountain character", "Ages beautifully over time", "Environmentally renewable"],
-    image: cedarRoof,
+    best: "Highlands, Cashiers & estate properties",
+    pros: ["Cedar shake or slate look", "Doesn't cup, split or grow moss", "Without the weight of real slate", "Often approved by design review committees"],
+    image: bravaChimney,
   },
 ];
 
@@ -142,7 +149,7 @@ const galleryItems = [
   { image: dormerCabin, title: "Dimensional Shingle Re-Roof", category: "Shingle" },
   { image: metalStanding, title: "Standing Seam Metal", category: "Metal" },
   { image: asphalt007, title: "Shingle Roof With Metal Accents", category: "Shingle" },
-  { image: cedarDetail, title: "Cedar Shake Roof", category: "Cedar" },
+  { image: metal006, title: "Standing Seam on a Log Home", category: "Metal" },
   { image: asphalt005, title: "Dimensional Shingle Roof", category: "Shingle" },
 ];
 
@@ -237,28 +244,8 @@ const ResidentialRoofing = () => {
                           Premium materials. Warranties you can count on.
                         </motion.p>
 
-                        <motion.div
-                          initial={{ opacity: 0, y: 16 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ duration: 0.4, delay: 0.3 }}
-                          className="flex flex-col sm:flex-row gap-3 sm:gap-4"
-                        >
-                          <Link
-                            to="/request-inspection"
-                            className="btn btn-primary btn-lg group relative"
-                          >
-                            <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                            <span className="relative">Discuss Your Roof</span>
-                            <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                          </Link>
-                          <a
-                            href={PHONE_TEL}
-                            className="btn btn-secondary btn-lg btn-on-dark group"
-                          >
-                            <Phone className="w-4 h-4" aria-hidden="true" />
-                            {PHONE_DISPLAY}
-                          </a>
-                        </motion.div>
+                        <HeroActions location="residential_hero" />
+                        <HeroTrustLine className="mt-4 md:mt-6" />
 
                         {/* Trust micro-stats — unique to Residential */}
                         <motion.div
@@ -523,6 +510,11 @@ const ResidentialRoofing = () => {
                                         </li>
                                       ))}
                                     </ul>
+                                    {"href" in mat && mat.href && (
+                                      <Link to={mat.href} className="mt-4 inline-flex font-semibold text-[hsl(var(--gold-ink))] underline underline-offset-4">
+                                        {mat.linkLabel}
+                                      </Link>
+                                    )}
                                   </div>
                                 </div>
                               </motion.div>
@@ -537,7 +529,7 @@ const ResidentialRoofing = () => {
                         <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
                           <div>
                             <h3 className="font-heading font-bold text-xl md:text-2xl mb-1.5 text-primary-foreground">Need guidance on materials or timing?</h3>
-                            <p className="text-primary-foreground text-base font-body font-medium">We'll assess your roof honestly and recommend based on what it actually needs.</p>
+                            <p className="text-primary-foreground text-base font-body font-medium">We'll assess your roof honestly and recommend based on what it actually needs. Paying over time? See our <Link to="/financing" className="underline underline-offset-4">financing options</Link>.</p>
                           </div>
                           <div className="flex w-full min-w-0 flex-wrap justify-center gap-3 lg:w-auto lg:justify-end lg:flex-shrink-0">
                             <Link to="/request-inspection" className="btn btn-primary btn-md group relative">
@@ -920,7 +912,7 @@ const ResidentialRoofing = () => {
                                 className="btn btn-primary btn-lg group relative"
                               >
                                 <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
-                                <span className="relative">Schedule a Roofing Consultation</span>
+                                <span className="relative">{HERO_CTA.estimate}</span>
                                 <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                               </Link>
                               <a
@@ -928,7 +920,7 @@ const ResidentialRoofing = () => {
                                 className="btn btn-secondary btn-lg btn-on-dark group"
                               >
                                 <Phone className="w-4 h-4 text-[hsl(var(--highland-gold)/0.9)]" aria-hidden="true" />
-                                {PHONE_DISPLAY}
+                                {HERO_CTA.call}
                               </a>
                             </div>
 

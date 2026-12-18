@@ -34,13 +34,14 @@ type Lead = {
   jobtread_retry_count: number | null;
   jobtread_exhausted_at: string | null;
   lead_score: number | null;
+  metadata: { is_real_estate_agent?: boolean | null } | null;
 };
 
 /** Keeps supabase-js from parsing the select string at the type level. */
 const sel = (s: string): string => s;
 
 const SELECT_COLUMNS =
-  "id,created_at,source,lead_type,status,name,phone,email,property_town,service_category,project_type,urgency,project_description,chat_summary,page_url,jobtread_synced,jobtread_sync_status,jobtread_id,jobtread_last_attempt_at,jobtread_error_message,jobtread_retry_count,jobtread_exhausted_at,lead_score";
+  "id,created_at,source,lead_type,status,name,phone,email,property_town,service_category,project_type,urgency,project_description,chat_summary,page_url,jobtread_synced,jobtread_sync_status,jobtread_id,jobtread_last_attempt_at,jobtread_error_message,jobtread_retry_count,jobtread_exhausted_at,lead_score,metadata";
 
 /**
  * A lead is "dead-lettered" once the background worker has burned through all
@@ -582,6 +583,9 @@ export default function AdminLeads() {
                 <Field label="Urgency" value={selected.urgency} />
                 <Field label="Page" value={selected.page_url} />
                 <Field label="Lead type" value={selected.lead_type} />
+                {selected.metadata?.is_real_estate_agent === true && (
+                  <Field label="Requester" value="Real estate agent (pre-listing inspection)" />
+                )}
               </div>
               <div className="border border-border rounded p-3 space-y-2">
                 <div className="flex items-center justify-between">

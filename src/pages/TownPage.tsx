@@ -1,7 +1,9 @@
 import { HERO_SIZES, mediaSrcSet, mediaWebp } from "@/lib/media-srcset";
 import { BUSINESS, FRANKLIN, formatPhoneDisplay, napLine, PHONE_PLAIN, telHref, callPhoneE164 } from "@/data/business";
 import { nearestShowroom } from "@/data/showrooms";
-import CTAProofLine from "@/components/trust/CTAProofLine";
+import HeroActions from "@/components/hero/HeroActions";
+import { shortLead } from "@/lib/short-lead";
+import HeroTrustLine from "@/components/hero/HeroTrustLine";
 import AnswerBlock from "@/components/seo/AnswerBlock";
 import Section from "@/components/layout/Section";
 import { useParams, Link, Navigate } from "react-router-dom";
@@ -42,8 +44,12 @@ import ShowroomCommute from "@/components/locations/ShowroomCommute";
 import ShowroomVisitBlock from "@/components/locations/ShowroomVisitBlock";
 import { linkableCounties } from "@/data/counties";
 import CityProofList from "@/components/town/CityProofList";
+import { CityNeighborhoods, CityServiceSections, CityShowroomSection } from "@/components/town/CityHubSections";
 import FeaturedProjectStrip from "@/components/town/FeaturedProjectStrip";
 
+
+import { NEARBY_TOWNS } from "@/data/nearby-towns";
+const BRAVA_TOWNS = ["highlands-nc", "cashiers-nc", "sapphire-nc", "lake-toxaway-nc", "lake-glenville-nc"];
 
 const TownPage = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -77,6 +83,10 @@ const TownPage = () => {
   const moreLinks = [
     ...(KEPT_PAGE_LINKS[town.slug] ?? []),
     ...(copy ? [{ href: costHref, label: town.slug === "lake-toxaway-nc" ? "What a roof costs at Lake Toxaway" : `What a roof costs in ${town.name}` }] : []),
+    // HL-11 (Site Fix Spec, 17 Dec 2026): the plateau and lake towns link the Brava page.
+    ...(BRAVA_TOWNS.includes(town.slug) && !(KEPT_PAGE_LINKS[town.slug] ?? []).some((l) => l.href === "/roofing/brava-synthetic")
+      ? [{ href: "/roofing/brava-synthetic", label: "Brava synthetic shake" }]
+      : []),
   ];
   const localRelevance = getLocalRelevance(town.slug);
   // The showroom this town is actually served from — Sylva for the Jackson,
@@ -94,6 +104,8 @@ const TownPage = () => {
     : town.slug === "highlands-nc"
       ? `Highlander Building Services is a roofing contractor and licensed builder serving ${town.name}, NC. If you are searching for roofers near ${town.name}, the ${showroom.location.locality} showroom is the nearest Highlander point of contact for this service area.`
       : `Highlander Building Services is a roofing company and licensed builder serving ${town.name}, NC. ${town.slug === "cashiers-nc" ? "For roofing or construction, the" : "The"} ${showroom.location.locality} showroom is the nearest Highlander point of contact for this service area.`;
+  const mobileLead = shortLead(leadParagraph);
+  const mobileRest = leadParagraph.startsWith(mobileLead) ? leadParagraph.slice(mobileLead.length).trim() : leadParagraph;
 
 
 
@@ -189,11 +201,29 @@ const TownPage = () => {
                 )}
               </motion.h1>
 
+              {town.heroSubhead && (
+                <p className="-mt-2 mb-5 max-w-2xl text-body-lg md:text-2xl font-heading font-semibold text-white/95 leading-snug drop-shadow-md" data-hero-subhead>
+                  {town.heroSubhead}
+                </p>
+              )}
+
               <PageContext
                 division="Roofing & Construction"
                 area={town.county}
                 tone="dark"
               />
+
+              {/* Site Fix Spec 17 Dec 2026 (HL-04/HL-05): the call and estimate
+                  buttons come straight after the heading, before the intro, so
+                  a 375x667 phone shows them without scrolling. Call uses the
+                  showroom's number (Sylva towns call Sylva). */}
+              <HeroActions
+                location="town_hero"
+                phoneTel={telHref(callPhoneE164(showroom.location))}
+                phoneLabel={`Call ${formatPhoneDisplay(callPhoneE164(showroom.location))}`}
+                className="mb-4"
+              />
+              <HeroTrustLine className="mb-6" />
 
               <motion.p 
                 initial={{ opacity: 0, y: 16 }} 
@@ -201,26 +231,10 @@ const TownPage = () => {
                 transition={{ duration: 0.4, delay: 0.1 }}
                 className="text-body md:text-2xl text-white/95 mb-6 max-w-2xl leading-relaxed font-body font-bold drop-shadow-md"
               >
-                {leadParagraph}
+                {/* HL-05: at most 45 words on phones; the full intro follows the hero there. */}
+                <span className="md:hidden">{mobileLead}</span>
+                <span className="hidden md:inline">{leadParagraph}</span>
               </motion.p>
-
-              {/* Mobile audit F4: the call action sat at y~780 on a 375x667
-                  screen — below the fold, with only the header icon above it.
-                  The CTAs now come before the "local reality" block, the call
-                  leads on phones, and both buttons are full width. */}
-              <motion.div 
-                initial={{ opacity: 0, y: 16 }} 
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.2 }}
-                className="mb-6 md:mb-0 flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6"
-              >
-                <a href={telHref(callPhoneE164(showroom.location))} data-cta="town-hero" className="hero-cta-call btn btn-primary btn-lg w-full sm:w-auto md:text-body-sm sm:min-w-[240px]">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> Call {formatPhoneDisplay(callPhoneE164(showroom.location))}
-                </a>
-                <Link to="/request-inspection" className="hero-cta-estimate btn btn-secondary btn-lg btn-on-dark w-full sm:w-auto md:text-body-sm sm:min-w-[300px]">
-                  Request an Inspection <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-                </Link>
-              </motion.div>
 
               {/* One genuinely local roofing reality, below the CTAs on phones */}
               <motion.p
@@ -234,7 +248,6 @@ const TownPage = () => {
               </motion.p>
               
 
-              <CTAProofLine tone="dark" align="start" area={town.county} base={showroom.location.locality} className="mt-4" />
 
               {/* T12: the price question is the one every town page gets asked. */}
               <p className="mt-4 text-body-sm font-body text-white/85">
@@ -268,6 +281,13 @@ const TownPage = () => {
             </div>
           </div>
         </section>
+
+        {/* HL-05: phones saw only the first 45 words of the intro in the hero; the rest reads here. */}
+        {mobileRest && (
+          <div className="container-rhythm max-w-7xl pt-8 md:hidden" data-mobile-full-intro>
+            <p className="font-body text-body text-foreground leading-relaxed">{mobileRest}</p>
+          </div>
+        )}
 
         {copy?.featuredProject && <FeaturedProjectStrip slug={copy.featuredProject.slug} line={copy.featuredProject.line} />}
 
@@ -307,7 +327,9 @@ const TownPage = () => {
         />
         )}
 
-        {/* Nearest physical showroom — service-area pages point at a real building */}
+        {/* Nearest physical showroom — service-area pages point at a real building.
+            HL-03: a hub page with its own showroom section shows that instead. */}
+        {!copy?.showroomSection && (
         <Section density="compact" width="wide">
           <div className="flex flex-col gap-4 border border-border bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -325,6 +347,7 @@ const TownPage = () => {
             </Link>
           </div>
         </Section>
+        )}
 
         {/* Round 5: on the Franklin service page the drive-time tool and visit block
             belong to the showroom page (/locations/franklin-nc), not here. */}
@@ -393,6 +416,9 @@ const TownPage = () => {
         </Section>
         )}
 
+        {/* HL-03: one section per money service on a hub city page. */}
+        {copy?.hubSections && <CityServiceSections sections={copy.hubSections} />}
+
         {/* 3. Storm / emergency band */}
         <TownEmergencyBand town={town} />
 
@@ -427,7 +453,11 @@ const TownPage = () => {
 
         {/* 5. TWO LOCAL PROOF POINTS — local work, then local voices */}
         {copy ? (
-          <CityProofList heading={copy.proofHeading} items={copy.proof} review={copy.review} />
+          <>
+            <CityProofList heading={copy.proofHeading} items={copy.proof} review={copy.review} moreReviews={copy.moreReviews} />
+            {copy.showroomSection && <CityShowroomSection section={copy.showroomSection} location={showroom.location} />}
+            {copy.neighborhoods && <CityNeighborhoods block={copy.neighborhoods} />}
+          </>
         ) : townProof ? (
           <>
             <TownProofBlock town={town} content={townProof} />
@@ -484,6 +514,26 @@ const TownPage = () => {
 
         {/* 7. SEO fix list, 14 Dec 2026: one line to the hub replaces the nearby-town and local link blocks. */}
         <ServiceAreasLine />
+
+        {/* HL-11 (Site Fix Spec, 17 Dec 2026): the nearest live town pages. */}
+        {(NEARBY_TOWNS[town.slug] ?? []).length > 0 && (
+          <p className="container-rhythm max-w-7xl pb-8 font-body text-body text-foreground" data-also-near>
+            <span className="font-semibold">Also near you:</span>{" "}
+            {(NEARBY_TOWNS[town.slug] ?? []).map((slug, i, all) => {
+              const t = towns.find((x) => x.slug === slug);
+              if (!t) return null;
+              return (
+                <span key={slug}>
+                  {i > 0 && (i === all.length - 1 ? " and " : ", ")}
+                  <Link to={`/service-areas/${slug}`} className="text-primary underline underline-offset-4 hover:no-underline">
+                    roofing in {t.name}, NC
+                  </Link>
+                </span>
+              );
+            })}
+            .
+          </p>
+        )}
 
         {/* 8. PHYSICAL SHOWROOM IN THIS TOWN */}
         {!isPrimaryTownPage && showroom.location.locality.toLowerCase() === town.name.toLowerCase() && (

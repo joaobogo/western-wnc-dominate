@@ -1,5 +1,6 @@
 import { REVIEWS, rotateReviews, type Review, type ServiceTag } from "@/data/reviews";
 import { blogIndex, type BlogIndexEntry } from "@/data/blog-index.generated";
+import { INSTALLED_PRODUCT_RE, isRecommendablePost } from "@/data/widget-excluded-posts";
 
 /** Selection logic for components/conversion/ProofKit (kept here so the component file only exports components). */
 export type ProofTopic =
@@ -32,7 +33,7 @@ const ARTICLE_MATCH: Record<ProofTopic, RegExp> = {
   roofing: /roof|shingle|metal/i,
   replacement: /replac|new roof|shingle|roof cost|underlayment|tear/i,
   repair: /repair|leak|flashing|stain|vent/i,
-  metal: /metal|standing seam|copper/i,
+  metal: /metal|standing seam/i,
   gutters: /gutter|downspout|drainage|fascia/i,
   storm: /storm|hail|wind|insurance|tree/i,
   skylights: /skylight|light|attic|ventilation/i,
@@ -60,9 +61,14 @@ export function pickReviews(topic: ProofTopic, limit = 3): Review[] {
 
 /** Three posts on the topic, newest first; folded (redirected) posts are skipped. */
 export function pickArticles(topic: ProofTopic, limit = 3): BlogIndexEntry[] {
-  const live = blogIndex.filter((p) => !p.canonicalTo);
+  const live = blogIndex.filter((p) => !p.canonicalTo && isRecommendablePost(p));
   const re = ARTICLE_MATCH[topic];
-  const matched = live.filter((p) => re.test(`${p.title} ${p.category} ${p.slug}`)).sort(byNewest);
+  const installedFirst = (a: BlogIndexEntry, b: BlogIndexEntry) =>
+    Number(INSTALLED_PRODUCT_RE.test(`${b.title} ${b.slug}`)) - Number(INSTALLED_PRODUCT_RE.test(`${a.title} ${a.slug}`));
+  const matched = live
+    .filter((p) => re.test(`${p.title} ${p.category} ${p.slug}`))
+    .sort(byNewest)
+    .sort(installedFirst);
   const filler = live.filter((p) => !matched.includes(p)).sort(byNewest);
   return [...matched, ...filler].slice(0, limit);
 }

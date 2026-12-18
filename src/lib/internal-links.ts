@@ -3,8 +3,10 @@ import { PHONE_PLAIN } from "@/data/business";
 // into every service and town page just to build related-link lists.
 import { blogIndex } from "@/data/blog-index.generated";
 
-// Folded posts (canonicalTo set, P3.5) never appear in link blocks.
-const blogPosts = blogIndex.filter((p) => !p.canonicalTo);
+import { isRecommendablePost } from "@/data/widget-excluded-posts";
+
+// Folded posts (canonicalTo set, P3.5) and off-list product posts (HL-02) never appear in link blocks.
+const blogPosts = blogIndex.filter((p) => !p.canonicalTo && isRecommendablePost(p));
 import { linkableCounties } from "@/data/counties";
 import { towns } from "@/data/towns";
 import type { RelatedLinkItem } from "@/components/RelatedLinks";
