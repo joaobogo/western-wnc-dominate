@@ -4,6 +4,30 @@ One entry per release. Record the rollback point **before** each release (B2.5).
 
 ---
 
+## Site Fix Spec (17 Dec 2026) — released 18 Dec 2026
+
+**PR:** joaobogo/western-wnc-dominate#80, merged as `8ddae328` (merge commit), approved by John in chat 18 Dec.
+**Live deploy:** `6b24b04279721d81a0f34f71` (build-info.json: commit `8ddae32`, built 2026-12-18T04:02:48Z).
+**Rollback point:** the production deploy of `152919f8` (PR #79, the commit before this merge). In Netlify → Deploys, open the deploy for `152919f8` and choose "Publish deploy". Its deployId wasn't captured before release because the container couldn't reach the site then; read it from the Netlify deploy list.
+**After merge:** Lovable regenerated `supabase/functions/mcp/index.ts` from the new business description (`32a47efa`), and updated its project memory.
+
+### Gates
+| Gate | Result |
+|---|---|
+| tests | 992/992 (incl. Lovable's HL-10 tests) |
+| build + prerender | pass |
+| seo:check | 15/15 PASS |
+| copy-lint, check-tracking | pass |
+| GitHub: Lint, test, build and route audit; Release QA; GitGuardian | pass |
+| lint | 337 errors repo-wide, all pre-existing |
+| perf:check | fails on both sides; see below |
+
+### Production QA (18 Dec, after deploy)
+- `/lp/roofing`, `/lp/roof-replacement`, `/lp/construction`, `/request-inspection`, Transylvania hub: 200. HL-16 301s land on the right pages. `/front-desk`: `X-Robots-Tag: noindex, nofollow`. Sitemap 209 URLs, Transylvania included.
+- `scripts/seo-qa.mjs https://highlandernc.com`: only the reviewed comparison lines and job records (tracker §G).
+- Mobile 375×667: Call in the first screen on every money and town page.
+- Performance: an interleaved Lighthouse A/B of `152919f8` vs `8ddae328` built and served on the same machine (5 runs each) shows no change: Franklin TBT 602 vs 600 ms, roof repair 411 vs 437 ms, LCP equal. Production numbers from the container swing ±150 ms TBT between runs, so judge trends from PageSpeed Insights or CrUX, not single runs.
+
 ## Phase 0 baseline — Nov 17, 2026 (no code changes)
 
 **Commit tested:** `953d4d3` (`main` HEAD, Lovable, "Add four uploaded blog articles…").
