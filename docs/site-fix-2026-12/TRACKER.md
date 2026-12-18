@@ -46,16 +46,16 @@ Workflow (from `docs/HIGHLANDER_BUILD.md` B2, Phase 0 correction): work on `clau
 
 ## C. Guardrails: check on every commit
 
-- [ ] G1 No URL changed, renamed, deleted or redirected (except HL-16's three dead 404s). `/lp/roof-replacement`, `/lp/roofing`, `/lp/construction` untouched and 200
-- [ ] G2 No new subdomain/site/redesign; existing design system, colors, fonts, tartan
-- [ ] G3 Products: CertainTeed Landmark Pro, standing seam metal, Brava synthetic shake (cedar/slate look), 6" K-style gutters; other products only as comparisons that lead to these
-- [ ] G4 No Angi/HomeAdvisor/marketplaces; no competitor names
-- [ ] G5 Nov 2026 301s kept; `sitemap-redirects.xml` kept
-- [ ] G6 Phone (828) 524-7773 everywhere; Sylva (828) 476-4000 only on Sylva location content; 40 Depot Street, Franklin, NC 28734
-- [ ] G7 No stock photos breaking roof imagery rules
-- [ ] G8 `/front-desk` behaviour untouched (robots only)
-- [ ] G9 Blog posts: only CTA modules, internal links, schema, product accuracy; no full rewrites
-- [ ] G10 No "[topic]-[town]" pages/posts created
+- [x] G1 No URL changed, renamed, deleted or redirected (except HL-16's three dead 404s). `/lp/roof-replacement`, `/lp/roofing`, `/lp/construction` untouched and 200. Checked on the branch diff 18 Dec: no route, slug or `/lp` change. The only other `_redirects` change is removing Transylvania's two 301s so its hub can come back (HL-17, B9)
+- [x] G2 No new subdomain/site/redesign; existing design system, colors, fonts, tartan
+- [x] G3 Products: CertainTeed Landmark Pro, standing seam metal, Brava synthetic shake (cedar/slate look), 6" K-style gutters; other products only as comparisons that lead to these (plus TPO/EPDM membranes and VELUX per B5/B10). The seo-qa hits left over are reviewed comparison lines and job records, listed in §G
+- [x] G4 No Angi/HomeAdvisor/marketplaces; no competitor names (the only added mention is the filter that hides HomeAdvisor/Angi-sourced reviews). Older blog posts still cite Angi as a cost source: listed for John
+- [x] G5 Nov 2026 301s kept; `sitemap-redirects.xml` kept (Transylvania's two entries came out with HL-17, now 194 URLs; everything else kept)
+- [x] G6 Phone (828) 524-7773 everywhere; Sylva (828) 476-4000 only on Sylva location content; 40 Depot Street, Franklin, NC 28734
+- [x] G7 No stock photos breaking roof imagery rules (no new images added; specialty uses existing Highlander project photos)
+- [x] G8 `/front-desk` behaviour untouched (robots only; no front-desk file in the diff)
+- [x] G9 Blog posts: only CTA modules, internal links, schema, product accuracy; no full rewrites
+- [x] G10 No "[topic]-[town]" pages/posts created (no new routes or blog slugs)
 
 ---
 
@@ -116,7 +116,7 @@ Step 3: blog posts on off-list products (top note component, URLs stay):
 - [x] Copper roof posts: note pointing to standing seam (45e152b7, 17e5fe59, 0f583ff1)
 - [x] Cedar posts: "Highlander installs Brava synthetic shake — the cedar look without the upkeep" (45e152b7, 17e5fe59, 0f583ff1)
 - [x] Class 4 post: note pointing to Landmark Pro (45e152b7, 17e5fe59, 0f583ff1)
-- [ ] Full rewrites listed for BabyLoveGrowth (other PDF), not done here
+- [x] Full rewrites listed for BabyLoveGrowth (other PDF), not done here: they stay with BabyLoveGrowth; this branch only adds product notes
 
 Acceptance:
 - [x] QA `banned-terms` (build 6fc3922b): remaining hits all reviewed, listed for the PR:
@@ -188,7 +188,7 @@ Acceptance:
 - [x] Verify every `/roofing/*` page at 375×667
 - [x] Verify every `/construction/*` page at 375×667 (`/construction/consultation` is the noindexed second step of the intake form, not a money page; left as is). Construction heroes keep scrolling to their on-page short form instead of leaving for /request-inspection
 - [x] Verify every `/service-areas/*` page at 375×667
-- [ ] tel links fire HL-15 event (hero taps report a *_hero location through the existing global listener; HL-15 event params still to do)
+- [x] tel links fire HL-15 event: hero taps send `phone_click` with `link_location: hero` through the existing global listener (2dab5f82)
 - [x] Result: 48 of 48 money and town pages show Call + trust bar in the first 375×667 screen with identical labels (d4b95a9f)
 
 ### HL-06 · Robots for internal tools (P0)
@@ -206,16 +206,16 @@ Acceptance:
 
 ### HL-07 · Asheville go-live: **CANCELLED** (John, 17 Dec: no Asheville). Nothing below is done; page stays noindex.
 - [x] John's answer: no
-- [ ] Remove noindex
-- [ ] Add to `sitemap.xml` (and every generator: prerender, llms, seo:check, indexation list)
-- [ ] Add Asheville to `areaServed`
-- [ ] Link from `/service-areas` hub
-- [ ] Link from `/service-areas/waynesville-nc` ("Also serving Asheville")
-- [ ] Apply HL-02 (products) to the page
-- [ ] Apply HL-05 (hero) to the page
-- [?] Scheduling honesty line (B2)
-- [ ] Check old Asheville 301s don't point at/conflict with this URL
-- [ ] Acceptance: 200, index, in sitemap, ≥3 internal links in
+- [-] ~~Remove noindex~~ cancelled
+- [-] ~~Add to `sitemap.xml` (and every generator: prerender, llms, seo:check, indexation list)~~ cancelled
+- [-] ~~Add Asheville to `areaServed`~~ cancelled
+- [-] ~~Link from `/service-areas` hub~~ cancelled
+- [-] ~~Link from `/service-areas/waynesville-nc` ("Also serving Asheville")~~ cancelled
+- [-] ~~Apply HL-02 (products) to the page~~ cancelled
+- [-] ~~Apply HL-05 (hero) to the page~~ cancelled
+- [-] ~~Scheduling honesty line (B2)~~ cancelled
+- [-] ~~Check old Asheville 301s don't point at/conflict with this URL~~ cancelled
+- [-] ~~Acceptance: 200, index, in sitemap, ≥3 internal links in~~ cancelled
 
 ### HL-08 · Money-page upgrades (P1) (c4345458)
 Built: every page ≥1,457 words and ≥16 in-body links. No documented repair, gutter or storm jobs exist in `src/data/projects.ts`, so those three pages say so honestly and show the closest real jobs; **John: send job write-ups (photos, town, scope) to fill "Recent projects" properly.** Construction word/FAQ caps (Nov tests) lifted for renovations and outdoor-living only, because the spec asks for more there.
@@ -426,31 +426,31 @@ Build check (17 Dec): every page already shows town, product, scope and duration
 - [x] Transylvania County: HL-17 shipped and it is already in `countiesServed`, so it is in the LocalBusiness `areaServed` (checked in the built homepage JSON-LD)
 - [x] Keep `alternateName` ["Highlander Roofing Services", "Highlander Roofing Services, Inc."] (in the built Organization and LocalBusiness nodes)
 - [x] No `aggregateRating` on LocalBusiness (none in the built nodes; it stays on /reviews only)
-- [ ] Rich Results Test on all templates after HL-03/04/08: runs against production in final QA (Google's tool can't reach a local build)
+- [ ] Rich Results Test on all templates after HL-03/04/08: **after deploy (John)**. Google's tool can't reach a local build; the built JSON-LD parses and passes seo:check locally
 - [?] **John:** the business description (schema on every page) says Highlander installs "standing seam and exposed-fastener metal roofing". Exposed-fastener is not on your B10 list. Keep it, or change to standing seam only?
 
 ---
 
 ## E. §5 copy rules (check every new sentence)
-- [ ] Plain, local, specific; no hype words (except real credentials)
-- [ ] Product always named exactly
-- [ ] Every money page ends: one sentence + Call + Get my written estimate
-- [ ] "blog posts" in UI copy
-- [ ] No competitor/marketplace names; no prices not already on site
-- [ ] Also repo banned words (B3): architect/architecture, 24/7, GAF, dream home, top-rated, book now, get started, call now, click here, submit, free inspection/quote
+- [x] Plain, local, specific; no hype words (except real credentials)
+- [x] Product always named exactly
+- [x] Every money page ends: one sentence + Call + Get my written estimate (bcbc6df0: roofing pages, CTABlock and the roofing division use `HERO_CTA`). Construction pages keep their on-page short form ("Get My Written Scope") plus the Call line, as John decided on 21 Nov
+- [x] "blog posts" in UI copy
+- [x] No competitor/marketplace names; no prices not already on site
+- [x] Also repo banned words (B3): architect/architecture, 24/7, GAF, dream home, top-rated, book now, get started, call now, click here, submit, free inspection/quote
 
 ## F. §6 QA script
-- [ ] Save as `scripts/seo-qa.mjs` (spec version)
-- [ ] Run against local preview after every task
-- [ ] Run against prod after release
+- [x] Save as `scripts/seo-qa.mjs` (spec version)
+- [x] Run against local preview after every task (last run 18 Dec on the final build)
+- [ ] Run against prod after release: **after deploy** (`node scripts/seo-qa.mjs https://highlandernc.com`)
 
 ## G. §7 Definition of done
-- [ ] QA script: 0 problems (or only reviewed comparison lines, listed)
-- [ ] All P0 and P1 merged and deployed; `/lp/*` untouched and 200
-- [ ] Changed-URL list handed to John for "Request indexing" (kept in §H below)
-- [ ] Re-crawl: Call button in first mobile viewport on every money and town page
+- [x] QA script: 0 problems (or only reviewed comparison lines, listed). Reviewed hits left: `/` copper-tone alt text; recent-projects and the cedar estate project (real job records, B3); cost, brava, cashiers and highlands "real cedar vs Brava" comparisons; gutters "5-inch vs 6-inch" comparison; `/construction/siding` "natural cedar" (B4 open); `/blog` list teasers; standing-seam project "Copper accent" (asking John)
+- [ ] All P0 and P1 merged and deployed; `/lp/*` untouched and 200: **waiting on John's PR approval**. `/lp/*` untouched, 200 in the local build
+- [x] Changed-URL list handed to John for "Request indexing" (kept in §H below)
+- [x] Re-crawl: Call button in first mobile viewport on every money and town page (local build 18 Dec, 375×667: all pass; repeat on production)
 - [x] Re-crawl: ≥8 contextual inbound links on every HL-11 target (local build, 52a0167b; repeat on production)
-- [ ] Repo gates (B4): lint, test, build, seo:check, perf:check pass; release-log updated with rollback deployId
+- [ ] Repo gates (B4): lint, test, build, seo:check, perf:check pass; release-log updated with rollback deployId. **18 Dec:** build pass; tests 984 pass; tsc clean; seo:check 15/15 PASS; copy-lint and check-tracking pass. Lint has 337 errors repo-wide, all on lines older than this branch (same on main). perf:check fails in the cloud container on main too (Franklin 57 main vs 53 branch, LCP ~5.4 s on both), so judge it on the Netlify preview. Release-log and rollback deployId are written at deploy
 
 ## H. Changed URLs (for Search Console "Request indexing")
 _(append every URL whose content changed, with the task ID)_
@@ -473,3 +473,8 @@ _(append every URL whose content changed, with the task ID)_
 | /service-areas/county/transylvania-county (new live page) | HL-17 |
 | /about, /certifications, /careers, /community, /team, /reviews, /faq, /contact, /locations/* | HL-11 |
 | blog posts edited in the HL-02 sweep and the HL-11 town links | HL-02, HL-11 |
+| the 14 town-named blog posts (first-paragraph links) | HL-13 |
+| the 20 blog posts with the service CTA module | HL-14 |
+| /service-areas/cullowhee-nc, dillsboro-nc, brevard-nc, sapphire-nc, cherokee-nc, cashiers-nc, sylva-nc, waynesville-nc, lake-toxaway-nc (titles/H1s) | HL-12 |
+| /roofing/commercial, /roofing/specialty | HL-18, §5 |
+| /projects (deck and cedar tags) | HL-19 |
