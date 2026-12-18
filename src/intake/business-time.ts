@@ -89,6 +89,27 @@ function nextOpening(date: Date) {
   return addBusinessDays(p.year, p.month, p.day, 1);
 }
 
+/** True once a call is more than one business day old on the office clock. */
+export function olderThanOneBusinessDay(createdAt: string, now = new Date()): boolean {
+  const created = new Date(createdAt);
+  if (!Number.isFinite(created.getTime())) return false;
+
+  const p = zoneParts(now);
+  const cursor = new Date(Date.UTC(p.year, p.month - 1, p.day));
+  do {
+    cursor.setUTCDate(cursor.getUTCDate() - 1);
+  } while (!isWorkday(cursor.getUTCDay()));
+
+  const threshold = fromZone(
+    cursor.getUTCFullYear(),
+    cursor.getUTCMonth() + 1,
+    cursor.getUTCDate(),
+    p.hour,
+    p.minute,
+  );
+  return created.getTime() < threshold.getTime();
+}
+
 /**
  * Call-by deadline per the bucket rules.
  * Inside business hours: A = +15 min, B = 5:00 PM today,

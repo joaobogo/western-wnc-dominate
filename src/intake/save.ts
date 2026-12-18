@@ -73,7 +73,12 @@ export function isMissingTrackerColumn(error: { code?: string; message?: string 
   return (error.code === "PGRST204" || error.code === "42703") && /taken_by_(user|person)/.test(error.message ?? "");
 }
 
+export function hasBookedAppointment(appointment: Record<string, string>): boolean {
+  return appointment.state === "booked" || Boolean(appointment.dateTime?.trim());
+}
+
 export function toRow(lead: LeadDraft, result: ScoreResult) {
+  const booked = hasBookedAppointment(lead.appointment);
   return {
     first_name: lead.firstName.trim() || null,
     last_name: lead.lastName.trim() || null,
@@ -101,6 +106,8 @@ export function toRow(lead: LeadDraft, result: ScoreResult) {
     vendor_call: lead.vendorCall,
     not_offered: lead.notOffered,
     appointment: lead.appointment,
+    outcome: booked ? "booked" : null,
+    outcome_at: booked ? new Date().toISOString() : null,
     score: result.gated ? null : result.score,
     grade: result.gated ? "DQ" : (result.grade ?? "D"),
     breakdown: result.breakdown,

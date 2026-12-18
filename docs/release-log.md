@@ -4,6 +4,16 @@ One entry per release. Record the rollback point **before** each release (B2.5).
 
 ---
 
+## Front-desk call outcomes — prepared 18 Dec 2026 (unreleased)
+
+- Separate branch: `claude/front-desk-outcomes-dec18`; main application files are untouched.
+- Live rollback point checked during preparation: commit `3324b8e87a289d0a08f91cde1eab664e5dd2ed6c`, Netlify deploy `6b255244c9db401b36c64487`.
+- Data correction is already applied: four owner-named test intake rows deleted; exactly 12 real booked calls backfilled with `outcome_at = created_at`; zero qualifying rows still missing an outcome.
+- The three specified JobTread job IDs were absent in direct and organization-scoped reads. A known real job confirmed the lookup works. No blind CRM delete and no synthetic lead was sent.
+- App changes: auto-booked outcome at save, matching selected outcome in the save banner, personal Needs a result list after one business day (Eastern, weekends skipped), and paginated history including older unresolved calls.
+- Verification: focused unit tests and changed-source lint pass; type checking and production Vite bundle pass; desktop/phone browser QA uses only a temporary test user and mocked data/writes.
+- Merge, release checks and Netlify deployment are separate steps; nothing was published from Lovable.
+
 ## Site Fix Spec (17 Dec 2026) — released 18 Dec 2026
 
 **PR:** joaobogo/western-wnc-dominate#80, merged as `8ddae328` (merge commit), approved by John in chat 18 Dec.
