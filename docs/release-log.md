@@ -370,3 +370,13 @@ Cover: AI-generated illustrative roofing detail, not a Highlander project photog
 Pre-release rollback point: live commit `b2997e2f9d015b71489e0f07cfb8ff2430bb178c`, deploy `6b22983ca8b8d247d6ea2cea`. No merge or production deployment requested in this task. Building-code and Maps destinations may block automated checks; preserve supplied addresses rather than claiming these are broken.
 
 Preparation checks: 46 focused article/backlink tests passed; changed-source lint passed; isolated browser checks passed at 390, 768, 1280 and 1920 pixels with a loaded cover, every supplied clickable destination, FAQs and no horizontal overflow. All eight Highlander destinations returned 200; 18 of 21 HTTPS destinations returned 200 after redirects, while two ICC code pages and Google Maps returned 403 to automated checks. No external source address was changed. Existing development warnings from StickyMobileCTA remain outside this article-only scope. Full-suite/production SEO results will be recorded on the PR.
+
+## December 21 BabyLoveGrowth batch — six articles
+
+John asked for every BabyLoveGrowth article to be live. Published at their upload filenames: `/blog/exposed-fastener-leaks`, `/blog/log-home-roof-insulation`, `/blog/open-vs-closed-valleys`, `/blog/porch-roofing-materials`, `/blog/climate-resilient-roofing`, `/blog/log-home-addition` (dated 2026-12-21). The half-round vs K-style upload repeats the live `/blog/half-round-vs-k-style-gutters` article, so its BabyLoveGrowth URL `/blog/half-round-vs-k-style` 301s there in one hop instead of publishing duplicate content.
+
+Edits: removed every unsupported CertainTeed/VELUX/James Hardie contractor-certification sentence; replaced banned "architectural" wording with "dimensional"; BabyLoveGrowth CTA blocks converted to the site's link-line format; table of contents and FAQ moved to the page's own components. All supplied links kept, including partner links (domanbygg.se, yesper.ai, surfacesgalore.com, now guarded in partner-backlinks.test.ts). Every Highlander link resolves live with no hops.
+
+Covers: BabyLoveGrowth's hero images have the article title baked in, which would clash with the page H1, so each cover is a text-free BabyLoveGrowth photo from the same article (or a text-free crop of its hero), 1280 × 720 WebP under 190 KB, bundled through image imports.
+
+Checks: 1029 tests passed; production build passed.

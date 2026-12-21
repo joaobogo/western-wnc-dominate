@@ -13,6 +13,60 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "log-home-addition",
+    "slug": "log-home-addition",
+    "title": "Log Home Addition: How to Add On the Right Way",
+    "excerpt": "Planning a log home addition in Western NC? Learn how to handle settling, the roof tie-in, permits, and layout so the new space stays tight and dry.",
+    "category": "Construction",
+    "date": "2026-12-21",
+    "readTime": "13 min"
+  },
+  {
+    "id": "climate-resilient-roofing",
+    "slug": "climate-resilient-roofing",
+    "title": "Climate-Resilient Roofing for Western NC Mountain Homes",
+    "excerpt": "What a climate-resilient roof means in the Western NC mountains: wind, ice, moisture, the materials that hold up, and the details that decide whether it does.",
+    "category": "Roofing",
+    "date": "2026-12-21",
+    "readTime": "11 min"
+  },
+  {
+    "id": "porch-roofing-materials",
+    "slug": "porch-roofing-materials",
+    "title": "Porch Roofing Materials for Western NC Mountain Homes",
+    "excerpt": "Choosing porch roofing materials in Western NC: how pitch, wind and moisture narrow the choice between metal, shingles, synthetic slate and cedar shake.",
+    "category": "Materials",
+    "date": "2026-12-21",
+    "readTime": "12 min"
+  },
+  {
+    "id": "open-vs-closed-valleys",
+    "slug": "open-vs-closed-valleys",
+    "title": "Open vs. Closed Valleys: Which Is Right for Your Roof?",
+    "excerpt": "Open valleys use exposed metal, closed valleys hide it under shingles. Here's how each is built, where each fails, and which suits a Western NC mountain roof.",
+    "category": "Roofing",
+    "date": "2026-12-21",
+    "readTime": "12 min"
+  },
+  {
+    "id": "log-home-roof-insulation",
+    "slug": "log-home-roof-insulation",
+    "title": "Log Home Roof Insulation: How to Do It Right in Western NC",
+    "excerpt": "How to insulate a log home or cabin roof in Western NC: where the insulation goes, which R-values to aim for, and why a re-roof is the best moment.",
+    "category": "Roofing",
+    "date": "2026-12-21",
+    "readTime": "12 min"
+  },
+  {
+    "id": "exposed-fastener-leaks",
+    "slug": "exposed-fastener-leaks",
+    "title": "Exposed Fastener Leaks: Causes, Repair and Cost",
+    "excerpt": "Why exposed-fastener metal roofs leak at the screws, how to tell a screw leak from a seam or flashing leak, what repair costs, and when to re-screw the roof.",
+    "category": "Maintenance",
+    "date": "2026-12-21",
+    "readTime": "12 min"
+  },
+  {
     "id": "step-flashing-vs-counter-flashing",
     "slug": "step-flashing-vs-counter-flashing",
     "title": "Step Flashing vs Counter Flashing: What Each Does",
@@ -65,59 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Roofing",
     "date": "2026-12-09",
     "readTime": "9 min"
-  },
-  {
-    "id": "solar-on-metal-roof",
-    "slug": "solar-on-metal-roof",
-    "title": "Solar on a Metal Roof: What Works and What to Fix First",
-    "excerpt": "Yes, you can put solar panels on a metal roof. Learn which metal roofs suit solar, how panels attach without leaks, and what mountain wind and snow change.",
-    "category": "Roofing",
-    "date": "2026-12-08",
-    "readTime": "13 min"
-  },
-  {
-    "id": "steep-slope-roofing",
-    "slug": "steep-slope-roofing",
-    "title": "Steep Slope Roofing for Western NC Mountain Homes",
-    "excerpt": "What counts as a steep slope roof, which materials and code rules apply on mountain homes in Western NC, and what to ask for in a written roofing estimate.",
-    "category": "Roofing",
-    "date": "2026-12-07",
-    "readTime": "11 min"
-  },
-  {
-    "id": "soffit-venting-problems",
-    "slug": "soffit-venting-problems",
-    "title": "Soffit Venting Problems: Causes, Signs and Fixes",
-    "excerpt": "Blocked, missing or mismatched soffit vents cause ice dams, moldy sheathing and hot attics. Learn the signs, the ventilation math and the fixes for mountain homes.",
-    "category": "Roofing",
-    "date": "2026-12-07",
-    "readTime": "13 min"
-  },
-  {
-    "id": "copper-roof-benefits",
-    "slug": "copper-roof-benefits",
-    "title": "Copper Roof Benefits for Western NC Mountain Homes",
-    "excerpt": "Copper roof benefits for Western NC homes: lifespan, patina, wind and hail performance, fire rating and real costs, plus what to settle before you sign.",
-    "category": "Roofing",
-    "date": "2026-12-07",
-    "readTime": "10 min"
-  },
-  {
-    "id": "outdoor-fireplace-on-deck",
-    "slug": "outdoor-fireplace-on-deck",
-    "title": "Outdoor Fireplace on a Deck: What It Takes to Do It Safely",
-    "excerpt": "Planning an outdoor fireplace on your deck? Learn how fuel, clearances, deck structure and permits decide what's safe, and how to build it right in Western NC.",
-    "category": "Outdoor Living",
-    "date": "2026-12-04",
-    "readTime": "11 min"
-  },
-  {
-    "id": "snow-guards-metal-roof",
-    "slug": "snow-guards-metal-roof",
-    "title": "Snow Guards for Metal Roofs: Where They Go and Why",
-    "excerpt": "Where snow guards go on a metal roof, which clamps fit standing seam panels, and how mountain snow loads set the layout for Western NC homes.",
-    "category": "Roofing",
-    "date": "2026-12-03",
-    "readTime": "11 min"
   }
 ];

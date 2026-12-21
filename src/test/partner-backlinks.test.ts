@@ -3,6 +3,9 @@ import { blogPosts } from "@/data/blogs";
 
 // Partner backlinks promised through BabyLoveGrowth; each article must keep its link.
 const REQUIRED: Record<string, string[]> = {
+  "exposed-fastener-leaks": ["domanbygg.se"],
+  "climate-resilient-roofing": ["yesper.ai"],
+  "log-home-addition": ["surfacesgalore.com"],
   "step-flashing-vs-counter-flashing": ["arosbid.com"],
   "5-inch-vs-6-inch-gutters": ["ivanslandscaping.com"],
   "acv-vs-rcv-roof": ["rentriq.io"],
