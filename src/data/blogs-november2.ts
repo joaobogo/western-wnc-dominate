@@ -104,7 +104,7 @@ The cost gap is real but small compared with the cost of tearing off a roof earl
 
 ## Ice and water shield vs. felt
 
-These are not rivals, because they do different jobs. Felt is a field layer that sheds water. Ice and water shield is a sealing layer that stops water where it is forced uphill or past fasteners. The common mountain-home approach is both: peel-and-stick along eaves and in valleys, then felt or synthetic over the rest of the deck. Our [mountain roof ventilation article](/blog/mountain-roof-ventilation-science) explains why venting matters once you add sealed layers.
+These are not rivals, because they do different jobs. Felt is a field layer that sheds water. Ice and water shield is a sealing layer that stops water where it is forced uphill or past fasteners. The common mountain-home approach is both: peel-and-stick along eaves and in valleys, then felt or synthetic over the rest of the deck. Our [mountain roof ventilation article](/blog/roof-ventilation-requirements) explains why venting matters once you add sealed layers.
 
 ## What goes under a metal roof
 

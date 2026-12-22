@@ -111,7 +111,7 @@ When we plan an addition or a replacement and there is any freedom in the framin
 
 Snow load varies a great deal across Western NC, sometimes between one ridge and the next. The structure must be designed to resist [wind, snow and other loads](https://up.codes/viewer/north_carolina/ibc-2021/chapter/16/structural-design) under the North Carolina Building Code, using site-specific or official ground snow load figures rather than a regional guess. A flat or low slope roof also does not shed snow on its own, so drifting against walls, dormers and chimneys matters.
 
-Moisture is the other half. Low slope assemblies need insulation and ventilation or vapor control designed for the climate, because trapped moisture shortens roof life. Our article on [mountain roof ventilation science](/blog/mountain-roof-ventilation-science) explains how we approach it, and our [high-elevation roofing guide](/blog/high-elevation-roofing) covers the roof side of building above the valley floor.
+Moisture is the other half. Low slope assemblies need insulation and ventilation or vapor control designed for the climate, because trapped moisture shortens roof life. Our article on [roof ventilation requirements](/blog/roof-ventilation-requirements) explains how we approach it, and our [high-elevation roofing guide](/blog/high-elevation-roofing) covers the roof side of building above the valley floor.
 
 ## Cool Roofs: Useful, but Not Automatic
 

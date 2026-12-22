@@ -10,7 +10,7 @@ const suppliedLinks = {
     "https://highlandernc.com/blog/brava-synthetic-vs-cedar-shake-vs-slate-wnc",
     "https://highlandernc.com/blog/cedar-shake-maintenance",
     "https://highlandernc.com/blog/moss-on-roof-removal",
-    "https://highlandernc.com/blog/mountain-roof-ventilation-science",
+    "https://highlandernc.com/blog/roof-ventilation-requirements",
     "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc",
     "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc", // merged 30 Nov 2026 (round 3)
     "https://highlandernc.com/projects/cedar-shake-estate-highlands",

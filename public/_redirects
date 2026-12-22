@@ -414,6 +414,31 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/mountain-construction-project-cashiers-nc/  /blog/construction-project-highlands-nc  301!
 /blog/fall-winter-preparation-cashiers-nc  /blog/winter-roof-preparation-highlands  301!
 /blog/fall-winter-preparation-cashiers-nc/  /blog/winter-roof-preparation-highlands  301!
+# 22 Dec 2026 (HL-117): twelve thin posts merged into stronger pages
+/blog/design-consultation-agreement-construction-project  /construction/design  301!
+/blog/design-consultation-agreement-construction-project/  /construction/design  301!
+/blog/planning-your-mountain-home-layout  /construction/design  301!
+/blog/planning-your-mountain-home-layout/  /construction/design  301!
+/blog/floor-plan-modernization-older-homes  /construction/renovations  301!
+/blog/floor-plan-modernization-older-homes/  /construction/renovations  301!
+/blog/phased-renovation-planning-wnc  /construction/renovations  301!
+/blog/phased-renovation-planning-wnc/  /construction/renovations  301!
+/blog/designing-for-drainage-foundation-safety  /construction/outdoor-living/hardscape  301!
+/blog/designing-for-drainage-foundation-safety/  /construction/outdoor-living/hardscape  301!
+/blog/outdoor-living-cashiers-nc-mountain-homes  /construction/outdoor-living  301!
+/blog/outdoor-living-cashiers-nc-mountain-homes/  /construction/outdoor-living  301!
+/blog/emergency-roof-repair-wnc  /roofing/storm-damage  301!
+/blog/emergency-roof-repair-wnc/  /roofing/storm-damage  301!
+/blog/heavy-rain-roofs-gutters-western-nc  /roofing/gutters  301!
+/blog/heavy-rain-roofs-gutters-western-nc/  /roofing/gutters  301!
+/blog/understanding-roof-ventilation-mountain-homes  /blog/roof-ventilation-requirements  301!
+/blog/understanding-roof-ventilation-mountain-homes/  /blog/roof-ventilation-requirements  301!
+/blog/mountain-roof-ventilation-science  /blog/roof-ventilation-requirements  301!
+/blog/mountain-roof-ventilation-science/  /blog/roof-ventilation-requirements  301!
+/blog/roof-leak-repair-western-nc  /blog/roof-leaks-in-rain  301!
+/blog/roof-leak-repair-western-nc/  /blog/roof-leaks-in-rain  301!
+/blog/skylight-leaks-roof-or-skylight-wnc  /blog/skylight-leak-repair  301!
+/blog/skylight-leaks-roof-or-skylight-wnc/  /blog/skylight-leak-repair  301!
 # Outdoor kitchens page had no real project; merged into the outdoor living page (round 3).
 /construction/outdoor-living/outdoor-kitchens  /construction/outdoor-living#outdoor-kitchens  301!
 /construction/outdoor-living/outdoor-kitchens/  /construction/outdoor-living#outdoor-kitchens  301!
@@ -1268,8 +1293,8 @@ https://www.highlandernc.com/*   https://highlandernc.com/:splat      301!
 /blog/roofing-scaly-mountain-nc-elevation-guide              /blog/choosing-materials-for-high-elevation                  301!
 /blog/roofing-cherokee-nc-elevation-guide                    /blog/choosing-materials-for-high-elevation                  301!
 /blog/roofing-dillsboro-nc-elevation-guide                   /blog/choosing-materials-for-high-elevation                  301!
-/blog/roof-repair-vs-replacement-bryson-city-nc              /service-areas/highlands-nc                301!
-/blog/roof-repair-vs-replacement-waynesville-nc              /service-areas/highlands-nc                301!
+/blog/roof-repair-vs-replacement-bryson-city-nc              /service-areas/bryson-city-nc                301!
+/blog/roof-repair-vs-replacement-waynesville-nc              /service-areas/waynesville-nc                301!
 /blog/roofing-project-planning-cashiers-nc                   /blog/roof-replacement-timeline                  301!
 /blog/roofing-project-planning-franklin-nc                   /blog/roof-replacement-timeline                  301!
 /blog/roofing-project-planning-sylva-nc                      /blog/roof-replacement-timeline                  301!

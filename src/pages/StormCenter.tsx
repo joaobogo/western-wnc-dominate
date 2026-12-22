@@ -51,7 +51,7 @@ const beforeArticles = stormArticles.filter((a) =>
   ["spring-roof-maintenance-checklist-wnc", "winter-roof-preparation-highlands", "ice-dam-prevention-mountain-homes"].includes(a.slug)
 );
 const duringArticles = stormArticles.filter((a) =>
-  ["storm-damage-checklist-western-nc", "emergency-roof-repair-wnc"].includes(a.slug)
+  ["storm-damage-checklist-western-nc", "storm-damage-roof-inspection"].includes(a.slug)
 );
 const recoveryArticles = stormArticles.filter((a) =>
   ["insurance-claim-roof-damage-nc", "roof-inspection-what-to-expect"].includes(a.slug)

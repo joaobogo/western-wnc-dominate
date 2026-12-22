@@ -730,7 +730,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "How to plan porches, patios, and outdoor living spaces for Cashiers, NC mountain homes — with view, weather, and daily use in mind.",
     "category": "Outdoor Living",
     "date": "2026-07-15",
-    "town": "Cashiers"
+    "town": "Cashiers",
+    "canonicalTo": "/construction/outdoor-living"
   },
   {
     "slug": "design-consultation-agreement-construction-project",
@@ -738,7 +739,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "The Design & Consultation Agreement defines scope, drawings, and design fees before construction pricing — here's how it works.",
     "category": "Design",
     "date": "2026-07-15",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/construction/design"
   },
   {
     "slug": "construction-services-franklin-nc",
@@ -754,7 +756,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "How to diagnose a leaky skylight on a Western NC mountain home — and why the skylight is often not the actual problem.",
     "category": "Maintenance",
     "date": "2026-07-10",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/blog/skylight-leak-repair"
   },
   {
     "slug": "skylight-installation-western-nc",
@@ -828,7 +831,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Western NC gets some of the highest annual rainfall in the eastern US. Here's how that affects your roof, gutters, and long-term maintenance planning.",
     "category": "Maintenance",
     "date": "2026-07-06",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/roofing/gutters"
   },
   {
     "slug": "roof-leak-repair-western-nc",
@@ -836,7 +840,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "The most common causes of roof leaks on Western NC mountain homes, and how to plan repair without over- or under-scoping.",
     "category": "Maintenance",
     "date": "2026-07-06",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/blog/roof-leaks-in-rain"
   },
   {
     "slug": "roof-repair-franklin-nc",
@@ -853,7 +858,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Deep snow and high humidity create unique ventilation challenges. Learn how we prevent mold and ice dams with better airflow design.",
     "category": "Materials",
     "date": "2026-07-01",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/blog/roof-ventilation-requirements"
   },
   {
     "slug": "designing-for-drainage-foundation-safety",
@@ -861,7 +867,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Your deck or addition is only as safe as the ground beneath it. Learn why water management is a design priority.",
     "category": "Construction",
     "date": "2026-06-18",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/construction/outdoor-living/hardscape"
   },
   {
     "slug": "modern-mountain-design-trends-2026",
@@ -885,7 +892,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "How to transform a traditional mountain home layout into a bright, open space without losing its character.",
     "category": "Construction",
     "date": "2026-04-18",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/construction/renovations"
   },
   {
     "slug": "wnc-construction-permitting-guide",
@@ -909,7 +917,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Want to renovate but can't do it all at once? Learn how to build a multi-year master plan for your WNC home.",
     "category": "Construction",
     "date": "2026-03-20",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/construction/renovations"
   },
   {
     "slug": "planning-your-mountain-home-layout",
@@ -917,7 +926,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "A guide to project planning and layout design for additions and renovations in Western North Carolina.",
     "category": "Construction",
     "date": "2026-03-20",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/construction/design"
   },
   {
     "slug": "understanding-roof-ventilation-mountain-homes",
@@ -925,7 +935,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Proper ventilation prevents ice dams, reduces energy costs, and extends roof life. Here's how it works at elevation.",
     "category": "Materials",
     "date": "2026-02-25",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/blog/roof-ventilation-requirements"
   },
   {
     "slug": "how-much-does-roof-cost-highlands-nc",
@@ -998,7 +1009,8 @@ export const blogIndex: BlogIndexEntry[] = [
     "excerpt": "Fallen tree? Major leak? Here's your step-by-step emergency guide for WNC homeowners.",
     "category": "Storm",
     "date": "2025-12-05",
-    "town": ""
+    "town": "",
+    "canonicalTo": "/roofing/storm-damage"
   },
   {
     "slug": "winter-roof-preparation-highlands",

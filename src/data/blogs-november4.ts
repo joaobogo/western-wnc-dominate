@@ -85,7 +85,7 @@ The best addition plans start with the house you already have. Before design beg
 In the mountains each of those items carries extra weight:
 
 * **Setbacks and slope.** A lot that looks roomy on paper may have a usable building area that is much smaller once grade and property lines are considered.
-* **Drainage and foundation.** Water moving downhill toward a new foundation is the most common site problem we plan around. Our guide to [drainage planning for mountain homes](/blog/designing-for-drainage-foundation-safety) explains how to handle it before footings go in.
+* **Drainage and foundation.** Water moving downhill toward a new foundation is the most common site problem we plan around. Our guide to [moving roof water away from the foundation](/blog/downspout-extensions-vs-drains) covers the roof-water side of it.
 * **Roof tie-in.** The new roof has to meet the old one cleanly, and mountain homes deal with wind exposure, heavy moisture and elevation. A tie-in that is detailed poorly is where leaks start. Because we are a roofing contractor first, we treat the junction between old and new as its own piece of the scope.
 * **Existing systems.** Panel capacity, heating and cooling capacity and the location of the main drain all affect how the suite is built.
 
@@ -140,7 +140,7 @@ There is a difference between trimming a design and trimming safety or function.
 * **Decide finishes before bidding.** Changes after framing are the most expensive changes.
 * **Hold a contingency.** Set aside 10 to 15 percent for surprises such as hidden structural issues or utility extension challenges, as [Cedreo](https://cedreo.com/blog/master-suite-addition/) recommends.
 
-If the full suite is more than you want to take on at once, a phased approach can work. Our guide to [phased renovation planning](/blog/phased-renovation-planning-wnc) shows how to sequence the shell, the bathroom and the finishes.
+If the full suite is more than you want to take on at once, a phased approach can work. Our [home renovations](/construction/renovations) page shows the order the work goes in.
 
 ## Our perspective on mountain master suites
 
@@ -277,7 +277,7 @@ For repair specifics on stone and brick chimneys in our area, see [chimney flash
 
 A skylight is a hole in the roof, and the flashing around it is what keeps it from being a leak. Skylight flashing is typically a kit made for the specific unit and roof covering, with step pieces at the sides, a head piece at the top and a sill piece at the bottom, layered in the same lap-down sequence as everything else.
 
-Many skylight "leaks" are actually condensation or roof leaks nearby, so it pays to diagnose before replacing the unit. Our article on [skylight leaks and whether the problem is the roof or the skylight](/blog/skylight-leaks-roof-or-skylight-wnc) walks through it. If you are adding one, our [VELUX skylight installation](/roofing/skylights) work includes the matching flashing kit as part of the job.
+Many skylight "leaks" are actually condensation or roof leaks nearby, so it pays to diagnose before replacing the unit. Our article on [skylight leaks and whether the problem is the roof or the skylight](/blog/skylight-leak-repair) walks through it. If you are adding one, our [VELUX skylight installation](/roofing/skylights) work includes the matching flashing kit as part of the job.
 
 ## Deck ledger and wall flashing
 
@@ -422,7 +422,7 @@ A useful documentation set looks like this:
 * A short written log: date and time of the storm, when you noticed damage, who you called.
 * Receipts for tarps, emergency repairs, and any hotel costs if the house is not livable.
 
-Temporary protection is not the same as a permanent fix. Tarping, board-ups and plastic sheeting are fine. Tearing off and replacing the roof before the adjuster sees it is a different matter, and it can undermine your claim. For what emergency protection looks like on a mountain home, see our guide to [emergency roof repair in Western NC](/blog/emergency-roof-repair-wnc).
+Temporary protection is not the same as a permanent fix. Tarping, board-ups and plastic sheeting are fine. Tearing off and replacing the roof before the adjuster sees it is a different matter, and it can undermine your claim. For what emergency protection looks like on a mountain home, see our guide to [storm damage repair](/roofing/storm-damage).
 
 ### 3. Get a professional roof inspection
 

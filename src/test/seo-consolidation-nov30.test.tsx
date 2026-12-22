@@ -234,8 +234,8 @@ describe("round 2 handoff (30 Nov 2026, evening)", () => {
     // kitchen URLs from PR #61 (see seo-round3.test.tsx).
     // 14 Dec 2026 added 21: the 17 retired city x service pages, two blog posts,
     // /finance and /hibu-video-splash. 17 Dec 2026 (HL-17) took the Transylvania
-    // County hub out again: it is a live page now.
-    expect(locs).toHaveLength(194);
+    // County hub out again: it is a live page now.  22 Dec 2026 (HL-117) added 12 merged posts.
+    expect(locs).toHaveLength(206);
     const city = locs.filter((l) => l.startsWith("/service-areas/"));
     const live = "/service-areas/county/transylvania-county";
     expect(new Set(city)).toEqual(new Set([...[...handoffMap.keys()].filter((k) => k !== live), ...Object.keys(RETIRED_DEC14).map((p) => `/service-areas/${p}`)]));
