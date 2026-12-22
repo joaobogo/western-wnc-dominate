@@ -13,7 +13,7 @@ One entry per release. Record the rollback point **before** each release (B2.5).
 - External verification: Auben Realty and three manufacturer destinations return 403; Google Maps and OpenStreetMap return 429. Original addresses remain intact, pending manual verification.
 - Removed unsupported Highlander certification claims and cedar/copper offer wording. Other manufacturers' warranty examples are labelled comparisons, not promises of Highlander coverage. No new Highlander warranty length is asserted.
 - Verification: 50 focused tests, changed-file lint and type checking pass; article, cover, clickable destinations and no horizontal overflow checked at 390, 768, 1280 and 1920 pixels. Development-only shared motion ref warnings were observed; shared components remain outside this article scope.
-- Release is through a separate pull request, not Lovable publication. Live URL and live sitemap verification wait for merge and Netlify deployment.
+- PR #84: https://github.com/joaobogo/western-wnc-dominate/pull/84. All 1,035 tests, type checking, full production build (260 snapshots / 259 manifest routes) and strict SEO 15/15 PASS. Release is through this pull request, not Lovable publication. Live URL and live sitemap verification wait for merge and Netlify deployment.
 
 ## Front-desk call outcomes — prepared 18 Dec 2026 (unreleased)
 
