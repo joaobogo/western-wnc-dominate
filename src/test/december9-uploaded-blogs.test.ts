@@ -6,8 +6,7 @@ import { loadRedirectRules, loadSiteInventory, resolveUrl } from "../../scripts/
 const slug = "downspout-extensions-vs-drains";
 const suppliedLinks = [
   "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts",
-  "https://highlandernc.com/blog/designing-for-drainage-foundation-safety",
-  "https://highlandernc.com/blog/heavy-rain-roofs-gutters-western-nc",
+  "https://highlandernc.com/roofing/gutters",
   "https://highlandernc.com/blog/rain-chains-vs-downspouts",
   "https://highlandernc.com/blog/under-deck-drainage",
   "https://highlandernc.com/construction",

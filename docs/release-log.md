@@ -380,3 +380,14 @@ Edits: removed every unsupported CertainTeed/VELUX/James Hardie contractor-certi
 Covers: BabyLoveGrowth's hero images have the article title baked in, which would clash with the page H1, so each cover is a text-free BabyLoveGrowth photo from the same article (or a text-free crop of its hero), 1280 × 720 WebP under 190 KB, bundled through image imports.
 
 Checks: 1029 tests passed; production build passed.
+
+## December 22 thin-post merge (HL-117) — PR, not released
+
+John approved the list in chat on Dec 22: twelve short blog posts (8 clicks in total, Aug 21 to Dec 20) now 301 in one hop to a stronger page. The list is `BLOG_CONSOLIDATIONS` in `src/data/blogs.ts`.
+
+- Text kept: the "skylight, flashing or something else" check moved to `/blog/skylight-leak-repair`; the early attic signs moved to `/blog/roof-leaks-in-rain`.
+- Links to the merged posts in other articles now go straight to a live page, with the wording matched to it. Drainage links go to `/blog/downspout-extensions-vs-drains`.
+- Fixed two older redirects: the Bryson City and Waynesville "repair vs replacement" posts went to the Highlands page; they now go to their own town pages.
+- Sitemap: 203 URLs. Redirect sitemap: 206.
+- Gates: tests 1033/1033, build, 258 pages prerendered, `seo:check` all PASS. `perf:check` not run.
+- Rollback point: `main` at `2654718`. Record the live deploy ID before release.

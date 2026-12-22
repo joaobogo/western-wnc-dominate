@@ -25,7 +25,7 @@ const suppliedLinks = {
   "hillside-deck-foundation": [
     "https://codelibrary.amlegal.com/codes/los_angeles/latest/lamc/0-0-0-178311",
     "https://highlandernc.com/",
-    "https://highlandernc.com/blog/designing-for-drainage-foundation-safety",
+    "https://highlandernc.com/blog/downspout-extensions-vs-drains",
     "https://highlandernc.com/blog/helical-piers-vs-concrete-piers",
     "https://highlandernc.com/blog/under-deck-drainage",
     "https://highlandernc.com/construction",
@@ -44,7 +44,7 @@ const suppliedLinks = {
     "https://highlandernc.com",
     "https://highlandernc.com/",
     "https://highlandernc.com/blog/chimney-flashing-repair",
-    "https://highlandernc.com/blog/emergency-roof-repair-wnc",
+    "https://highlandernc.com/roofing/storm-damage",
     "https://highlandernc.com/blog/roof-flashing-leak",
     "https://highlandernc.com/blog/storm-damage-checklist-western-nc",
     "https://highlandernc.com/blog/storm-damage-roof-inspection",

@@ -32,6 +32,19 @@ describe("blog consolidation (canonicalTo)", () => {
     // SEO fix list, 14 Dec 2026: 61% the same text as construction-project-highlands-nc.
     "mountain-construction-project-cashiers-nc",
     "fall-winter-preparation-cashiers-nc",
+    // John, 22 Dec 2026 (HL-117): twelve thin posts merged with 301s.
+    "design-consultation-agreement-construction-project",
+    "planning-your-mountain-home-layout",
+    "floor-plan-modernization-older-homes",
+    "phased-renovation-planning-wnc",
+    "designing-for-drainage-foundation-safety",
+    "outdoor-living-cashiers-nc-mountain-homes",
+    "emergency-roof-repair-wnc",
+    "heavy-rain-roofs-gutters-western-nc",
+    "understanding-roof-ventilation-mountain-homes",
+    "mountain-roof-ventilation-science",
+    "roof-leak-repair-western-nc",
+    "skylight-leaks-roof-or-skylight-wnc",
   ];
 
   it("only the owner-confirmed clusters are folded", () => {
