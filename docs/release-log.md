@@ -4,6 +4,17 @@ One entry per release. Record the rollback point **before** each release (B2.5).
 
 ---
 
+## December 22 approved warranty article — prepared, unreleased
+
+- Owner-approved URL: `/blog/roofing-warranties-explained`; one article, no duplicate URL.
+- Base and rollback commit: `2654718e73df8d7e2c49f22d4ebdaf63a223af25`; live deploy `6b299dad0719a9f9026e427f`.
+- Cover: generated illustrative mountain home, 1440 × 960 WebP, 192,754 bytes; not a real Highlander job photo.
+- All 24 supplied non-anchor destinations preserved, including the Auben Realty link in its original rental-management paragraph. All eight Highlander destinations return 200 without redirect hops. Uploaded TOC anchors resolve; page-generated TOC replaces the upload's duplicate TOC.
+- External verification: Auben Realty and three manufacturer destinations return 403; Google Maps and OpenStreetMap return 429. Original addresses remain intact, pending manual verification.
+- Removed unsupported Highlander certification claims and cedar/copper offer wording. Other manufacturers' warranty examples are labelled comparisons, not promises of Highlander coverage. No new Highlander warranty length is asserted.
+- Verification: 50 focused tests, changed-file lint and type checking pass; article, cover, clickable destinations and no horizontal overflow checked at 390, 768, 1280 and 1920 pixels. Development-only shared motion ref warnings were observed; shared components remain outside this article scope.
+- PR #84: https://github.com/joaobogo/western-wnc-dominate/pull/84. All 1,035 tests, type checking, full production build (260 snapshots / 259 manifest routes) and strict SEO 15/15 PASS. Release is through this pull request, not Lovable publication. Live URL and live sitemap verification wait for merge and Netlify deployment.
+
 ## Front-desk call outcomes — prepared 18 Dec 2026 (unreleased)
 
 - Separate branch: `claude/front-desk-outcomes-dec18`; main application files are untouched.
@@ -391,3 +402,6 @@ John approved the list in chat on Dec 22: twelve short blog posts (8 clicks in t
 - Sitemap: 203 URLs. Redirect sitemap: 206.
 - Gates: tests 1033/1033, build, 258 pages prerendered, `seo:check` all PASS. `perf:check` not run.
 - Rollback point: `main` at `2654718`. Record the live deploy ID before release.
+
+### December 22 follow-up before release (PR #84)
+Merged with PRs #86 and #87. Opened the six links that block automated checks in a real browser: all work. Fixed sentences broken by a brand-name replacement, removed duplicated widget links, and matched the map line to the other posts. Rollback point: live commit `e10d564`, deploy `6b2add310712a9c02d069a7d`.

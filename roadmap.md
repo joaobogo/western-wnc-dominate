@@ -1,3 +1,11 @@
+# December 22 approved warranty article
+- [x] Prepare roofing-warranties-explained once, with an optimized illustrative cover, all 24 supplied destinations and five FAQs.
+- [x] Remove unsupported Highlander certifications and separate other manufacturers and comparison-only materials from actual offers.
+- [x] Focused tests, changed-file lint, type checking and desktop/tablet/phone article checks pass.
+- [x] Pass 1,035 tests, full production build, all manifest routes and 15/15 strict SEO checks; open PR #84.
+- [x] Merged with the Dec 22 release, six blocked links opened by hand, wording cleaned up; no Lovable publication.
+- [ ] After deployment verify the exact live URL and sitemap; external sites blocking automated access need manual checks.
+
 # Front-desk call outcomes cleanup
 - [x] Verify and delete the four named test intake rows; the three linked JobTread jobs were already absent, so no blind CRM deletes were attempted.
 - [x] Backfill exactly 12 real booked calls with outcome_at matching created_at; verify no qualifying booked appointment remains without an outcome.
