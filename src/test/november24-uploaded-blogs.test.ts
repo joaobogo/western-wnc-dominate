@@ -10,7 +10,7 @@ const suppliedLinks = {
     "https://highlandernc.com",
     "https://highlandernc.com/",
     "https://highlandernc.com/blog/skylight-installation-western-nc",
-    "https://highlandernc.com/blog/skylight-leaks-roof-or-skylight-wnc",
+    "https://highlandernc.com/blog/skylight-leak-repair",
     "https://highlandernc.com/blog/skylight-placement",
     "https://highlandernc.com/blog/standing-seam-vs-exposed-fastener",
     "https://highlandernc.com/roofing/metal",

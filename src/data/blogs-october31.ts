@@ -487,7 +487,7 @@ If you have an under-deck drainage system, build in access. Fine Homebuilding su
 
 We see the same deck problems across Franklin, Highlands, Cashiers and Sylva. Elevation, wind-driven rain and long wet stretches expose every shortcut. Most of what we are called to fix is not a bad membrane but a good membrane with a bad edge: a ledger without proper flashing, a threshold nobody detailed, or a post sealed with caulk alone.
 
-Our view is simple. Treat a deck over a room as a small roof, and plan drainage before choosing a surface. Decide where the water goes first, then pick the product. Our posts on [mountain home drainage planning](/blog/designing-for-drainage-foundation-safety) and [decks and porches for mountain weather](/construction/outdoor-living) go deeper on that thinking. And because we do both roofing and construction, flashing where a deck meets a wall or roof is work we are used to getting right. You can see the kind of work involved in our [deck and railing rebuild in Sylva](/projects/deck-railing-rebuild-sylva).
+Our view is simple. Treat a deck over a room as a small roof, and plan drainage before choosing a surface. Decide where the water goes first, then pick the product. Our posts on [moving roof water away from the foundation](/blog/downspout-extensions-vs-drains) and [decks and porches for mountain weather](/construction/outdoor-living) go deeper on that thinking. And because we do both roofing and construction, flashing where a deck meets a wall or roof is work we are used to getting right. You can see the kind of work involved in our [deck and railing rebuild in Sylva](/projects/deck-railing-rebuild-sylva).
 
 ## When to bring in a professional
 

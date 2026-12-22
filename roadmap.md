@@ -3,7 +3,7 @@
 - [x] Remove unsupported Highlander certifications and separate other manufacturers and comparison-only materials from actual offers.
 - [x] Focused tests, changed-file lint, type checking and desktop/tablet/phone article checks pass.
 - [x] Pass 1,035 tests, full production build, all manifest routes and 15/15 strict SEO checks; open PR #84.
-- [ ] GitHub/Netlify checks, review and merge through Netlify remain pending; no Lovable publication.
+- [x] Merged with the Dec 22 release, six blocked links opened by hand, wording cleaned up; no Lovable publication.
 - [ ] After deployment verify the exact live URL and sitemap; external sites blocking automated access need manual checks.
 
 # Front-desk call outcomes cleanup

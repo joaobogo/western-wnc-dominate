@@ -29,7 +29,9 @@ describe("December 2026 guide: Quick answer boxes", () => {
       expect(post, slug).toBeTruthy();
       expect(post!.canonicalTo, slug).toBeFalsy();
       expect(post!.indexable, slug).not.toBe(false);
-      expect(post!.updated, slug).toBe(slug === "winter-roof-preparation-highlands" ? "2026-12-14" : QA_UPDATED_DATE);
+      // Posts refreshed after the boxes went in carry their later, real revision date.
+      const revised: Record<string, string> = { "winter-roof-preparation-highlands": "2026-12-14", "roof-sheathing-thickness": "2026-12-22" };
+      expect(post!.updated, slug).toBe(revised[slug] ?? QA_UPDATED_DATE);
       expect(sitemap, slug).toContain(`https://highlandernc.com/blog/${slug}<`);
     }
   });

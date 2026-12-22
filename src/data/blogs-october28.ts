@@ -292,7 +292,7 @@ Most rain chain problems show up on the ground, not on the eave. Think about the
 - Connect to drainage if the roof is large. If a corner takes a lot of roof, a hidden pipe under the basin that leads water to daylight is more reliable than hoping the ground absorbs it.
 - Keep it clear of the foundation. Do not let the chain end at a basement wall, window well or crawlspace vent.
 
-Our own article on [mountain home drainage planning](/blog/designing-for-drainage-foundation-safety) goes deeper on grading, and the piece on [heavy rain, roofs and gutters in Western NC](/blog/heavy-rain-roofs-gutters-western-nc) covers what storms do to the whole system.
+Our own article on [moving roof water away from the foundation](/blog/downspout-extensions-vs-drains) goes deeper on where that water should go, and the piece on [gutters sized for mountain rain](/roofing/gutters) covers what storms do to the whole system.
 
 ## A Practical Way to Choose
 
@@ -451,7 +451,7 @@ Two checks decide that:
 - **The ventilation rating of the panel.** Building codes typically call for [net free ventilating area of at least 1/300 of the attic floor area, balanced between intake and exhaust, and 1/150 where a home lacks standard soffit intake options](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guideline_attic_airsealing.pdf). Check the NFA rating of the specific panel profile, not just its material. A one-size-fits-all vented panel can restrict intake and even [risk voiding a shingle warranty](https://qualityedge.com/articles/exploring-soffit-materials-comparing-steel-aluminum-vinyl-fiber-cement-and-wood-composite/).
 - **What is behind the panel.** If insulation baffles are not installed in every rafter bay, even a fully vented panel does little. The Department of Energy's attic guidance points to this relationship between air sealing, insulation and ventilation, and replacing soffit without clearing insulation-blocked eave vents is a mistake we see often. In our climate it contributes to ice dams, moisture and rot.
 
-If you want to understand the exhaust side, our articles on [mountain roof ventilation science](/blog/mountain-roof-ventilation-science), [roof ventilation for mountain homes](/blog/understanding-roof-ventilation-mountain-homes) and [ridge vents versus box vents](/blog/ridge-vent-vs-box-vent) cover how intake and exhaust work together.
+If you want to understand the exhaust side, our articles on [roof ventilation requirements](/blog/roof-ventilation-requirements) and [ridge vents versus box vents](/blog/ridge-vent-vs-box-vent) cover how intake and exhaust work together.
 
 Before you choose a material, ask any contractor three questions: What is the NFA of the panel you plan to use? Are baffles going in every bay? How does the intake balance with the ridge or exhaust vents? A clear answer to all three is a better sign than a brand name.
 
@@ -761,7 +761,7 @@ The same house can carry very different loads in different spots. These are the 
 - **Insulation and ventilation.** They affect melting and ice dam formation. Heat leaking into the attic melts snow from below, which refreezes at the eave.
 - **Exposure.** Ridgetops in Highlands or Cashiers can see wind strip a roof clean, while a sheltered cove lot holds snow longer.
 
-The ventilation point is something we see often on mountain homes. Our write-up on [mountain roof ventilation](/blog/mountain-roof-ventilation-science) covers how attic airflow affects snow melt and ice at the eaves.
+The ventilation point is something we see often on mountain homes. Our write-up on [mountain roof ventilation](/blog/roof-ventilation-requirements) covers how attic airflow affects snow melt and ice at the eaves.
 
 ## Does Roof Pitch Change the Snow Load?
 
@@ -829,7 +829,7 @@ If you are replacing a roof, repairing [storm damage](/roofing/storm-damage) or 
     excerpt: "Code minimums are 3/8 inch at 16-inch spacing and 7/16 at 24-inch, but the NRCA recommends thicker. What thickness, span rating, plywood vs OSB and nailing actually decide on a mountain roof.",
     category: "Materials",
     date: "2026-10-28",
-    updated: "2026-12-03",
+    updated: "2026-12-22",
     town: "Franklin",
     readTime: "10 min",
     image: roofSheathingHero,
@@ -872,6 +872,14 @@ Sheathing (also called decking) is the layer of panels nailed over the rafters o
 The code figures come from the [IRC section R803 summary](https://www.jaspector.com/codes/irc-2024/ch09-roof-assemblies/roof-deck-sheathing-irc-2024/), which ties them to a 24/16 or greater span rating at 16 inches and a 24/24 rating at 24 inches. The NRCA numbers are from its [steep-slope guidance](https://nrca.net/roofingguidelines/pdf?id=183609&k=3342062).
 
 The gap between the two columns is the honest answer to "what thickness do I need." The code tells you the least you can legally get away with on a typical house. The trade tells you what holds up over decades. Thin panels can pass inspection and still show telegraphing, sag between rafters and nail pops a few years later.
+
+## Quick Answers by Question
+
+- **How thick is a roof?** The deck is usually 7/16 to 5/8 inch thick. Underlayment and shingles or metal go on top, and the rafters or trusses sit below, so the full depth of a roof depends mostly on the framing.
+- **1/2 inch or 5/8 inch?** Go by the spacing: 1/2 inch at 16 inches on center and 5/8 inch at 24 inches, following the NRCA recommendation.
+- **7/16 or 15/32?** 7/16 is the common OSB panel and 15/32 is the plywood sold as 1/2 inch. Both can meet code with the right span rating. On a mountain roof we would favor the plywood.
+- **What thickness of OSB for a roof?** 7/16 inch is the common code-compliant choice at 16 or 24 inches on center, when the stamp carries the span rating for that spacing.
+- **What about a shed roof?** The same check applies: match the span rating on the panel to your rafter spacing, then allow for snow.
 
 ## Why Thickness Is Only Half the Question: Span Rating
 
@@ -1089,7 +1097,7 @@ A vapor-tight deck means moisture that rises from the house can no longer dry up
 - **Complex roofs.** Many valleys, dormers and intersections mean so many vulnerable spots that covering the deck can be simpler than treating each one.
 - **Under metal roofing.** Some metal systems call for a high-temperature self-adhering underlayment. Follow the panel manufacturer's specification.
 
-Before choosing full coverage, check that the attic has balanced intake and exhaust ventilation and enough insulation. Our guide to [mountain roof ventilation](/blog/mountain-roof-ventilation-science) explains how to judge that.
+Before choosing full coverage, check that the attic has balanced intake and exhaust ventilation and enough insulation. Our guide to [mountain roof ventilation](/blog/roof-ventilation-requirements) explains how to judge that.
 
 ## How It Is Installed
 

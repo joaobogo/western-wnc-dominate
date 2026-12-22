@@ -65,7 +65,7 @@ The deck matters just as much. Correct sheathing, correct nails and tight spacin
 Other details to verify:
 
 - **Load path:** engineered clips or straps, not improvised fixes, so uplift travels from roof to foundation.
-- **Vents and penetrations:** wind-tested vents, correct fasteners and properly integrated flashing. Our guide to [mountain roof ventilation](/blog/mountain-roof-ventilation-science) covers how vents behave on exposed sites.
+- **Vents and penetrations:** wind-tested vents, correct fasteners and properly integrated flashing. Our guide to [mountain roof ventilation](/blog/roof-ventilation-requirements) covers how intake and exhaust are sized.
 - **Roof shape and edges:** hip roofs generally resist wind better than gables, as our [hip vs. gable roof guide](/blog/hip-roof-vs-gable-roof) explains. A secured metal drip edge and properly fastened hip and ridge caps help either shape.
 - **Other openings:** impact-rated skylights, protected doors and windows, strengthened garage doors and securely fastened gutters.
 
@@ -219,7 +219,7 @@ Most prevention comes down to managing heat, not chasing individual bumps.
 3. Keep soffit vents clear of insulation and debris, and keep branches trimmed back from the roof.
 4. Schedule a seasonal look with a [mountain roof maintenance checklist](/roofing) so small issues get caught early.
 
-Avoid do-it-yourself patches. Spot repairs on blistered areas can hide a heat or ventilation problem if they are not paired with a broader assessment. Our [mountain roof ventilation guide](/blog/mountain-roof-ventilation-science) covers how elevation and tree cover affect attic airflow, and [ridge vent vs. box vent](/blog/ridge-vent-vs-box-vent) explains exhaust options.
+Avoid do-it-yourself patches. Spot repairs on blistered areas can hide a heat or ventilation problem if they are not paired with a broader assessment. Our [mountain roof ventilation guide](/blog/roof-ventilation-requirements) covers how to balance intake and exhaust, and [ridge vent vs. box vent](/blog/ridge-vent-vs-box-vent) explains exhaust options.
 
 ## When to Call a Professional
 
@@ -354,7 +354,7 @@ Insurance depends on your policy. Policies often cover decking damaged by a sudd
 
 Most decking failures trace back to moisture with nowhere to go.
 
-Balanced attic ventilation matters more than most homeowners realize: intake at the soffits and exhaust at the ridge, working together. [Building America guidance on condensation control](https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather) explains how humid indoor air condenses on cold sheathing in winter, which is exactly the mountain pattern. Our [mountain roof ventilation guide](/blog/mountain-roof-ventilation-science) goes deeper.
+Balanced attic ventilation matters more than most homeowners realize: intake at the soffits and exhaust at the ridge, working together. [Building America guidance on condensation control](https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather) explains how humid indoor air condenses on cold sheathing in winter, which is exactly the mountain pattern. Our [mountain roof ventilation guide](/blog/roof-ventilation-requirements) goes deeper.
 
 Water management at vulnerable points matters just as much: ice-and-water membrane at eaves and valleys, properly lapped step flashing at walls, and gutters that carry water away from the fascia.
 

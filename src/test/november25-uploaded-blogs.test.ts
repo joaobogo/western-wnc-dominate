@@ -8,7 +8,7 @@ const suppliedLinks = {
     "https://blog.airanddryerventcleaningavondale.com/blog/dryer-vent-roof-problems",
     "https://highlandernc.com/",
     "https://highlandernc.com/blog/roof-inspection-signs-sylva-nc",
-    "https://highlandernc.com/blog/roof-leak-repair-western-nc",
+    "https://highlandernc.com/blog/roof-leaks-in-rain",
     "https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc",
     "https://highlandernc.com/blog/shingle-blistering",
     "https://highlandernc.com/blog/storm-damage-roof-inspection",

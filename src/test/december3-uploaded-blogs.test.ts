@@ -7,7 +7,7 @@ const suppliedLinks = {
     "https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Technical%20Documents/MCA-ColdClimates.pdf",
     "https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks",
     "https://highlandernc.com",
-    "https://highlandernc.com/blog/mountain-roof-ventilation-science",
+    "https://highlandernc.com/blog/roof-ventilation-requirements",
     "https://highlandernc.com/blog/roof-snow-load-requirements",
     "https://highlandernc.com/roofing",
     "https://highlandernc.com/roofing/metal",

@@ -1061,7 +1061,7 @@ Cold nights, wind exposure and persistent moisture at elevation load the attic i
 
 Moisture control follows the same logic in other parts of a house. Closed storage spaces trap damp air in the same way, and the principles behind [ventilating closed storage spaces](https://finestfurniturestudio.co.uk/wardrobe-ventilation) are the same: leave an air gap and give the moisture somewhere to go.
 
-Our own deeper reading on this is in [Mountain Roof Ventilation Science](/blog/mountain-roof-ventilation-science), [Roof Ventilation for Mountain Homes](/blog/understanding-roof-ventilation-mountain-homes) and [Attic Ventilation for Waynesville NC Homes in Winter](/blog/attic-ventilation-waynesville-nc-winter). Soffit material also affects intake, so [aluminum versus vinyl soffit](/blog/aluminum-vs-vinyl-soffit) is worth a look before a re-roof.
+Our own deeper reading on this is in [Attic Ventilation for Waynesville NC Homes in Winter](/blog/attic-ventilation-waynesville-nc-winter). Soffit material also affects intake, so [aluminum versus vinyl soffit](/blog/aluminum-vs-vinyl-soffit) is worth a look before a re-roof.
 
 ## Our perspective
 
@@ -1643,7 +1643,7 @@ In the mountains, roofs deal with steep pitches, high wind exposure, heavy rain 
 
 The stain also does not mark the entry point. The University of Wisconsin Extension notes that [roof leaks are rarely directly above the interior water spot](https://kenosha.extension.wisc.edu/files/2010/06/Leaky_roofs.pdf). The National Roofing Contractors and Inspectors Association adds that [water may enter at a vent and travel before it appears elsewhere](https://www.nrcia.org/blog/signs-of-a-roof-leak). Water follows rafters, sheathing and the top of the drywall, so a stain in the living room can trace back to a flashing detail several feet up the slope.
 
-Skylights deserve their own mention. A stain beside a skylight shaft can come from the flashing, the roof around it or condensation, and we explain how to tell them apart in [skylight leaks: roof or skylight problem](/blog/skylight-leaks-roof-or-skylight-wnc).
+Skylights deserve their own mention. A stain beside a skylight shaft can come from the flashing, the roof around it or condensation, and we explain how to tell them apart in [our skylight leak repair guide](/blog/skylight-leak-repair).
 
 ### Plumbing leaks
 
@@ -1711,7 +1711,7 @@ If the framing looks soft, sagging or darkened, the Department of Energy’s gui
 
 Mountain homes face conditions that stress a roof differently from a valley home: elevation, wind exposure, heavy rainfall and moisture that lingers in shaded, forested lots. Chimneys, dormers, skylights and complex rooflines add the junctions where leaks most often begin. A stain after a storm often means one of those details has failed, not that the whole roof is finished.
 
-That is why a written, itemized diagnosis matters. A repair of one flashing is a very different job from a replacement, and you should know which one you are facing before you decide. Our guide to [roof leak repair in Western NC](/blog/roof-leak-repair-western-nc) walks through the typical repair paths, and [when to replace a roof in Highlands](/service-areas/highlands-nc/roof-replacement) explains the signs that a repair has reached its limit.
+That is why a written, itemized diagnosis matters. A repair of one flashing is a very different job from a replacement, and you should know which one you are facing before you decide. Our guide to [roof leaks in rain](/blog/roof-leaks-in-rain) walks through the typical repair paths, and [when to replace a roof in Highlands](/service-areas/highlands-nc/roof-replacement) explains the signs that a repair has reached its limit.
 
 ## Roof repair and storm damage help from Highlander
 
@@ -1741,9 +1741,9 @@ If the inspection shows the roof is near the end of its life, we also handle [fu
 
 ## Recommended
 
-- [Roof Leak Repair in Western NC](/blog/roof-leak-repair-western-nc)
+- [Roof Leaks in Rain: What to Do](/blog/roof-leaks-in-rain)
 - [Signs Your Sylva Home Needs a Roof Inspection](/blog/roof-inspection-signs-sylva-nc)
-- [Skylight Leaks: Roof or Skylight Problem?](/blog/skylight-leaks-roof-or-skylight-wnc)
+- [Skylight Leak Repair](/blog/skylight-leak-repair)
 - [Water Coming Through Ceiling? What to Do](/roofing/roof-repair)`,
   },
   {
@@ -2219,7 +2219,6 @@ That is why our estimates describe the chimney detail in writing, and why we kee
 
 ## Recommended
 
-- [Mountain Roof Ventilation Science](/blog/mountain-roof-ventilation-science)
 - [Why Roofs Fail Early in Western NC](/blog/common-roofing-problems-western-nc)
 - [Roof Ventilation Requirements & Attic Vent Math](/blog/roof-ventilation-requirements)
 - [Spring Roof Maintenance Checklist for WNC](/blog/spring-roof-maintenance-checklist-wnc)`,
@@ -2380,7 +2379,7 @@ If the inspection shows the roof has reached the end of its service life, we als
 
 ## Recommended
 
-- [Mountain Roof Ventilation Science](/blog/mountain-roof-ventilation-science)
+- [Roof Ventilation Requirements](/blog/roof-ventilation-requirements)
 - [Ice and Water Shield: Where It Goes & Costs](/blog/ice-and-water-shield)
 - [Roof Repair vs Replacement: How to Choose](/blog/roof-lifespan-mountain-home-wnc)`,
   },
