@@ -171,7 +171,7 @@ If you are ready to move from ideas to a scope, we handle additions, kitchen and
     excerpt: "Step, counter, kickout, valley, drip edge, pipe, chimney and skylight flashing explained: where each goes, what it is made of, and what code expects on a home.",
     category: "Materials",
     date: "2026-11-04",
-    updated: "2026-12-15",
+    updated: "2026-12-22",
     town: "Franklin",
     readTime: "11 min",
     image: roofFlashingTypesHero,
@@ -225,6 +225,14 @@ The model code expects it too. The 2021 and 2024 IRC section R903.2.1 calls for 
 | Headwall flashing | Where a roof slope ends against a wall above it | The uphill wall joint |
 
 Each is covered below, starting with the pair people confuse most.
+
+## Roof flashing names, in plain words
+
+* **Drip edge** is the flashing around the roof's perimeter, along the eaves and rakes, between the roof covering and the deck.
+* **Step flashing vs. headwall flashing:** step flashing climbs the side of a roof where the slope runs along a wall, one small piece per shingle course. Headwall flashing is a long piece across the top, where the slope ends against a wall.
+* **Step flashing vs. L flashing:** L flashing, also called continuous flashing, is one long bent strip. Step flashing is separate pieces, so each one drops water onto the shingle below it.
+* **Closed valley flashing** is the valley metal or liner you can't see, because the shingles cover it. In an open valley the metal shows.
+* **Copper flashing** isn't a separate type. It is the same step, counter, valley and chimney pieces made in copper.
 
 ## Step flashing vs. counter flashing
 

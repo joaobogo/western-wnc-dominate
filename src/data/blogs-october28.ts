@@ -829,7 +829,7 @@ If you are replacing a roof, repairing [storm damage](/roofing/storm-damage) or 
     excerpt: "Code minimums are 3/8 inch at 16-inch spacing and 7/16 at 24-inch, but the NRCA recommends thicker. What thickness, span rating, plywood vs OSB and nailing actually decide on a mountain roof.",
     category: "Materials",
     date: "2026-10-28",
-    updated: "2026-12-03",
+    updated: "2026-12-22",
     town: "Franklin",
     readTime: "10 min",
     image: roofSheathingHero,
@@ -872,6 +872,14 @@ Sheathing (also called decking) is the layer of panels nailed over the rafters o
 The code figures come from the [IRC section R803 summary](https://www.jaspector.com/codes/irc-2024/ch09-roof-assemblies/roof-deck-sheathing-irc-2024/), which ties them to a 24/16 or greater span rating at 16 inches and a 24/24 rating at 24 inches. The NRCA numbers are from its [steep-slope guidance](https://nrca.net/roofingguidelines/pdf?id=183609&k=3342062).
 
 The gap between the two columns is the honest answer to "what thickness do I need." The code tells you the least you can legally get away with on a typical house. The trade tells you what holds up over decades. Thin panels can pass inspection and still show telegraphing, sag between rafters and nail pops a few years later.
+
+## Quick Answers by Question
+
+- **How thick is a roof?** The deck is usually 7/16 to 5/8 inch thick. Underlayment and shingles or metal go on top, and the rafters or trusses sit below, so the full depth of a roof depends mostly on the framing.
+- **1/2 inch or 5/8 inch?** Go by the spacing: 1/2 inch at 16 inches on center and 5/8 inch at 24 inches, following the NRCA recommendation.
+- **7/16 or 15/32?** 7/16 is the common OSB panel and 15/32 is the plywood sold as 1/2 inch. Both can meet code with the right span rating. On a mountain roof we would favor the plywood.
+- **What thickness of OSB for a roof?** 7/16 inch is the common code-compliant choice at 16 or 24 inches on center, when the stamp carries the span rating for that spacing.
+- **What about a shed roof?** The same check applies: match the span rating on the panel to your rafter spacing, then allow for snow.
 
 ## Why Thickness Is Only Half the Question: Span Rating
 
