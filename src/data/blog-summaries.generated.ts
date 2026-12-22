@@ -13,6 +13,15 @@ export interface BlogSummary {
 
 export const blogSummaries: BlogSummary[] = [
   {
+    "id": "roofing-warranties-explained",
+    "slug": "roofing-warranties-explained",
+    "title": "Roofing Warranties Explained: What’s Covered and What Isn’t",
+    "excerpt": "Compare product and workmanship warranties, exclusions, transfer deadlines and claim requirements before replacing a roof in Western North Carolina.",
+    "category": "Planning",
+    "date": "2026-12-22",
+    "readTime": "12 min"
+  },
+  {
     "id": "log-home-addition",
     "slug": "log-home-addition",
     "title": "Log Home Addition: How to Add On the Right Way",
@@ -110,14 +119,5 @@ export const blogSummaries: BlogSummary[] = [
     "category": "Materials",
     "date": "2026-12-15",
     "readTime": "11 min"
-  },
-  {
-    "id": "downspout-extensions-vs-drains",
-    "slug": "downspout-extensions-vs-drains",
-    "title": "Downspout Extensions vs. Drains: Which One Your Mountain Home Needs",
-    "excerpt": "Downspout extensions, buried lines and French drains solve different problems. Here's how to pick the right one for a sloped Western NC lot.",
-    "category": "Roofing",
-    "date": "2026-12-09",
-    "readTime": "9 min"
   }
 ];

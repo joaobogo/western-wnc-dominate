@@ -1,3 +1,4 @@
+import december22WarrantyHero from "@/assets/blog/roofing-warranties-explained-hero.webp";
 import december21Hero0 from "@/assets/blog/exposed-fastener-leaks-hero.webp";
 import december21Hero1 from "@/assets/blog/log-home-roof-insulation-hero.webp";
 import december21Hero2 from "@/assets/blog/open-vs-closed-valleys-hero.webp";
@@ -129,6 +130,159 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "roofing-warranties-explained",
+    title: "Roofing Warranties Explained: What’s Covered and What Isn’t",
+    excerpt: "Compare product and workmanship warranties, exclusions, transfer deadlines and claim requirements before replacing a roof in Western North Carolina.",
+    category: "Planning",
+    date: "2026-12-22",
+    readTime: "12 min",
+    metaTitle: "Roofing Warranties Explained | Highlander",
+    metaDescription: "Understand roofing warranty coverage, exclusions, transfer deadlines and claim paperwork before planning a roof replacement in Western North Carolina.",
+    imageAlt: "Gray dimensional shingle roof with chimney flashing on an illustrative mountain home",
+    faqs: [{"question": "Is a transferable roof warranty worth anything to a buyer?", "answer": "Yes, but expect less than the seller had. Transfers are usually allowed once, need paperwork inside a deadline, and may carry a fee. After the first 10 years, some warranties shrink to a short term and end the workmanship period, so a buyer should confirm the exact terms with the manufacturer."}, {"question": "Does a roof warranty cover storm damage?", "answer": "Generally no. Wind, hail and falling limbs are normally handled through homeowner’s insurance, and manufacturer warranties list storms above the rated wind speed as an exclusion. Warranties respond to defects and installation errors."}, {"question": "What voids a roof warranty?", "answer": "Common causes include installation by an uncertified crew, poor attic ventilation, mixing in other manufacturers’ components, and later changes such as solar mounts, coatings or power washing. Missing a registration or claim deadline can also cost you coverage."}, {"question": "Who handles a claim if my roofer goes out of business?", "answer": "That depends on the warranty. A contractor’s own workmanship warranty may be unusable at that point. Some extended manufacturer warranties cover installation errors even if the contractor is gone, for up to 30 years."}, {"question": "What should I look at first in a warranty document?", "answer": "Find the non-prorated period, then the workmanship term, then the exclusions. Those three show what the warranty pays in full, for how long, and what it leaves out."}],
+    relatedServices: [{"label": "Roof Replacement", "path": "/roofing/roof-replacement"}, {"label": "Roof Repair", "path": "/roofing/roof-repair"}],
+    image: december22WarrantyHero,
+    content: `A new roof usually comes with two separate promises: one from the company that made the materials and one from the crew that installed them. They cover different failures, run for different lengths of time, and the headline number (“lifetime,” “50-year”) describes the materials far more often than the labor. On a mountain home, where wind, ice and driving rain test every flashing detail, knowing which promise covers which problem matters more than the brand name on the certificate. This guide walks through the three kinds of coverage, what “lifetime” and “prorated” mean in dollars, what a sale does to a warranty, and how to file a claim without losing it on a technicality.
+
+[Roofing services](https://highlandernc.com/roofing) ·
+
+## TL;DR
+
+- A manufacturer warranty covers defects in the product. A workmanship warranty from the installer covers the installation. Leaks at flashing, valleys and penetrations usually trace back to installation, so the workmanship term is the one you’ll use most.
+- “Lifetime” lasts as long as you own the home, and after an initial full-coverage period the payout shrinks every year.
+- Storm damage from wind, hail or fallen limbs is generally an insurance claim, not a warranty claim.
+- Warranties transfer to a buyer only once, on a deadline, and often with reduced coverage and a fee.
+- Get the exact warranty name, the non-prorated period and the workmanship terms in writing before the job starts.
+
+Other manufacturers’ programs below are comparisons only, not Highlander offers. Coverage depends on the exact product, building, owner and written warranty; these examples do not promise a Highlander warranty term.
+
+## The three kinds of roofing warranty
+
+Most warranty confusion comes from treating them as one document. There are [three main types](https://www.owenscorning.com/en-us/roofing/blog/roofing-warranties-explained): the standard manufacturer’s warranty, a workmanship warranty from your contractor, and an extended manufacturer’s warranty.
+
+The standard manufacturer’s warranty covers defects in the products you bought, typically the shingles or panels. Labor to fix the problem is generally excluded once the initial period ends. It is automatic with the product and costs nothing extra.
+
+The workmanship warranty comes from the contractor. It covers installation errors, typically includes labor and materials for the repair, and often extends to related interior damage. Manufacturers [train and credential installers](https://www.certainteed.com/understanding-roof-warranties) but typically don’t insure the installation itself, which is why contractors write their own one- or two-year terms that the manufacturer can’t influence. Owens Corning’s home-buyer guide puts workmanship terms at [one to ten years](https://www.owenscorning.com/en-us/roofing/blog/home-buyers-roofing-warranty-guide), and notes the coverage can be worthless if the original installer has gone out of business.
+
+The extended warranty is the manufacturer stepping in on both product and installation. It usually requires a complete roof system from that manufacturer, installed by a contractor the manufacturer has certified, and it costs more. This is where certification pays off for you. A roof installed by a certified crew can qualify for coverage that an uncertified crew cannot offer at all. Ask the installer which program the proposed roof actually qualifies for and request its full written terms.
+
+### What the tiers look like on paper
+
+The differences between tiers are large. The manufacturer’s [comparison guide](https://www.gaf.com/en-us/document-library/documents/warranties/gaf-warranty-comparison-chart-reswt211.pdf) shows its base shingle and roofing system warranties carrying a 10-year non-prorated period with labor included for only those 10 years, while its higher tiers (System Plus, Silver Pledge, Golden Pledge) carry 50-year non-prorated periods with lifetime labor coverage. The manufacturer’s Golden Pledge also covers [up to 30 years of contractor misapplication](https://www.gaf.com/en-us/blog/your-home/interested-in-a-roof-warranty-heres-what-to-know-e951f1f7-ccd6-4bf4-9602-39a1b9cad488), even if the contractor is no longer in business, and includes tear-off and disposal on covered claims.
+
+Owens Corning’s [lifetime lineup](https://www.owenscorning.com/en-us/roofing/warranty) shows the same ladder. Standard Product has 10 years of full product protection and no workmanship. System Protection stretches the product term to 50 years, still with no workmanship. Preferred Protection adds 10 years of workmanship, and Platinum Protection adds limited-lifetime workmanship that reduces after 25 years.
+
+The pattern is consistent: the number in the brochure is the product term, and the workmanship term, the one that covers most real-world leaks, is shorter and sits in a separate line.
+
+## What “lifetime” and “prorated” actually mean
+
+“Lifetime” does not mean the life of the roof. It covers an individual homeowner [for as long as they own the home](https://www.certainteed.com/understanding-roof-warranties). The amount you collect changes over that time.
+
+Most lifetime shingle warranties begin with a full-replacement-value period, anywhere from [5 to 50 years depending on the brand and tier](https://www.roofingcontractor.com/articles/100894-exploring-warranties-in-roofing). After that, a proration chart reduces the payout each year, down to a floor as low as 20% of value. The floor holds as long as you own the house.
+
+The proration is simple to run on your own. Prorated coverage drops toward zero by the end of its term, so a claim in year eight of a 10-year prorated warranty [pays 20%](https://www.certainteed.com/understanding-roof-warranties). The manufacturer’s math for its lifetime warranty works on a 600-month term for years 11 through 40, so a claim at year 25 (300 months) is [reduced by 50%](https://www.gaf.com/en-us/resources/warranties/residential), and from year 41 on, The manufacturer’s contribution is 20%. That same page limits “lifetime” to single-family detached homes owned by individuals; other owner types or buildings get a 40-year term. If you own a rental or hold the house in an entity, that detail matters.
+
+A worked case: say a manufacturer’s defect shows up in a shingle line at year 25 on a roof that cost $20,000 to replace. Under the 50% reduction above, the manufacturer’s share of the material replacement is about half, and that figure is for materials under the warranty’s terms, not the full invoice. The non-prorated period is where a warranty pays in full, so that number, not the headline, is what to compare between tiers.
+
+Sub-warranties follow their own clocks. Algae coverage can run [5 to 10 years, or longer with algae-resistant technology](https://www.roofingcontractor.com/articles/100894-exploring-warranties-in-roofing), and high-wind coverage is typically 5 to 20 years from installation. In the mountains, wind coverage is the one to read closely, because the rated wind speed is what the warranty actually promises.
+
+## What falls outside a warranty, especially after a storm
+
+Warranties cover defects and installation errors. They don’t cover everything that goes wrong with a roof. Owens Corning’s Platinum Protection [warranty document](https://www.advancedroofingaz.com/wp-content/uploads/2025/02/Owens-Corning-Warranty-Platinum-Protection-Limited.pdf) lists the usual exclusions, and they read much like other manufacturers’:
+
+- Hail, strong storms, winds above the rated speed, and ice damming above the leak barrier (called Acts of God).
+- Pre-existing conditions, such as loose chimney mortar or faulty counterflashing.
+- Foot traffic and falling objects.
+- Color variation and algae discoloration.
+- Installation by a non-certified installer, poor attic ventilation or poor drainage.
+- Other manufacturers’ products, and later alterations such as solar panels, power washing, painting or coatings.
+- Debris from foliage.
+
+Manufacturer product warranties exist to protect against manufacturing defects, so they [typically don’t apply to damage that property insurance covers](https://www.roofingcontractor.com/articles/100894-exploring-warranties-in-roofing), including hail or high winds from a named storm. In Western North Carolina that sorts out like this: a tree limb through the roof, a wind event, or hail goes to your homeowner’s insurer. Shingles that cup, curl or shed granules early, or a flashing that was never sealed properly, go to the warranty. Heavy snow, lightning and severe wind can all [damage a roof in ways the warranty doesn’t include](https://www.gaf.com/en-us/blog/your-home/interested-in-a-roof-warranty-heres-what-to-know-e951f1f7-ccd6-4bf4-9602-39a1b9cad488), so the line between the two is worth knowing before a storm, not after.
+
+The exclusions also show how a warranty gets voided without anyone noticing. Putting solar mounts through a covered roof, coating it, or pressure washing off moss are all changes after installation that can cost you coverage. The same goes for mixing components. A System Protection warranty, for example, [excludes non-Owens Corning components](https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Roofing/10020610/10020610-System-Protection-Legalese.pdf?v=1767276358000) such as flashing, fasteners, pipe boots and wood decking, and requires installation by a Platinum or Preferred contractor, registration within 60 days, and a full tear-off over a clean, ventilated deck. Ventilation is a recurring theme. Attic airflow decides whether a manufacturer will honor a claim, and it’s one of the details that mountain homes with cathedral ceilings and complex rooflines get wrong most often.
+
+If you’re dealing with storm damage now, our [roofing services](https://highlandernc.com/roofing) include storm damage response and help with the insurance side, and our [roof repair](https://highlandernc.com/roofing/roof-repair) page covers leaks and flashing.
+
+## Transferring a roof warranty when you sell
+
+A warranty can help sell a house, but it rarely moves over intact. Transfer is allowed once, on a deadline, and the buyer usually gets less than you had.
+
+Two documents show the pattern. All The manufacturer residential warranties are [transferable once, for free](https://www.gaf.com/en-us/document-library/documents/warranties/gaf-warranty-comparison-chart-reswt211.pdf). Owens Corning’s Preferred Solar PROtect warranty [transfers only once](https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Roofing/10026808/10026808-2023-Preferred-Solar-PROtect-Limited-Warranty.pdf?v=1733735087000). The second owner has to submit proof of purchase, the installation date and the ownership history, plus a $100 fee, within 60 days after the real estate transfer. A transfer after the first 10 years cuts the balance to two years and ends the workmanship period, though the algae and wind coverage stay fully transferable.
+
+Owens Corning’s home-buyer guidance adds that transfers often need formal paperwork, proof of the ownership change and installation records, usually within [30 to 60 days of the sale](https://www.owenscorning.com/en-us/roofing/blog/home-buyers-roofing-warranty-guide). Missing one step can void the coverage even when time remains on the clock.
+
+If you’re selling, put the warranty certificate, the installation invoice and any inspection records in one folder and hand it to the buyer at closing, with the deadline written on top. If you’re buying a house with a newer roof, ask for the exact warranty name and the installation date, then mark the transfer deadline on your calendar the day you close. The workmanship part of the warranty is usually the first to shrink or disappear on transfer, so a buyer should treat it as a bonus, not as the basis for the price.
+
+## Filing a claim without losing it
+
+Claims are denied on process more often than people expect. Owens Corning’s Platinum terms ask you to [make a claim within 30 days](https://www.advancedroofingaz.com/wp-content/uploads/2025/02/Owens-Corning-Warranty-Platinum-Protection-Limited.pdf) of discovering the problem, to supply photos or shingle samples if asked (at your expense), and not to repair or replace the product before the manufacturer has ruled on the claim. Replacing shingles before the decision can get the claim denied.
+
+That creates a real tension with an active leak. The practical order is: protect the house from further water damage (a tarp is not a repair), photograph the problem from the ground or an upstairs window and don’t climb onto the roof, keep the warranty paperwork together, and report the claim inside the deadline. Then let the claim be decided before permanent work goes in.
+
+Registration is the other trap. Extended warranties often need to be registered, with a window of [60 days after installation](https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Roofing/10020610/10020610-System-Protection-Legalese.pdf?v=1767276358000) in the Owens Corning System Protection terms, or [90 days under a TAMKO enhanced system warranty](https://www.tamko.com/docs/default-source/enhanced-limited-system-warranties/tamko-diamondshield-hailguard-enhanced-limited-system-warranty.pdf?sfvrsn=383025a0_6), which also requires a certified contractor and a full tear-off. That TAMKO warranty provides 25 years of workmanship coverage for application errors that cause leaks. Find out who registers yours and when, and get the confirmation.
+
+[Roofing services](https://maps.app.goo.gl/1mShuJi2adw4facA7) · [Roofing services](https://www.openstreetmap.org/copyright) ·
+
+## What to get in writing before the job starts
+
+The time to understand a warranty is before you sign, because every term is set by what goes into the contract. Five items settle most of it:
+
+1. The exact name of the warranty, with the full document, not a brochure summary.
+2. The non-prorated period, stated on its own line apart from the headline term.
+3. The contractor’s workmanship terms: how many years, what’s covered, whether interior damage is included.
+4. Every component by name and manufacturer, including flashing, underlayment, vents and pipe boots, since extended warranties typically cover only matching components.
+5. Who registers the warranty, by what date, and how you’ll receive the confirmation.
+
+Owens Corning also advises that a contractor’s [time in business, track record and customer commitment](https://www.owenscorning.com/en-us/roofing/blog/roofing-warranties-explained) should count for more than the warranty they advertise. That makes sense, since a workmanship warranty is only as good as the company still answering the phone when you call it. Our estimates are written scopes with prices, so the products and scope of work are on paper before you commit. We work with in-house crews and give you a single point of contact through the project, which keeps one person accountable for the details above.
+
+If you own rental property and manage contractors from a distance, [managing contractors on rental properties](https://aubenrealty.com/blog/contractor-management-rentals) is worth reading alongside the checklist. The same discipline applies: scope, paperwork and one accountable contact.
+
+## Mountain homes and warranty details
+
+Roofs at elevation get more wind, more freeze-thaw and more driving moisture than the valley floor. Three things follow from that for your warranty. The rated wind speed in a wind warranty is the number to read, since winds above it fall under the Acts of God exclusion. Ventilation has to be right, because poor attic ventilation is a listed exclusion. And flashing at chimneys, skylights and deck ledgers is where mountain roofs tend to leak, which makes workmanship coverage the part that earns its keep. Our pages on [chimney flashing](https://highlandernc.com/blog/chimney-flashing-repair) and [deck ledger flashing](https://highlandernc.com/blog/deck-ledger-flashing) cover those details.
+
+If you’re planning metal or specialty roofing, such as standing seam metal or Brava synthetic shake and slate, the coverage structure differs from asphalt shingles, and the product warranty comes from the specific material. Our [metal roofing](https://highlandernc.com/roofing/metal) and [specialty roofing](https://highlandernc.com/roofing/specialty) pages describe what we install.
+
+## Getting a roof and a written scope from Highlander
+
+If you’re replacing a roof in Franklin, Highlands, Cashiers or Sylva, we can walk the roof, write the scope and price it line by line. You deal with one point of contact from estimate to completion, with the proposed materials and scope in writing. Start with our [roof replacement](https://highlandernc.com/roofing/roof-replacement) page, or look at [all our roofing services](https://highlandernc.com/roofing) if you need repair, metal, specialty roofing or storm response.
+
+## Our view on roofing warranties
+
+> Homeowners tend to shop the warranty headline, and we’d steer you toward the paperwork behind it. A 50-year number tells you about the shingle. It doesn’t tell you who comes out when a valley leaks in year three.
+>
+> On mountain homes, that second question is the one that matters. Wind exposure, elevation and moisture put the stress on flashing, ventilation and fastening, and those are installation details. That’s why we put our attention on the scope: written, priced, and specific about materials and how each detail is built.
+>
+> We run in-house crews and keep one point of contact on every project, so the person who walked your roof is the person you call afterward. For us, a good warranty starts with a roof installed by a crew that’s accountable locally.
+>
+> *Highlander Building Services*
+
+[Call Highlander](tel:+18285247773) · [Call Highlander](tel:+18285247773) ·
+
+## Sources
+
+- [Understanding the 3 Main Types of Roofing Warranties](https://www.owenscorning.com/en-us/roofing/blog/roofing-warranties-explained)
+- [Understanding Roof Warranties](https://www.certainteed.com/understanding-roof-warranties)
+- [Roofing Questions to Ask About Warranties for Home Buyers](https://www.owenscorning.com/en-us/roofing/blog/home-buyers-roofing-warranty-guide)
+- [Manufacturer Warranty Comparison Guide](https://www.gaf.com/en-us/document-library/documents/warranties/gaf-warranty-comparison-chart-reswt211.pdf)
+- [Manufacturer: Interested in a Roof Warranty? Here’s What to Know](https://www.gaf.com/en-us/blog/your-home/interested-in-a-roof-warranty-heres-what-to-know-e951f1f7-ccd6-4bf4-9602-39a1b9cad488)
+- [Owens Corning Roofing Shingle Warranties](https://www.owenscorning.com/en-us/roofing/warranty)
+- [Roof Warranty Comparison Guide for Manufacturer Shingles](https://www.gaf.com/en-us/resources/warranties/residential)
+- [Exploring Warranties in Roofing, Roofing Contractor](https://www.roofingcontractor.com/articles/100894-exploring-warranties-in-roofing)
+- [Platinum Protection Limited Lifetime Warranty](https://www.advancedroofingaz.com/wp-content/uploads/2025/02/Owens-Corning-Warranty-Platinum-Protection-Limited.pdf)
+- [System Protection Limited Lifetime Warranty](https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Roofing/10020610/10020610-System-Protection-Legalese.pdf?v=1767276358000)
+- [Preferred Solar PROtect Limited Lifetime Warranty](https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Roofing/10026808/10026808-2023-Preferred-Solar-PROtect-Limited-Warranty.pdf?v=1733735087000)
+- [TAMKO DiamondShield HailGuard Enhanced Limited System Warranty](https://www.tamko.com/docs/default-source/enhanced-limited-system-warranties/tamko-diamondshield-hailguard-enhanced-limited-system-warranty.pdf?sfvrsn=383025a0_6)
+
+## Recommended
+
+- [Roof Repair in Western NC — Leaks, Flashing, Storm Damage](https://highlandernc.com/roofing/roof-repair)
+- [Roof Repair in Western NC: Leaks and Flashing](https://highlandernc.com/roofing/roof-repair)
+- [Roof Repair in Western NC: Leaks and Flashing](https://highlandernc.com/roofing/roof-repair)
+- [Roof Repair vs Replacement: How to Choose](https://highlandernc.com/blog/roof-lifespan-mountain-home-wnc)`,
+  },
   {
     slug: "exposed-fastener-leaks",
     title: "Exposed Fastener Leaks: Causes, Repair and Cost",

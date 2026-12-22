@@ -14,6 +14,14 @@ export interface BlogIndexEntry {
 
 export const blogIndex: BlogIndexEntry[] = [
   {
+    "slug": "roofing-warranties-explained",
+    "title": "Roofing Warranties Explained: What’s Covered and What Isn’t",
+    "excerpt": "Compare product and workmanship warranties, exclusions, transfer deadlines and claim requirements before replacing a roof in Western North Carolina.",
+    "category": "Planning",
+    "date": "2026-12-22",
+    "town": ""
+  },
+  {
     "slug": "log-home-addition",
     "title": "Log Home Addition: How to Add On the Right Way",
     "excerpt": "Planning a log home addition in Western NC? Learn how to handle settling, the roof tie-in, permits, and layout so the new space stays tight and dry.",
