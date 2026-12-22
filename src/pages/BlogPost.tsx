@@ -228,11 +228,11 @@ const renderContent = (content: string) => {
           {line.replace("### ", "")}
         </h3>
       ); return; }
-    if (line.startsWith("- "))
+    if (/^[-*] /.test(line)) // both markdown bullet styles
       { pushItem("ul", i,
         <li key={i} className="flex items-start gap-2.5">
           <CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-[0.45em]" aria-hidden="true" />
-          <span dangerouslySetInnerHTML={{ __html: inlineMarkdown(line.replace("- ", "")) }} />
+          <span dangerouslySetInnerHTML={{ __html: inlineMarkdown(line.slice(2)) }} />
         </li>
       ); return; }
     if (line.match(/^\d+\. /))
