@@ -19,7 +19,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "Planning a log home addition in Western NC? Learn how to handle settling, the roof tie-in, permits, and layout so the new space stays tight and dry.",
     "category": "Construction",
     "date": "2026-12-21",
-    "readTime": "13 min"
+    "readTime": "11 min"
   },
   {
     "id": "climate-resilient-roofing",
@@ -28,7 +28,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "What a climate-resilient roof means in the Western NC mountains: wind, ice, moisture, the materials that hold up, and the details that decide whether it does.",
     "category": "Roofing",
     "date": "2026-12-21",
-    "readTime": "11 min"
+    "readTime": "9 min"
   },
   {
     "id": "porch-roofing-materials",
@@ -37,7 +37,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "Choosing porch roofing materials in Western NC: how pitch, wind and moisture narrow the choice between metal, shingles, synthetic slate and cedar shake.",
     "category": "Materials",
     "date": "2026-12-21",
-    "readTime": "12 min"
+    "readTime": "11 min"
   },
   {
     "id": "open-vs-closed-valleys",
@@ -46,7 +46,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "Open valleys use exposed metal, closed valleys hide it under shingles. Here's how each is built, where each fails, and which suits a Western NC mountain roof.",
     "category": "Roofing",
     "date": "2026-12-21",
-    "readTime": "12 min"
+    "readTime": "11 min"
   },
   {
     "id": "log-home-roof-insulation",
@@ -55,7 +55,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "How to insulate a log home or cabin roof in Western NC: where the insulation goes, which R-values to aim for, and why a re-roof is the best moment.",
     "category": "Roofing",
     "date": "2026-12-21",
-    "readTime": "12 min"
+    "readTime": "10 min"
   },
   {
     "id": "exposed-fastener-leaks",
@@ -64,7 +64,7 @@ export const blogSummaries: BlogSummary[] = [
     "excerpt": "Why exposed-fastener metal roofs leak at the screws, how to tell a screw leak from a seam or flashing leak, what repair costs, and when to re-screw the roof.",
     "category": "Maintenance",
     "date": "2026-12-21",
-    "readTime": "12 min"
+    "readTime": "11 min"
   },
   {
     "id": "step-flashing-vs-counter-flashing",
