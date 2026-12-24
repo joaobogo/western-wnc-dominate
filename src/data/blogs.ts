@@ -12156,6 +12156,13 @@ for (const post of blogPosts) {
   if (consolidation.canonicalTo) post.canonicalTo = consolidation.canonicalTo;
 }
 
+// Read time on cards and lists comes from the real word count (225 wpm, the
+// same rule BlogPost.tsx uses), so a short post never claims "7 min".
+for (const post of blogPosts) {
+  const words = post.content.trim().split(/\s+/).filter(Boolean).length;
+  post.readTime = `${Math.max(1, Math.ceil(words / 225))} min`;
+}
+
 // One distinct cover per post (see src/data/blog-covers.ts).
 for (const post of blogPosts) {
   const c = BLOG_COVERS[post.slug];
