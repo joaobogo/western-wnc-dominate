@@ -4,6 +4,14 @@ One entry per release. Record the rollback point **before** each release (B2.5).
 
 ---
 
+## 29 December Unslop polish pass — released by John's approval (29 Dec, 11:54 BRT)
+
+- Rollback point: commit `213f724617ee3722247ce4c64bfc7536351bbcf7`, live deploy `6b2ae4dca033f48ff7afc687`.
+- PR #88: https://github.com/joaobogo/western-wnc-dominate/pull/88 (Lovable draft moved to GitHub; live H1 kept).
+- Pages: site-wide presentation (public routes only), homepage hero, callback timing. Forms, JobTread mapper, tracking, /front-desk, /admin, supabase and netlify.toml untouched.
+- Verification: 1,049 tests and full production build (260 routes) pass; no placeholders in dist; Netlify deploy preview checked at 1440px.
+- Open: RealWork "See work near you" tab edge to be checked on the live site.
+
 ## December 22 approved warranty article — prepared, unreleased
 
 - Owner-approved URL: `/blog/roofing-warranties-explained`; one article, no duplicate URL.
