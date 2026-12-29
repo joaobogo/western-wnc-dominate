@@ -372,7 +372,7 @@ const PaidAdsLanding = ({
             its existing GTM label lp_sticky_mobile so reports stay comparable. */}
         <div
           data-sticky-cta="mobile"
-          className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-[7fr_3fr] gap-2 border-t border-border bg-background/95 px-3 py-3 backdrop-blur md:hidden"
+          className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-[7fr_3fr] gap-2 border-t border-border bg-background/95 px-3 py-3 backdrop-blur-none md:hidden"
           style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
         >
           <a

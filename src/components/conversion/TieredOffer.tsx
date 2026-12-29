@@ -90,14 +90,14 @@ const TieredOffer = ({
             <Link
               to={primaryTo}
               onClick={() => trackEvent("cta_click", { label: primaryLabel, elementId: `tiered-primary-${context}` })}
-              className="cta-gradient text-accent-foreground font-body font-bold text-sm px-7 py-4 inline-flex items-center justify-center gap-2 uppercase tracking-[0.1em] hover:opacity-90 transition-all min-h-[56px]"
+              className="cta-gradient text-accent-foreground font-body font-bold text-sm px-7 py-4 inline-flex items-center justify-center gap-2 uppercase tracking-[0.1em] hover:opacity-90 transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
             >
               {primaryLabel} <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <a
               href={PHONE_TEL}
               onClick={() => trackEvent("phone_click", { label: "Tiered offer call", elementId: `tiered-call-${context}` })}
-              className="border-2 border-border text-foreground font-body font-bold text-sm px-7 py-4 inline-flex items-center justify-center gap-2 hover:bg-muted transition-all min-h-[56px]"
+              className="border-2 border-border text-foreground font-body font-bold text-sm px-7 py-4 inline-flex items-center justify-center gap-2 hover:bg-muted transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
             >
               <Phone className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" /> Call Direct: {PHONE_PLAIN}
             </a>
@@ -126,7 +126,7 @@ const TieredOffer = ({
                 {offer.label}
               </h3>
               <p className="text-body-xs leading-relaxed font-body text-muted-foreground mb-3">{offer.description}</p>
-              <span className="text-primary text-body-xs font-body font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+              <span className="text-primary text-body-xs font-body font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-[color,background-color,border-color,opacity,transform]">
                 Continue <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </span>
             </Link>

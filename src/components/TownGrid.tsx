@@ -46,10 +46,10 @@ const TownGrid = ({ id }: { id?: string }) => {
                 <StaggerItem variant="rise">
                   <Link
                     to={`/service-areas/${town.slug}`}
-                    className="group block bg-dark-section-foreground/[0.06] border border-dark-section-foreground/[0.15] rounded-none p-6 md:p-8 hover:bg-dark-section-foreground/[0.08] hover:border-[hsl(var(--highland-gold)/0.3)] card-lift transition-all duration-500 shadow-flat h-full"
+                    className="group block bg-dark-section-foreground/[0.06] border border-dark-section-foreground/[0.15] rounded-none p-6 md:p-8 hover:bg-dark-section-foreground/[0.08] hover:border-[hsl(var(--highland-gold)/0.3)] card-lift transition-[color,background-color,border-color,opacity,transform] duration-500 shadow-flat h-full"
                     style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }}
                   >
-                    <MapPin className="w-4 h-4 text-[hsl(var(--gold-ink))] mb-3 group-hover:scale-110 transition-transform duration-300" aria-hidden="true" />
+                    <MapPin className="w-4 h-4 text-[hsl(var(--gold-ink))] mb-3  transition-transform duration-300" aria-hidden="true" />
                     <h3 className="font-heading font-bold text-lg text-dark-section-foreground mb-1.5">
                       {town.name}
                     </h3>
@@ -72,7 +72,7 @@ const TownGrid = ({ id }: { id?: string }) => {
         <ScrollReveal variant="fade" delay={0.4} className="text-center mt-8">
           <Link
             to="/service-areas"
-            className="group inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-medium text-sm transition-all font-body link-draw"
+            className="group inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-medium text-sm transition-[color,background-color,border-color,opacity,transform] font-body link-draw"
           >
             View All Service Areas <ArrowRight className="w-4 h-4 btn-arrow-icon" aria-hidden="true" />
           </Link>

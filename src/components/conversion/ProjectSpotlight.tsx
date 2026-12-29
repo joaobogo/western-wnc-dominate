@@ -46,7 +46,7 @@ const ProjectSpotlight = ({ slugs, eyebrow = "Recent Project", heading, intro, c
                     loading="lazy"
                     decoding="async"
                     style={p.heroPosition ? { objectPosition: p.heroPosition } : undefined}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    className="h-full w-full object-cover transition-transform duration-700 "
                   />
                 </div>
                 <div className="p-6">

@@ -68,7 +68,7 @@ const VendorPartners = ({ heading = "Trusted Manufacturer & Supplier Partners", 
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.08, duration: 0.4 }}
-              className="group card-premium p-6 md:p-7 flex flex-col items-center text-center hover:shadow-raised transition-all"
+              className="group card-premium p-6 md:p-7 flex flex-col items-center text-center hover:shadow-raised transition-[color,background-color,border-color,opacity,transform]"
               aria-label={`Visit ${v.name} (opens in a new tab)`}
             >
               <div className="h-24 md:h-28 w-full flex items-center justify-center mb-5">

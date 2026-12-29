@@ -3,6 +3,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
+import { useLayoutEffect } from "react";
 import Index from "./pages/Index";
 import ScrollToTop from "./components/ScrollToTop";
 import UrlNormalizer from "./components/UrlNormalizer";
@@ -136,6 +137,17 @@ const RootEntry = () => {
   return <Index />;
 };
 
+// Presentation-only scope: public polish never reaches internal tools.
+const PublicPolishScope = () => {
+  const { pathname } = useLocation();
+  useLayoutEffect(() => {
+    if (!/^\/(front-desk|admin)(\/|$)/.test(pathname)) document.body.dataset.sitePolish = "true";
+    else delete document.body.dataset.sitePolish;
+    return () => { delete document.body.dataset.sitePolish; };
+  }, [pathname]);
+  return null;
+};
+
 const App = () => (
   <ErrorBoundary boundary="app-root">
     <QueryClientProvider client={queryClient}>
@@ -146,6 +158,7 @@ const App = () => (
           <Sonner />
         </LazyFallback>
         <BrowserRouter>
+          <PublicPolishScope />
           <UrlNormalizer />
           <ScrollToTop />
           <GTMRouteTracker />

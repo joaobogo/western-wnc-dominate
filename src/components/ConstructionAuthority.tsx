@@ -161,10 +161,10 @@ const ConstructionAuthority = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2 + i * 0.06, duration: 0.4, ease: HIGHLAND_EASE }}
-                className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none p-5 hover:border-[hsl(var(--highland-gold)/0.15)] transition-all duration-500"
+                className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none p-5 hover:border-[hsl(var(--highland-gold)/0.15)] transition-[color,background-color,border-color,opacity,transform] duration-500"
               >
                 {/* Gold left accent on hover */}
-                <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-all duration-600" />
+                <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-600" />
 
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-9 h-9 rounded-none border border-dark-section-foreground/[0.08] flex items-center justify-center flex-shrink-0 group-hover:border-[hsl(var(--highland-gold)/0.2)] transition-colors duration-300">

@@ -85,10 +85,10 @@ const SpotlightCard = ({ project, onClick }: { project: Project; onClick: () => 
       <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12 lg:p-16 z-10">
         <div className="max-w-3xl">
           <div className="flex items-center gap-3 mb-4">
-            <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.2em] text-[hsl(var(--gold-ink))] bg-[hsl(var(--highland-gold)/0.15)] backdrop-blur-sm border border-[hsl(var(--highland-gold)/0.3)] px-3 py-1.5">
+            <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.2em] text-[hsl(var(--gold-ink))] bg-[hsl(var(--highland-gold)/0.15)] backdrop-blur-none border border-[hsl(var(--highland-gold)/0.3)] px-3 py-1.5">
               Featured Project
             </span>
-            <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.15em] text-white/85 bg-white/10 backdrop-blur-sm px-2.5 py-1.5">
+            <span className="text-caption md:text-body-xs font-body font-bold uppercase tracking-[0.15em] text-white/85 bg-white/10 backdrop-blur-none px-2.5 py-1.5">
               {project.type}
             </span>
           </div>
@@ -107,12 +107,12 @@ const SpotlightCard = ({ project, onClick }: { project: Project; onClick: () => 
       </div>
 
       <div className="absolute bottom-8 md:bottom-12 right-8 md:right-12 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-        <div className="w-12 h-12 border border-[hsl(var(--highland-gold)/0.3)] bg-[hsl(var(--highland-gold)/0.08)] backdrop-blur-sm flex items-center justify-center">
+        <div className="w-12 h-12 border border-[hsl(var(--highland-gold)/0.3)] bg-[hsl(var(--highland-gold)/0.08)] backdrop-blur-none flex items-center justify-center">
           <Eye className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] via-[hsl(var(--highland-gold)/0.6)] to-[hsl(var(--highland-gold)/0)] transition-all duration-1000" style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }} />
+      <div className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] via-[hsl(var(--highland-gold)/0.6)] to-[hsl(var(--highland-gold)/0)] transition-[color,background-color,border-color,opacity,transform] duration-1000" style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }} />
     </div>
   </motion.div>
 );
@@ -233,7 +233,7 @@ const Gallery = () => {
           </section>
         )}
 
-        <section className="bg-secondary/50 border-b border-border sticky top-[72px] z-30 backdrop-blur-md">
+        <section className="bg-secondary/50 border-b border-border sticky top-[72px] z-30 backdrop-blur-none">
           <div className="container-tight px-5 md:px-8 py-6">
             <div className="flex flex-col items-center gap-6">
               <div className="flex flex-wrap justify-center items-center gap-2">
@@ -241,7 +241,7 @@ const Gallery = () => {
                   <button
                     key={cat.value}
                     onClick={() => setFilter(cat.value)}
-                    className={`text-caption font-body font-bold uppercase tracking-[0.2em] px-8 py-3.5 border transition-all duration-500 relative overflow-hidden group/btn ${
+                    className={`text-caption font-body font-bold uppercase tracking-[0.2em] px-8 py-3.5 border transition-[color,background-color,border-color,opacity,transform] duration-500 relative overflow-hidden group/btn ${
                       filter === cat.value
                         ? "bg-primary border-primary text-primary-foreground"
                         : "bg-background border-border text-muted-foreground hover:border-primary/40 hover:text-foreground"
@@ -260,7 +260,7 @@ const Gallery = () => {
                   <button
                     key={mat}
                     onClick={() => setMaterialFilter(mat)}
-                    className={`text-caption font-body font-bold uppercase tracking-[0.2em] transition-all duration-300 relative py-1 ${
+                    className={`text-caption font-body font-bold uppercase tracking-[0.2em] transition-[color,background-color,border-color,opacity,transform] duration-300 relative py-1 ${
                       materialFilter === mat
                         ? "text-primary font-black"
                         : "text-muted-foreground hover:text-primary/70"

@@ -49,8 +49,8 @@ function onConfirmationScreen(): boolean {
 /**
  * Single, dismissible recovery prompt (CRO Prompt 39).
  *
- * Triggers: desktop pointer-exit through the top of the viewport, or 75%
- * scroll depth on high-intent pages. Shows at most once per session, never
+ * Triggers: 25 seconds on site, desktop top exit, or fast upward mobile
+ * scrolling on high-intent pages. Shows at most once per session, never
  * on mobile while a form is being filled, and offers a two-field callback.
  */
 const RecoveryPrompt = () => {
@@ -97,14 +97,28 @@ const RecoveryPrompt = () => {
     return () => document.removeEventListener("mouseout", onMouseOut);
   }, [eligible, show]);
 
-  // 75% scroll depth
+  // Time is measured across navigation, not restarted on every page.
   useEffect(() => {
     if (!eligible) return;
+    const remaining = Math.max(0, 25000 - (Date.now() - mountedAt.current));
+    const timer = window.setTimeout(() => show("time_on_site"), remaining);
+    return () => window.clearTimeout(timer);
+  }, [eligible, pathname, show]);
+
+  // A quick upward swipe is mobile exit intent; reading down is not.
+  useEffect(() => {
+    if (!eligible || !isMobile()) return;
+    let previousY = window.scrollY;
+    let previousAt = Date.now();
     const onScroll = () => {
-      const doc = document.documentElement;
-      const max = doc.scrollHeight - window.innerHeight;
-      if (max <= 0) return;
-      if (window.scrollY / max >= 0.75) show("scroll_75");
+      const now = Date.now();
+      const upward = previousY - window.scrollY;
+      const elapsed = now - previousAt;
+      if (upward >= 120 && elapsed > 0 && elapsed <= 250 && upward / elapsed >= 0.6) {
+        show("scroll_back_up");
+      }
+      previousY = window.scrollY;
+      previousAt = now;
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);

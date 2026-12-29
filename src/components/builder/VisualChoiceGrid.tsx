@@ -33,7 +33,7 @@ const VisualChoiceGrid = ({ options, value, onChange, multi, columns = 2 }: Prop
             key={o.value}
             type="button"
             onClick={() => onChange(o.value)}
-            className={`group relative text-left rounded-lg border overflow-hidden transition-all ${
+            className={`group relative text-left rounded-lg border overflow-hidden transition-[color,background-color,border-color,opacity,transform] ${
               active
                 ? "border-[hsl(var(--highland-gold))] ring-2 ring-[hsl(var(--highland-gold)/0.25)]"
                 : "border-border hover:border-foreground/30"
@@ -46,11 +46,11 @@ const VisualChoiceGrid = ({ options, value, onChange, multi, columns = 2 }: Prop
                   alt={o.label}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+                  className="w-full h-full object-cover  transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.45)] via-transparent to-transparent" />
                 {o.badge && (
-                  <span className="absolute top-2 left-2 bg-[hsl(var(--heritage-charcoal)/0.78)] backdrop-blur-sm text-white text-caption font-body font-semibold uppercase tracking-[0.14em] px-2 py-1 rounded-sm">
+                  <span className="absolute top-2 left-2 bg-[hsl(var(--heritage-charcoal)/0.78)] backdrop-blur-none text-white text-caption font-body font-semibold uppercase tracking-[0.14em] px-2 py-1 rounded-sm">
                     {o.badge}
                   </span>
                 )}

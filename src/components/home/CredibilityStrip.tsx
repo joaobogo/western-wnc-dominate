@@ -1,4 +1,4 @@
-import { Star, ShieldCheck, MapPin } from "lucide-react";
+import { Star, ShieldCheck, MapPin, HardHat } from "lucide-react";
 import { GOOGLE_REVIEW_AGGREGATE } from "@/data/reviews";
 import { FRANKLIN_STREET } from "@/data/business";
 import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
@@ -20,12 +20,22 @@ const CredibilityStrip = () => {
     {
       icon: ShieldCheck,
       label: "Licensed NC General Contractor",
-      detail: "CertainTeed ShingleMaster PREMIER",
+      detail: "",
+    },
+    {
+      icon: ShieldCheck,
+      label: "CertainTeed ShingleMaster PREMIER",
+      detail: "",
+    },
+    {
+      icon: HardHat,
+      label: "VELUX Certified",
+      detail: "",
     },
     {
       icon: MapPin,
       label: "Based in Franklin",
-      detail: `${FRANKLIN_STREET} · Franklin, NC`,
+      detail: FRANKLIN_STREET,
     },
   ];
 
@@ -35,13 +45,13 @@ const CredibilityStrip = () => {
       className="bg-primary text-primary-foreground border-y border-[hsl(var(--highland-gold)/0.25)]"
     >
       <div className="container-tight py-5 md:py-6">
-        <ul className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[hsl(var(--highland-gold)/0.18)]">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 lg:divide-x divide-[hsl(var(--highland-gold)/0.18)]">
           {proof.map((item) => (
             <li
               key={item.label}
-              className="flex items-center gap-3 justify-center py-3 sm:py-0 sm:px-6 text-center sm:text-left"
+              className="flex items-center gap-3 justify-center py-3 sm:py-0 sm:px-4 text-center sm:text-left"
             >
-              {item.detail.includes("CertainTeed") ? <CertainTeedPremierBadge /> : <item.icon
+              {item.label.includes("CertainTeed") ? <CertainTeedPremierBadge /> : <item.icon
                 className="w-5 h-5 flex-shrink-0 text-[hsl(var(--gold-ink))]"
                 aria-hidden="true"
               />}

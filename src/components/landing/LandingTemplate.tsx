@@ -325,7 +325,7 @@ function LandingBody() {
       type="button"
       onClick={scrollToNearestForm}
       className={`btn btn-md group min-h-14 whitespace-nowrap ${
-        onDark ? "border-2 border-white/70 bg-white/5 text-white backdrop-blur-sm hover:bg-white hover:text-foreground" : "btn-secondary"
+        onDark ? "border-2 border-white/70 bg-white/5 text-white backdrop-blur-none hover:bg-white hover:text-foreground" : "btn-secondary"
       } ${extra}`}
     >
       {config.primaryCta}
@@ -398,7 +398,7 @@ function LandingBody() {
                     .map((part) => part.trim())
                     .filter(Boolean)
                     .map((part) => (
-                      <span key={part} className="rounded-full border border-white/30 bg-white/10 px-3.5 py-1.5 text-sm text-white backdrop-blur-sm">
+                      <span key={part} className="rounded-full border border-white/30 bg-white/10 px-3.5 py-1.5 text-sm text-white backdrop-blur-none">
                         {part}
                       </span>
                     ))}
@@ -493,7 +493,7 @@ function LandingBody() {
             <ul className="lp-strip flex snap-x snap-mandatory gap-1 overflow-x-auto px-0 pb-0 pt-4 md:grid md:grid-cols-4 md:overflow-visible">
               {config.strip.items.map((item) => (
                 <li key={item.label} className="group relative w-[78vw] shrink-0 snap-center overflow-hidden md:w-auto">
-                  <Img image={item.image} sizes="(min-width:768px) 25vw, 78vw" style={{ objectPosition: item.position ?? "50% 50%" }} className="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-[1.06] md:aspect-[3/4]" />
+                  <Img image={item.image} sizes="(min-width:768px) 25vw, 78vw" style={{ objectPosition: item.position ?? "50% 50%" }} className="aspect-[4/5] w-full object-cover transition-transform duration-700  md:aspect-[3/4]" />
                   <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[hsl(160_45%_5%/0.78)] via-transparent to-transparent" />
                   <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.14em] !text-white">
                     <span aria-hidden="true" className="h-px w-6 bg-[hsl(var(--highland-gold))]" />
@@ -522,12 +522,12 @@ function LandingBody() {
                       type="button"
                       onClick={() => setLightbox(i)}
                       aria-label={`Enlarge photo: ${item.title}, ${item.tag}`}
-                      className={`group relative block w-full overflow-hidden rounded-sm border border-border bg-card text-left shadow-[0_24px_55px_-34px_hsl(var(--foreground)/0.55)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_34px_70px_-34px_hsl(var(--foreground)/0.6)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
+                      className={`group relative block w-full overflow-hidden rounded-sm border border-border bg-card text-left shadow-[0_24px_55px_-34px_hsl(var(--foreground)/0.55)] transition-[color,background-color,border-color,opacity,transform] duration-300  hover:shadow-[0_34px_70px_-34px_hsl(var(--foreground)/0.6)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
                         on ? "" : "opacity-60 saturate-50"
                       }`}
                     >
                       <div className="relative overflow-hidden">
-                        <Img image={item.image} sizes={config.proof.length === 3 ? "(min-width:768px) 380px, 100vw" : "(min-width:768px) 560px, 100vw"} className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]" />
+                        <Img image={item.image} sizes={config.proof.length === 3 ? "(min-width:768px) 380px, 100vw" : "(min-width:768px) 560px, 100vw"} className="aspect-[4/3] w-full object-cover transition-transform duration-700 " />
                         <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-background/95 px-3 py-1 text-xs font-bold shadow">
                           <MapPin className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
                           {item.tag}
@@ -596,7 +596,7 @@ function LandingBody() {
                 return (
                   <Reveal key={card.id} delay={i * 80}>
                     <article
-                      className={`group relative flex h-full flex-col overflow-hidden rounded-sm border bg-card transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_-34px_hsl(var(--primary)/0.55)] ${
+                      className={`group relative flex h-full flex-col overflow-hidden rounded-sm border bg-card transition-[color,background-color,border-color,opacity,transform] duration-300  hover:shadow-[0_28px_60px_-34px_hsl(var(--primary)/0.55)] ${
                         active ? "border-primary ring-2 ring-primary/25" : "border-border"
                       }`}
                     >
@@ -605,7 +605,7 @@ function LandingBody() {
                           <Img
                             image={card.image}
                             sizes="(min-width:768px) 380px, 100vw"
-                            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
+                            className="h-full w-full object-cover transition-transform duration-700 "
                             style={card.imagePosition ? { objectPosition: card.imagePosition } : undefined}
                           />
                           <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/35 to-transparent" />
@@ -907,7 +907,7 @@ function LandingBody() {
                 <button
                   type="button"
                   onClick={scrollToNearestForm}
-                  className="btn btn-lg min-h-14 border-2 border-white/70 bg-white/5 text-primary-foreground backdrop-blur-sm hover:bg-white hover:text-foreground lg:hidden"
+                  className="btn btn-lg min-h-14 border-2 border-white/70 bg-white/5 text-primary-foreground backdrop-blur-none hover:bg-white hover:text-foreground lg:hidden"
                 >
                   {config.primaryCta}
                 </button>
@@ -972,7 +972,7 @@ function LandingBody() {
           aria-hidden={!railVisible}
           // @ts-expect-error `inert` is valid HTML; React 18 types lag behind.
           inert={!railVisible ? "" : undefined}
-          className={`fixed inset-x-0 bottom-0 z-50 hidden border-t border-border bg-card px-5 py-3 shadow-[0_-18px_40px_-24px_hsl(var(--foreground)/0.45)] backdrop-blur transition-transform duration-300 xl:block ${
+          className={`fixed inset-x-0 bottom-0 z-50 hidden border-t border-border bg-card px-5 py-3 shadow-[0_-18px_40px_-24px_hsl(var(--foreground)/0.45)] backdrop-blur-none transition-transform duration-300 xl:block ${
             railVisible ? "translate-y-0" : "translate-y-full"
           }`}
         >
@@ -1003,7 +1003,7 @@ function LandingBody() {
       {!submitted && barVisible && (
         <div
           data-sticky-cta="mobile"
-          className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-[7fr_3fr] gap-2 border-t border-border bg-card p-3 shadow-[0_-18px_40px_-24px_hsl(var(--foreground)/0.45)] backdrop-blur xl:hidden"
+          className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-[7fr_3fr] gap-2 border-t border-border bg-card p-3 shadow-[0_-18px_40px_-24px_hsl(var(--foreground)/0.45)] backdrop-blur-none xl:hidden"
           style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
         >
           {callLink(

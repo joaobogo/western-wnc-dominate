@@ -109,7 +109,7 @@ const CardSelect = ({ options, value, onChange }: {
           key={opt.id}
           type="button"
           onClick={() => onChange(opt.id)}
-          className={`text-left p-4 rounded-sm border transition-all arch-corners ${
+          className={`text-left p-4 rounded-sm border transition-[color,background-color,border-color,opacity,transform] arch-corners ${
             selected
               ? "border-[hsl(var(--highland-gold)/0.5)] bg-[hsl(var(--highland-gold)/0.06)] shadow-flat"
               : "border-border bg-card hover:border-[hsl(var(--highland-gold)/0.2)] hover:bg-secondary/50"
@@ -143,7 +143,7 @@ const MultiSelect = ({ options, values, onChange }: {
           onClick={() => onChange(
             selected ? values.filter(v => v !== opt.id) : [...values, opt.id]
           )}
-          className={`text-sm font-body font-medium px-4 py-2.5 rounded-sm border transition-all ${
+          className={`text-sm font-body font-medium px-4 py-2.5 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
             selected
               ? "border-[hsl(var(--highland-gold)/0.5)] bg-[hsl(var(--highland-gold)/0.08)] text-foreground"
               : "border-border bg-card text-muted-foreground hover:border-[hsl(var(--highland-gold)/0.2)]"
@@ -168,7 +168,7 @@ const PillSelect = ({ options, value, onChange }: {
         key={opt.id}
         type="button"
         onClick={() => onChange(opt.id)}
-        className={`text-sm font-body font-medium px-4 py-2.5 rounded-sm border transition-all ${
+        className={`text-sm font-body font-medium px-4 py-2.5 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
           value === opt.id
             ? "border-[hsl(var(--highland-gold)/0.5)] bg-[hsl(var(--highland-gold)/0.08)] text-foreground"
             : "border-border bg-card text-muted-foreground hover:border-[hsl(var(--highland-gold)/0.2)]"
@@ -566,8 +566,8 @@ export default function ConstructionConsultation() {
               <button
                 onClick={isLast ? handleSubmit : handleNext}
                 disabled={isSubmitting || !currentStep.valid}
-                className={`cta-construction text-white font-heading font-bold text-sm px-7 py-3.5 rounded-sm inline-flex items-center gap-2 transition-all ${
-                  !currentStep.valid ? "opacity-50 cursor-not-allowed" : "hover:scale-[1.02] active:scale-[0.98]"
+                className={`cta-construction text-white font-heading font-bold text-sm px-7 py-3.5 rounded-sm inline-flex items-center gap-2 transition-[color,background-color,border-color,opacity,transform] ${
+                  !currentStep.valid ? "opacity-50 cursor-not-allowed" : " active:scale-[0.98]"
                 }`}
               >
                 {isSubmitting ? (

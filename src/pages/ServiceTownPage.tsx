@@ -240,7 +240,7 @@ const ServiceTownPage = ({
           </div>
 
           {/* Bottom Trust bar — Balanced for all devices */}
-          <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black/40 backdrop-blur-lg">
+          <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black/40 backdrop-blur-none">
             <div className="container-tight px-4 sm:px-6 py-4 md:py-6">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
                 {[
@@ -394,7 +394,7 @@ const ServiceTownPage = ({
                 <h3 className="text-3xl font-heading font-bold">{entry.serviceLabel} Insights</h3>
                 <p className="text-muted-foreground mt-2 font-body">Expert guidance on {entry.serviceLabel.toLowerCase()} in {town.name}.</p>
               </div>
-              <Link to="/blog" className="text-sm font-bold text-primary inline-flex items-center gap-2 hover:gap-3 transition-all border-b border-primary/20 pb-1 group">
+              <Link to="/blog" className="text-sm font-bold text-primary inline-flex items-center gap-2 hover:gap-3 transition-[color,background-color,border-color,opacity,transform] border-b border-primary/20 pb-1 group">
                 Full Knowledge Base <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </Link>
             </div>
@@ -406,7 +406,7 @@ const ServiceTownPage = ({
                   <Link 
                     key={post.slug} 
                     to={`/blog/${post.slug}`}
-                    className="group bg-card border border-border p-6 hover:border-primary/30 transition-all flex flex-col h-full shadow-flat hover:shadow-raised"
+                    className="group bg-card border border-border p-6 hover:border-primary/30 transition-[color,background-color,border-color,opacity,transform] flex flex-col h-full shadow-flat hover:shadow-raised"
                   >
                     <div className="flex items-center gap-2 mb-4">
                       <div className="w-6 h-6 rounded-none bg-primary/5 flex items-center justify-center">
@@ -416,7 +416,7 @@ const ServiceTownPage = ({
                     </div>
                     <h4 className="font-heading font-bold text-lg text-foreground group-hover:text-primary transition-colors mb-3 leading-tight">{post.title}</h4>
                     <p className="text-sm text-muted-foreground mb-6 line-clamp-3 font-body flex-grow">{post.excerpt}</p>
-                    <span className="text-caption uppercase tracking-widest font-bold text-primary flex items-center gap-2 group-hover:gap-4 transition-all">
+                    <span className="text-caption uppercase tracking-widest font-bold text-primary flex items-center gap-2 group-hover:gap-4 transition-[color,background-color,border-color,opacity,transform]">
                       Read Article <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                     </span>
                   </Link>

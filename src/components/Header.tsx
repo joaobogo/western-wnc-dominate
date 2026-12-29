@@ -100,11 +100,11 @@ const Header = ({ onEstimateClick }: HeaderProps = {}) => {
     <motion.header
       animate={{ y: hidden && !mobileOpen ? -100 : 0 }}
       transition={{ duration: 0.35, ease: HIGHLAND_EASE }}
-      className="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white shadow-raised border-b border-black/[0.08] md:border-b-0 pt-[env(safe-area-inset-top)]"
+      className="fixed top-0 left-0 right-0 z-50 transition-[color,background-color,border-color,opacity,transform] duration-500 bg-white shadow-raised border-b border-black/[0.08] md:border-b-0 pt-[env(safe-area-inset-top)]"
     >
       <SkipToContent />
       <div
-        className={`flex items-center justify-between px-4 md:px-8 transition-all duration-500 ${
+        className={`flex items-center justify-between px-4 md:px-8 transition-[color,background-color,border-color,opacity,transform] duration-500 ${
           scrolled ? "py-1.5 md:py-2" : "py-2 md:py-4"
         }`}
       >

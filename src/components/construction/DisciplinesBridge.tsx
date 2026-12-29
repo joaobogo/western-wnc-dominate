@@ -101,7 +101,7 @@ const DisciplinesBridge = ({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06, duration: 0.4, ease: HIGHLAND_EASE }}
-              className="group bg-card border border-border rounded-sm p-6 hover:border-[hsl(var(--highland-gold)/0.25)] card-lift transition-all"
+              className="group bg-card border border-border rounded-sm p-6 hover:border-[hsl(var(--highland-gold)/0.25)] card-lift transition-[color,background-color,border-color,opacity,transform]"
             >
               <div className="w-10 h-10 rounded-sm bg-[hsl(var(--highland-gold)/0.06)] flex items-center justify-center mb-4 group-hover:bg-[hsl(var(--highland-gold)/0.12)] transition-colors border border-[hsl(var(--highland-gold)/0.1)]">
                 <d.icon className="w-5 h-5 text-[hsl(var(--gold-ink))]" />

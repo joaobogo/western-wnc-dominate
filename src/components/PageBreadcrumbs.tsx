@@ -40,7 +40,7 @@ const PageBreadcrumbs = ({ items, className = "" }: PageBreadcrumbsProps) => {
     // button). The wrapper still reserves the fixed header's height, and the
     // BreadcrumbList JSON-LD from SEOHead is unchanged, so search results keep
     // the trail. Tablets and desktops keep it on one tidy line.
-    <HeaderOffset spacing="tight" className={cn("pb-2 border-b border-border/40 bg-background/50 backdrop-blur-sm max-md:pb-0 max-md:border-b-0 max-md:bg-transparent max-md:backdrop-blur-none", className)}>
+    <HeaderOffset spacing="tight" className={cn("pb-2 border-b border-border/40 bg-background/50 backdrop-blur-none max-md:pb-0 max-md:border-b-0 max-md:bg-transparent backdrop-blur-none", className)}>
       <Breadcrumb aria-label="Breadcrumb" className="pt-2 max-md:hidden">
         <BreadcrumbList className="text-[11px] sm:text-xs tracking-wide uppercase font-medium">
           {items.map((c, i) => {

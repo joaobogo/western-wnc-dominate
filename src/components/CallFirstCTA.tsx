@@ -56,7 +56,7 @@ const CallFirstCTA = ({
         {secondaryLabel && secondaryTo && (
           <Link
             to={secondaryTo}
-            className={`font-body font-semibold text-body-xs md:text-body-sm px-6 py-3 rounded-sm inline-flex items-center justify-center min-h-[48px] transition-all ${
+            className={`font-body font-semibold text-body-xs md:text-body-sm px-6 py-3 rounded-sm inline-flex items-center justify-center min-h-[48px] transition-[color,background-color,border-color,opacity,transform] ${
               dark
                 ? "border border-white/20 text-white/90 hover:bg-white/10"
                 : "border border-border text-foreground hover:bg-muted"

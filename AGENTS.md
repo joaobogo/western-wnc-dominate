@@ -15,3 +15,4 @@ Before any website work, read docs/HIGHLANDER_BUILD.md (sections B–E are bindi
 - Resolve people independently from account matches, allowing only Secondary Phone edits on existing contacts; preserve identity and primary phone to avoid corrupting shared-contact records.
 - Missing-address enquiries reuse an account property before a clearly labelled Franklin office fallback; keep the edge fallback aligned with the canonical business identity in regression tests to prevent empty properties.
 - Send office lead-alert emails only from `jobtread-sync` through `_shared/leadAlertEmail.ts`, after the sync status is saved and inside try/catch, with one-time `alert_email_*_at` markers; email must never affect JobTread sync or retries.
+- Scope public visual overrides through `body[data-site-polish]`, set by `PublicPolishScope` and absent on internal routes; exclude `.consent-strip` so presentation changes cannot alter internal tools or cookie controls.

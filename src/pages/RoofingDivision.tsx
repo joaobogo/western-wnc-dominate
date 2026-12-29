@@ -436,7 +436,7 @@ const RoofingDivision = () => {
                     </p>
                     <div className="flex-grow" />
 
-                    <span className="inline-flex items-center gap-1.5 font-semibold text-sm text-primary group-hover:gap-2.5 transition-all font-body mt-auto">
+                    <span className="inline-flex items-center gap-1.5 font-semibold text-sm text-primary group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform] font-body mt-auto">
                       See {service.title} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                     </span>
                   </div>
@@ -475,7 +475,7 @@ const RoofingDivision = () => {
               >
                 <AccordionItem
                   value={`faq-${i}`}
-                  className="bg-card border border-border rounded-none px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-all duration-300"
+                  className="bg-card border border-border rounded-none px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300"
                 >
                   <AccordionTrigger className="py-5 md:py-6 hover:no-underline gap-4">
                     <span className="font-heading font-semibold text-foreground text-body-sm leading-snug text-left">

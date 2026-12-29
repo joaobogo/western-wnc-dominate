@@ -46,7 +46,7 @@ export const ServiceAreasDropdown = forwardRef<HTMLAnchorElement, Props>(
             onClose();
           }
         }}
-        className={`relative text-body-sm font-bold transition-all duration-300 inline-flex items-center gap-1.5 px-2.5 2xl:px-4 py-4 rounded-sm font-body whitespace-nowrap ${
+        className={`relative text-body-sm font-bold transition-[color,background-color,border-color,opacity,transform] duration-300 inline-flex items-center gap-1.5 px-2.5 2xl:px-4 py-4 rounded-sm font-body whitespace-nowrap ${
           isActive("/service-areas")
             ? "text-heritage-charcoal bg-black/5"
             : "text-heritage-charcoal/75 hover:text-heritage-charcoal hover:bg-black/5"
@@ -104,7 +104,7 @@ export const ServiceAreasDropdown = forwardRef<HTMLAnchorElement, Props>(
                       });
                     }}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className={`group/item relative flex items-center justify-between px-3 py-2 rounded-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--highland-gold)/0.5)] ${
+                    className={`group/item relative flex items-center justify-between px-3 py-2 rounded-sm transition-[color,background-color,border-color,opacity,transform] duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--highland-gold)/0.5)] ${
                       isActive(item.href)
                         ? "bg-[hsl(var(--highland-gold)/0.12)] text-foreground font-semibold ring-1 ring-[hsl(var(--highland-gold)/0.35)]"
                         : "text-muted-foreground hover:text-foreground hover:bg-secondary/40"
@@ -117,7 +117,7 @@ export const ServiceAreasDropdown = forwardRef<HTMLAnchorElement, Props>(
                       <span className="text-body-sm font-body font-semibold leading-tight block">{item.label}</span>
                       <span className="text-body-xs font-body text-muted-foreground leading-tight block">{item.county}</span>
                     </span>
-                    <ChevronRight aria-hidden="true" className="w-4 h-4 opacity-0 group-hover/item:opacity-40 -translate-x-1 group-hover/item:translate-x-0 transition-all duration-200" />
+                    <ChevronRight aria-hidden="true" className="w-4 h-4 opacity-0 group-hover/item:opacity-40 -translate-x-1 group-hover/item:translate-x-0 transition-[color,background-color,border-color,opacity,transform] duration-200" />
                   </Link>
                 ))}
               </div>

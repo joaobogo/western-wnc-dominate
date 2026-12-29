@@ -72,7 +72,7 @@ const RoofingGallery = ({
                 <img width={1600} height={1067} decoding="async"
                   src={project.src}
                   alt={project.alt}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover  transition-transform duration-700"
                   loading="lazy"
                 />
                 {/* Gradient overlay */}
@@ -80,7 +80,7 @@ const RoofingGallery = ({
 
                 {/* Category badge */}
                 <div className="absolute top-4 left-4">
-                  <span className="text-caption font-body font-bold uppercase tracking-[0.15em] bg-white/15 backdrop-blur-sm text-white/90 px-2.5 py-1 rounded-sm">
+                  <span className="text-caption font-body font-bold uppercase tracking-[0.15em] bg-white/15 backdrop-blur-none text-white/90 px-2.5 py-1 rounded-sm">
                     {project.category}
                   </span>
                 </div>
@@ -91,7 +91,7 @@ const RoofingGallery = ({
                     {project.title}
                   </h3>
                   {project.summary && (
-                    <p className="text-white/85 text-xs font-body line-clamp-2 max-w-xs translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+                    <p className="text-white/85 text-xs font-body line-clamp-2 max-w-xs translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-[color,background-color,border-color,opacity,transform] duration-500">
                       {project.summary}
                     </p>
                   )}

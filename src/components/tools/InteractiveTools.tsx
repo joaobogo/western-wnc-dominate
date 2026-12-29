@@ -81,7 +81,7 @@ export function RepairVsReplaceGuide() {
                 <p className="font-heading font-semibold text-foreground mb-4">{REPAIR_QUESTIONS[currentQ].question}</p>
                 <div className="space-y-2">
                   {REPAIR_QUESTIONS[currentQ].options.map(opt => (
-                    <button key={opt.label} onClick={() => handleAnswer(opt.score)} className="w-full text-left px-4 py-3 rounded-sm border border-border bg-background hover:border-accent/30 hover:bg-secondary/50 transition-all text-sm font-body text-foreground">
+                    <button key={opt.label} onClick={() => handleAnswer(opt.score)} className="w-full text-left px-4 py-3 rounded-sm border border-border bg-background hover:border-accent/30 hover:bg-secondary/50 transition-[color,background-color,border-color,opacity,transform] text-sm font-body text-foreground">
                       {opt.label}
                     </button>
                   ))}
@@ -158,7 +158,7 @@ export function StormChecklist() {
 
         <div className="space-y-2 mb-6">
           {STORM_ITEMS.map(item => (
-            <label key={item.id} className={`flex items-start gap-3 p-3 rounded-sm border cursor-pointer transition-all ${checked.has(item.id) ? "border-accent/50 bg-accent/5" : "border-border hover:border-accent/20"}`}>
+            <label key={item.id} className={`flex items-start gap-3 p-3 rounded-sm border cursor-pointer transition-[color,background-color,border-color,opacity,transform] ${checked.has(item.id) ? "border-accent/50 bg-accent/5" : "border-border hover:border-accent/20"}`}>
               <input type="checkbox" aria-label={item.label} checked={checked.has(item.id)} onChange={() => toggle(item.id)} className="mt-0.5 accent-[hsl(var(--accent))]" />
               <span className="text-sm font-body text-foreground">
                 {item.label}
@@ -256,7 +256,7 @@ export function MaterialsComparison() {
             <button
               key={m.id}
               onClick={() => toggle(m.id)}
-              className={`text-sm font-body font-medium px-4 py-2 rounded-sm border transition-all ${
+              className={`text-sm font-body font-medium px-4 py-2 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
                 selected.includes(m.id)
                   ? "border-accent bg-accent/10 text-foreground"
                   : "border-border text-muted-foreground hover:border-accent/30"
@@ -367,7 +367,7 @@ export function ConstructionFitGuide() {
               <p className="font-heading font-semibold text-foreground mb-4">{FIT_QUESTIONS[currentQ].question}</p>
               <div className="space-y-2">
                 {FIT_QUESTIONS[currentQ].options.map(opt => (
-                  <button key={opt.label} onClick={() => handleAnswer(opt.value)} className="w-full text-left px-4 py-3 rounded-sm border border-border bg-background hover:border-accent/30 hover:bg-secondary/50 transition-all text-sm font-body text-foreground">
+                  <button key={opt.label} onClick={() => handleAnswer(opt.value)} className="w-full text-left px-4 py-3 rounded-sm border border-border bg-background hover:border-accent/30 hover:bg-secondary/50 transition-[color,background-color,border-color,opacity,transform] text-sm font-body text-foreground">
                     {opt.label}
                   </button>
                 ))}
@@ -436,7 +436,7 @@ export function ServiceAreaFinder() {
             <a
               key={t.slug}
               href={`/service-areas/${t.slug}`}
-              className={`px-3 py-2.5 rounded-sm border text-sm font-body transition-all hover:border-accent/30 hover:bg-secondary/50 ${
+              className={`px-3 py-2.5 rounded-sm border text-sm font-body transition-[color,background-color,border-color,opacity,transform] hover:border-accent/30 hover:bg-secondary/50 ${
                 t.primary ? "border-accent/20 bg-accent/5 font-medium text-foreground" : "border-border text-muted-foreground"
               }`}
             >

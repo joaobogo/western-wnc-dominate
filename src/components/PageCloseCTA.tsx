@@ -6,9 +6,9 @@ import CTAProofPoints from "@/components/trust/CTAProofPoints";
 import { getPagePrimaryAction } from "@/lib/page-cta-hierarchy";
 
 const PRIMARY_BTN =
-  "cta-gradient text-accent-foreground font-body font-bold text-sm md:text-base px-8 md:px-12 py-4 rounded-none inline-flex items-center justify-center gap-3 hover:opacity-90 transition-all uppercase tracking-[0.1em] min-h-[56px]";
+  "cta-gradient text-accent-foreground font-body font-bold text-sm md:text-base px-8 md:px-12 py-4 rounded-none inline-flex items-center justify-center gap-3 hover:opacity-90 transition-[color,background-color,border-color,opacity,transform] uppercase tracking-[0.1em] min-h-[56px]";
 const SECONDARY_BTN =
-  "border-2 border-dark-section-border text-dark-section-foreground font-body font-bold text-sm md:text-base px-8 py-4 rounded-none inline-flex items-center justify-center gap-3 hover:bg-dark-section-foreground/[0.08] transition-all min-h-[56px]";
+  "border-2 border-dark-section-border text-dark-section-foreground font-body font-bold text-sm md:text-base px-8 py-4 rounded-none inline-flex items-center justify-center gap-3 hover:bg-dark-section-foreground/[0.08] transition-[color,background-color,border-color,opacity,transform] min-h-[56px]";
 
 type Props = {
   /** Short line above the headline, e.g. "Storm Response". */

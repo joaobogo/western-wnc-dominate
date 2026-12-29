@@ -242,9 +242,9 @@ const ServiceLinkCard = ({ block, index }: { block: LinkBlock; index: number }) 
     >
       <Link
         to={block.href}
-        className="group h-full flex flex-col bg-card border border-border rounded-none p-7 hover:border-primary/40 hover:shadow-raised transition-all relative overflow-hidden"
+        className="group h-full flex flex-col bg-card border border-border rounded-none p-7 hover:border-primary/40 hover:shadow-raised transition-[color,background-color,border-color,opacity,transform] relative overflow-hidden"
       >
-        <div className="absolute top-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500" />
+        <div className="absolute top-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] scale-x-0  origin-left transition-transform duration-500" />
         <div className="w-10 h-10 bg-primary/5 border border-primary/10 flex items-center justify-center mb-5">
           <Icon className="w-4 h-4 text-primary" aria-hidden="true" />
         </div>
@@ -252,7 +252,7 @@ const ServiceLinkCard = ({ block, index }: { block: LinkBlock; index: number }) 
           {block.title}
         </h4>
         <p className="text-sm text-muted-foreground font-body leading-relaxed mb-6">{block.body}</p>
-        <span className="mt-auto inline-flex items-center gap-1.5 text-xs font-body font-bold uppercase tracking-[0.14em] text-primary group-hover:gap-2.5 transition-all">
+        <span className="mt-auto inline-flex items-center gap-1.5 text-xs font-body font-bold uppercase tracking-[0.14em] text-primary group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
           Explore <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
         </span>
       </Link>

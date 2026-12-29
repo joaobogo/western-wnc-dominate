@@ -263,7 +263,7 @@ const Skylights = () => {
                     <Link
                       key={t.slug}
                       to={`/service-areas/${t.slug}`}
-                      className="bg-background border border-border rounded-lg p-4 text-center hover:border-accent/40 hover:shadow transition-all"
+                      className="bg-background border border-border rounded-lg p-4 text-center hover:border-accent/40 hover:shadow transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <div className="font-heading font-semibold text-foreground">{t.name}</div>
                       <p className="text-muted-foreground text-xs mt-1">{t.county}</p>

@@ -3045,3 +3045,100 @@ div[style*="Edit with Lovable"],
 @keyframes qv-droplet { 0% { offset-distance: 0%; opacity: 1; } 90% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
 @keyframes qv-pulse { 50% { transform: scale(1.45); } }
 .qv-droplet { opacity: 0; }
+
+/* 29 December: restrained public-site polish. Internal tools and consent are
+   deliberately outside these overrides; brand tokens and copy stay intact. */
+body[data-site-polish="true"] {
+  --polish-shadow: 0 2px 6px hsl(var(--foreground) / 0.06);
+}
+body[data-site-polish="true"] :is(.eyebrow, .section-label, .stat-label, .kicker, .cta-text, .cta-text-lg, .field-label, [class*="uppercase"], [class*="tracking-wid"], [class*="tracking-[0."], button, .btn):not(.consent-strip, .consent-strip *) {
+  text-transform: none !important;
+  letter-spacing: 0.005em !important;
+}
+body[data-site-polish="true"] :is(.eyebrow, .section-label, .stat-label, .kicker, .field-label):not(.consent-strip, .consent-strip *) {
+  font-weight: 500 !important;
+}
+body[data-site-polish="true"] :is(h1, h2, .section-heading, .section-subheading, .font-heading):not(.consent-strip, .consent-strip *) {
+  font-weight: 600 !important;
+}
+body[data-site-polish="true"] :is(h4, h5, h6, h3.text-lg, h3.text-base, h3.text-sm, .font-heading.text-body-xs, .font-heading.text-body-sm, .font-heading.text-sm, .font-heading.text-base, .font-heading.text-lg, .qa-question, .qv-title, .qv-card-head, [data-radix-collection-item][aria-expanded]):not(.consent-strip, .consent-strip *) {
+  font-family: "DM Sans", "DM Sans Fallback", system-ui, sans-serif !important;
+  font-weight: 500 !important;
+}
+body[data-site-polish="true"] :is(h3.text-xl, h3.text-2xl, h3.text-body-sm, h3.text-body, button.font-heading):not(.consent-strip, .consent-strip *) {
+  font-family: "DM Sans", "DM Sans Fallback", system-ui, sans-serif !important;
+  font-weight: 500 !important;
+}
+body[data-site-polish="true"] :is(.btn, .cta-gradient, .cta-construction, .cta-text, .cta-text-lg):not(.consent-strip, .consent-strip *) {
+  font-family: "DM Sans", "DM Sans Fallback", system-ui, sans-serif;
+  font-weight: 500 !important;
+}
+body[data-site-polish="true"] :is(.btn-primary, .cta-gradient, .cta-construction, button[class*="bg-gradient"], a[class*="bg-gradient"]):not(.consent-strip, .consent-strip *) {
+  background: hsl(var(--highland-gold)) !important;
+  color: hsl(var(--accent-foreground)) !important;
+  border: 1px solid hsl(var(--foreground) / 0.08);
+  box-shadow: var(--polish-shadow) !important;
+}
+body[data-site-polish="true"] :is(button, a)[class*="bg-[hsl(var(--highland-gold))]"]:not(.consent-strip, .consent-strip *) {
+  color: hsl(var(--accent-foreground)) !important;
+}
+body[data-site-polish="true"] :is(.btn-primary, .cta-gradient, .cta-construction):hover:not(.consent-strip, .consent-strip *) {
+  background: hsl(var(--accent)) !important;
+  transform: none;
+}
+body[data-site-polish="true"] :is(.btn-primary, .cta-gradient, .cta-construction):active:not(.consent-strip, .consent-strip *) {
+  transform: none;
+}
+body[data-site-polish="true"] :is(.btn, button, [class*="transition-all"]):not(.consent-strip, .consent-strip *) {
+  transition-property: color, background-color, border-color, opacity, transform !important;
+}
+body[data-site-polish="true"] :is([class*="shadow"], .card-premium, .card-lift, .card-elevated, .glass-panel, .cta-glow):not(.consent-strip, .consent-strip *) {
+  box-shadow: var(--polish-shadow) !important;
+}
+body[data-site-polish="true"] :is([class*="drop-shadow"], .stat-glow):not(.consent-strip, .consent-strip *) {
+  filter: none !important;
+  text-shadow: none !important;
+}
+body[data-site-polish="true"] :is(.card-lift, .card-premium, .card-elevated):hover {
+  transform: none;
+}
+body[data-site-polish="true"] :is(.bg-card.border, .card-premium, .glass-panel):not(:hover):not(.consent-strip, .consent-strip *) {
+  border-color: hsl(var(--foreground) / 0.08);
+}
+body[data-site-polish="true"] .glass-panel {
+  background: hsl(var(--card));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+body[data-site-polish="true"] :is(.spotlight-hover, .border-shimmer, .lp-shine)::before,
+body[data-site-polish="true"] :is(.spotlight-hover, .border-shimmer, .lp-shine)::after {
+  display: none;
+}
+body[data-site-polish="true"] :is(.cta-glow, .cta-ambient-glow, .glow-ring-gold, .cta-pulse) {
+  animation: none;
+  box-shadow: var(--polish-shadow) !important;
+}
+body[data-site-polish="true"] div.pointer-events-none[class*="blur-"],
+body[data-site-polish="true"] .img-edge-glow::after {
+  display: none;
+}
+body[data-site-polish="true"] li :is(.font-bold, .font-extrabold, .font-black):not(.consent-strip, .consent-strip *) {
+  font-weight: 500 !important;
+}
+body[data-site-polish="true"] :is(.btn, .cta-gradient) > span.absolute.inset-0 {
+  display: none;
+}
+/* The neighborhood gallery is injected later by the existing site tag.
+   Restyle its stable handles, not its loader, events, map or content. */
+body[data-site-polish="true"] #rwl-neighborhood :is([data-testid="static-tab-handle"], [data-testid="panel-tab-handle"]) {
+  background: hsl(var(--highland-gold)) !important;
+  color: hsl(var(--accent-foreground)) !important;
+  border: 1px solid hsl(var(--foreground) / 0.08) !important;
+  box-shadow: var(--polish-shadow) !important;
+}
+body[data-site-polish="true"] #rwl-neighborhood :is([data-testid="static-tab-handle"], [data-testid="panel-tab-handle"]) span {
+  color: inherit !important;
+  font-family: "DM Sans", "DM Sans Fallback", system-ui, sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.005em !important;
+}

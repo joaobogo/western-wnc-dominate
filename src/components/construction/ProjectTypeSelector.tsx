@@ -54,7 +54,7 @@ const ProjectTypeSelector = ({
             key={id}
             to={`/request-inspection?context=construction_project_type&type=construction-${id}`}
             data-gtm-location="project_type_selector"
-            className={`group border p-6 flex flex-col gap-3 transition-all hover:shadow-raised ${
+            className={`group border p-6 flex flex-col gap-3 transition-[color,background-color,border-color,opacity,transform] hover:shadow-raised ${
               highlight === id
                 ? "border-accent bg-accent/5"
                 : "border-border bg-card hover:border-accent/50"
@@ -65,7 +65,7 @@ const ProjectTypeSelector = ({
             </span>
             <span className="font-heading font-bold text-lg leading-tight">{label}</span>
             <span className="text-sm text-muted-foreground font-body flex-grow">{desc}</span>
-            <span className="text-caption uppercase tracking-widest font-bold text-primary inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+            <span className="text-caption uppercase tracking-widest font-bold text-primary inline-flex items-center gap-2 group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
               Start the conversation <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </span>
           </Link>

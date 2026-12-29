@@ -1,3 +1,11 @@
+# 29 December light visual polish
+- [x] Delay callback to about 25 seconds or exit intent; preserve form and session rules, add timing tests.
+- [x] Simplify hero and credentials, sentence-case labels, solid buttons, restrained surfaces/type/motion and section spacing.
+- [x] Passed 1,049 tests, full production build (260 routes), 15 SEO checks and home/roofing landing checks at 1440px and 390px.
+- [ ] Finish external gallery tab outline polish: handle is gold, but an injected outer lime edge remains; credits exhausted.
+- [x] Verified protected routes, metadata, tracking, phone links and callback form unchanged; reverted automatic generated/backend changes. Draft saved without publishing.
+- [x] Claude Code (29 Dec): restored the live H1 "Roofing & Construction in Franklin, NC" and its tests; subhead kept visible as one line; 1,049 tests and full build pass. Branch claude/unslop-polish-dec29, PR for Netlify preview, not merged.
+
 # December 22 approved warranty article
 - [x] Prepare roofing-warranties-explained once, with an optimized illustrative cover, all 24 supplied destinations and five FAQs.
 - [x] Remove unsupported Highlander certifications and separate other manufacturers and comparison-only materials from actual offers.

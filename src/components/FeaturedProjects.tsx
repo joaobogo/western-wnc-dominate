@@ -66,23 +66,23 @@ const ProjectCard = ({ project, index }: { project: (typeof projects)[number]; i
             src={project.image}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             alt={`${project.title} — ${project.category} project by Highlander Building Services in ${project.location}`}
-            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05] will-change-transform"
+            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out  will-change-transform"
             style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
           />
 
           <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.92)] via-[hsl(var(--heritage-charcoal)/0.55)] to-[hsl(var(--heritage-charcoal)/0.1)]" />
           <div
-            className="absolute bottom-0 left-0 w-0 group-hover:w-2/3 h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] to-[hsl(var(--highland-gold)/0)] transition-all duration-700 z-20"
+            className="absolute bottom-0 left-0 w-0 group-hover:w-2/3 h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] to-[hsl(var(--highland-gold)/0)] transition-[color,background-color,border-color,opacity,transform] duration-700 z-20"
             style={{ transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)" }}
           />
 
           <div className="absolute top-4 md:top-5 left-4 md:left-6 z-10">
-            <span className="text-caption font-body font-bold uppercase tracking-[0.18em] text-white bg-[hsl(var(--heritage-charcoal)/0.55)] backdrop-blur-md border border-white/20 px-3 py-1.5 group-hover:border-[hsl(var(--highland-gold)/0.5)] transition-all duration-500">
+            <span className="text-caption font-body font-bold uppercase tracking-[0.18em] text-white bg-[hsl(var(--heritage-charcoal)/0.55)] backdrop-blur-none border border-white/20 px-3 py-1.5 group-hover:border-[hsl(var(--highland-gold)/0.5)] transition-[color,background-color,border-color,opacity,transform] duration-500">
               {project.category}
             </span>
           </div>
 
-          <div className="absolute top-4 md:top-5 right-4 md:right-6 z-10 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-1 group-hover:translate-y-0">
+          <div className="absolute top-4 md:top-5 right-4 md:right-6 z-10 opacity-0 group-hover:opacity-100 transition-[color,background-color,border-color,opacity,transform] duration-500 translate-y-1 group-hover:translate-y-0">
             <span className="text-caption font-body font-semibold tracking-[0.12em] text-[hsl(var(--gold-ink))] drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
               ▲ {project.elevation}
             </span>
@@ -104,7 +104,7 @@ const ProjectCard = ({ project, index }: { project: (typeof projects)[number]; i
               {project.title}
             </h3>
 
-            <div className="max-h-0 group-hover:max-h-24 overflow-hidden transition-all duration-700" style={{ transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)" }}>
+            <div className="max-h-0 group-hover:max-h-24 overflow-hidden transition-[color,background-color,border-color,opacity,transform] duration-700" style={{ transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)" }}>
               <p className="text-white text-body-sm md:text-body-sm font-body leading-relaxed mt-3 pr-12 drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)] font-bold">
                 {project.outcome}
               </p>
@@ -112,7 +112,7 @@ const ProjectCard = ({ project, index }: { project: (typeof projects)[number]; i
           </div>
 
           <div className="absolute bottom-5 md:bottom-7 right-5 md:right-7 z-10">
-            <div className="w-10 h-10 rounded-none border border-white/0 group-hover:border-[hsl(var(--highland-gold)/0.3)] bg-transparent group-hover:bg-[hsl(var(--highland-gold)/0.08)] backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+            <div className="w-10 h-10 rounded-none border border-white/0 group-hover:border-[hsl(var(--highland-gold)/0.3)] bg-transparent group-hover:bg-[hsl(var(--highland-gold)/0.08)] backdrop-blur-none flex items-center justify-center opacity-0 group-hover:opacity-100 transition-[color,background-color,border-color,opacity,transform] duration-500">
               <ArrowUpRight className="w-4 h-4 text-white/95 group-hover:text-[hsl(var(--gold-ink))] transition-colors" aria-hidden="true" />
             </div>
           </div>
@@ -148,16 +148,16 @@ export const FeaturedProjects = ({
 
   return (
     <section
-      className="section-padding bg-background relative overflow-hidden"
+      className="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-background relative overflow-hidden"
       style={{ contentVisibility: "auto", containIntrinsicSize: "auto 1100px" }}
     >
       <div className="absolute inset-0 tartan-bg opacity-10" />
 
       <div className="container-tight relative z-10" id="projects">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-12 md:mb-16">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8 md:mb-10">
           <div>
             <ScrollReveal variant="fade">
-              <span className="eyebrow mb-3 block">Documented Work</span>
+              <span className="eyebrow mb-3 block">Documented work</span>
             </ScrollReveal>
             <HeadingReveal delay={0.1}>
               <h2 className="section-heading mb-3">
@@ -179,7 +179,7 @@ export const FeaturedProjects = ({
                   <button
                     key={filter.value}
                     onClick={() => setActiveFilter(filter.value)}
-                    className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-5 py-2.5 rounded-none transition-all duration-300 ${
+                    className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-5 py-2.5 rounded-none transition-[color,background-color,border-color,opacity,transform] duration-300 ${
                       activeFilter === filter.value
                         ? "bg-primary text-primary-foreground"
                         : "bg-transparent border border-border text-muted-foreground hover:border-foreground/20 hover:text-foreground"

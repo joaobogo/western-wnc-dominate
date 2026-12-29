@@ -62,7 +62,7 @@ const HomeFAQ = () => {
           transition={{ duration: 0.4 }}
           className="text-center mb-12"
         >
-          <span className="eyebrow mb-3 block">Common Questions</span>
+          <span className="eyebrow mb-3 block">Common questions</span>
           <h2 className="section-heading mb-4">
             Frequently Asked Questions Before You{" "}
             <span className="text-[hsl(var(--gold-ink))]">Contact a Roofer.</span>

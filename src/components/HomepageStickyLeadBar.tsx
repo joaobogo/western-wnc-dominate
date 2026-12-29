@@ -132,7 +132,7 @@ export default function HomepageStickyLeadBar() {
 
   return (
     <aside
-      className="fixed inset-x-0 bottom-0 z-40 hidden md:block border-t border-border bg-card/98 shadow-[0_-8px_28px_rgba(0,0,0,0.12)] backdrop-blur-xl"
+      className="fixed inset-x-0 bottom-0 z-40 hidden md:block border-t border-border bg-card/98 shadow-[0_-8px_28px_rgba(0,0,0,0.12)] backdrop-blur-none"
       aria-label="Quick contact form"
       data-home-sticky-lead="true"
     >

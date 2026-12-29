@@ -123,7 +123,7 @@ export function WorkPhotos({ topic, newTab, heading }: { topic: ProofTopic; newT
                 height={600}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                className="aspect-[4/3] w-full object-cover transition-transform duration-700 "
               />
               <div className="border-t-4 border-[hsl(var(--highland-gold))] p-3 md:p-4">
                 <p className="font-heading text-base font-bold leading-snug md:text-lg">{photo.caption}</p>

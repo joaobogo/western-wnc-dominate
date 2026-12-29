@@ -26,7 +26,7 @@ const ServiceCards = ({ heading, intro, cards }: { heading: string; intro?: stri
                 height={600}
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                className="h-full w-full object-cover transition-transform duration-700 "
               />
               {card.image.example && (
                 <span className="absolute left-2 top-2 bg-[hsl(var(--heritage-charcoal)/0.85)] px-2 py-0.5 font-body text-[0.68rem] font-bold uppercase tracking-[0.12em] text-white">

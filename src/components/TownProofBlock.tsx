@@ -70,7 +70,7 @@ const TownProofBlock = ({ town, content }: TownProofBlockProps) => {
                           <img width={1600} height={1067} loading="lazy" decoding="async" 
                             src={highlight.image} 
                             alt={highlight.title} 
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
+                            className="w-full h-full object-cover  transition-transform duration-700" 
                           />
                         </div>
                       )}
@@ -84,7 +84,7 @@ const TownProofBlock = ({ town, content }: TownProofBlockProps) => {
                             {highlight.projectSlug ? (
                               <Link
                                 to={`/projects/${highlight.projectSlug}`}
-                                className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-all"
+                                className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
                               >
                                 View related project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                               </Link>

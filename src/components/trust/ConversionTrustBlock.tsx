@@ -128,7 +128,7 @@ const ConversionTrustBlock = ({
             alt={`${project.type} project completed by Highlander in ${project.location}`}
             loading="lazy"
             decoding="async"
-            className="w-full h-40 md:h-44 object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            className="w-full h-40 md:h-44 object-cover transition-transform duration-500 "
           />
           <span className="absolute bottom-0 left-0 right-0 bg-foreground/70 text-background text-caption font-body px-3 py-2 flex items-center justify-between gap-2">
             <span>{project.type} — {project.location}</span>

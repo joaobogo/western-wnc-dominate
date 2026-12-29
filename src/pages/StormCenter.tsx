@@ -151,7 +151,7 @@ const StormCenter = () => {
                   {...fadeUp}
                   transition={{ delay: i * 0.08 }}
                   onClick={() => setActivePhase(activePhase === phase.id ? null : phase.id)}
-                  className={`text-left p-5 md:p-6 rounded-sm border transition-all ${
+                  className={`text-left p-5 md:p-6 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
                     activePhase === phase.id
                       ? "border-[hsl(var(--highland-gold)/0.3)] bg-secondary shadow-flat"
                       : "border-border bg-card hover:border-[hsl(var(--highland-gold)/0.15)] card-lift"
@@ -189,7 +189,7 @@ const StormCenter = () => {
                       {post.title}
                     </h4>
                     <p className="text-muted-foreground text-xs line-clamp-2 flex-grow">{post.excerpt}</p>
-                    <span className="text-primary text-xs font-semibold mt-3 inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                    <span className="text-primary text-xs font-semibold mt-3 inline-flex items-center gap-1 group-hover:gap-2 transition-[color,background-color,border-color,opacity,transform]">
                       Read <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </Link>
@@ -271,7 +271,7 @@ const StormCenter = () => {
                 </div>
                 <Link
                   to="/blog/insurance-claim-roof-damage-nc"
-                  className="inline-flex items-center gap-2 text-primary font-semibold text-sm mt-6 hover:gap-3 transition-all"
+                  className="inline-flex items-center gap-2 text-primary font-semibold text-sm mt-6 hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
                 >
                   Read Full Insurance Claims Guide <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
@@ -375,7 +375,7 @@ const StormCenter = () => {
                         {post.title}
                       </h3>
                       <p className="text-muted-foreground text-sm line-clamp-2 mb-4 flex-grow">{post.excerpt}</p>
-                      <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-all">
+                      <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                         Read Article <ArrowRight className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>

@@ -248,7 +248,7 @@ const Blog = () => {
                         srcSet={mediaSrcSet(heroFeatured.image || "/media/wnc-town-overlook.jpg")}
                         sizes="(max-width: 1024px) 100vw, 58vw"
                         alt={heroFeatured.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        className="w-full h-full object-cover  transition-transform duration-700"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal))] via-[hsl(var(--heritage-charcoal)/0.4)] to-transparent" />
                       <div className="dark-surface absolute bottom-0 left-0 right-0 p-8 md:p-10 lg:p-12">
@@ -266,7 +266,7 @@ const Blog = () => {
                           <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" /> {heroFeatured.date}</span>
                           {heroFeatured.town && <span className="flex items-center gap-1"><Mountain className="w-4 h-4" aria-hidden="true" /> {heroFeatured.town}</span>}
                         </div>
-                        <span className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold text-sm group-hover:gap-3 transition-all">
+                        <span className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold text-sm group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                           Read Full Article <ArrowRight className="w-4 h-4" aria-hidden="true" />
                         </span>
                       </div>
@@ -292,7 +292,7 @@ const Blog = () => {
                               srcSet={mediaSrcSet(post.image || "/media/wnc-town-overlook.jpg")}
                               sizes="(max-width: 640px) 100vw, 160px"
                               alt={post.title}
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                              className="w-full h-full object-cover  transition-transform duration-500"
                             />
                           </div>
                           <div className="p-5 md:p-6 flex-1">
@@ -312,7 +312,7 @@ const Blog = () => {
                               {post.title}
                             </h3>
                             <p className="text-muted-foreground text-sm line-clamp-2 mb-4 leading-relaxed">{post.excerpt}</p>
-                            <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-all">
+                            <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                               Read Article <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </span>
                           </div>
@@ -350,7 +350,7 @@ const Blog = () => {
                         setActiveCategory(cat);
                         document.getElementById("all-articles")?.scrollIntoView({ behavior: "smooth" });
                       }}
-                      className="group text-left p-4 md:p-5 bg-card border border-border rounded-sm hover:border-[hsl(var(--highland-gold)/0.2)] card-lift transition-all"
+                      className="group text-left p-4 md:p-5 bg-card border border-border rounded-sm hover:border-[hsl(var(--highland-gold)/0.2)] card-lift transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <div className="w-9 h-9 rounded-sm bg-primary/8 flex items-center justify-center mb-3 group-hover:bg-primary/12 transition-colors">
                         <config.icon className="w-4 h-4 text-primary" />
@@ -397,7 +397,7 @@ const Blog = () => {
                       </Link>
                     ))}
                   </div>
-                  <Link to="/roofing/storm-damage" className="inline-flex items-center gap-1.5 mt-4 text-[hsl(var(--gold-ink))] font-heading font-semibold text-sm hover:gap-2.5 transition-all">
+                  <Link to="/roofing/storm-damage" className="inline-flex items-center gap-1.5 mt-4 text-[hsl(var(--gold-ink))] font-heading font-semibold text-sm hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                     Visit Storm Center <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 </motion.div>
@@ -429,7 +429,7 @@ const Blog = () => {
                       </Link>
                     ))}
                   </div>
-                  <Link to="/service-areas" className="inline-flex items-center gap-1.5 mt-4 text-primary font-heading font-semibold text-sm hover:gap-2.5 transition-all">
+                  <Link to="/service-areas" className="inline-flex items-center gap-1.5 mt-4 text-primary font-heading font-semibold text-sm hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                     View All Service Areas <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 </motion.div>
@@ -467,7 +467,7 @@ const Blog = () => {
                       key={order}
                       onClick={() => setSortOrder(order)}
                       aria-pressed={sortOrder === order}
-                      className={`px-3 py-1.5 text-caption font-body font-bold uppercase tracking-[0.14em] rounded-sm transition-all ${
+                      className={`px-3 py-1.5 text-caption font-body font-bold uppercase tracking-[0.14em] rounded-sm transition-[color,background-color,border-color,opacity,transform] ${
                         sortOrder === order
                           ? "bg-primary text-primary-foreground"
                           : "text-muted-foreground hover:text-foreground"
@@ -486,7 +486,7 @@ const Blog = () => {
                 <button
                   key={cat}
                   onClick={() => setActiveCategory(cat)}
-                  className={`px-4 py-2 rounded-sm text-xs font-body font-semibold uppercase tracking-wider transition-all ${
+                  className={`px-4 py-2 rounded-sm text-xs font-body font-semibold uppercase tracking-wider transition-[color,background-color,border-color,opacity,transform] ${
                     activeCategory === cat
                       ? "bg-primary text-primary-foreground"
                       : "bg-card border border-border text-muted-foreground hover:border-primary/20 hover:text-foreground"
@@ -515,7 +515,7 @@ const Blog = () => {
                             srcSet={mediaSrcSet(listPosts[0].image || "/media/wnc-town-overlook.jpg")}
                             sizes="(max-width: 768px) 100vw, 42vw"
                             alt={listPosts[0].title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            className="w-full h-full object-cover  transition-transform duration-700"
                           />
                         </div>
                         <div className="md:col-span-7 p-6 md:p-8 flex flex-col justify-center bg-card">
@@ -567,7 +567,7 @@ const Blog = () => {
                             srcSet={mediaSrcSet(post.image || "/media/wnc-town-overlook.jpg")}
                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                             alt={post.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            className="w-full h-full object-cover  transition-transform duration-700"
                           />
                         </div>
                         <div className="p-6 flex-1 flex flex-col bg-card">
@@ -592,7 +592,7 @@ const Blog = () => {
                               <span className="flex items-center gap-1"><Calendar className="w-4 h-4" aria-hidden="true" /> {formatPostDate(post.date)}</span>
                               <span className="flex items-center gap-1"><Clock className="w-4 h-4" aria-hidden="true" /> {post.readTime}</span>
                             </span>
-                            <span className="font-semibold text-primary group-hover:gap-1.5 transition-all flex items-center gap-1 uppercase tracking-wider text-caption">Read More <ArrowRight className="w-4 h-4" aria-hidden="true" /></span>
+                            <span className="font-semibold text-primary group-hover:gap-1.5 transition-[color,background-color,border-color,opacity,transform] flex items-center gap-1 uppercase tracking-wider text-caption">Read More <ArrowRight className="w-4 h-4" aria-hidden="true" /></span>
                           </div>
                         </div>
                       </Link>

@@ -140,7 +140,7 @@ const LocalProjectProof = ({
             <Link
               key={project.slug}
               to={`/projects/${project.slug}`}
-              className="group bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-raised transition-all"
+              className="group bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-raised transition-[color,background-color,border-color,opacity,transform]"
             >
               {ba ? (
                 <div className="grid grid-cols-2">
@@ -186,7 +186,7 @@ const LocalProjectProof = ({
                 <p className="text-body-xs text-muted-foreground mt-1 line-clamp-2">
                   {project.highlight}
                 </p>
-                <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all">
+                <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-[color,background-color,border-color,opacity,transform]">
                   See the project <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </span>
               </div>

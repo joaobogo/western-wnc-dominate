@@ -99,7 +99,7 @@ export const BeforeAfterSlider = ({
         viewport={{ once: true }}
         transition={{ delay: 0.3, duration: 0.4 }}
       >
-        <span className="text-caption font-body font-semibold uppercase tracking-wider text-white bg-[hsl(var(--heritage-charcoal)/0.7)] backdrop-blur-sm px-3 py-1.5 rounded-sm">
+        <span className="text-caption font-body font-semibold uppercase tracking-wider text-white bg-[hsl(var(--heritage-charcoal)/0.7)] backdrop-blur-none px-3 py-1.5 rounded-sm">
           {beforeLabel}
         </span>
       </motion.div>
@@ -110,7 +110,7 @@ export const BeforeAfterSlider = ({
         viewport={{ once: true }}
         transition={{ delay: 0.4, duration: 0.4 }}
       >
-        <span className="text-caption font-body font-semibold uppercase tracking-wider text-white bg-primary/80 backdrop-blur-sm px-3 py-1.5 rounded-sm">
+        <span className="text-caption font-body font-semibold uppercase tracking-wider text-white bg-primary/80 backdrop-blur-none px-3 py-1.5 rounded-sm">
           {afterLabel}
         </span>
       </motion.div>

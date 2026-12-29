@@ -77,7 +77,7 @@ export const DivisionDropdown = ({ division: div, isOpen, onEnter, onLeave, isAc
           triggerRef.current?.focus();
         }
       }}
-      className={`relative text-body-sm font-bold transition-all duration-300 inline-flex items-center gap-1.5 px-2.5 2xl:px-4 py-4 rounded-sm font-body whitespace-nowrap ${
+      className={`relative text-body-sm font-bold transition-[color,background-color,border-color,opacity,transform] duration-300 inline-flex items-center gap-1.5 px-2.5 2xl:px-4 py-4 rounded-sm font-body whitespace-nowrap ${
         isActive(div.href)
           ? "text-heritage-charcoal bg-black/5"
           : "text-heritage-charcoal/90 hover:text-heritage-charcoal hover:bg-black/5"
@@ -161,7 +161,7 @@ export const DivisionDropdown = ({ division: div, isOpen, onEnter, onLeave, isAc
                         to={item.href}
                         role="menuitem"
                         onClick={onClose}
-                        className={`group/item flex items-start justify-between gap-2 px-3 py-2 rounded-sm transition-all duration-200 ${
+                        className={`group/item flex items-start justify-between gap-2 px-3 py-2 rounded-sm transition-[color,background-color,border-color,opacity,transform] duration-200 ${
                           isActive(item.href)
                             ? "bg-secondary/60 text-foreground"
                             : "text-muted-foreground hover:text-foreground hover:bg-secondary/40"
@@ -171,7 +171,7 @@ export const DivisionDropdown = ({ division: div, isOpen, onEnter, onLeave, isAc
                           <span className="text-body-sm font-body font-bold block leading-tight">{item.label}</span>
                           {item.desc && <span className="text-body-xs font-body text-muted-foreground leading-snug font-medium block">{item.desc}</span>}
                         </span>
-                        <ChevronRight className="w-4 h-4 mt-1 shrink-0 opacity-0 group-hover/item:opacity-40 -translate-x-1 group-hover/item:translate-x-0 transition-all duration-200" aria-hidden="true" />
+                        <ChevronRight className="w-4 h-4 mt-1 shrink-0 opacity-0 group-hover/item:opacity-40 -translate-x-1 group-hover/item:translate-x-0 transition-[color,background-color,border-color,opacity,transform] duration-200" aria-hidden="true" />
                       </Link>
                     </motion.div>
                   ))}

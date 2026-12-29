@@ -373,10 +373,9 @@ interface ScheduleSlotProps {
 
 export const ScheduleSlot = ({ time, available, selected, onClick }: ScheduleSlotProps) => (
   <motion.button
-    whileHover={available ? { scale: 1.03 } : undefined}
     whileTap={available ? { scale: 0.97 } : undefined}
     onClick={available ? onClick : undefined}
-    className={`px-4 py-3 rounded-sm text-sm font-body font-medium transition-all duration-200 ${
+    className={`px-4 py-3 rounded-sm text-sm font-body font-medium transition-[color,background-color,border-color,opacity,transform] duration-200 ${
       selected
         ? "bg-[hsl(var(--highland-gold))] text-white shadow-flat"
         : available

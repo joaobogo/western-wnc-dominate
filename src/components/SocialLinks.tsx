@@ -46,7 +46,7 @@ const SocialLinks = ({ variant = "light", size = "md", className = "" }: SocialL
             rel="noopener noreferrer"
             aria-label={label}
             title={short}
-            className={`${dimensions} inline-flex items-center justify-center rounded-sm border transition-all duration-200 ${base}`}
+            className={`${dimensions} inline-flex items-center justify-center rounded-sm border transition-[color,background-color,border-color,opacity,transform] duration-200 ${base}`}
           >
             <Icon className={iconSize} aria-hidden="true" />
           </a>

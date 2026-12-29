@@ -66,7 +66,7 @@ const ServiceAreaMap = ({ id }: { id?: string }) => {
             className="flex items-center gap-2 mb-4"
           >
             <Compass className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
-            <span className="eyebrow">Local Service Area</span>
+            <span className="eyebrow">Local service area</span>
           </motion.div>
 
           <motion.h2
@@ -106,22 +106,22 @@ const ServiceAreaMap = ({ id }: { id?: string }) => {
             >
               <Link
                 to={area.href!}
-                className="group block bg-card border border-border hover:border-primary/40 hover:shadow-raised transition-all p-6 h-full relative overflow-hidden"
+                className="group block bg-card border border-border hover:border-primary/40 hover:shadow-raised transition-[color,background-color,border-color,opacity,transform] p-6 h-full relative overflow-hidden"
               >
                 {/* gold top rule on hover */}
-                <div className="absolute top-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500" />
+                <div className="absolute top-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] scale-x-0  transition-transform origin-left duration-500" />
 
                 <div className="flex items-center gap-2 mb-3">
                   <MapPin className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
                   <span className="text-caption font-body font-bold uppercase tracking-[0.16em] text-muted-foreground">
-                    Primary Hub
+                    Primary hub
                   </span>
                 </div>
                 <h3 className="text-2xl font-heading font-bold text-foreground group-hover:text-primary transition-colors mb-1">
                   {area.name}, NC
                 </h3>
                 <p className="text-sm text-muted-foreground font-body mb-5">{area.county}</p>
-                <span className="inline-flex items-center gap-1.5 text-sm font-body font-bold text-primary group-hover:gap-2.5 transition-all">
+                <span className="inline-flex items-center gap-1.5 text-sm font-body font-bold text-primary group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                   Roofing &amp; Construction
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </span>
@@ -172,7 +172,7 @@ const ServiceAreaMap = ({ id }: { id?: string }) => {
           </p>
           <Link
             to="/service-areas"
-            className="group inline-flex min-h-[44px] items-center gap-2 text-sm font-body font-bold text-primary uppercase tracking-wider hover:gap-3 transition-all"
+            className="group inline-flex min-h-[44px] items-center gap-2 text-sm font-body font-bold text-primary uppercase tracking-wider hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
           >
             View Full Service Territory
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />

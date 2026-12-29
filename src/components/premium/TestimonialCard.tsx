@@ -50,7 +50,7 @@ export const TestimonialCard = ({
         isDark
           ? "bg-[hsl(var(--dark-section))] border border-dark-section-border"
           : "bg-card border border-border",
-        "rounded-none hover:border-[hsl(var(--highland-gold)/0.2)] transition-all duration-500",
+        "rounded-none hover:border-[hsl(var(--highland-gold)/0.2)] transition-[color,background-color,border-color,opacity,transform] duration-500",
         isCompact ? "p-5 md:p-6" : "p-6 md:p-10",
         !isCompact && "quote-glyph",
         className,
