@@ -127,7 +127,7 @@ const PremiumLightbox = ({ projects, currentIndex, onClose, onNavigate }: Premiu
           aria-modal="true"
           aria-label={project ? `Project gallery: ${project.title}` : "Project gallery"}
           tabIndex={-1}
-          className="fixed inset-0 z-[70] bg-[hsl(var(--heritage-charcoal)/0.97)] backdrop-blur-sm flex items-center justify-center focus:outline-none"
+          className="fixed inset-0 z-[70] bg-[hsl(var(--heritage-charcoal)/0.97)] backdrop-blur-none flex items-center justify-center focus:outline-none"
           onClick={onClose}
         >
           {/* Controls bar */}
@@ -182,7 +182,7 @@ const PremiumLightbox = ({ projects, currentIndex, onClose, onNavigate }: Premiu
             <button
               onClick={(e) => { e.stopPropagation(); onNavigate(currentIndex! - 1); }}
               aria-label="Previous project"
-              className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-sm bg-white/5 hover:bg-white/10 flex items-center justify-center transition-all z-20 group"
+              className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-sm bg-white/5 hover:bg-white/10 flex items-center justify-center transition-[color,background-color,border-color,opacity,transform] z-20 group"
             >
               <ChevronLeft className="w-6 h-6 text-white/40 group-hover:text-white/95 transition-colors" aria-hidden="true" />
             </button>
@@ -191,7 +191,7 @@ const PremiumLightbox = ({ projects, currentIndex, onClose, onNavigate }: Premiu
             <button
               onClick={(e) => { e.stopPropagation(); onNavigate(currentIndex! + 1); }}
               aria-label="Next project"
-              className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-sm bg-white/5 hover:bg-white/10 flex items-center justify-center transition-all z-20 group"
+              className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-sm bg-white/5 hover:bg-white/10 flex items-center justify-center transition-[color,background-color,border-color,opacity,transform] z-20 group"
             >
               <ChevronRight className="w-6 h-6 text-white/40 group-hover:text-white/95 transition-colors" aria-hidden="true" />
             </button>
@@ -213,13 +213,13 @@ const PremiumLightbox = ({ projects, currentIndex, onClose, onNavigate }: Premiu
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.35, ease: HIGHLAND_EASE }}
-                className={`relative ${showInfo && !isMobile ? "md:w-2/3" : "w-full"} transition-all duration-300`}
+                className={`relative ${showInfo && !isMobile ? "md:w-2/3" : "w-full"} transition-[color,background-color,border-color,opacity,transform] duration-300`}
                 style={{ x: dragX, opacity: isMobile ? dragOpacity : 1 }}
               >
                 <motion.img
                   src={project.image}
                   alt={project.title}
-                  className={`w-full rounded-sm object-contain transition-all duration-500 ${
+                  className={`w-full rounded-sm object-contain transition-[color,background-color,border-color,opacity,transform] duration-500 ${
                     zoomed
                       ? "max-h-[90vh] cursor-zoom-out"
                       : "max-h-[75vh] cursor-zoom-in"
@@ -300,7 +300,7 @@ const PremiumLightbox = ({ projects, currentIndex, onClose, onNavigate }: Premiu
                   onClick={(e) => { e.stopPropagation(); onNavigate(i); }}
                   aria-label={`View project ${i + 1} of ${projects.length}${p.title ? `: ${p.title}` : ""}`}
                   aria-current={i === currentIndex ? "true" : undefined}
-                  className={`w-16 h-11 rounded-sm overflow-hidden border-2 transition-all duration-300 ${
+                  className={`w-16 h-11 rounded-sm overflow-hidden border-2 transition-[color,background-color,border-color,opacity,transform] duration-300 ${
                     i === currentIndex
                       ? "border-[hsl(var(--highland-gold))] opacity-100"
                       : "border-transparent opacity-40 hover:opacity-70"

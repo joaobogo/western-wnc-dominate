@@ -177,7 +177,7 @@ const RecentProjects = () => {
                       position: i,
                     })
                   }
-                  className="group bg-card border border-border hover:border-[hsl(var(--highland-gold))]/40 rounded-sm overflow-hidden transition-all card-lift flex flex-col"
+                  className="group bg-card border border-border hover:border-[hsl(var(--highland-gold))]/40 rounded-sm overflow-hidden transition-[color,background-color,border-color,opacity,transform] card-lift flex flex-col"
                 >
                   <div className="overflow-hidden bg-secondary relative aspect-[4/3]">
                     <GalleryImage
@@ -188,7 +188,7 @@ const RecentProjects = () => {
                       decoding="async"
                       width={800}
                       height={600}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                      className="w-full h-full object-cover  transition-transform duration-700"
                     />
                     <span className="absolute top-3 left-3 text-caption font-body font-bold uppercase tracking-[0.15em] bg-white/90 text-[hsl(var(--heritage-green))] px-2.5 py-1 rounded-sm">
                       {p.type}
@@ -224,7 +224,7 @@ const RecentProjects = () => {
         <section className="py-16 md:py-24 bg-secondary/40 border-t border-border/60" aria-labelledby="work-gallery-heading">
           <div className="container-tight">
             <div className="max-w-3xl mb-10">
-              <p className="text-[hsl(var(--gold-ink))] font-bold text-xs uppercase tracking-[0.25em] mb-4">Work Gallery</p>
+              <p className="text-[hsl(var(--gold-ink))] font-bold text-xs uppercase tracking-[0.25em] mb-4">Work gallery</p>
               <h2 id="work-gallery-heading" className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-5 leading-tight">
                 Roofs and Builds Across the Mountains.
               </h2>
@@ -255,7 +255,7 @@ const RecentProjects = () => {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {categoryCards.map((card) => (
-                <Link key={card.title} to={card.href} className="group bg-card border border-border hover:border-[hsl(var(--highland-gold))]/40 rounded-sm overflow-hidden transition-all card-lift">
+                <Link key={card.title} to={card.href} className="group bg-card border border-border hover:border-[hsl(var(--highland-gold))]/40 rounded-sm overflow-hidden transition-[color,background-color,border-color,opacity,transform] card-lift">
                   <div className="aspect-project overflow-hidden bg-secondary">
                     <GalleryImage
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -265,7 +265,7 @@ const RecentProjects = () => {
                       decoding="async"
                       width={800}
                       height={600}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                      className="w-full h-full object-cover  transition-transform duration-700"
                     />
                   </div>
                   <div className="p-6">
@@ -276,7 +276,7 @@ const RecentProjects = () => {
                       <h3 className="text-lg font-heading font-bold text-foreground">{card.title}</h3>
                     </div>
                     <p className="text-sm text-muted-foreground leading-relaxed mb-4">{card.desc}</p>
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[hsl(var(--heritage-green))] group-hover:gap-2.5 transition-all">
+                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[hsl(var(--heritage-green))] group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                       Explore Service <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </div>
@@ -302,9 +302,9 @@ const RecentProjects = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {pathCards.map((p) => (
-                <Link key={p.q} to={p.href} className="group bg-card border border-border hover:border-[hsl(var(--heritage-green))]/40 rounded-sm p-6 transition-all card-lift flex flex-col justify-between">
+                <Link key={p.q} to={p.href} className="group bg-card border border-border hover:border-[hsl(var(--heritage-green))]/40 rounded-sm p-6 transition-[color,background-color,border-color,opacity,transform] card-lift flex flex-col justify-between">
                   <h3 className="text-base font-heading font-bold text-foreground mb-4 leading-snug">{p.q}</h3>
-                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[hsl(var(--heritage-green))] group-hover:gap-2.5 transition-all">
+                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[hsl(var(--heritage-green))] group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                     {p.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </span>
                 </Link>
@@ -327,7 +327,7 @@ const RecentProjects = () => {
                 Highlander serves homeowners across Western North Carolina with roofing, construction,
                 gutter, and exterior services built for mountain communities.
               </p>
-              <Link to="/service-areas" className="inline-flex items-center gap-2 text-sm font-semibold text-[hsl(var(--heritage-green))] hover:gap-3 transition-all">
+              <Link to="/service-areas" className="inline-flex items-center gap-2 text-sm font-semibold text-[hsl(var(--heritage-green))] hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                 View All Service Areas <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>

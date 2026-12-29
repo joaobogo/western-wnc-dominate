@@ -60,11 +60,11 @@ const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) =
             <div className="flex flex-col gap-3">
               {/* Only counties that still have a hub (others were merged on 30 Nov 2026). */}
               {countyHub && (
-                <Link to={`/service-areas/county/${countyHub.slug}`} className="text-primary font-heading font-bold text-sm tracking-wide flex items-center gap-2 group border-b border-primary/20 pb-1 hover:text-primary/80 transition-all">
+                <Link to={`/service-areas/county/${countyHub.slug}`} className="text-primary font-heading font-bold text-sm tracking-wide flex items-center gap-2 group border-b border-primary/20 pb-1 hover:text-primary/80 transition-[color,background-color,border-color,opacity,transform]">
                   {currentTown.county} Overview <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                 </Link>
               )}
-              <Link to="/service-areas" className="text-muted-foreground font-heading font-bold text-caption tracking-[0.1em] flex items-center gap-2 group hover:text-primary transition-all uppercase">
+              <Link to="/service-areas" className="text-muted-foreground font-heading font-bold text-caption tracking-[0.1em] flex items-center gap-2 group hover:text-primary transition-[color,background-color,border-color,opacity,transform] uppercase">
                 All Areas <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </Link>
             </div>
@@ -77,7 +77,7 @@ const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) =
             <ScrollReveal key={town.slug} variant="rise-subtle" delay={i * 0.1}>
               <Link 
                 to={`/service-areas/${town.slug}`}
-                className="group p-6 bg-secondary/30 border border-border/50 hover:border-primary/30 transition-all duration-300 flex flex-col h-full"
+                className="group p-6 bg-secondary/30 border border-border/50 hover:border-primary/30 transition-[color,background-color,border-color,opacity,transform] duration-300 flex flex-col h-full"
               >
                 <div className="flex items-center gap-2 mb-3">
                   <MapPin className="w-4 h-4 text-primary/80" aria-hidden="true" />
@@ -91,7 +91,7 @@ const NearbyTowns = ({ currentTown, omitCoverageExtension }: NearbyTownsProps) =
                 <p className="text-muted-foreground text-body-xs font-body leading-relaxed mb-6 line-clamp-2">
                   {town.county} · {town.elevation}
                 </p>
-                <span className="mt-auto text-primary text-body-xs font-heading font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-3 transition-all">
+                <span className="mt-auto text-primary text-body-xs font-heading font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                   Service Details <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </span>
               </Link>

@@ -473,7 +473,7 @@ const ResidentialRoofing = () => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.08 }}
-                                className="group border border-dark-section-border rounded-sm overflow-hidden hover:border-[hsl(var(--highland-gold)/0.2)] bg-dark-section-foreground/[0.04] hover:bg-dark-section-foreground/[0.06] transition-all duration-300"
+                                className="group border border-dark-section-border rounded-sm overflow-hidden hover:border-[hsl(var(--highland-gold)/0.2)] bg-dark-section-foreground/[0.04] hover:bg-dark-section-foreground/[0.06] transition-[color,background-color,border-color,opacity,transform] duration-300"
                               >
                                 <div className="grid md:grid-cols-5 gap-0">
                                   {/* Image */}
@@ -481,7 +481,7 @@ const ResidentialRoofing = () => {
                                     <img width={1600} height={1067} decoding="async"
                                       src={mat.image}
                                       alt={mat.name}
-                                      className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-700"
+                                      className="w-full h-full object-cover  transition-transform duration-700"
                                       loading="lazy"
                                     />
                                   </div>
@@ -688,7 +688,7 @@ const ResidentialRoofing = () => {
                               transition={{ delay: i * 0.06, duration: 0.4 }}
                               className="group relative aspect-[4/3] rounded-sm overflow-hidden"
                             >
-                              <img width={1600} height={1067} decoding="async" src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                              <img width={1600} height={1067} decoding="async" src={item.image} alt={item.title} className="w-full h-full object-cover  transition-transform duration-700" loading="lazy" />
                               <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.92)] via-[hsl(var(--heritage-charcoal)/0.3)] to-transparent" />
                               <div className="absolute top-3 left-3 text-caption font-body font-semibold uppercase tracking-[0.14em] bg-primary/90 text-primary-foreground px-2.5 py-1 rounded-sm">
                                 {item.category}
@@ -790,7 +790,7 @@ const ResidentialRoofing = () => {
                           >
                             <AccordionItem
                               value={`faq-${i}`}
-                              className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-all duration-300"
+                              className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300"
                             >
                               <AccordionTrigger className="py-5 md:py-6 hover:no-underline gap-4">
                                 <span className="font-heading font-semibold text-foreground text-body-sm leading-snug text-left">
@@ -846,7 +846,7 @@ const ResidentialRoofing = () => {
                                <p className="text-muted-foreground text-sm font-body leading-relaxed mb-6">
                                   Highlander’s project discipline extends into custom additions and renovations. If your roofing project is part of a larger home expansion, our construction team coordinates the entire structural envelope.
                                </p>
-                               <Link to="/construction" className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-bold uppercase tracking-widest text-caption hover:gap-3 transition-all">
+                               <Link to="/construction" className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-bold uppercase tracking-widest text-caption hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                                   Explore Construction Division <ArrowRight className="w-4 h-4" aria-hidden="true" />
                                </Link>
                             </div>

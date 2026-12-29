@@ -92,10 +92,10 @@ const ProjectConcierge = ({ id }: { id?: string }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1, duration: 0.4, ease: HIGHLAND_EASE }}
-                className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] p-7 md:p-8 hover:border-[hsl(var(--highland-gold)/0.2)] hover:bg-dark-section-foreground/[0.06] transition-all duration-500"
+                className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] p-7 md:p-8 hover:border-[hsl(var(--highland-gold)/0.2)] hover:bg-dark-section-foreground/[0.06] transition-[color,background-color,border-color,opacity,transform] duration-500"
               >
                 {/* Gold top accent on hover */}
-                <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[hsl(var(--highland-gold)/0.4)] to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-600 origin-center" />
+                <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[hsl(var(--highland-gold)/0.4)] to-transparent scale-x-0  transition-transform duration-600 origin-center" />
 
                 <div className="w-11 h-11 rounded-none bg-dark-section-foreground/[0.05] flex items-center justify-center mb-5 group-hover:bg-[hsl(var(--highland-gold)/0.08)] transition-colors duration-300">
                   <path.icon className="w-5 h-5 text-[hsl(var(--highland-gold)/0.45)] group-hover:text-[hsl(var(--highland-gold)/0.8)] transition-colors duration-300" />

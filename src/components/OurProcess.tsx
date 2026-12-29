@@ -115,7 +115,7 @@ const OurProcess = () => {
                 {/* Number node */}
                 <div className="relative z-10 flex-shrink-0">
                   <motion.div
-                    className="w-10 h-10 md:w-14 md:h-14 rounded-none border border-dark-section-foreground/[0.08] bg-[hsl(var(--dark-section))] flex items-center justify-center group-hover:border-[hsl(var(--highland-gold)/0.3)] transition-all duration-500"
+                    className="w-10 h-10 md:w-14 md:h-14 rounded-none border border-dark-section-foreground/[0.08] bg-[hsl(var(--dark-section))] flex items-center justify-center group-hover:border-[hsl(var(--highland-gold)/0.3)] transition-[color,background-color,border-color,opacity,transform] duration-500"
                     whileInView={{ scale: [0.8, 1] }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.1 + 0.15, duration: 0.4, ease: HIGHLAND_EASE }}
@@ -130,7 +130,7 @@ const OurProcess = () => {
 
                 {/* Card content */}
                 <div className="flex-1 pb-6 md:pb-8">
-                  <div className="bg-dark-section-foreground/[0.06] border border-dark-section-foreground/[0.12] rounded-none p-6 md:p-8 group-hover:border-[hsl(var(--highland-gold)/0.35)] group-hover:bg-dark-section-foreground/[0.08] transition-all duration-500 border-shimmer overflow-hidden">
+                  <div className="bg-dark-section-foreground/[0.06] border border-dark-section-foreground/[0.12] rounded-none p-6 md:p-8 group-hover:border-[hsl(var(--highland-gold)/0.35)] group-hover:bg-dark-section-foreground/[0.08] transition-[color,background-color,border-color,opacity,transform] duration-500 border-shimmer overflow-hidden">
                     {/* Icon + title */}
                     <div className="flex items-center gap-3 mb-3">
                       <div className="w-8 h-8 rounded-none bg-dark-section-foreground/[0.06] flex items-center justify-center group-hover:bg-[hsl(var(--highland-gold)/0.08)] transition-colors duration-300">

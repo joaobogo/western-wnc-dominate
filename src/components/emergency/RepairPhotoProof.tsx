@@ -83,7 +83,7 @@ const RepairPhotoProof = ({ variant, excludeImages = [] }: Props) => {
 
         <Link
           to="/recent-projects"
-          className="mt-6 inline-flex items-center gap-2 font-body font-semibold text-sm text-primary hover:gap-3 transition-all"
+          className="mt-6 inline-flex items-center gap-2 font-body font-semibold text-sm text-primary hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
         >
           See more Highlander roofs <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>

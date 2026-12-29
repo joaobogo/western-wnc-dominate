@@ -71,7 +71,7 @@ export const PremiumCard = ({
 
       {/* Left accent on hover */}
       {accent !== "none" && (
-        <div className={cn("absolute left-0 top-0 w-[2px] h-0 group-hover:h-full transition-all duration-500", styles.left)} />
+        <div className={cn("absolute left-0 top-0 w-[2px] h-0 group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-500", styles.left)} />
       )}
 
       {children}

@@ -77,7 +77,7 @@ const ContactChannels = () => (
                 <span className="font-semibold">What happens next: </span>{c.next}
               </p>
               <span
-                className={`mt-auto inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-sm font-heading font-bold text-sm transition-all ${
+                className={`mt-auto inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-sm font-heading font-bold text-sm transition-[color,background-color,border-color,opacity,transform] ${
                   c.primary
                     ? "cta-gradient text-accent-foreground"
                     : "border border-border text-foreground group-hover:border-primary/40"
@@ -89,7 +89,7 @@ const ContactChannels = () => (
           );
 
           const cardClass =
-            "group flex flex-col h-full text-left p-6 md:p-7 border border-border bg-card hover:border-primary/30 hover:shadow-flat transition-all duration-300";
+            "group flex flex-col h-full text-left p-6 md:p-7 border border-border bg-card hover:border-primary/30 hover:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300";
 
           return (
             <motion.div

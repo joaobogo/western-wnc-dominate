@@ -193,7 +193,7 @@ const LayoutsPlanning = () => {
               <ScrollReveal variant="slide-right">
                 <div className="relative">
                   <div className="aspect-[4/5] relative z-10 overflow-hidden border border-border">
-                    <img width={1600} height={1067} loading="lazy" decoding="async" src={blueprintImg} alt="Wall of gable windows in a living room addition planned and built by Highlander in Franklin, North Carolina" className="w-full h-full object-cover hover:scale-[1.02] transition-all duration-1000" />
+                    <img width={1600} height={1067} loading="lazy" decoding="async" src={blueprintImg} alt="Wall of gable windows in a living room addition planned and built by Highlander in Franklin, North Carolina" className="w-full h-full object-cover  transition-[color,background-color,border-color,opacity,transform] duration-1000" />
                     <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
                   </div>
                   {/* Tartan Accent Box */}
@@ -253,7 +253,7 @@ const LayoutsPlanning = () => {
             <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               {/* Short Path */}
               <ScrollReveal variant="rise">
-                <div className="bg-card border border-border p-10 h-full flex flex-col hover:border-primary/20 transition-all duration-500 group relative overflow-hidden">
+                <div className="bg-card border border-border p-10 h-full flex flex-col hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform] duration-500 group relative overflow-hidden">
                   <div className="absolute top-0 right-0 w-24 h-24 bg-primary/[0.02] -translate-x-12 -translate-y-12 rotate-45" />
                   
                   <div className="mb-8">
@@ -280,7 +280,7 @@ const LayoutsPlanning = () => {
                     ))}
                   </ul>
 
-                  <Link to="/design-intake?mode=short" className="inline-flex items-center justify-center gap-2 w-full py-4 border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all duration-300">
+                  <Link to="/design-intake?mode=short" className="inline-flex items-center justify-center gap-2 w-full py-4 border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-[color,background-color,border-color,opacity,transform] duration-300">
                     Send Quick Inquiry <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 </div>
@@ -366,7 +366,7 @@ const LayoutsPlanning = () => {
                     ].map((step, i) => (
                       <div key={i} className="flex gap-6 relative group">
                         {i < 3 && <div className="absolute top-10 left-[1.125rem] bottom-[-2.5rem] w-px bg-border group-hover:bg-[hsl(var(--highland-gold)/0.3)] transition-colors" />}
-                        <div className="w-9 h-9 rounded-none bg-primary text-white flex items-center justify-center flex-shrink-0 relative z-10 group-hover:scale-110 transition-transform">
+                        <div className="w-9 h-9 rounded-none bg-primary text-white flex items-center justify-center flex-shrink-0 relative z-10  transition-transform">
                           <step.icon className="w-4 h-4" />
                         </div>
                         <div>
@@ -390,7 +390,7 @@ const LayoutsPlanning = () => {
           <div className="container-tight relative z-10">
             <div className="max-w-4xl mx-auto text-center">
               <ScrollReveal variant="fade">
-                <div className="inline-flex items-center gap-2 mb-8 px-4 py-2 border border-white/10 bg-white/5 backdrop-blur-sm">
+                <div className="inline-flex items-center gap-2 mb-8 px-4 py-2 border border-white/10 bg-white/5 backdrop-blur-none">
                   <Mountain className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
                   <span className="text-caption font-bold uppercase tracking-widest">Built for the Blue Ridge</span>
                 </div>

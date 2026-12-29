@@ -46,7 +46,7 @@ export const ServicePreview = ({
 
   if (compact) {
     return (
-      <Link to={href} className={cn("group flex items-center gap-3 py-2.5 px-3 rounded-sm hover:bg-secondary/50 transition-all", className)}>
+      <Link to={href} className={cn("group flex items-center gap-3 py-2.5 px-3 rounded-sm hover:bg-secondary/50 transition-[color,background-color,border-color,opacity,transform]", className)}>
         <div className={cn("w-8 h-8 rounded-sm flex items-center justify-center flex-shrink-0 transition-colors", styles.iconBg)}>
           <Icon className={cn("w-4 h-4", styles.iconColor)} aria-hidden="true" />
         </div>
@@ -84,7 +84,7 @@ export const ServicePreview = ({
           </div>
           <h4 className="text-base font-heading font-bold text-foreground mb-2 group-hover:text-primary transition-colors">{title}</h4>
           <p className="text-muted-foreground text-body-xs leading-relaxed font-body mb-5 flex-grow">{description}</p>
-          <span className={cn("inline-flex items-center gap-1.5 font-semibold text-sm font-body group-hover:gap-2.5 transition-all", styles.ctaColor)}>
+          <span className={cn("inline-flex items-center gap-1.5 font-semibold text-sm font-body group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]", styles.ctaColor)}>
             Explore This Service <ArrowRight className="w-4 h-4 btn-arrow-icon" aria-hidden="true" />
           </span>
         </div>

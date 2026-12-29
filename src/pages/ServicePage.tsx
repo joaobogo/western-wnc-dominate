@@ -190,7 +190,7 @@ const ServicePage = () => {
             <h2 className="text-2xl md:text-3xl font-heading font-bold mb-8 text-center">{service.title} Across Western NC</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
               {towns.map((town) => (
-                <Link key={town.slug} to={`/service-areas/${town.slug}`} className="bg-dark-section-foreground/5 border border-dark-section-border rounded-lg p-4 hover:bg-dark-section-foreground/10 hover:border-accent/30 transition-all text-center">
+                <Link key={town.slug} to={`/service-areas/${town.slug}`} className="bg-dark-section-foreground/5 border border-dark-section-border rounded-lg p-4 hover:bg-dark-section-foreground/10 hover:border-accent/30 transition-[color,background-color,border-color,opacity,transform] text-center">
                   <span className="font-heading font-semibold text-dark-section-foreground">{town.name}</span>
                   <p className="text-dark-section-foreground text-xs mt-1">{town.county}</p>
                 </Link>
@@ -207,7 +207,7 @@ const ServicePage = () => {
               {otherServices.map((s) => {
                 const sTheme = getDivisionTheme(s.division);
                 return (
-                  <Link key={s.slug} to={["commercial-roofing", "commercial-maintenance", "gutters", "outdoor-living", "construction-services"].includes(s.slug) ? `/${s.slug}` : `/services/${s.slug}`} className={`group bg-card border border-border rounded-lg p-6 ${sTheme.borderHoverClass} hover:shadow-raised transition-all`}>
+                  <Link key={s.slug} to={["commercial-roofing", "commercial-maintenance", "gutters", "outdoor-living", "construction-services"].includes(s.slug) ? `/${s.slug}` : `/services/${s.slug}`} className={`group bg-card border border-border rounded-lg p-6 ${sTheme.borderHoverClass} hover:shadow-raised transition-[color,background-color,border-color,opacity,transform]`}>
                     <div className="flex items-center gap-2 mb-3">
                       <s.icon className={`w-8 h-8 ${sTheme.accentClass}`} />
                       <span className={`text-caption font-body font-semibold uppercase tracking-[0.12em] ${sTheme.badgeTextClass} opacity-60`}>
@@ -215,7 +215,7 @@ const ServicePage = () => {
                       </span>
                     </div>
                     <h3 className="font-heading font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">{s.title}</h3>
-                    <span className={`${sTheme.accentClass} text-sm font-medium inline-flex items-center gap-1 group-hover:gap-2 transition-all`}>Explore This Service <ArrowRight className="w-4 h-4" aria-hidden="true" /></span>
+                    <span className={`${sTheme.accentClass} text-sm font-medium inline-flex items-center gap-1 group-hover:gap-2 transition-[color,background-color,border-color,opacity,transform]`}>Explore This Service <ArrowRight className="w-4 h-4" aria-hidden="true" /></span>
                   </Link>
                 );
               })}

@@ -121,14 +121,14 @@ export const TownServicesGrid = ({ town, lines }: { town: TownData; lines?: Part
           <ScrollReveal key={s.label} variant="rise-subtle" delay={i * 0.05}>
             <Link
               to={s.href}
-              className="group h-full flex flex-col bg-secondary/40 border border-border p-8 hover:border-primary/40 hover:shadow-floating transition-all duration-500 relative overflow-hidden"
+              className="group h-full flex flex-col bg-secondary/40 border border-border p-8 hover:border-primary/40 hover:shadow-floating transition-[color,background-color,border-color,opacity,transform] duration-500 relative overflow-hidden"
             >
               <div className="w-12 h-12 bg-primary/10 border border-primary/10 flex items-center justify-center mb-6">
                 <s.icon className="w-6 h-6 text-primary" />
               </div>
               <h3 className="font-heading font-bold text-xl text-foreground mb-3 leading-tight">{s.label}</h3>
               {lines?.[s.label] ? <p className="text-sm text-muted-foreground leading-relaxed font-body mb-8">{lines[s.label]}</p> : <div className="mb-5" />}
-              <span className="mt-auto text-primary font-heading font-bold text-body-xs uppercase tracking-widest inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+              <span className="mt-auto text-primary font-heading font-bold text-body-xs uppercase tracking-widest inline-flex items-center gap-2 group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                 Explore <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </span>
             </Link>
@@ -232,7 +232,7 @@ export const TownWhyChoose = ({ town }: { town: TownData }) => (
             </p>
             <Link
               to="/about"
-              className="inline-flex items-center gap-2 text-primary font-heading font-bold text-sm uppercase tracking-widest hover:gap-3 transition-all"
+              className="inline-flex items-center gap-2 text-primary font-heading font-bold text-sm uppercase tracking-widest hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
             >
               About Highlander <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
@@ -390,7 +390,7 @@ export const TownFAQ = ({
           <Link
             to="/request-inspection"
             data-gtm-cta="request_inspection"
-            className="inline-flex items-center gap-2 text-primary font-heading font-bold text-sm uppercase tracking-widest hover:gap-3 transition-all min-h-[44px]"
+            className="inline-flex items-center gap-2 text-primary font-heading font-bold text-sm uppercase tracking-widest hover:gap-3 transition-[color,background-color,border-color,opacity,transform] min-h-[44px]"
           >
             Still have questions? Talk with our team <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>

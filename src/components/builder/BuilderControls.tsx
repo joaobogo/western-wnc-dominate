@@ -21,7 +21,7 @@ const BuilderControls = ({ step, total, canNext, submitting, onBack, onNext, nex
         type="button"
         onClick={onBack}
         disabled={step === 0}
-        className="inline-flex items-center gap-1.5 text-body-xs font-body text-muted-foreground hover:text-foreground disabled:opacity-0 disabled:pointer-events-none transition-all"
+        className="inline-flex items-center gap-1.5 text-body-xs font-body text-muted-foreground hover:text-foreground disabled:opacity-0 disabled:pointer-events-none transition-[color,background-color,border-color,opacity,transform]"
       >
         <ArrowLeft className="w-4 h-4" aria-hidden="true" /> Back
       </button>
@@ -29,7 +29,7 @@ const BuilderControls = ({ step, total, canNext, submitting, onBack, onNext, nex
         type={submitButton ? "submit" : "button"}
         onClick={submitButton ? undefined : onNext}
         disabled={!canNext || submitting}
-        className="inline-flex items-center justify-center gap-2 cta-gradient text-accent-foreground font-heading font-semibold text-body-xs px-6 py-3 rounded-md disabled:opacity-40 disabled:cursor-not-allowed hover:opacity-95 active:scale-[0.98] transition-all min-w-[170px] sm:min-w-0"
+        className="inline-flex items-center justify-center gap-2 cta-gradient text-accent-foreground font-heading font-semibold text-body-xs px-6 py-3 rounded-md disabled:opacity-40 disabled:cursor-not-allowed hover:opacity-95 active:scale-[0.98] transition-[color,background-color,border-color,opacity,transform] min-w-[170px] sm:min-w-0"
       >
 
         {submitting ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : null}

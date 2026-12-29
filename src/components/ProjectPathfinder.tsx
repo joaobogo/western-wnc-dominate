@@ -91,7 +91,7 @@ const ProjectPathfinder = () => {
                     <button
                       key={opt.id}
                       onClick={() => setStep(opt.id)}
-                      className="group text-left bg-card border border-border rounded-sm p-6 md:p-8 hover:border-primary/20 card-lift spotlight-hover transition-all"
+                      className="group text-left bg-card border border-border rounded-sm p-6 md:p-8 hover:border-primary/20 card-lift spotlight-hover transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <div className="w-12 h-12 rounded-sm bg-primary/6 flex items-center justify-center mb-5 group-hover:bg-primary/12 transition-colors">
                         <opt.icon className="w-6 h-6 text-primary" />
@@ -132,7 +132,7 @@ const ProjectPathfinder = () => {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: i * 0.05 }}
                       onClick={() => { setSelectedService(opt.id); setStep("result"); }}
-                      className="group text-left bg-card border border-border rounded-sm p-5 hover:border-primary/20 card-lift transition-all"
+                      className="group text-left bg-card border border-border rounded-sm p-5 hover:border-primary/20 card-lift transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <div className="flex items-start gap-4">
                         <div className="w-9 h-9 rounded-sm bg-primary/6 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/12 transition-colors">

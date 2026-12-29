@@ -32,7 +32,7 @@ export const MobileServiceAreasList = ({ expanded, onToggle, onClose, isActive, 
         onClick={onToggle}
         aria-expanded={expanded}
         aria-controls="mobile-service-areas-panel"
-        className={`w-full py-2.5 px-2.5 rounded-sm transition-all duration-200 flex items-center justify-between min-h-[48px] ${
+        className={`w-full py-2.5 px-2.5 rounded-sm transition-[color,background-color,border-color,opacity,transform] duration-200 flex items-center justify-between min-h-[48px] ${
           isActive("/service-areas") ? "text-heritage-charcoal bg-black/5" : "text-heritage-charcoal/90 hover:bg-black/5"
         }`}
       >
@@ -113,7 +113,7 @@ export const MobileServiceAreasList = ({ expanded, onToggle, onClose, isActive, 
                               onNavigate();
                             }}
                             aria-current={isActive(item.href) ? "page" : undefined}
-                            className={`relative flex items-center justify-between gap-2 py-2.5 px-3 rounded-sm min-h-[48px] transition-all active:scale-[0.99] ${
+                            className={`relative flex items-center justify-between gap-2 py-2.5 px-3 rounded-sm min-h-[48px] transition-[color,background-color,border-color,opacity,transform] active:scale-[0.99] ${
                               isActive(item.href)
                                 ? "font-semibold text-heritage-charcoal bg-[hsl(var(--highland-gold)/0.12)] ring-1 ring-[hsl(var(--highland-gold)/0.35)] pl-4"
                                 : "text-heritage-charcoal/80 hover:bg-black/5 active:bg-black/[0.06]"

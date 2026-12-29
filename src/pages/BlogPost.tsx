@@ -544,7 +544,7 @@ const BlogPostPage = () => {
                         </p>
                         <Link
                           to="/request-inspection"
-                          className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm mt-3 hover:gap-2.5 transition-all"
+                          className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm mt-3 hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]"
                         >
                           Talk With Our Local Team <ArrowRight className="w-4 h-4" aria-hidden="true" />
                         </Link>
@@ -651,7 +651,7 @@ const BlogPostPage = () => {
                             <img width={1600} height={1067} loading="lazy" decoding="async" 
                               src={project.heroImage} 
                               alt={project.title} 
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                              className="w-full h-full object-cover  transition-transform duration-500"
                             />
                           </div>
                           <div className="p-5">
@@ -670,7 +670,7 @@ const BlogPostPage = () => {
                 {post.town && (
                   <div className="mt-10 pt-8 border-t border-border">
                     <h2 className="text-caption md:text-body-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Market Context</h2>
-                    <Link to={internalHref(`/service-areas/${post.town.toLowerCase().trim().replace(/\s+/g, '-')}-nc`)} className="group flex items-center justify-between p-6 bg-secondary/40 border border-border rounded-sm hover:border-primary/20 transition-all">
+                    <Link to={internalHref(`/service-areas/${post.town.toLowerCase().trim().replace(/\s+/g, '-')}-nc`)} className="group flex items-center justify-between p-6 bg-secondary/40 border border-border rounded-sm hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform]">
                       <div>
                         <p className="text-sm font-heading font-bold text-foreground mb-1">Roofing & Construction in {post.town}</p>
                         <p className="text-xs text-muted-foreground font-body">Explore localized standards and proven projects in your area.</p>
@@ -758,7 +758,7 @@ const BlogPostPage = () => {
                       <p className="text-muted-foreground text-sm line-clamp-2 mb-4 flex-grow leading-relaxed">
                         {p.excerpt}
                       </p>
-                      <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-all">
+                      <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform]">
                         Read Guide <ArrowRight className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>
@@ -771,7 +771,7 @@ const BlogPostPage = () => {
             <div className="text-center mt-10">
               <Link
                 to="/blog"
-                className="inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-3 transition-all"
+                className="inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
               >
                 <ArrowLeft className="w-4 h-4" aria-hidden="true" /> View All Articles
               </Link>

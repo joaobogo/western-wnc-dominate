@@ -163,7 +163,7 @@ const ServiceAreas = () => {
                 >
                   <Link
                     to={`/service-areas/${town.slug}`}
-                    className="group block bg-card border border-border p-6 md:p-8 hover:border-primary/25 hover:shadow-raised transition-all duration-300 relative overflow-hidden"
+                    className="group block bg-card border border-border p-6 md:p-8 hover:border-primary/25 hover:shadow-raised transition-[color,background-color,border-color,opacity,transform] duration-300 relative overflow-hidden"
                   >
                     <div className="h-px w-full absolute top-0 left-0 right-0 bg-gradient-to-r from-transparent via-primary/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                     <div className="flex items-start justify-between gap-3 mb-4 flex-wrap">
@@ -185,7 +185,7 @@ const ServiceAreas = () => {
                         <span key={f} className="text-body-xs font-body font-bold text-muted-foreground bg-secondary px-3 py-1 rounded-sm">{f}</span>
                       ))}
                     </div>
-                    <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-all font-body">
+                    <span className="inline-flex items-center gap-1.5 text-primary font-semibold text-sm group-hover:gap-2.5 transition-[color,background-color,border-color,opacity,transform] font-body">
                       View {town.name} Services <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </Link>
@@ -223,7 +223,7 @@ const ServiceAreas = () => {
                 >
                   <Link
                     to={`/service-areas/${town.slug}`}
-                    className="group block bg-card border border-border p-5 hover:border-primary/20 hover:shadow-flat transition-all duration-300"
+                    className="group block bg-card border border-border p-5 hover:border-primary/20 hover:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300"
                   >
                     <div className="flex items-center gap-2 mb-2">
                       <MapPin className="w-4 h-4 text-primary/80" aria-hidden="true" />
@@ -231,7 +231,7 @@ const ServiceAreas = () => {
                     </div>
                     <p className="text-muted-foreground text-xs font-body mb-3">{town.county}</p>
                     <p className="text-muted-foreground text-body-xs font-body leading-relaxed line-clamp-2 mb-4 font-bold">{town.description.slice(0, 100)}…</p>
-                    <span className="inline-flex items-center gap-1 text-primary/70 font-medium text-xs group-hover:gap-2 group-hover:text-primary transition-all font-body">
+                    <span className="inline-flex items-center gap-1 text-primary/70 font-medium text-xs group-hover:gap-2 group-hover:text-primary transition-[color,background-color,border-color,opacity,transform] font-body">
                       View Details <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </span>
                   </Link>

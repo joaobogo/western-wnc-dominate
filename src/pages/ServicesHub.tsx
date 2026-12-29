@@ -125,7 +125,7 @@ const ServicesHub = () => {
                       height={service.image.height}
                       loading="lazy"
                       decoding="async"
-                      className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                      className="aspect-[4/3] w-full object-cover transition-transform duration-700 "
                     />
                     <span
                       className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] ${

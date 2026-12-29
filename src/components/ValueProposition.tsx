@@ -73,10 +73,10 @@ const PillarCard = ({ pillar, index }: { pillar: typeof pillars[0]; index: numbe
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ delay: index * 0.07, duration: 0.4, ease: HIGHLAND_EASE }}
-      className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden spotlight-hover border-shimmer hover:border-[hsl(var(--highland-gold)/0.15)] transition-all duration-500"
+      className="group relative bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden spotlight-hover border-shimmer hover:border-[hsl(var(--highland-gold)/0.15)] transition-[color,background-color,border-color,opacity,transform] duration-500"
     >
       {/* Left gold accent on hover */}
-      <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-all duration-600 z-10" />
+      <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-600 z-10" />
 
       {/* Structural corner mark */}
       <div className="absolute top-0 right-0 w-6 h-6 border-t border-r border-dark-section-foreground/[0.04] pointer-events-none" />

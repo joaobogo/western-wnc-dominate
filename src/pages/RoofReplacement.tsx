@@ -221,7 +221,7 @@ const RoofReplacement = () => {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: 0.3 }}
-                className="hidden md:block mt-10 p-5 bg-white/5 backdrop-blur-sm border border-white/10 rounded-sm max-w-md"
+                className="hidden md:block mt-10 p-5 bg-white/5 backdrop-blur-none border border-white/10 rounded-sm max-w-md"
               >
                 <div className="flex items-center gap-3 mb-2">
                   <DollarSign className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
@@ -347,10 +347,10 @@ const RoofReplacement = () => {
 
               <div className="space-y-5">
                 {materials.map((mat, i) => (
-                  <motion.div key={mat.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="group border border-dark-section-border rounded-sm overflow-hidden hover:border-[hsl(var(--highland-gold)/0.15)] bg-dark-section-foreground/[0.02] hover:bg-dark-section-foreground/[0.04] transition-all duration-300">
+                  <motion.div key={mat.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="group border border-dark-section-border rounded-sm overflow-hidden hover:border-[hsl(var(--highland-gold)/0.15)] bg-dark-section-foreground/[0.02] hover:bg-dark-section-foreground/[0.04] transition-[color,background-color,border-color,opacity,transform] duration-300">
                     <div className="grid md:grid-cols-5 gap-0">
                       <div className="md:col-span-2 aspect-[16/10] md:aspect-auto">
-                        <img width={1600} height={1067} decoding="async" src={mat.image} alt={mat.name} className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-700" loading="lazy" />
+                        <img width={1600} height={1067} decoding="async" src={mat.image} alt={mat.name} className="w-full h-full object-cover  transition-transform duration-700" loading="lazy" />
                       </div>
                       <div className="md:col-span-3 p-6 md:p-8 flex flex-col justify-center">
                         <div className="flex items-center justify-between mb-2">
@@ -429,7 +429,7 @@ const RoofReplacement = () => {
             <Accordion type="single" collapsible className="space-y-3">
               {faqs.map((faq, i) => (
                 <motion.div key={i} initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.03 }}>
-                  <AccordionItem value={`faq-${i}`} className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-all duration-300">
+                  <AccordionItem value={`faq-${i}`} className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300">
                     <AccordionTrigger className="py-5 md:py-6 hover:no-underline gap-4">
                       <span className="font-heading font-semibold text-foreground text-body-sm leading-snug text-left">{faq.q}</span>
                     </AccordionTrigger>

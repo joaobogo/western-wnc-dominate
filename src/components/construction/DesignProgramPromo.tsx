@@ -63,7 +63,7 @@ const DesignProgramPromo = ({
         </p>
         <Link
           to="/construction/design"
-          className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold text-body-xs uppercase tracking-[0.15em] hover:gap-3 transition-all"
+          className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold text-body-xs uppercase tracking-[0.15em] hover:gap-3 transition-[color,background-color,border-color,opacity,transform]"
         >
           View Design Services <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>

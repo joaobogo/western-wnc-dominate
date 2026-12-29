@@ -88,7 +88,7 @@ export const BlogInsights = () => {
                 <button
                   key={cat.value}
                   onClick={() => setActiveFilter(cat.value)}
-                  className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-4 py-2.5 rounded-none transition-all duration-300 flex items-center gap-1.5 ${
+                  className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-4 py-2.5 rounded-none transition-[color,background-color,border-color,opacity,transform] duration-300 flex items-center gap-1.5 ${
                     activeFilter === cat.value
                       ? "bg-[hsl(var(--highland-gold))] text-accent-foreground"
                       : "bg-dark-section-foreground/[0.04] border border-dark-section-foreground/[0.06] text-dark-section-foreground hover:border-dark-section-foreground/[0.12] hover:text-dark-section-foreground"
@@ -182,10 +182,10 @@ const FeaturedCard = ({ post }: { post: PostWithCategory }) => {
     >
       <Link
         to={`/blog/${post.slug}`}
-        className="group relative block h-full bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden spotlight-hover hover:border-[hsl(var(--highland-gold)/0.15)] transition-all duration-500"
+        className="group relative block h-full bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden spotlight-hover hover:border-[hsl(var(--highland-gold)/0.15)] transition-[color,background-color,border-color,opacity,transform] duration-500"
       >
         {/* Left gold accent */}
-        <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-all duration-600 z-10" />
+        <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-600 z-10" />
 
         {/* Gold top line */}
         <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[hsl(var(--highland-gold)/0.2)] to-transparent" />
@@ -217,7 +217,7 @@ const FeaturedCard = ({ post }: { post: PostWithCategory }) => {
               <Clock className="w-4 h-4" aria-hidden="true" />
               {post.readTime} read
             </div>
-            <span className="inline-flex items-center gap-2 text-[hsl(var(--highland-gold)/0.7)] font-heading font-bold text-body-xs tracking-wide group-hover:text-[hsl(var(--gold-ink))] group-hover:gap-3 transition-all duration-300">
+            <span className="inline-flex items-center gap-2 text-[hsl(var(--highland-gold)/0.7)] font-heading font-bold text-body-xs tracking-wide group-hover:text-[hsl(var(--gold-ink))] group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform] duration-300">
               Read Article <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </span>
           </div>
@@ -240,9 +240,9 @@ const SecondaryCard = ({ post, index }: { post: PostWithCategory; index: number 
     >
       <Link
         to={`/blog/${post.slug}`}
-        className="group relative block h-full bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden hover:border-[hsl(var(--highland-gold)/0.12)] transition-all duration-500"
+        className="group relative block h-full bg-dark-section-foreground/[0.03] border border-dark-section-foreground/[0.06] rounded-none overflow-hidden hover:border-[hsl(var(--highland-gold)/0.12)] transition-[color,background-color,border-color,opacity,transform] duration-500"
       >
-        <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-all duration-600 z-10" />
+        <div className="absolute left-0 top-0 w-[2px] h-0 bg-[hsl(var(--highland-gold))] group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-600 z-10" />
 
         <div className="p-5 md:p-6 flex flex-col h-full relative z-10">
           <div className="flex items-center gap-2.5 mb-4">
@@ -264,7 +264,7 @@ const SecondaryCard = ({ post, index }: { post: PostWithCategory; index: number 
 
           <div className="flex items-center justify-between mt-auto pt-3 border-t border-dark-section-foreground/[0.05]">
             <span className="text-dark-section-foreground/75 text-caption font-body">{post.readTime}</span>
-            <ArrowRight className="w-4 h-4 text-dark-section-foreground/15 group-hover:text-[hsl(var(--highland-gold)/0.6)] group-hover:translate-x-0.5 transition-all duration-300" aria-hidden="true" />
+            <ArrowRight className="w-4 h-4 text-dark-section-foreground/15 group-hover:text-[hsl(var(--highland-gold)/0.6)] group-hover:translate-x-0.5 transition-[color,background-color,border-color,opacity,transform] duration-300" aria-hidden="true" />
           </div>
         </div>
       </Link>
@@ -284,7 +284,7 @@ const CompactCard = ({ post, index }: { post: PostWithCategory; index: number })
     >
       <Link
         to={`/blog/${post.slug}`}
-        className="group block bg-dark-section-foreground/[0.02] border border-dark-section-foreground/[0.04] rounded-none p-4 md:p-5 hover:border-dark-section-foreground/[0.1] transition-all duration-400"
+        className="group block bg-dark-section-foreground/[0.02] border border-dark-section-foreground/[0.04] rounded-none p-4 md:p-5 hover:border-dark-section-foreground/[0.1] transition-[color,background-color,border-color,opacity,transform] duration-400"
       >
         <span className={`inline-block text-caption font-body font-bold uppercase tracking-[0.12em] px-2 py-0.5 mb-3 ${accent.bg} ${accent.text}`}>
           {post.editorialCategory}

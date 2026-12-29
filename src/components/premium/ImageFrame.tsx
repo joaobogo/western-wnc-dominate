@@ -66,12 +66,12 @@ export const ImageFrame = ({
 
         {/* Cinematic gradient overlay */}
         {variant !== "default" && (
-          <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.7)] via-[hsl(var(--heritage-charcoal)/0.1)] to-transparent group-hover:from-[hsl(var(--heritage-charcoal)/0.8)] transition-all duration-700" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--heritage-charcoal)/0.7)] via-[hsl(var(--heritage-charcoal)/0.1)] to-transparent group-hover:from-[hsl(var(--heritage-charcoal)/0.8)] transition-[color,background-color,border-color,opacity,transform] duration-700" />
         )}
 
         {/* Category badge */}
         {badge && (
-          <div className="absolute top-4 left-4 bg-primary/90 backdrop-blur-sm text-primary-foreground text-caption font-body font-semibold uppercase tracking-[0.15em] px-3 py-1.5 z-10">
+          <div className="absolute top-4 left-4 bg-primary/90 backdrop-blur-none text-primary-foreground text-caption font-body font-semibold uppercase tracking-[0.15em] px-3 py-1.5 z-10">
             {badge}
           </div>
         )}

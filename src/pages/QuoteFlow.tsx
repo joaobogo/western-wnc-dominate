@@ -101,7 +101,7 @@ const CardSelect = ({ options, value, onChange, columns = 2 }: {
           key={opt.id}
           type="button"
           onClick={() => onChange(opt.id)}
-          className={`text-left p-4 rounded-sm border transition-all ${
+          className={`text-left p-4 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
             selected
               ? "border-accent bg-accent/8 shadow-flat"
               : "border-border bg-card hover:border-accent/30 hover:bg-secondary/50"
@@ -131,7 +131,7 @@ const PillSelect = ({ options, value, onChange }: {
         key={opt.id}
         type="button"
         onClick={() => onChange(opt.id)}
-        className={`text-sm font-body font-medium px-4 py-2 rounded-sm border transition-all ${
+        className={`text-sm font-body font-medium px-4 py-2 rounded-sm border transition-[color,background-color,border-color,opacity,transform] ${
           value === opt.id
             ? "border-accent bg-accent/10 text-foreground"
             : "border-border bg-card text-muted-foreground hover:border-accent/30"

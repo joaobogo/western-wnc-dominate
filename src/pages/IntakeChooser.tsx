@@ -70,7 +70,7 @@ const IntakeChooser = () => (
             >
               <Link
                 to={c.to}
-                className={`group block text-left bg-card border rounded-lg p-7 md:p-9 hover:shadow-raised transition-all ${
+                className={`group block text-left bg-card border rounded-lg p-7 md:p-9 hover:shadow-raised transition-[color,background-color,border-color,opacity,transform] ${
                   c.accent ? "border-[hsl(var(--highland-gold)/0.5)] hover:border-[hsl(var(--highland-gold))]" : "border-border hover:border-foreground/30"
                 }`}
               >
@@ -103,7 +103,7 @@ const IntakeChooser = () => (
                 <p className="text-body-xs font-heading font-bold text-foreground leading-tight">Build a roofing scope brief</p>
                 <p className="text-caption font-body text-muted-foreground leading-snug">Material, priorities, investment tier — guided</p>
               </div>
-              <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[hsl(var(--gold-ink))] group-hover:translate-x-0.5 transition-all" aria-hidden="true" />
+              <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[hsl(var(--gold-ink))] group-hover:translate-x-0.5 transition-[color,background-color,border-color,opacity,transform]" aria-hidden="true" />
             </Link>
             <Link
               to="/construction-builder"
@@ -114,7 +114,7 @@ const IntakeChooser = () => (
                 <p className="text-body-xs font-heading font-bold text-foreground leading-tight">Build a construction scope brief</p>
                 <p className="text-caption font-body text-muted-foreground leading-snug">Scope, style, priorities — guided</p>
               </div>
-              <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[hsl(var(--gold-ink))] group-hover:translate-x-0.5 transition-all" aria-hidden="true" />
+              <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[hsl(var(--gold-ink))] group-hover:translate-x-0.5 transition-[color,background-color,border-color,opacity,transform]" aria-hidden="true" />
             </Link>
           </div>
           <p className="text-caption font-body text-muted-foreground mt-3 text-center">

@@ -351,7 +351,7 @@ const ProjectDetailPage = () => {
                       <GalleryImage width={1600} height={1200} decoding="async" sizes="(max-width: 640px) 100vw, 33vw"
                         src={rel.cardImage ?? rel.heroImage}
                         alt={rel.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        className="w-full h-full object-cover  transition-transform duration-700"
                         loading="lazy"
                       />
                     </div>

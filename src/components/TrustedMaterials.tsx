@@ -104,7 +104,7 @@ const TrustedMaterials = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.4, delay: i * 0.08, ease: EASE }}
-              className="group bg-white p-6 md:p-7 flex flex-col border border-white/10 hover:border-[hsl(var(--highland-gold)/0.6)] hover:-translate-y-1 transition-all duration-300 shadow-raised"
+              className="group bg-white p-6 md:p-7 flex flex-col border border-white/10 hover:border-[hsl(var(--highland-gold)/0.6)]  transition-[color,background-color,border-color,opacity,transform] duration-300 shadow-raised"
             >
               <div className="h-32 md:h-36 w-full flex items-center justify-center mb-5 border-b border-foreground/10 pb-5">
                 <img decoding="async"

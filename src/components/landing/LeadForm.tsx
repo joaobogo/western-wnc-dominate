@@ -190,10 +190,10 @@ export default function LeadForm({ instance }: { instance: FormInstance }) {
                   role="radio"
                   aria-checked={active}
                   onClick={() => setIntent(active ? "general" : option.id)}
-                  className={`min-h-11 rounded-sm border px-2 text-sm font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
+                  className={`min-h-11 rounded-sm border px-2 text-sm font-semibold transition-[color,background-color,border-color,opacity,transform] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
                     active
                       ? "border-primary bg-primary text-primary-foreground shadow-md"
-                      : "border-border bg-background text-foreground hover:-translate-y-px hover:border-primary/60"
+                      : "border-border bg-background text-foreground  hover:border-primary/60"
                   }`}
                 >
                   {option.label}

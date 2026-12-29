@@ -150,7 +150,7 @@ const CountyPage = () => {
           </div>
 
           {/* Bottom Trust bar — Balanced for all devices */}
-          <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black/40 backdrop-blur-lg">
+          <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black/40 backdrop-blur-none">
             <div className="container-tight px-4 sm:px-6 py-4 md:py-6">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
                 {county.facts.map((fact, i) => (
@@ -230,11 +230,11 @@ const CountyPage = () => {
                       <Link 
                         key={town.slug} 
                         to={`/service-areas/${town.slug}`}
-                        className="group block p-5 bg-background border border-border hover:border-primary/30 transition-all shadow-flat hover:shadow-raised"
+                        className="group block p-5 bg-background border border-border hover:border-primary/30 transition-[color,background-color,border-color,opacity,transform] shadow-flat hover:shadow-raised"
                       >
                         <div className="flex justify-between items-center mb-1">
                           <span className="font-heading font-bold text-foreground group-hover:text-primary transition-colors uppercase tracking-tight">{town.name}</span>
-                          <ArrowRight className="w-4 h-4 text-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" aria-hidden="true" />
+                          <ArrowRight className="w-4 h-4 text-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-[color,background-color,border-color,opacity,transform]" aria-hidden="true" />
                         </div>
                         <p className="text-xs text-muted-foreground font-body line-clamp-1">{town.description}</p>
                       </Link>
@@ -280,7 +280,7 @@ const CountyPage = () => {
                   <p className="text-white/90 text-sm mb-8 font-body leading-relaxed">
                     Mountain roofing systems designed for this weather. Shingle, metal, and premium Brava synthetic installations.
                   </p>
-                  <Link to="/roofing" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-all text-sm uppercase tracking-widest">
+                  <Link to="/roofing" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-[color,background-color,border-color,opacity,transform] text-sm uppercase tracking-widest">
                     Roofing Solutions <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                   </Link>
                 </div>
@@ -293,7 +293,7 @@ const CountyPage = () => {
                   <p className="text-muted-foreground text-sm mb-8 font-body leading-relaxed">
                     Expanding mountain homes with engineered additions, premium outdoor living, and structural modernization.
                   </p>
-                  <Link to="/construction" className="mt-auto inline-flex items-center gap-2 font-bold text-primary hover:gap-4 transition-all text-sm uppercase tracking-widest">
+                  <Link to="/construction" className="mt-auto inline-flex items-center gap-2 font-bold text-primary hover:gap-4 transition-[color,background-color,border-color,opacity,transform] text-sm uppercase tracking-widest">
                     Construction Services <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                   </Link>
                 </div>
@@ -306,7 +306,7 @@ const CountyPage = () => {
                   <p className="text-muted-foreground text-sm mb-8 font-body leading-relaxed">
                     Pre-construction planning, layouts, and site-specific guidance to ensure your project is built right from the start.
                   </p>
-                  <Link to="/construction/design" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-all text-sm uppercase tracking-widest">
+                  <Link to="/construction/design" className="mt-auto inline-flex items-center gap-2 font-bold text-[hsl(var(--gold-ink))] hover:gap-4 transition-[color,background-color,border-color,opacity,transform] text-sm uppercase tracking-widest">
                     Planning Services <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" aria-hidden="true" />
                   </Link>
                 </div>
@@ -336,7 +336,7 @@ const CountyPage = () => {
                 </ScrollReveal>
               </div>
               <ScrollReveal variant="fade" delay={0.3}>
-                <Link to="/blog" className="group inline-flex items-center gap-2 text-primary font-heading font-bold text-sm tracking-wide hover:text-primary/80 transition-all border-b border-primary/20 pb-1">
+                <Link to="/blog" className="group inline-flex items-center gap-2 text-primary font-heading font-bold text-sm tracking-wide hover:text-primary/80 transition-[color,background-color,border-color,opacity,transform] border-b border-primary/20 pb-1">
                   Browse All Resources <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                 </Link>
               </ScrollReveal>
@@ -345,7 +345,7 @@ const CountyPage = () => {
             <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
               {relevantBlogs.map((post, i) => (
                 <ScrollReveal key={post.slug} variant="rise-subtle" delay={i * 0.1}>
-                  <Link to={`/blog/${post.slug}`} className="group h-full flex flex-col bg-card border border-border p-8 hover:border-primary/30 transition-all duration-500 shadow-flat hover:shadow-floating relative overflow-hidden">
+                  <Link to={`/blog/${post.slug}`} className="group h-full flex flex-col bg-card border border-border p-8 hover:border-primary/30 transition-[color,background-color,border-color,opacity,transform] duration-500 shadow-flat hover:shadow-floating relative overflow-hidden">
                     <div className="flex items-center gap-3 mb-6">
                       <span className="text-caption font-body font-bold uppercase tracking-[0.2em] text-primary/80 bg-primary/5 px-2.5 py-1">
                         {post.category}
@@ -361,7 +361,7 @@ const CountyPage = () => {
                     </p>
                     
                     <div className="mt-auto pt-6 border-t border-border/40 flex items-center justify-between">
-                      <span className="text-primary text-body-xs font-heading font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+                      <span className="text-primary text-body-xs font-heading font-bold flex items-center gap-2 group-hover:gap-3 transition-[color,background-color,border-color,opacity,transform]">
                         Read Guide <ArrowRight className="w-4 h-4" aria-hidden="true" />
                       </span>
                     </div>

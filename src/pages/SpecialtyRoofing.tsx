@@ -346,7 +346,7 @@ const SpecialtyRoofing = () => {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
                           {galleryImages.map((img, i) => (
                             <motion.div key={img.label} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="group relative aspect-[4/3] rounded-sm overflow-hidden">
-                              <img width={1600} height={1067} decoding="async" src={img.src} alt={img.alt} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                              <img width={1600} height={1067} decoding="async" src={img.src} alt={img.alt} className="w-full h-full object-cover  transition-transform duration-700" loading="lazy" />
                               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
                               <div className="absolute bottom-0 left-0 right-0 p-5">
                                 <p className="text-white text-xs font-body font-medium tracking-wide">{img.label}</p>
@@ -378,7 +378,7 @@ const SpecialtyRoofing = () => {
                       <Accordion type="single" collapsible className="space-y-3">
                         {faqs.map((faq, i) => (
                           <motion.div key={i} initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.03 }}>
-                            <AccordionItem value={`faq-${i}`} className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-all duration-300">
+                            <AccordionItem value={`faq-${i}`} className="bg-card border border-border rounded-sm px-5 md:px-7 data-[state=open]:border-primary/15 data-[state=open]:shadow-flat transition-[color,background-color,border-color,opacity,transform] duration-300">
                               <AccordionTrigger className="py-5 md:py-6 hover:no-underline gap-4">
                                 <span className="font-heading font-semibold text-foreground text-body-sm leading-snug text-left">{faq.q}</span>
                               </AccordionTrigger>

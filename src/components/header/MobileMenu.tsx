@@ -110,7 +110,7 @@ export const MobileMenu = ({ open, onClose, expanded, setExpanded, isActive, onV
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 top-[inherit] bg-[hsl(var(--heritage-charcoal)/0.3)] backdrop-blur-sm xl:hidden z-[-1]"
+          className="fixed inset-0 top-[inherit] bg-[hsl(var(--heritage-charcoal)/0.3)] backdrop-blur-none xl:hidden z-[-1]"
           onClick={onClose}
         />
 
@@ -150,7 +150,7 @@ export const MobileMenu = ({ open, onClose, expanded, setExpanded, isActive, onV
                   onClick={() => setExpanded(expanded === div.label ? null : div.label)}
                   aria-expanded={expanded === div.label}
                   aria-controls={`mobile-${div.label.toLowerCase()}-panel`}
-                  className={`w-full py-2.5 px-2.5 rounded-sm transition-all duration-200 flex items-center justify-between min-h-[48px] ${
+                  className={`w-full py-2.5 px-2.5 rounded-sm transition-[color,background-color,border-color,opacity,transform] duration-200 flex items-center justify-between min-h-[48px] ${
                     isActive(div.href) ? "text-heritage-charcoal bg-black/5" : "text-heritage-charcoal/90 hover:bg-black/5"
                   }`}
                 >
@@ -193,7 +193,7 @@ export const MobileMenu = ({ open, onClose, expanded, setExpanded, isActive, onV
                               to={item.href}
                               {...preloadHandlers(item.href)}
                               onClick={onClose}
-                              className={`py-2 px-2.5 rounded-sm transition-all block min-h-[44px] flex flex-col justify-center ${
+                              className={`py-2 px-2.5 rounded-sm transition-[color,background-color,border-color,opacity,transform] block min-h-[44px] flex flex-col justify-center ${
                                 isActive(item.href) ? "bg-black/5" : "hover:bg-black/5"
                               }`}
                             >
@@ -241,7 +241,7 @@ export const MobileMenu = ({ open, onClose, expanded, setExpanded, isActive, onV
                   to={link.href}
                   {...preloadHandlers(link.href)}
                   onClick={onClose}
-                  className={`py-2.5 px-2.5 text-body-sm font-bold rounded-sm transition-all flex items-center gap-2 font-body min-h-[44px] ${
+                  className={`py-2.5 px-2.5 text-body-sm font-bold rounded-sm transition-[color,background-color,border-color,opacity,transform] flex items-center gap-2 font-body min-h-[44px] ${
                     isActive(link.href) ? "text-heritage-charcoal bg-black/5" : "text-heritage-charcoal/80 hover:text-heritage-charcoal hover:bg-black/5"
                   }`}
                 >
@@ -264,7 +264,7 @@ export const MobileMenu = ({ open, onClose, expanded, setExpanded, isActive, onV
                   to={link.href}
                   {...preloadHandlers(link.href)}
                   onClick={onClose}
-                  className={`py-2.5 px-2.5 text-body-sm font-body rounded-sm transition-all flex items-center min-h-[44px] ${
+                  className={`py-2.5 px-2.5 text-body-sm font-body rounded-sm transition-[color,background-color,border-color,opacity,transform] flex items-center min-h-[44px] ${
                     isActive(link.href) ? "text-heritage-charcoal bg-black/5 font-bold" : "text-heritage-charcoal/90 hover:bg-black/5"
                   }`}
                 >

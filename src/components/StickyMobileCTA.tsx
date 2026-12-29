@@ -264,7 +264,7 @@ const StickyMobileCTA = () => {
                         trackEvent("phone_click", { label: "Call Direct", elementId: "sticky-cta-mobile-call" });
                       }}
                       data-cta="sticky-mobile"
-                      className="flex-[2.33] flex items-center justify-center gap-2 px-4 cta-gradient text-accent-foreground active:opacity-95 active:scale-[0.97] transition-all min-h-[56px]"
+                      className="flex-[2.33] flex items-center justify-center gap-2 px-4 cta-gradient text-accent-foreground active:opacity-95 active:scale-[0.97] transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
                     >
                       <Phone className="w-4 h-4" aria-hidden="true" />
                       <span className="text-body-xs font-body font-extrabold uppercase tracking-[0.08em]">
@@ -275,7 +275,7 @@ const StickyMobileCTA = () => {
                       to={action.secondaryHref}
                       data-gtm-cta="request_inspection"
                       onClick={() => trackEvent("cta_click", { label: action.secondaryLabel, elementId: "sticky-cta-mobile-estimate" })}
-                      className="flex-1 flex items-center justify-center gap-2 px-3 border-l border-border text-primary active:bg-primary/10 active:scale-95 transition-all min-h-[56px]"
+                      className="flex-1 flex items-center justify-center gap-2 px-3 border-l border-border text-primary active:bg-primary/10 active:scale-95 transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
                     >
                       <FileText className="w-4 h-4" aria-hidden="true" />
                       <span className="text-body-xs font-body font-extrabold uppercase tracking-[0.06em]">{action.stickySecondary ?? "Estimate"}</span>
@@ -286,7 +286,7 @@ const StickyMobileCTA = () => {
                     <a
                       href={action.secondaryHref}
                       onClick={() => trackEvent("phone_click", { label: "Call Direct", elementId: "sticky-cta-mobile-call" })}
-                      className="flex-1 flex items-center justify-center gap-2 px-3 border-r border-border text-primary active:bg-primary/10 active:scale-95 transition-all min-h-[56px]"
+                      className="flex-1 flex items-center justify-center gap-2 px-3 border-r border-border text-primary active:bg-primary/10 active:scale-95 transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
                     >
                       <Phone className="w-4 h-4" aria-hidden="true" />
                       <span className="text-body-xs font-body font-extrabold uppercase tracking-[0.06em]">Call</span>
@@ -297,7 +297,7 @@ const StickyMobileCTA = () => {
                         firePrimary();
                         trackEvent("cta_click", { label: action.primaryLabel, elementId: "sticky-cta-mobile-estimate" });
                       }}
-                      className="flex-[1.6] flex items-center justify-center gap-2 px-4 cta-gradient text-accent-foreground active:opacity-95 active:scale-[0.97] transition-all min-h-[56px]"
+                      className="flex-[1.6] flex items-center justify-center gap-2 px-4 cta-gradient text-accent-foreground active:opacity-95 active:scale-[0.97] transition-[color,background-color,border-color,opacity,transform] min-h-[56px]"
                     >
                       <FileText className="w-4 h-4" aria-hidden="true" />
                       <span className="text-body-xs font-body font-extrabold uppercase tracking-[0.08em]">Estimate</span>
@@ -387,7 +387,6 @@ const StickyMobileCTA = () => {
               {/* Trigger button */}
               <motion.button
                 type="button"
-                whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => setDesktopOpen((open) => !open)}
                 aria-expanded={desktopHovered || desktopOpen}

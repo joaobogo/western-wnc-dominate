@@ -82,12 +82,12 @@ const InstagramGrid = () => {
               />
               {/* Cinematic hover overlay */}
               <div className="absolute inset-0 bg-scrim-bottom opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end justify-center pb-4">
-                <span className="text-white text-caption font-body font-semibold tracking-[0.12em] uppercase opacity-0 group-hover:opacity-100 transition-all duration-400 translate-y-3 group-hover:translate-y-0">
+                <span className="text-white text-caption font-body font-semibold tracking-[0.12em] uppercase opacity-0 group-hover:opacity-100 transition-[color,background-color,border-color,opacity,transform] duration-400 translate-y-3 group-hover:translate-y-0">
                   {item.label}
                 </span>
               </div>
               {/* Gold bottom edge on hover */}
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[hsl(var(--highland-gold))] transform scale-x-0  transition-transform duration-500 origin-left" />
             </motion.div>
           ))}
         </motion.div>

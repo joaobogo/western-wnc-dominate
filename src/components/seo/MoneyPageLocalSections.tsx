@@ -51,7 +51,7 @@ export const ProjectProof = ({ heading, slugs, intro }: { heading: string; slugs
           <li key={p.slug}>
             <Link to={`/projects/${p.slug}`} className="group block h-full border border-border bg-card overflow-hidden">
               <div className="aspect-[16/10] overflow-hidden">
-                <img src={p.heroImage} alt={p.title} width={1600} height={1000} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <img src={p.heroImage} alt={p.title} width={1600} height={1000} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 " />
               </div>
               <div className="p-5">
                 <p className="mb-1 text-caption font-bold uppercase tracking-wider text-muted-foreground">{p.location}</p>

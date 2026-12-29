@@ -43,7 +43,7 @@ const BuilderShell = ({
       {/* Top progress bar */}
       <div className="fixed top-0 left-0 right-0 z-40 h-[3px] bg-border/40">
         <div
-          className="h-full bg-[hsl(var(--highland-gold))] transition-all duration-500 ease-out"
+          className="h-full bg-[hsl(var(--highland-gold))] transition-[color,background-color,border-color,opacity,transform] duration-500 ease-out"
           style={{ width: `${pct}%` }}
         />
       </div>

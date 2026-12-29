@@ -3,13 +3,11 @@ import LocationCards from "@/components/LocationCards";
 import VerifiableTrustStrip from "@/components/trust/VerifiableTrustStrip";
 import React, { useEffect, useId, useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, ArrowUpRight, ArrowRight, Award, Clock, BadgeCheck, ChevronDown } from "lucide-react";
-import veluxLogo from "@/assets/logo-velux.png";
+import { Phone, Mail, MapPin, ArrowUpRight, ArrowRight, Clock, ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import logo from "@/assets/logo.svg";
 import SocialLinks from "@/components/SocialLinks";
 import LeaveReviewLink from "@/components/trust/LeaveReviewLink";
-import CertainTeedPremierBadge from "@/components/trust/CertainTeedPremierBadge";
 import { openConsentPreferences } from "@/lib/consent";
 import { SNAPSHOT_DAY } from "@/data/google-reviews-snapshot";
 
@@ -332,44 +330,6 @@ const Footer = ({ onEstimateClick }: FooterProps = {}) => {
           </div>
         </div>
 
-        {/* Credentials row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 mt-12 border-t border-border">
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center">
-              <img loading="lazy" decoding="async" src={veluxLogo} alt="VELUX Certified Installer" width={1181} height={393} className="h-5 w-auto flex-shrink-0" />
-              <span className="text-body-xs font-bold uppercase tracking-wider text-foreground ml-2">VELUX Certified</span>
-            </div>
-            <span className="text-caption text-muted-foreground font-body leading-tight">Certified skylight installer</span>
-          </div>
-
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center">
-              <CertainTeedPremierBadge className="h-24 w-24 md:h-28 md:w-28" />
-            </div>
-            <span className="text-body-xs font-bold text-foreground">CertainTeed ShingleMaster PREMIER</span>
-            <span className="text-caption text-muted-foreground font-body leading-snug">Western North Carolina's only Premier credentialed contractor</span>
-          </div>
-
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center">
-              <div className="w-9 h-9 flex items-center justify-center bg-primary/10 rounded-full">
-                <Award className="w-4 h-4 text-primary" aria-hidden="true" />
-              </div>
-              <span className="text-body-xs font-bold uppercase tracking-wider text-foreground/90 ml-2">Licensed</span>
-            </div>
-            <span className="text-caption text-muted-foreground font-body leading-tight">{BUSINESS.licenseNumber}</span>
-          </div>
-
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center">
-              <div className="w-9 h-9 flex items-center justify-center bg-primary/10 rounded-full">
-                <BadgeCheck className="w-4 h-4 text-primary" aria-hidden="true" />
-              </div>
-              <span className="text-body-xs font-bold uppercase tracking-wider text-foreground/90 ml-2">BBB A+</span>
-            </div>
-            <span className="text-caption text-muted-foreground font-body leading-tight">Accredited since {BUSINESS.bbbAccreditedSince}</span>
-          </div>
-        </div>
       </div>
 
       {/* Sitewide verifiable trust strip */}
@@ -381,16 +341,7 @@ const Footer = ({ onEstimateClick }: FooterProps = {}) => {
           <LocationCards className="mb-4" />
           <p className="text-body-xs text-muted-foreground font-body leading-relaxed tracking-wide text-center md:text-left">
             {/* The ONE deliberate former-name mention on the site (P2.5; 7 Sep 2026 work order rule 1). Never emitted as metadata. */}
-            {BUSINESS.legalName} (formerly Highlander Roofing Services) ·{" "}
-            <a
-              href={BUSINESS.licenseLookupUrl}
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-              className="hover:text-foreground transition-colors underline underline-offset-2"
-            >
-              {BUSINESS.licenseNumber}
-            </a>{" "}
-            · Est. {BUSINESS.foundingYear} ·{" "}
+            {BUSINESS.legalName} (formerly Highlander Roofing Services) · Est. {BUSINESS.foundingYear} ·{" "}
             <a href={PHONE_TEL} data-cta="footer-bottom" className="inline-flex items-center min-h-[44px] md:min-h-0 hover:text-foreground transition-colors">{PHONE_DISPLAY}</a>
           </p>
         </div>
@@ -409,10 +360,6 @@ const Footer = ({ onEstimateClick }: FooterProps = {}) => {
         <div className="container-tight py-6 flex flex-col md:flex-row items-center justify-between gap-3">
           <div className="flex flex-col md:flex-row items-center gap-x-4 gap-y-1 text-body-xs text-muted-foreground font-body tracking-wide">
             <span>© {COPYRIGHT_YEAR} {BUSINESS.brandName}.</span>
-            <span className="hidden md:inline text-border">·</span>
-            <span>{BUSINESS.licenseNumber}</span>
-            <span className="hidden md:inline text-border">·</span>
-            <span>BBB A+ Accredited</span>
           </div>
           <div className="flex items-center gap-4">
             <Link to="/privacy-policy" className="text-body-xs text-muted-foreground hover:text-muted-foreground font-body tracking-wide transition-colors">Privacy Policy &amp; Terms</Link>

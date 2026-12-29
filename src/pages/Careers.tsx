@@ -104,7 +104,7 @@ const Careers = () => {
             <h2 className="sr-only">Why work at Highlander Building Services</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {benefits.map((b) => (
-                <div key={b.title} className="p-8 bg-secondary/30 border border-border group hover:border-[hsl(var(--highland-gold)/0.3)] transition-all duration-300">
+                <div key={b.title} className="p-8 bg-secondary/30 border border-border group hover:border-[hsl(var(--highland-gold)/0.3)] transition-[color,background-color,border-color,opacity,transform] duration-300">
                   <div className="w-12 h-12 bg-primary/5 flex items-center justify-center mb-6 transition-colors group-hover:bg-[hsl(var(--highland-gold)/0.1)]">
                     <b.icon className="w-6 h-6 text-primary group-hover:text-[hsl(var(--gold-ink))] transition-colors" />
                   </div>
@@ -205,7 +205,7 @@ const Careers = () => {
 
                         <button 
                           disabled={isSubmitting}
-                          className="w-full bg-primary text-primary-foreground font-bold py-5 rounded-none flex items-center justify-center gap-3 hover:bg-primary/95 transition-all active:scale-[0.98] disabled:opacity-50"
+                          className="w-full bg-primary text-primary-foreground font-bold py-5 rounded-none flex items-center justify-center gap-3 hover:bg-primary/95 transition-[color,background-color,border-color,opacity,transform] active:scale-[0.98] disabled:opacity-50"
                         >
                           {isSubmitting ? "Sending..." : (
                             <>
@@ -231,7 +231,7 @@ const Careers = () => {
                       </p>
                       <button 
                         onClick={() => setIsSubmitted(false)}
-                        className="text-primary font-bold border-b border-primary/20 pb-1 hover:border-primary transition-all"
+                        className="text-primary font-bold border-b border-primary/20 pb-1 hover:border-primary transition-[color,background-color,border-color,opacity,transform]"
                       >
                         Submit another application
                       </button>

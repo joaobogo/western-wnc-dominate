@@ -38,7 +38,7 @@ const GalleryCard = ({
     animate={{ opacity: 1, scale: 1 }}
     exit={{ opacity: 0, scale: 0.97 }}
     transition={{ delay: index * 0.04, duration: 0.4, ease: HIGHLAND_EASE }}
-    className={`group relative bg-card border border-border rounded-none overflow-hidden cursor-pointer shadow-flat hover:shadow-floating transition-all duration-500 flex flex-col h-full ${
+    className={`group relative bg-card border border-border rounded-none overflow-hidden cursor-pointer shadow-flat hover:shadow-floating transition-[color,background-color,border-color,opacity,transform] duration-500 flex flex-col h-full ${
       variant === "wide" ? "md:col-span-2" : ""
     }`}
     onClick={onClick}
@@ -61,13 +61,13 @@ const GalleryCard = ({
 
       {/* Category badge */}
       <div className="absolute top-4 left-4 z-10">
-        <span className="text-caption font-body font-bold uppercase tracking-[0.18em] px-3 py-1.5 bg-primary/95 text-primary-foreground backdrop-blur-md border border-white/10">
+        <span className="text-caption font-body font-bold uppercase tracking-[0.18em] px-3 py-1.5 bg-primary/95 text-primary-foreground backdrop-blur-none border border-white/10">
           {type}
         </span>
       </div>
 
       {/* Hover reveal — scope and location surface over the image */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-500 bg-[hsl(var(--heritage-charcoal)/0.62)] backdrop-blur-[2px]">
+      <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-500 bg-[hsl(var(--heritage-charcoal)/0.62)] backdrop-blur-none">
         <div className="space-y-1.5">
           {location && (
             <p className="text-caption font-body font-bold uppercase tracking-[0.2em] text-[hsl(var(--gold-ink))] flex items-center justify-center gap-1.5">
@@ -92,7 +92,7 @@ const GalleryCard = ({
       </div>
 
       {/* Gold accent line draws on hover */}
-      <div className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] via-[hsl(var(--highland-gold)/0.6)] to-[hsl(var(--highland-gold)/0)] transition-all duration-700 z-20" style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }} />
+      <div className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[2px] bg-gradient-to-r from-[hsl(var(--highland-gold))] via-[hsl(var(--highland-gold)/0.6)] to-[hsl(var(--highland-gold)/0)] transition-[color,background-color,border-color,opacity,transform] duration-700 z-20" style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }} />
     </div>
 
     {/* Content */}

@@ -175,7 +175,7 @@ export default function Contact() {
                   <div className="space-y-3">
                     <a
                       href={PHONE_TEL}
-                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-all"
+                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <Phone className="w-4 h-4 text-primary" aria-hidden="true" />
                       <div>
@@ -185,7 +185,7 @@ export default function Contact() {
                     </a>
                     <a
                       href="mailto:info@highlandernc.com"
-                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-all"
+                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <Mail className="w-4 h-4 text-primary" aria-hidden="true" />
                       <div>
@@ -195,7 +195,7 @@ export default function Contact() {
                     </a>
                     <Link
                       to="/request-inspection"
-                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-all"
+                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <CalendarCheck className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
                       <div>
@@ -205,11 +205,11 @@ export default function Contact() {
                     </Link>
                     <Link
                       to="/faq"
-                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-all"
+                      className="group flex items-center gap-3 p-3 bg-card border border-border rounded-sm hover:border-primary/20 transition-[color,background-color,border-color,opacity,transform]"
                     >
                       <MessageSquare className="w-4 h-4 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
                       <div>
-                        <p className="text-sm font-heading font-semibold text-foreground">Common Questions</p>
+                        <p className="text-sm font-heading font-semibold text-foreground">Common questions</p>
                         <p className="text-caption text-muted-foreground font-body">Browse the FAQ first</p>
                       </div>
                     </Link>

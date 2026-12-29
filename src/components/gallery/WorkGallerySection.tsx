@@ -21,7 +21,7 @@ interface WorkGallerySectionProps {
 
 /** A short, even-grid teaser of real work photos that links to the full gallery. */
 const WorkGallerySection = ({
-  eyebrow = "Work Gallery",
+  eyebrow = "Work gallery",
   heading,
   body,
   division,
@@ -31,9 +31,9 @@ const WorkGallerySection = ({
   mobileTwoUp,
   ids,
 }: WorkGallerySectionProps) => (
-  <section className={`py-16 md:py-24 border-t border-border/60 ${className}`} aria-labelledby="work-gallery-teaser-heading">
+  <section className={`py-12 md:py-16 border-t border-border/60 ${className}`} aria-labelledby="work-gallery-teaser-heading">
     <div className="container-tight">
-      <div className="max-w-3xl mb-10">
+      <div className="max-w-3xl mb-8">
         <p className="text-[hsl(var(--gold-ink))] font-bold text-xs uppercase tracking-[0.25em] mb-4">{eyebrow}</p>
         <h2 id="work-gallery-teaser-heading" className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-5 leading-tight">
           {heading}

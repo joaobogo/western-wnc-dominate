@@ -141,7 +141,7 @@ const DivisionCard = ({ data, accent, index }: {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ delay: index * 0.18, duration: 0.4, ease: HIGHLAND_EASE }}
-      className="group relative bg-card border border-border rounded-none overflow-hidden spotlight-hover flex flex-col hover:border-[hsl(var(--highland-gold)/0.3)] transition-all duration-500"
+      className="group relative bg-card border border-border rounded-none overflow-hidden spotlight-hover flex flex-col hover:border-[hsl(var(--highland-gold)/0.3)] transition-[color,background-color,border-color,opacity,transform] duration-500"
     >
       {/* === IMAGE HEADER with curtain reveal === */}
       <div className="dark-surface relative h-48 md:h-56 overflow-hidden">
@@ -150,7 +150,7 @@ const DivisionCard = ({ data, accent, index }: {
           srcSet={data.imageSrcSet}
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           alt={data.imageAlt ?? data.title}
-          className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+          className="absolute inset-0 w-full h-full object-cover  transition-transform duration-700 ease-out"
           loading="lazy"
           decoding="async"
           width={800}
@@ -166,7 +166,7 @@ const DivisionCard = ({ data, accent, index }: {
         {/* Division label + badge */}
         <div className="absolute top-5 left-5 right-5 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className={`w-9 h-9 rounded-none flex items-center justify-center backdrop-blur-md border ${
+            <div className={`w-9 h-9 rounded-none flex items-center justify-center backdrop-blur-none border ${
               isGold
                 ? "bg-[hsl(var(--highland-gold)/0.15)] border-[hsl(var(--highland-gold)/0.25)]"
                 : "bg-primary/15 border-dark-section-border"
@@ -182,7 +182,7 @@ const DivisionCard = ({ data, accent, index }: {
               </span>
             </div>
           </div>
-          <span className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-2.5 py-1 backdrop-blur-md border ${
+          <span className={`text-caption font-body font-bold uppercase tracking-[0.15em] px-2.5 py-1 backdrop-blur-none border ${
             isGold
               ? "text-[hsl(var(--gold-ink))] bg-[hsl(var(--heritage-charcoal)/0.55)] border-[hsl(var(--highland-gold)/0.4)]"
               : "text-white bg-[hsl(var(--heritage-charcoal)/0.55)] border-white/25"
@@ -221,7 +221,7 @@ const DivisionCard = ({ data, accent, index }: {
       }`} />
 
       {/* === LEFT HOVER BORDER === */}
-      <div className={`absolute left-0 top-0 w-[2px] h-0 group-hover:h-full transition-all duration-700 z-20 ${
+      <div className={`absolute left-0 top-0 w-[2px] h-0 group-hover:h-full transition-[color,background-color,border-color,opacity,transform] duration-700 z-20 ${
         isGold ? "bg-[hsl(var(--highland-gold))]" : "bg-primary"
       }`} />
 
@@ -271,10 +271,10 @@ const DivisionCard = ({ data, accent, index }: {
         {/* CTA */}
         <Link
           to={data.href}
-          className={`inline-flex items-center justify-center gap-3 font-body font-bold text-base tracking-[0.08em] uppercase group/cta transition-all duration-300 mt-auto min-h-[56px] shadow-raised ${
+          className={`inline-flex items-center justify-center gap-3 font-body font-bold text-base tracking-[0.08em] uppercase group/cta transition-[color,background-color,border-color,opacity,transform] duration-300 mt-auto min-h-[56px] shadow-raised ${
             isGold
-              ? "text-accent-foreground cta-gradient px-10 py-4 hover:opacity-95 hover:scale-[1.02]"
-              : "text-primary-foreground bg-primary px-10 py-4 hover:bg-primary/95 hover:scale-[1.02]"
+              ? "text-accent-foreground cta-gradient px-10 py-4 hover:opacity-95 "
+              : "text-primary-foreground bg-primary px-10 py-4 hover:bg-primary/95 "
           }`}
         >
           {data.cta}
@@ -288,18 +288,18 @@ const DivisionCard = ({ data, accent, index }: {
 const ThreeDivisionPathway = ({ paths = "three" }: { paths?: "two" | "three" }) => {
   const twoPath = paths === "two";
   return (
-    <section className="section-padding bg-secondary relative overflow-hidden">
+    <section className="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-secondary relative overflow-hidden">
       {/* Subtle tartan */}
       <div className="absolute inset-0 tartan-bg opacity-[0.035]" />
 
       <div className="container-tight relative z-10">
         {/* Section Header */}
-        <div className="max-w-2xl mx-auto text-center mb-14 md:mb-18">
+        <div className="max-w-2xl mx-auto text-center mb-8 md:mb-10">
           <ScrollReveal variant="fade" delay={0.05}>
             <span className="eyebrow mb-4 block">{twoPath ? "Roofing · Construction" : "Roofing · Construction · Design"}</span>
           </ScrollReveal>
           <HeadingReveal delay={0.1}>
-            <h2 className="section-heading mb-5">
+            <h2 className="section-heading mb-4">
               {twoPath ? "Choose Your Path." : "Choose Your Division."}<br className="hidden md:block" />
               <span className="text-[hsl(var(--gold-ink))]"> The Standard Stays the Same.</span>
             </h2>
@@ -312,7 +312,7 @@ const ThreeDivisionPathway = ({ paths = "three" }: { paths?: "two" | "three" }) 
               from first visit to final walkthrough.
             </p>
           </ScrollReveal>
-          <GoldLine width="4rem" centered delay={0.4} className="mt-7" />
+          <GoldLine width="4rem" centered delay={0.4} className="mt-4" />
         </div>
 
         {/* Division Cards */}

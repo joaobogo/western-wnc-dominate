@@ -110,7 +110,7 @@ const RoofCostEstimator = () => {
   };
 
   const optionClass = (selected: boolean) =>
-    `w-full text-left px-5 py-4 rounded-none border transition-all duration-300 group/opt ${
+    `w-full text-left px-5 py-4 rounded-none border transition-[color,background-color,border-color,opacity,transform] duration-300 group/opt ${
       selected
         ? "border-[hsl(var(--highland-gold)/0.5)] bg-[hsl(var(--highland-gold)/0.04)] shadow-flat"
         : "border-border hover:border-[hsl(var(--highland-gold)/0.2)] hover:bg-secondary/30"

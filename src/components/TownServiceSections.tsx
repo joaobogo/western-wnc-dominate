@@ -26,7 +26,7 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
         <div className="grid lg:grid-cols-3 gap-8">
           {/* Roofing Pillar */}
           <ScrollReveal variant="rise-subtle">
-            <div className="flex flex-col h-full bg-secondary/30 border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-all duration-500">
+            <div className="flex flex-col h-full bg-secondary/30 border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-[color,background-color,border-color,opacity,transform] duration-500">
               <div className="w-16 h-16 bg-primary/10 flex items-center justify-center mb-8 border border-primary/10">
                 <Home className="w-6 h-6 text-primary" aria-hidden="true" />
               </div>
@@ -36,19 +36,19 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
               </p>
               <Link 
                 to={serviceTownHref(town.slug, "roof-replacement")}
-                className="inline-flex items-center gap-2 text-primary font-heading font-bold hover:gap-3 transition-all mt-auto text-sm uppercase tracking-widest"
+                className="inline-flex items-center gap-2 text-primary font-heading font-bold hover:gap-3 transition-[color,background-color,border-color,opacity,transform] mt-auto text-sm uppercase tracking-widest"
               >
                 Explore {town.name} Roofing <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               
               {/* Subtle background icon */}
-              <Home className="absolute -bottom-4 -right-4 w-6 h-6 text-primary opacity-[0.03] group-hover:scale-110 transition-transform duration-700" aria-hidden="true" />
+              <Home className="absolute -bottom-4 -right-4 w-6 h-6 text-primary opacity-[0.03]  transition-transform duration-700" aria-hidden="true" />
             </div>
           </ScrollReveal>
 
           {/* Construction Pillar */}
           <ScrollReveal variant="rise-subtle" delay={0.1}>
-            <div className="flex flex-col h-full bg-background border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-all duration-500">
+            <div className="flex flex-col h-full bg-background border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-[color,background-color,border-color,opacity,transform] duration-500">
               <div className="w-16 h-16 bg-[hsl(var(--highland-gold)/0.1)] flex items-center justify-center mb-8 border border-[hsl(var(--highland-gold)/0.1)]">
                 <HardHat className="w-6 h-6 text-[hsl(var(--gold-ink))]" aria-hidden="true" />
               </div>
@@ -58,19 +58,19 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
               </p>
               <Link 
                 to={serviceTownHref(town.slug, "additions")}
-                className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold hover:gap-3 transition-all mt-auto text-sm uppercase tracking-widest"
+                className="inline-flex items-center gap-2 text-[hsl(var(--gold-ink))] font-heading font-bold hover:gap-3 transition-[color,background-color,border-color,opacity,transform] mt-auto text-sm uppercase tracking-widest"
               >
                 Explore {town.name} Construction <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
 
               {/* Subtle background icon */}
-              <HardHat className="absolute -bottom-4 -right-4 w-6 h-6 text-[hsl(var(--gold-ink))] opacity-[0.03] group-hover:scale-110 transition-transform duration-700" aria-hidden="true" />
+              <HardHat className="absolute -bottom-4 -right-4 w-6 h-6 text-[hsl(var(--gold-ink))] opacity-[0.03]  transition-transform duration-700" aria-hidden="true" />
             </div>
           </ScrollReveal>
 
           {/* Design Pillar */}
           <ScrollReveal variant="rise-subtle" delay={0.2}>
-            <div className="flex flex-col h-full bg-secondary/30 border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-all duration-500">
+            <div className="flex flex-col h-full bg-secondary/30 border border-border p-10 group relative overflow-hidden shadow-flat hover:shadow-floating transition-[color,background-color,border-color,opacity,transform] duration-500">
               <div className="w-16 h-16 bg-primary/5 flex items-center justify-center mb-8 border border-primary/5">
                 <Compass className="w-6 h-6 text-primary/80" aria-hidden="true" />
               </div>
@@ -80,13 +80,13 @@ const TownServiceSections = ({ town }: TownServiceSectionsProps) => {
               </p>
               <Link 
                 to="/construction/design"
-                className="inline-flex items-center gap-2 text-foreground font-heading font-bold hover:gap-3 transition-all mt-auto text-sm uppercase tracking-widest"
+                className="inline-flex items-center gap-2 text-foreground font-heading font-bold hover:gap-3 transition-[color,background-color,border-color,opacity,transform] mt-auto text-sm uppercase tracking-widest"
               >
                 Explore Design Services <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
 
               {/* Subtle background icon */}
-              <Compass className="absolute -bottom-4 -right-4 w-6 h-6 text-foreground opacity-[0.03] group-hover:scale-110 transition-transform duration-700" aria-hidden="true" />
+              <Compass className="absolute -bottom-4 -right-4 w-6 h-6 text-foreground opacity-[0.03]  transition-transform duration-700" aria-hidden="true" />
             </div>
           </ScrollReveal>
         </div>
