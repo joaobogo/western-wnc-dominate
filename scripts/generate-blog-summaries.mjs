@@ -45,7 +45,10 @@ while ((m = slugRe.exec(src)) !== null) {
   const excerpt = grab("excerpt", chunk);
   const category = grab("category", chunk);
   const date = grab("date", chunk);
-  const readTime = grab("readTime", chunk);
+  // Real read time from the post's own content (225 wpm), matching blogs.ts.
+  const body = src.slice(start).match(/\bcontent:\s*`([\s\S]*?)`/);
+  const words = body ? body[1].trim().split(/\s+/).filter(Boolean).length : 0;
+  const readTime = words ? `${Math.max(1, Math.ceil(words / 225))} min` : grab("readTime", chunk);
   const town = grab("town", chunk);
   const canonicalTo = grab("canonicalTo", chunk) || foldedBySlug.get(slug) || "";
   if (slug && title && date) {
